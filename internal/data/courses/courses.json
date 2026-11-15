@@ -1,0 +1,341 @@
+[
+  {
+    "id": "course.stanford.cs224n",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 224N",
+    "all_codes": [
+      "CS 224N",
+      "LINGUIST 284",
+      "SYMSYS 195N"
+    ],
+    "catalog_title": "Natural Language Processing with Deep Learning",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs224n",
+      "ev.r2.catalog.cs224n"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.language"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs224n.2026-winter"
+  },
+  {
+    "id": "course.stanford.cs336",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 336",
+    "all_codes": [
+      "CS 336"
+    ],
+    "catalog_title": "Language Modeling from Scratch",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs336",
+      "ev.r2.catalog.cs336"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.language"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs336.2026-spring"
+  },
+  {
+    "id": "course.stanford.cme295",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CME 295",
+    "all_codes": [
+      "CME 295"
+    ],
+    "catalog_title": "Transformers and Large Language Models",
+    "department": "CME",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cme295",
+      "ev.r2.catalog.cme295"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.language"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cme295.2026-autumn"
+  },
+  {
+    "id": "course.stanford.cme296",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CME 296",
+    "all_codes": [
+      "CME 296"
+    ],
+    "catalog_title": "Diffusion and Large Vision Models",
+    "department": "CME",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cme296",
+      "ev.r2.catalog.cme296"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.vision",
+      "mod.video"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cme296.2026-spring"
+  },
+  {
+    "id": "course.stanford.cs349e",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 349E",
+    "all_codes": [
+      "CS 349E",
+      "EE 339"
+    ],
+    "catalog_title": "Efficient ML Inference at Scale",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs349e",
+      "ev.r2.catalog.cs349e"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.language"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs349e.2026-autumn"
+  },
+  {
+    "id": "course.stanford.cs329z",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 329Z",
+    "all_codes": [
+      "CS 329Z"
+    ],
+    "catalog_title": "Engineering AI Agents",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs329z",
+      "ev.r2.catalog.cs329z"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.language"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs329z.2026-autumn"
+  },
+  {
+    "id": "course.stanford.cs224v",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 224V",
+    "all_codes": [
+      "CS 224V"
+    ],
+    "catalog_title": "Agentic AI",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs224v",
+      "ev.r2.catalog.cs224v"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.language"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs224v.2026-autumn"
+  },
+  {
+    "id": "course.stanford.cs329a",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 329A",
+    "all_codes": [
+      "CS 329A"
+    ],
+    "catalog_title": "Self Improving AI Agents",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs329a",
+      "ev.r2.catalog.cs329a"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [
+      "mod.language"
+    ],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs329a.2025-autumn"
+  },
+  {
+    "id": "course.stanford.cs321m",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 321M",
+    "all_codes": [
+      "CS 321M"
+    ],
+    "catalog_title": "AI Measurement Science",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs321m",
+      "ev.r2.catalog.cs321m"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs321m.2026-spring"
+  },
+  {
+    "id": "course.stanford.stats357",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "STATS 357",
+    "all_codes": [
+      "STATS 357",
+      "MS&E 330"
+    ],
+    "catalog_title": "Reliability and Validity in Artificial Intelligence",
+    "department": "STATS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.stats357",
+      "ev.r2.catalog.stats357"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [],
+    "domain_ids": [],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.stats357.2026-spring"
+  },
+  {
+    "id": "course.stanford.mse203",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "MS&E 203",
+    "all_codes": [
+      "MS&E 203"
+    ],
+    "catalog_title": "Building and Evaluating AI Products",
+    "department": "MS&E",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.mse203",
+      "ev.r2.catalog.mse203"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [],
+    "domain_ids": [
+      "dom.enterprise"
+    ],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.mse203.2026-autumn"
+  },
+  {
+    "id": "course.stanford.cs146s",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 146S",
+    "all_codes": [
+      "CS 146S"
+    ],
+    "catalog_title": "The Modern Software Developer",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs146s",
+      "ev.r2.catalog.cs146s"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [],
+    "domain_ids": [
+      "dom.software"
+    ],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs146s.2026-autumn"
+  },
+  {
+    "id": "course.stanford.cs193v",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "institution_id": "stanford",
+    "canonical_code": "CS 193V",
+    "all_codes": [
+      "CS 193V"
+    ],
+    "catalog_title": "Effective Vibecoding",
+    "department": "CS",
+    "verification_status": "verified",
+    "evidence_ids": [
+      "ev.catalog.cs193v",
+      "ev.r2.catalog.cs193v"
+    ],
+    "history_completeness": "partial",
+    "modality_ids": [],
+    "domain_ids": [
+      "dom.software"
+    ],
+    "notes": [
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+    ],
+    "latest_reviewed_offering_id": "offering.stanford.cs193v.2026-autumn"
+  }
+]

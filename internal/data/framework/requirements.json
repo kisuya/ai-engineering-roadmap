@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "name": "Evaluation & Reliability",
+    "definition": "성능, 품질, 회귀를 측정하고 수용 기준을 검사한다.",
+    "exemplar_technology_ids": [
+      "tech.model-evaluation",
+      "tech.software-testing",
+      "tech.continuous-evaluation"
+    ],
+    "enterprise_sufficiency": "not_assessed",
+    "status": "design_proposal"
+  },
+  {
+    "id": "Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "name": "Security & Identity",
+    "definition": "신원, 권한, 비신뢰 입력과 도구 실행 경계를 통제한다.",
+    "exemplar_technology_ids": [
+      "tech.oauth-identity",
+      "tech.prompt-injection",
+      "tech.security-evaluation"
+    ],
+    "enterprise_sufficiency": "not_assessed",
+    "status": "design_proposal"
+  },
+  {
+    "id": "Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "name": "Observability & Operations",
+    "definition": "실행을 추적하고 장애, 재시도, 복구를 관리한다.",
+    "exemplar_technology_ids": [
+      "tech.profiling",
+      "tech.agent-runtime",
+      "tech.delivery-operations"
+    ],
+    "enterprise_sufficiency": "not_assessed",
+    "status": "design_proposal"
+  },
+  {
+    "id": "Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "name": "Data Governance",
+    "definition": "원천, 접근, 보존과 삭제, 감사를 관리한다.",
+    "exemplar_technology_ids": [
+      "tech.data-lineage",
+      "tech.privacy",
+      "tech.agent-memory"
+    ],
+    "enterprise_sufficiency": "not_assessed",
+    "status": "design_proposal"
+  },
+  {
+    "id": "Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "name": "AI Economics",
+    "definition": "토큰, GPU, 요청, 사업 단위의 비용과 가치를 측정한다.",
+    "exemplar_technology_ids": [
+      "tech.inference-economics",
+      "tech.ai-economics",
+      "tech.agent-optimization"
+    ],
+    "enterprise_sufficiency": "not_assessed",
+    "status": "design_proposal"
+  },
+  {
+    "id": "Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "name": "Human-AI Operations",
+    "definition": "사람의 승인, 이관, 책임과 작업 변경을 설계한다.",
+    "exemplar_technology_ids": [
+      "tech.human-in-loop",
+      "tech.workflow-redesign",
+      "tech.ai-native-org"
+    ],
+    "enterprise_sufficiency": "not_assessed",
+    "status": "design_proposal"
+  }
+]

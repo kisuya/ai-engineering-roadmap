@@ -1,0 +1,268 @@
+[
+  {
+    "id": "pathway.agent-engineer",
+    "version": 5,
+    "updated_at": "2026-11-15",
+    "name": "Agent Engineer",
+    "role": "Agent Engineer",
+    "audience": "직접 프로그래밍과 기본 개발 경험을 갖춘 학습자",
+    "entry_competency_ids": [
+      "cmp.programming",
+      "cmp.version-control"
+    ],
+    "module_ids": [
+      "module.agent-entry",
+      "module.agent-app",
+      "module.agent-knowledge",
+      "module.agent-harness",
+      "module.agent-assurance",
+      "module.agent-capstone"
+    ],
+    "requirement_ids": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+    ],
+    "domain_ids": [
+      "dom.enterprise",
+      "dom.software"
+    ],
+    "modality_ids": [
+      "mod.language"
+    ],
+    "estimated_hours": null,
+    "completion_criteria": [
+      "모듈별 산출물을 직접 재현하고 코드, 실패 처리, 판단 근거를 설명한다.",
+      "capstone에서 baseline 대비 효과, 실패, 비용, 운영 한계를 비교한다.",
+      "선택 도메인의 Q1~Q6 수용 기준과 미충족 조건에 대한 후속 계획을 제출한다."
+    ],
+    "expected_outcome": "범위가 정해진 기업 지식 agent를 설계하고 구현한 뒤 평가한다. 한계와 운영 책임을 설명한다.",
+    "status": "design_proposal",
+    "learner_guidance": {
+      "project_title": "근거와 승인 절차를 갖춘 기업 지식 도우미",
+      "project_brief": "합성 조직의 문서를 검색해 근거를 제시하는 도우미를 만든다. 도구 호출과 memory, 초안 저장을 단계적으로 추가하고 사람 승인과 실패 복구를 구현한다.",
+      "study_rules": [
+        "선수역량을 먼저 진단한다. 이미 충족한 항목은 산출물로 입증하고 필요한 부분만 보충한다.",
+        "평가와 보안, 비용, 사람의 책임은 첫 모듈부터 적용한다. 모듈 5에서는 이를 묶어 운영 판단에 사용한다.",
+        "자료는 안내한 부분을 선택해 활용한다. API agent 경로에 원 과제 전체의 GRPO나 사전훈련 구현을 요구하지 않는다.",
+        "학습시간은 수행 관측 근거를 모은 뒤 추정한다. 원 수업의 onboarding 시간이나 학점을 이 경로 전체 시간으로 환산하지 않는다."
+      ]
+    },
+    "curriculum_outline": {
+      "learner_profile_ids": [
+        "learner.engineer"
+      ],
+      "foundation_area_ids": [
+        "F0",
+        "F1",
+        "F2"
+      ],
+      "primary_track_ids": [
+        "T4"
+      ],
+      "connected_area_ids": [
+        "T1",
+        "T5"
+      ],
+      "target_proficiency_ids": [
+        "P4"
+      ],
+      "universal_competency_ids": [
+        "uc.problem-need",
+        "uc.problem-success",
+        "uc.collab-context",
+        "uc.verify-evidence",
+        "uc.responsibility-decide"
+      ],
+      "q_responsibility": "도구 권한, 실행 상태와 실패 복구, 평가 및 비용, 사람의 승인을 구현하고 검증한다.",
+      "capstone_goal": "근거와 승인, 복구 및 평가를 갖춘 기업 지식 agent",
+      "detail_status": "module_guide_available"
+    }
+  },
+  {
+    "id": "pathway.model-engineer",
+    "version": 2,
+    "updated_at": "2026-11-15",
+    "name": "Model Engineer",
+    "role": "Model Engineer",
+    "audience": "출발 역량과 목표 과업을 진단해 필요한 범위를 선택하는 학습자",
+    "entry_competency_ids": [
+      "cmp.machine-learning",
+      "cmp.programming"
+    ],
+    "module_ids": [],
+    "requirement_ids": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+    ],
+    "domain_ids": [],
+    "modality_ids": [],
+    "estimated_hours": null,
+    "completion_criteria": [
+      "선택한 목표 과업의 산출물, 과정과 독립 설명을 근거로 수행을 확인한다.",
+      "모듈과 평가를 구체화할 때 선택 도메인과 Q 책임에 맞춰 기준을 정한다."
+    ],
+    "expected_outcome": "모델 훈련 코드, baseline 비교와 오류 분석을 갖춘 실험",
+    "status": "design_proposal",
+    "curriculum_outline": {
+      "learner_profile_ids": [
+        "learner.engineer",
+        "learner.researcher"
+      ],
+      "foundation_area_ids": [
+        "F0",
+        "F1",
+        "F2"
+      ],
+      "primary_track_ids": [
+        "T2"
+      ],
+      "connected_area_ids": [
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "target_proficiency_ids": [
+        "P4",
+        "P5"
+      ],
+      "universal_competency_ids": [
+        "uc.problem-need",
+        "uc.problem-success",
+        "uc.collab-context",
+        "uc.verify-evidence",
+        "uc.responsibility-decide"
+      ],
+      "q_responsibility": "훈련 데이터와 실험, 평가의 재현성과 한계를 검증한다.",
+      "capstone_goal": "모델 훈련 코드, baseline 비교와 오류 분석을 갖춘 실험",
+      "detail_status": "outline_only"
+    }
+  },
+  {
+    "id": "pathway.ai-platform-engineer",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "name": "AI Platform Engineer",
+    "role": "AI Platform Engineer",
+    "audience": "출발 역량과 목표 과업을 진단해 필요한 범위를 선택하는 학습자",
+    "entry_competency_ids": [
+      "cmp.programming",
+      "cmp.architecture"
+    ],
+    "module_ids": [],
+    "requirement_ids": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+    ],
+    "domain_ids": [],
+    "modality_ids": [],
+    "estimated_hours": null,
+    "completion_criteria": [
+      "선택한 목표 과업의 산출물, 과정과 독립 설명을 근거로 수행을 확인한다.",
+      "모듈과 평가를 구체화할 때 선택 도메인과 Q 책임에 맞춰 기준을 정한다."
+    ],
+    "expected_outcome": "품질과 성능, 비용 및 장애 복구를 검증한 AI 실행 기반",
+    "status": "design_proposal",
+    "curriculum_outline": {
+      "learner_profile_ids": [
+        "learner.engineer"
+      ],
+      "foundation_area_ids": [
+        "F0",
+        "F1",
+        "F2"
+      ],
+      "primary_track_ids": [
+        "T3"
+      ],
+      "connected_area_ids": [
+        "T1",
+        "F2",
+        "T5"
+      ],
+      "target_proficiency_ids": [
+        "P4"
+      ],
+      "universal_competency_ids": [
+        "uc.problem-need",
+        "uc.problem-success",
+        "uc.collab-context",
+        "uc.verify-evidence",
+        "uc.responsibility-decide"
+      ],
+      "q_responsibility": "서비스의 성능과 비용, 접근 통제, 관찰 및 복구를 검증한다.",
+      "capstone_goal": "품질과 성능, 비용 및 장애 복구를 검증한 AI 실행 기반",
+      "detail_status": "outline_only"
+    }
+  },
+  {
+    "id": "pathway.applied-ai-ax",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "name": "Applied AI / AX",
+    "role": "Applied AI / AX",
+    "audience": "출발 역량과 목표 과업을 진단해 필요한 범위를 선택하는 학습자",
+    "entry_competency_ids": [],
+    "module_ids": [],
+    "requirement_ids": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6"
+    ],
+    "domain_ids": [],
+    "modality_ids": [],
+    "estimated_hours": null,
+    "completion_criteria": [
+      "선택한 목표 과업의 산출물, 과정과 독립 설명을 근거로 수행을 확인한다.",
+      "모듈과 평가를 구체화할 때 선택 도메인과 Q 책임에 맞춰 기준을 정한다."
+    ],
+    "expected_outcome": "사용자 문제, 수작업 기준과 효과 검증을 갖춘 AI 활용 프로젝트",
+    "status": "design_proposal",
+    "curriculum_outline": {
+      "learner_profile_ids": [
+        "learner.nondeveloper-professional",
+        "learner.leader-domain"
+      ],
+      "foundation_area_ids": [
+        "F0"
+      ],
+      "primary_track_ids": [
+        "T6"
+      ],
+      "connected_area_ids": [
+        "F2",
+        "T1",
+        "T4",
+        "T5"
+      ],
+      "target_proficiency_ids": [
+        "P2",
+        "P3"
+      ],
+      "universal_competency_ids": [
+        "uc.problem-need",
+        "uc.problem-success",
+        "uc.collab-context",
+        "uc.verify-evidence",
+        "uc.responsibility-decide"
+      ],
+      "q_responsibility": "문제와 성과를 검증하고 정보 입력, 사람의 승인과 도입 책임을 정한다.",
+      "capstone_goal": "사용자 문제, 수작업 기준과 효과 검증을 갖춘 AI 활용 프로젝트",
+      "detail_status": "outline_only"
+    }
+  }
+]

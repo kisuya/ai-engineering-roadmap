@@ -1,0 +1,718 @@
+[
+  {
+    "id": "review.r2.cs329z-homework",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.cs329z-homework",
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "unchanged",
+    "evidence_ids": [
+      "ev.r2.cs329z.operating"
+    ],
+    "findings": [
+      "카탈로그의 3개와 운영 페이지의 2개 과제 차이는 재확인 후에도 남아 있다.",
+      "Fall 2026 HW1 PDF v26.1.0과 코드 저장소로 실제 구현 범위를 확인했다."
+    ],
+    "remaining_questions": [
+      "과제 수에 대한 운영 자료의 정정 여부 추적"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.cs224n-a4-date",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.cs224n-a4-date",
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "partially_resolved",
+    "evidence_ids": [
+      "ev.r2.cs224n.archive",
+      "ev.r2.cs224n.a4",
+      "ev.r2.cs224n.a4-code"
+    ],
+    "findings": [
+      "고정 Winter 2026 archive가 같은 PDF와 starter를 연결하고 본문도 2026이다. offering 연결은 새 근거로 확인했다.",
+      "표지 2025는 그대로이며 이를 정정된 사실로 바꾸지 않았다. 세 구현 판정은 archive association 근거로 갱신했다."
+    ],
+    "remaining_questions": [
+      "표지와 본문 연도 불일치의 공식 정정은 계속 미확인"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.cs146s-units",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.cs146s-units",
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "unchanged",
+    "evidence_ids": [
+      "ev.r2.cs146s.operating",
+      "ev.r2.cs146s.context",
+      "ev.r2.cs146s.readiness"
+    ],
+    "findings": [
+      "공식 등록 3–4학점과 운영 사이트 3학점, 교수 역할 표현 차이가 그대로다.",
+      "Week 4/5의 실제 과제는 추가 확인했다."
+    ],
+    "remaining_questions": [
+      "학적 정보는 catalog, 역할, 과제는 운영 자료로 각각 보존"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.mse203-title",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.mse203-title",
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "unchanged",
+    "evidence_ids": [
+      "ev.r2.mse203.operating",
+      "ev.r2.authority.mse203",
+      "ev.r2.mse203.workflow"
+    ],
+    "findings": [
+      "제목 and Agents, 강의실 차이가 그대로다.",
+      "교수 홈페이지의 mse203.com 링크가 실제 msande203.com으로 redirect되는 것을 확인했다. workflow card의 Week 4 표현과 syllabus gate 일정은 Canvas 확인 전 확정하지 않는다."
+    ],
+    "remaining_questions": [
+      "실제 강의실, 정확한 gate 마감은 Canvas/공식 정정 자료가 필요"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.restricted-handouts",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.restricted-handouts",
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn",
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "partially_resolved",
+    "evidence_ids": [
+      "ev.r2.restricted",
+      "ev.r2.stats357.access",
+      "ev.r2.cs349e-inference",
+      "ev.r2.stats357-reading-cv"
+    ],
+    "findings": [
+      "CS349E 상세 과제는 Ed, STATS357 숙제, annotated slides는 Canvas 배포로 여전히 미확인이다.",
+      "공개 지정 primary reading을 직접 읽어 개념 수준 L2는 보강했다. 이를 구현 과제 L3로 취급하지 않는다."
+    ],
+    "remaining_questions": [
+      "권한 있는 상세 원문 또는 새 공개 공식 handout 확보"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.future-offerings",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.future-offerings",
+    "offering_ids": [
+      "offering.stanford.cs224n.2027-winter",
+      "offering.stanford.cs336.2027-spring",
+      "offering.stanford.cme296.2027-spring",
+      "offering.stanford.cs329a.2027-spring",
+      "offering.stanford.cs321m.2027-spring",
+      "offering.stanford.stats357.2027-winter",
+      "offering.stanford.cs193v.2027-winter"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "unchanged",
+    "evidence_ids": [
+      "ev.r2.catalog.cs224n",
+      "ev.r2.catalog.cs336",
+      "ev.r2.catalog.cme296",
+      "ev.r2.catalog.cs329a",
+      "ev.r2.catalog.cs321m",
+      "ev.r2.catalog.stats357",
+      "ev.r2.catalog.cs193v"
+    ],
+    "findings": [
+      "현재 13개 catalog를 재조회해 2027 예정 offering 7개를 다시 확인했다.",
+      "추가로 읽은 자료는 2025/2026 offering에만 연결했고 예정 offering의 커버리지는 비워 두었다."
+    ],
+    "remaining_questions": [
+      "2027 실제 syllabus, 과제 공개 후 새 학기 판정"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.external-hosts",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.external-hosts",
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn",
+      "offering.stanford.mse203.2026-autumn",
+      "offering.stanford.stats357.2026-spring",
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "partially_resolved",
+    "evidence_ids": [
+      "ev.r2.authority.stats357",
+      "ev.r2.authority.mse203",
+      "ev.r2.catalog.cs349e"
+    ],
+    "findings": [
+      "CS349E는 기관 카탈로그의 직접 링크를 재확인했다.",
+      "STATS357은 Stanford profile → 교수 homepage → 수업, MS&E203은 Stanford 교수 homepage → redirect → 수업의 사슬을 확보했다.",
+      "CS146S는 catalog, 교수, 학기, 담당자 repo의 대조 근거를 유지하며 Stanford 내부 직접 링크 사슬은 아직 미확인이다."
+    ],
+    "remaining_questions": [
+      "CS146S 기관 내부에서 수업 사이트로 향하는 직접 링크 확인"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.partial-history",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "issue",
+    "subject_id": "issue.partial-history",
+    "offering_ids": [],
+    "reviewed_at": "2026-11-14",
+    "result": "partially_resolved",
+    "evidence_ids": [
+      "ev.r2.history.cs224n",
+      "ev.r2.history.cs336",
+      "ev.r2.history.cme296",
+      "ev.r2.history.cs329a",
+      "ev.r2.history.cs321m",
+      "ev.r2.history.stats357",
+      "ev.r2.code-reuse",
+      "ev.r2.stats357.enrollment"
+    ],
+    "findings": [
+      "2025–26 공식 catalog로 과거 자료 offering 6개의 학점, 교수, 개설을 보강했다.",
+      "CS349E 공식 Bulletin에서 명시적 선수 규칙은 관측되지 않았다. 이것을 선수조건 없음으로 확정하지 않는다.",
+      "2019의 CS349E가 다른 제목의 과목임을 발견했으므로 과거 번호를 현재 identity에 자동 병합하지 않는다.",
+      "STATS357 현재 Bulletin의 대학원생 등록 조건은 2027 Winter에 연결했다. 과거 학기에는 복사하지 않았다."
+    ],
+    "remaining_questions": [
+      "전체 역사 전수조사, 번호 재사용의 identity 정책 정교화"
+    ],
+    "attempts": [],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r2.course.cs224n",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs224n",
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs224n.a4",
+      "ev.r2.cs224n.a4-code",
+      "ev.r2.cs224n.vectors",
+      "ev.r2.cs224n.nn",
+      "ev.r2.cs224n.peft",
+      "ev.r2.cs224n.agents"
+    ],
+    "findings": [
+      "새 직접 근거 6개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "A4 표지 오류의 공식 정정; 나머지 lecture, final project 정밀 매핑"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0002",
+      "coverage.0003",
+      "coverage.0004",
+      "coverage.0086",
+      "coverage.0087",
+      "coverage.0088",
+      "coverage.0089",
+      "coverage.0090",
+      "coverage.0091",
+      "coverage.0092",
+      "coverage.0093",
+      "coverage.0094",
+      "coverage.0095",
+      "coverage.0096",
+      "coverage.0097",
+      "coverage.0098"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs336",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs336",
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs336.scaling",
+      "ev.r2.cs336.supplement"
+    ],
+    "findings": [
+      "새 직접 근거 2개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "필수 GRPO와 선택 SFT/DPO의 범위를 유지; 나머지 lecture 정밀 매핑"
+    ],
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2025_assignment5_supplement_safety_rlhf.pdf",
+        "http_status": 404,
+        "outcome": "not_found",
+        "notes": "stale 2025 filename; found the explicitly optional 2026 replacement in the official repository"
+      }
+    ],
+    "related_coverage_ids": [
+      "coverage.0020",
+      "coverage.0099",
+      "coverage.0100",
+      "coverage.0101",
+      "coverage.0102",
+      "coverage.0103"
+    ]
+  },
+  {
+    "id": "review.r2.course.cme295",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cme295",
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cme295.l1",
+      "ev.r2.cme295.l2",
+      "ev.r2.cme295.l5",
+      "ev.r2.cme295.l6",
+      "ev.r2.cme295.l7"
+    ],
+    "findings": [
+      "새 직접 근거 5개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "Lecture 4, 8, 9 및 시험 원문 보강; 미래 lecture는 아직 확정 매핑하지 않음"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0027",
+      "coverage.0028",
+      "coverage.0029",
+      "coverage.0030",
+      "coverage.0031",
+      "coverage.0104",
+      "coverage.0105",
+      "coverage.0106",
+      "coverage.0107",
+      "coverage.0108",
+      "coverage.0109",
+      "coverage.0110",
+      "coverage.0111",
+      "coverage.0112",
+      "coverage.0113",
+      "coverage.0114",
+      "coverage.0115",
+      "coverage.0116",
+      "coverage.0117",
+      "coverage.0118",
+      "coverage.0119",
+      "coverage.0120"
+    ]
+  },
+  {
+    "id": "review.r2.course.cme296",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cme296",
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cme296.l4",
+      "ev.r2.cme296.l5",
+      "ev.r2.cme296.l6",
+      "ev.r2.cme296.l7",
+      "ev.r2.cme296.l8"
+    ],
+    "findings": [
+      "새 직접 근거 5개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "Lecture 2와 시험 원문 보강; 2027 운영 자료는 별도 대기"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0034",
+      "coverage.0035",
+      "coverage.0121",
+      "coverage.0122",
+      "coverage.0123",
+      "coverage.0124",
+      "coverage.0125",
+      "coverage.0126",
+      "coverage.0127",
+      "coverage.0128"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs349e",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs349e",
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs349e-roofline",
+      "ev.r2.cs349e-sharding",
+      "ev.r2.cs349e-inference"
+    ],
+    "findings": [
+      "새 직접 근거 3개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "Ed 과제 상세, 담당자 lecture 원문, 공식 선수조건 미확인"
+    ],
+    "attempts": [
+      {
+        "url": "https://cs349e.github.io/course_info.html",
+        "http_status": 200,
+        "outcome": "restricted",
+        "notes": "public landing page inspected; task contents announced for Ed/Canvas were not read"
+      }
+    ],
+    "related_coverage_ids": [
+      "coverage.0037",
+      "coverage.0038",
+      "coverage.0039",
+      "coverage.0040",
+      "coverage.0129",
+      "coverage.0130"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs329z",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs329z",
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs329z.retrieval",
+      "ev.r2.cs329z.protocol",
+      "ev.r2.cs329z.memory",
+      "ev.r2.cs329z.guardrails",
+      "ev.r2.cs329z.evaluation"
+    ],
+    "findings": [
+      "새 직접 근거 5개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "HW2 상세 원문과 교수자의 과제 수 표기 정정 미확인"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0043",
+      "coverage.0044",
+      "coverage.0045",
+      "coverage.0046",
+      "coverage.0047",
+      "coverage.0131",
+      "coverage.0132",
+      "coverage.0133",
+      "coverage.0134",
+      "coverage.0135",
+      "coverage.0136",
+      "coverage.0137"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs224v",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs224v",
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs224v.rag",
+      "ev.r2.cs224v.graphs",
+      "ev.r2.cs224v.state",
+      "ev.r2.cs224v.long"
+    ],
+    "findings": [
+      "새 직접 근거 4개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "개별 HW1/HW2 원문 미확인; 11월 16일 memory는 예정 상태 유지"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0054",
+      "coverage.0055",
+      "coverage.0138",
+      "coverage.0139",
+      "coverage.0140",
+      "coverage.0141",
+      "coverage.0142"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs329a",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs329a",
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs329a-reading-planning",
+      "ev.r2.cs329a-reading-memgpt",
+      "ev.r2.cs329a-reading-ai-scientist"
+    ],
+    "findings": [
+      "새 직접 근거 3개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "과제 3개의 상세 원문, 연구 rubric 및 읽기 표제/링크 정정 미확인"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0057",
+      "coverage.0058",
+      "coverage.0060"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs321m",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs321m",
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs321m.validity",
+      "ev.r2.cs321m.competition",
+      "ev.r2.cs321m.foundation"
+    ],
+    "findings": [
+      "새 직접 근거 3개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "추가 lecture, final-project rubric; competition 선택 해법을 전원 필수로 추론하지 않음"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0062",
+      "coverage.0063",
+      "coverage.0143",
+      "coverage.0144"
+    ]
+  },
+  {
+    "id": "review.r2.course.stats357",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.stats357",
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.stats357-reading-validity",
+      "ev.r2.stats357-reading-cv",
+      "ev.r2.stats357-reading-shift"
+    ],
+    "findings": [
+      "새 직접 근거 3개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "Canvas 숙제, annotated slides 미확인; primary reading의 L2와 구분"
+    ],
+    "attempts": [
+      {
+        "url": "https://tijana-zrnic.github.io/stats357/",
+        "http_status": 200,
+        "outcome": "restricted",
+        "notes": "public landing page inspected; task contents announced for Ed/Canvas were not read"
+      }
+    ],
+    "related_coverage_ids": [
+      "coverage.0066",
+      "coverage.0067",
+      "coverage.0068",
+      "coverage.0069"
+    ]
+  },
+  {
+    "id": "review.r2.course.mse203",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.mse203",
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.mse203.workflow",
+      "ev.r2.mse203.claims"
+    ],
+    "findings": [
+      "새 직접 근거 2개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "Canvas gate 마감, 운영 변경 미확인; 공개 card와 syllabus의 표현 차이 보존"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0145",
+      "coverage.0146",
+      "coverage.0147",
+      "coverage.0148"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs146s",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs146s",
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs146s.context",
+      "ev.r2.cs146s.readiness"
+    ],
+    "findings": [
+      "새 직접 근거 2개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "Week 6 이후 과제, lecture 원문; 학점, 역할 표현 차이"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0077",
+      "coverage.0149",
+      "coverage.0150",
+      "coverage.0151"
+    ]
+  },
+  {
+    "id": "review.r2.course.cs193v",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs193v",
+    "offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-14",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r2.cs193v.research",
+      "ev.r2.cs193v.design",
+      "ev.r2.cs193v.architecture",
+      "ev.r2.cs193v.secrets",
+      "ev.r2.cs193v.delivery",
+      "ev.r2.cs193v.storage",
+      "ev.r2.cs193v.security"
+    ],
+    "findings": [
+      "새 직접 근거 7개를 해당 offering에 연결했다.",
+      "assigned reading, lecture의 L2와 필수/선택 과제의 L3를 구분했다."
+    ],
+    "remaining_questions": [
+      "최종 팀 프로젝트 정밀 매핑; 직접 코드 작성, 설계 review 역량은 입문 실습과 별도"
+    ],
+    "attempts": [],
+    "related_coverage_ids": [
+      "coverage.0083",
+      "coverage.0152",
+      "coverage.0153",
+      "coverage.0154",
+      "coverage.0155",
+      "coverage.0156",
+      "coverage.0157",
+      "coverage.0158"
+    ]
+  }
+]

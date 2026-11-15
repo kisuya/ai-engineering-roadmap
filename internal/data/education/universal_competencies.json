@@ -1,0 +1,317 @@
+[
+  {
+    "id": "uc.literacy-mechanism",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.1",
+    "name": "AI의 동작 설명",
+    "observable_outcome": "데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다.",
+    "assessment_artifact": "작동 과정 그림과 한계 설명",
+    "technical_competency_ids": [
+      "cmp.llm-fundamentals",
+      "cmp.machine-learning"
+    ],
+    "requirement_ids": [
+      "Q1"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.literacy-limits",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.1",
+    "name": "출력의 한계 식별",
+    "observable_outcome": "그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다.",
+    "assessment_artifact": "오류 및 미확인 항목 목록",
+    "technical_competency_ids": [
+      "cmp.model-evaluation",
+      "cmp.fairness"
+    ],
+    "requirement_ids": [
+      "Q1"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.literacy-choice",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.1",
+    "name": "AI 사용 선택",
+    "observable_outcome": "같은 과업의 AI 사용과 직접 수행 방법을 비교하고 선택 이유를 설명한다.",
+    "assessment_artifact": "사용 여부와 대안 비교표",
+    "technical_competency_ids": [
+      "cmp.human-ai-interaction"
+    ],
+    "requirement_ids": [
+      "Q5",
+      "Q6"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.problem-need",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.2",
+    "name": "문제와 증상 구분",
+    "observable_outcome": "누구에게 어떤 불편이 있는지 기술하고 도구 선택 전에 해결할 문제를 한 문장으로 정의한다.",
+    "assessment_artifact": "사용자, 문제와 범위를 적은 문제 정의서",
+    "technical_competency_ids": [
+      "cmp.problem-definition",
+      "cmp.requirements"
+    ],
+    "requirement_ids": [
+      "Q6"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.problem-constraints",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.2",
+    "name": "제약조건 확인",
+    "observable_outcome": "주어진 조건과 추가 확인이 필요한 조건을 나누고 대안의 실행 가능성을 검사한다.",
+    "assessment_artifact": "출처가 연결된 제약조건 표",
+    "technical_competency_ids": [
+      "cmp.requirements",
+      "cmp.executable-spec"
+    ],
+    "requirement_ids": [
+      "Q1",
+      "Q2"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.problem-success",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.2",
+    "name": "검증 가능한 성공 기준",
+    "observable_outcome": "좋아 보인다는 표현을 관찰 가능한 결과와 검사 방법으로 바꾸고 우선순위를 정한다.",
+    "assessment_artifact": "성공 기준과 통과 및 실패 예시",
+    "technical_competency_ids": [
+      "cmp.executable-spec",
+      "cmp.product-evaluation"
+    ],
+    "requirement_ids": [
+      "Q1"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.collab-context",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.3",
+    "name": "맥락과 역할 전달",
+    "observable_outcome": "목표, 자료, 제약, 원하는 출력과 사람이 결정할 부분을 AI에 전달할 지시문으로 작성한다.",
+    "assessment_artifact": "맥락과 역할을 포함한 협업 계획",
+    "technical_competency_ids": [
+      "cmp.prompt-context",
+      "cmp.coding-agent-use"
+    ],
+    "requirement_ids": [
+      "Q6"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.collab-compare",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.3",
+    "name": "대안 비교와 수정",
+    "observable_outcome": "두 제안을 같은 기준으로 비교하고 근거가 부족한 제안을 수정하거나 거절한다.",
+    "assessment_artifact": "대안 비교표와 수정 이력",
+    "technical_competency_ids": [
+      "cmp.error-analysis",
+      "cmp.human-ai-interaction"
+    ],
+    "requirement_ids": [
+      "Q1"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.collab-delegate",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.3",
+    "name": "위임과 중단 경계",
+    "observable_outcome": "AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다.",
+    "assessment_artifact": "위임 범위와 중단 조건",
+    "technical_competency_ids": [
+      "cmp.human-in-loop",
+      "cmp.workflow-redesign"
+    ],
+    "requirement_ids": [
+      "Q2",
+      "Q6"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.verify-claims",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.4",
+    "name": "주장 분해와 오류 발견",
+    "observable_outcome": "응답의 사실, 계산, 추론과 제안을 분리하고 제공된 자료와 대조해 오류를 찾는다.",
+    "assessment_artifact": "주장별 판정과 계산 기록",
+    "technical_competency_ids": [
+      "cmp.software-testing",
+      "cmp.error-analysis"
+    ],
+    "requirement_ids": [
+      "Q1"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.verify-evidence",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.4",
+    "name": "근거 확인",
+    "observable_outcome": "주장과 출처의 위치를 연결하고 자료가 입증하지 못하는 범위를 명시한다.",
+    "assessment_artifact": "출처 ID와 위치가 있는 검증표",
+    "technical_competency_ids": [
+      "cmp.data-lineage",
+      "cmp.measurement-validity"
+    ],
+    "requirement_ids": [
+      "Q1",
+      "Q4"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.verify-decision",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.4",
+    "name": "판단과 재검사",
+    "observable_outcome": "근거와 불확실성을 바탕으로 채택, 수정, 보류를 결정하고 바뀐 조건에서 다시 검사한다.",
+    "assessment_artifact": "판단 이유와 재검사 결과",
+    "technical_competency_ids": [
+      "cmp.model-evaluation",
+      "cmp.continuous-evaluation"
+    ],
+    "requirement_ids": [
+      "Q1",
+      "Q6"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.system-flow",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.5",
+    "name": "구성요소와 정보 흐름",
+    "observable_outcome": "문제를 입력, 처리, 출력으로 나누고 구성요소 사이의 의존관계를 표현한다.",
+    "assessment_artifact": "정보 흐름도",
+    "technical_competency_ids": [
+      "cmp.architecture",
+      "cmp.workflow-orchestration"
+    ],
+    "requirement_ids": [
+      "Q3"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.system-failure",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.5",
+    "name": "예외와 실패 조건",
+    "observable_outcome": "누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다.",
+    "assessment_artifact": "예외 사례와 대응표",
+    "technical_competency_ids": [
+      "cmp.agent-state",
+      "cmp.software-testing"
+    ],
+    "requirement_ids": [
+      "Q1",
+      "Q3"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.system-boundary",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.5",
+    "name": "해결책 경계와 개선",
+    "observable_outcome": "해결책이 책임질 범위와 다른 사람 또는 시스템에 맡길 부분을 구분해 수정한다.",
+    "assessment_artifact": "책임 경계와 개선안",
+    "technical_competency_ids": [
+      "cmp.architecture",
+      "cmp.workflow-redesign"
+    ],
+    "requirement_ids": [
+      "Q3",
+      "Q6"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.responsibility-data",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.6",
+    "name": "정보와 권한 경계",
+    "observable_outcome": "공개 자료와 개인정보 또는 비공개 자료를 구분하고 입력 전 삭제, 대체 또는 보류를 결정한다.",
+    "assessment_artifact": "정보 분류와 제공 범위",
+    "technical_competency_ids": [
+      "cmp.privacy",
+      "cmp.oauth-identity"
+    ],
+    "requirement_ids": [
+      "Q2",
+      "Q4"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.responsibility-decide",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.6",
+    "name": "사용 공개와 판단 책임",
+    "observable_outcome": "AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다.",
+    "assessment_artifact": "AI 사용 내역과 책임 메모",
+    "technical_competency_ids": [
+      "cmp.human-in-loop",
+      "cmp.fairness"
+    ],
+    "requirement_ids": [
+      "Q4",
+      "Q6"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "uc.responsibility-impact",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "area_id": "F0.6",
+    "name": "영향과 직접 판단",
+    "observable_outcome": "영향을 받는 사람과 불이익 가능성을 검토하고 AI 없이 직접 판단하거나 전문가에게 넘길 상황을 구분한다.",
+    "assessment_artifact": "영향 검토와 사람에게 넘길 조건",
+    "technical_competency_ids": [
+      "cmp.safety",
+      "cmp.human-evaluation"
+    ],
+    "requirement_ids": [
+      "Q2",
+      "Q6"
+    ],
+    "status": "design_proposal"
+  }
+]

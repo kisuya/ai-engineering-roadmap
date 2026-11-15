@@ -1,0 +1,67 @@
+[
+  {
+    "previous_path": "docs/PROJECT_BRIEF.md",
+    "current_location": "docs/PROJECT_GUIDE.md",
+    "archived_copy": "history/0.3.1/documents/docs/PROJECT_BRIEF.md"
+  },
+  {
+    "previous_path": "docs/PROJECT_CONTEXT.md",
+    "current_location": "docs/PROJECT_GUIDE.md",
+    "archived_copy": "history/0.3.1/documents/docs/PROJECT_CONTEXT.md"
+  },
+  {
+    "previous_path": "docs/COMPETENCY_FRAMEWORK.md",
+    "current_location": "docs/PROJECT_GUIDE.md#framework",
+    "archived_copy": "history/0.3.1/documents/docs/COMPETENCY_FRAMEWORK.md"
+  },
+  {
+    "previous_path": "docs/TECHNOLOGY_ONTOLOGY.md",
+    "current_location": "docs/PROJECT_GUIDE.md#relations",
+    "archived_copy": "history/0.3.1/documents/docs/TECHNOLOGY_ONTOLOGY.md"
+  },
+  {
+    "previous_path": "docs/ROADMAP_DESIGN.md",
+    "current_location": "docs/PROJECT_GUIDE.md#curriculum",
+    "archived_copy": "history/0.3.1/documents/docs/ROADMAP_DESIGN.md"
+  },
+  {
+    "previous_path": "docs/RESEARCH_METHODOLOGY.md",
+    "current_location": "docs/RESEARCH_GUIDE.md",
+    "archived_copy": "history/0.3.1/documents/docs/RESEARCH_METHODOLOGY.md"
+  },
+  {
+    "previous_path": "docs/COURSE_MAPPING_RULES.md",
+    "current_location": "docs/RESEARCH_GUIDE.md#coverage",
+    "archived_copy": "history/0.3.1/documents/docs/COURSE_MAPPING_RULES.md"
+  },
+  {
+    "previous_path": "docs/RESEARCH_STATUS.md",
+    "current_location": "reports/RESEARCH_REPORT.md#next",
+    "archived_copy": "history/0.3.1/documents/docs/RESEARCH_STATUS.md"
+  },
+  {
+    "previous_path": "reports/PHASE2_PROGRESS.md",
+    "current_location": "reports/RESEARCH_REPORT.md#phase2",
+    "archived_copy": "history/0.3.1/documents/reports/PHASE2_PROGRESS.md"
+  },
+  {
+    "previous_path": "reports/PHASE2_RECHECK.md",
+    "current_location": "reports/RESEARCH_REPORT.md#issues",
+    "archived_copy": "history/0.3.1/documents/reports/PHASE2_RECHECK.md"
+  },
+  {
+    "previous_path": "reports/RESEARCH_ISSUES.md",
+    "current_location": "reports/RESEARCH_REPORT.md#issues",
+    "archived_copy": "history/0.3.1/documents/reports/RESEARCH_ISSUES.md"
+  },
+  {
+    "previous_path": "reports/gap-analysis/INITIAL_GAPS.md",
+    "current_location": "reports/RESEARCH_REPORT.md#gaps",
+    "archived_copy": "history/0.3.1/documents/reports/gap-analysis/INITIAL_GAPS.md"
+  },
+  {
+    "previous_path": "reports/learning-guide/OVERVIEW.md",
+    "current_location": "README.md",
+    "archived_copy": "history/0.3.1/documents/reports/learning-guide/OVERVIEW.md"
+  }
+]

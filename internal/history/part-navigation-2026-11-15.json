@@ -1,0 +1,118 @@
+{
+  "canonical_sha256": {
+    "internal/data/framework/areas.json": "707ff8ab4cb3b51dd3c19f183793b0e5a80999d7d7fa2748c33abad2688252b5",
+    "internal/data/framework/requirements.json": "3e6d84eb2ea0aafec4f0703154f00fafb6167c9cd6ebf039f801e9990973e8cf",
+    "internal/data/framework/requirement_profiles.json": "e003a75842f00a31be4b45e72dfa71017b141869d20117f37c8772b003520ccd",
+    "internal/data/technologies/technologies.json": "1fcdda41b98fb39d6c18b33412cc8a523bf239e087356e4d6cff4529b7f02b25",
+    "internal/data/competencies/competencies.json": "41c12b43eed4ca9b38af6a92aae6744ec63dcc278b572c9b84cf9915d89d33c6",
+    "internal/data/dependencies/dependencies.json": "0ad20d653a59c21eed609505e635e90d321a9ac43bebb05e058a5b418eccce14",
+    "internal/data/domains/facets.json": "6e11a26fa05d726808e0978535428be41f498f44a2ef278881dad94c999c1cac",
+    "internal/data/courses/courses.json": "3180c58a1f3ddcc1659575f73fbde3f71efc6a7ff730651132a34e0bc7ae99fd",
+    "internal/data/courses/offerings.json": "d467fc28ba76ab6f8c3f0f55ceaa2b181144d99ba52f9bf57802d3cba6c4714d",
+    "internal/data/coverage/coverage.json": "fc902b6caf043fef3dcdf6fc7b0f975ff05794667925577946b1191750d03e58",
+    "internal/data/evidence/stanford/sources.json": "a39f3897bf009da92fefe6ea69b66a62d82fceecde7ba26cdd99213d4670e231",
+    "internal/data/evidence/stanford/claims.json": "9a2a91ca1a931145b3d5c0b4f607e3965f2cca9b7f6e5fb791a7e0a05b830ca2",
+    "internal/data/modules/modules.json": "c5aae913dd6086e865879d4b37f0b637e2090c65085875483c72fe941a315995",
+    "internal/data/roadmaps/pathways.json": "d739ceeb564c525680b0c95aa9c1c3b4864a3ca388f35997d3f2d86f47bddbd8",
+    "internal/data/gaps/gaps.json": "b5111d41a83a34123e5b3a674a14cdc9b04efdad481b10c2a8a6befb2ddcaa94",
+    "internal/data/research_issues.json": "ca0dfd0a51b3c0eb11bad80472185ce2f475f095330b6015b1d5cf930529888a",
+    "internal/data/metadata.json": "3c55466cb779263682f9385f9242d3b2111c5ae9cc3dd4f1bdd5e8862ce705aa",
+    "internal/data/research_reviews.json": "9c4297ccb3b44099910c716bfb95c7680edf37577b6f9aa4e0df90f49f3608d3",
+    "internal/data/education/universal_competencies.json": "fbb74d53ecc18b6caf511efe5eafb8e24b5cc46ecd7f9d011ad5c017f109bae3",
+    "internal/data/education/proficiency_levels.json": "85f13407cd3e6f47e7dd4ac3319ee9bc42f2590a0ae4e1824ab99eeb40ba05b0",
+    "internal/data/education/learner_profiles.json": "8bea41140d5817886ea07624a395814c647f7085cf196f8ab59aa1ae7c487f50",
+    "internal/data/education/instructional_methods.json": "f596b5ff5552b20ea24ebaceadc248d11642cdabd3d826326becd07c8b79056c",
+    "internal/data/education/references.json": "337d4a03785f63c1c45c5a33625a8dcd6c7acabe8d66a93e77c59fb2c044e97c",
+    "internal/data/education/learner_evidence.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "internal/data/education/content_units.json": "144d9a6f8739091f2ad7c3c96ae29e8ee9dbfa39a90121bdeb4ec0e5d06811d7"
+  },
+  "schema_sha256": {
+    "internal/schemas/entities.schema.json": "3956082b8f5ff0af3826a9692f4947100d8fbbfd69b3b6e6d103c3b140475690",
+    "internal/schemas/catalog.json": "f4a176af98b64592a8a6c14ec5f39d97fa178953788978750358dac9eb66988b"
+  },
+  "documents": [
+    "docs/CURRICULUM.md",
+    "docs/TECHNOLOGY_CATALOG.md",
+    "docs/REQUIREMENT_PROFILES.md",
+    "docs/curriculum/applications-agents.md",
+    "docs/curriculum/evaluation-trust.md",
+    "docs/curriculum/systems-inference.md",
+    "docs/curriculum/models-training.md",
+    "docs/curriculum/data-knowledge.md",
+    "docs/curriculum/product-transformation.md",
+    "docs/learning/F0_PROBLEM_SOLVING.md",
+    "docs/learning/CONTENTS.md",
+    "docs/learning/AGENT_ENGINEER.md"
+  ],
+  "date": "2026-11-15",
+  "change": "Independent F/T/Q/domain/modality entrances; pathways and shared topics kept separate",
+  "data_version": "0.7.1",
+  "schema_version": "1.6.0",
+  "document_moves": [
+    {
+      "from": "docs/TECHNOLOGY_CATALOG.md",
+      "to": "docs/topics/TECHNOLOGY_CATALOG.md",
+      "previous_sha256": "803edb8f96f2386d3f3e552431fee37236b094c23f3d8e8874de8422f338c81a"
+    },
+    {
+      "from": "docs/REQUIREMENT_PROFILES.md",
+      "to": "docs/quality/requirements.md",
+      "previous_sha256": "4c2d8710e15b7c6c8b22e2212ea12dcae1bf2963a57126ff50a43b5243cd4e2c"
+    },
+    {
+      "from": "docs/learning/CONTENTS.md",
+      "to": "docs/topics/README.md",
+      "previous_sha256": "6c9d61ba91bfa0918e247f1c5d8e2bcc1ba48da1797a460384515e9a699ef1a3"
+    },
+    {
+      "from": "docs/learning/AGENT_ENGINEER.md",
+      "to": "docs/pathways/agent-engineer.md",
+      "previous_sha256": "5ec9b50c4ae845d40fd6c3c07bf8b2d7064223072e4a18bf4d5f4d7a4fecc3a5"
+    },
+    {
+      "from": "docs/learning/F0_PROBLEM_SOLVING.md",
+      "to": "docs/foundations/ai-problem-solving.md",
+      "previous_sha256": "30f8287241d0e61505590bef0f5ad6d482da7df5d0f52db6288f0bc1a6551461"
+    },
+    {
+      "from": "docs/curriculum/data-knowledge.md",
+      "to": "docs/tracks/data-knowledge.md",
+      "previous_sha256": "7f9c3850f92c3badb1802b037b3e9162b21683b31bee90f81332742459432fe5"
+    },
+    {
+      "from": "docs/curriculum/models-training.md",
+      "to": "docs/tracks/models-training.md",
+      "previous_sha256": "b700913064e4679c525e0d4d92b1a2b6e48920d720e62ced8699d88b6c0de707"
+    },
+    {
+      "from": "docs/curriculum/systems-inference.md",
+      "to": "docs/tracks/systems-inference.md",
+      "previous_sha256": "de58afc3cfc0578054930eab48faa83d9be611f6b8ba894f06643d46e6b566f3"
+    },
+    {
+      "from": "docs/curriculum/applications-agents.md",
+      "to": "docs/tracks/applications-agents.md",
+      "previous_sha256": "c96721cee48e088a3bd318886f859f3aa8e16d1c6d39b55c419dd40481385a59"
+    },
+    {
+      "from": "docs/curriculum/evaluation-trust.md",
+      "to": "docs/tracks/evaluation-trust.md",
+      "previous_sha256": "a63fd798ced8a8c7bcce68c62cd09503a9fb6253d3b599bda6c481af6080c8b7"
+    },
+    {
+      "from": "docs/curriculum/product-transformation.md",
+      "to": "docs/tracks/product-transformation.md",
+      "previous_sha256": "65b45309f0633689be43ff1c99227521068e6a218cdcec2ebeaeee7c10830426"
+    }
+  ],
+  "validation": {
+    "canonical_files_unchanged": 25,
+    "schemas_unchanged": 2,
+    "records": 1374,
+    "tests_passed": 55,
+    "local_links_passed": 3866,
+    "generated_files": 43,
+    "generated_check": "passed",
+    "external_sources_reaudited": false
+  }
+}

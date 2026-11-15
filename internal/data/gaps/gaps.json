@@ -1,0 +1,168 @@
+[
+  {
+    "id": "gap.identity",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "kind": "enterprise_supplement_proposal",
+    "technology_ids": [
+      "tech.oauth-identity",
+      "tech.prompt-injection"
+    ],
+    "requirement_ids": [
+      "Q2"
+    ],
+    "target_depth": 3,
+    "scope_offering_ids": [
+      "offering.stanford.cs146s.2026-autumn",
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "evidence_ids": [
+      "ev.cs146s.mcp",
+      "ev.cs329z.homework"
+    ],
+    "finding": "OAuth, 도구 실습은 있지만 이 검토만으로 SSO/OIDC, OBO, RBAC/ABAC, agent identity, tenant 격리를 충족한다고 말할 수 없다.",
+    "proposed_remedy": "기업 identity 및 위임 권한, tool permission capstone을 별도로 설계한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "gap.memory-governance",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "kind": "enterprise_supplement_proposal",
+    "technology_ids": [
+      "tech.agent-memory",
+      "tech.data-lineage",
+      "tech.privacy"
+    ],
+    "requirement_ids": [
+      "Q4"
+    ],
+    "target_depth": 3,
+    "scope_offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "evidence_ids": [
+      "ev.cs329z.homework"
+    ],
+    "finding": "memory 구현 실습만으로 기업 보존과 삭제, 감사, 사용자 분리 정책의 수용 조건은 검증되지 않았다.",
+    "proposed_remedy": "memory lifecycle과 삭제, 오염, 권한 회귀 실험을 추가한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "gap.operations",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "kind": "enterprise_supplement_proposal",
+    "technology_ids": [
+      "tech.agent-runtime",
+      "tech.capacity-management"
+    ],
+    "requirement_ids": [
+      "Q3"
+    ],
+    "target_depth": 3,
+    "scope_offering_ids": [
+      "offering.stanford.cs329z.2026-autumn",
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "evidence_ids": [
+      "ev.cs329z.homework",
+      "ev.cs349e.assignments"
+    ],
+    "finding": "본 조사에서 장애 복구, SLO, 부하, 운영 인계의 기업 수준 교육을 검증하지 못했다.",
+    "proposed_remedy": "crash/replay, retry, idempotency, SLO를 포함하는 운영 실습을 추가한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "gap.economics",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "kind": "enterprise_supplement_proposal",
+    "technology_ids": [
+      "tech.ai-economics",
+      "tech.inference-economics"
+    ],
+    "requirement_ids": [
+      "Q5"
+    ],
+    "target_depth": 3,
+    "scope_offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "evidence_ids": [
+      "ev.mse203.product"
+    ],
+    "finding": "제품의 비용 tradeoff를 다룬다는 사실로 전체 unit economics, ROI, 조직 변환 성과까지 증명할 수 없다.",
+    "proposed_remedy": "workload 기반 비용, 업무 성과, ROI의 민감도 분석을 추가한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "gap.f2-completeness",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "kind": "scoped_competency_limit",
+    "technology_ids": [
+      "tech.programming",
+      "tech.code-review",
+      "tech.software-testing"
+    ],
+    "requirement_ids": [
+      "Q1"
+    ],
+    "target_depth": 3,
+    "scope_offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "evidence_ids": [
+      "ev.cs193v.scope",
+      "ev.cs193v.testing"
+    ],
+    "finding": "도구 활용, bug 재현 실습은 독립적인 코드 작성, 독해, test authoring, 설계 review와 동일한 수료 역량이 아니다.",
+    "proposed_remedy": "F2 입학 진단과 직접 코드 검토, 작성 평가를 추가한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "gap.lora-practice",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "kind": "reviewed_depth_below_target",
+    "technology_ids": [
+      "tech.lora"
+    ],
+    "requirement_ids": [],
+    "target_depth": 3,
+    "scope_offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "evidence_ids": [
+      "ev.cme295.adaptation",
+      "ev.cme295.format"
+    ],
+    "finding": "검토한 CME295 자료는 원리 설명 L2이며 필수 구현 과제는 확인되지 않았다. Stanford 전체의 미교육 결론은 아니다.",
+    "proposed_remedy": "다른 강의 과제 또는 자체 LoRA 비교 실습을 조사한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "gap.diffusion-practice",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "kind": "reviewed_depth_below_target",
+    "technology_ids": [
+      "tech.diffusion",
+      "tech.flow-matching"
+    ],
+    "requirement_ids": [],
+    "target_depth": 3,
+    "scope_offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "evidence_ids": [
+      "ev.cme296.diffusion",
+      "ev.cme296.flow",
+      "ev.cme296.format"
+    ],
+    "finding": "검토한 CME296의 원리 설명 L2와 프로젝트 구현 L3 사이에 본 교육과정의 실습 보강이 필요하다.",
+    "proposed_remedy": "CS236 등 후보의 공식 과제를 조사하거나 소형 모델 실습을 설계한다.",
+    "status": "design_proposal"
+  }
+]

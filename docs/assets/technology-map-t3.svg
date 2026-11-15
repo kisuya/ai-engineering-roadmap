@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1064" viewBox="0 0 1440 1064" role="img" aria-labelledby="title desc" data-map-kind="technology-classification">
+<title id="title">T3 AI Systems &amp; Inference 기술 지도</title><desc id="desc">큰 상자는 세부 영역이고 작은 상자는 그 영역에 속한 기술이다. 상자의 위치는 학습 순서나 필수 선수관계가 아니다.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#23323d}a:hover rect{stroke:#335d91;stroke-width:2}a:focus rect{stroke:#335d91;stroke-width:3}</style>
+<rect width="1440" height="1064" fill="#fff"/>
+<defs><marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6c8191"/></marker></defs>
+<text x="48" y="56" font-size="34" font-weight="650" style="fill:#23323d" text-anchor="start">T3 AI Systems &amp; Inference</text>
+<text x="48" y="94" font-size="23" font-weight="400" style="fill:#61717d" text-anchor="start">세부 영역 안에서 기술의 위치와 갈래를 살펴본다.</text>
+<text x="48" y="131" font-size="21" font-weight="400" style="fill:#3267a1" text-anchor="start">큰 상자 = 세부 영역     작은 상자 = 소속 기술     선수지식은 별도의 표에서 확인한다.</text>
+<g data-area-id="T3.1">
+<rect x="48" y="174" width="658" height="386" rx="16" fill="#eaf2fc" stroke="none"/>
+<a href="../topics/TECHNOLOGY_CATALOG.md#area-t3-1">
+<text x="72" y="206" font-size="19" font-weight="650" style="fill:#3267a1" text-anchor="start">T3.1</text>
+<text x="72" y="240" font-size="25" font-weight="650" style="fill:#23323d" text-anchor="start">Compute &amp; Training Systems</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-gpu-computing" data-technology-id="tech.gpu-computing">
+<title>계층적 메모리와 병렬 실행으로 연산을 수행한다.</title>
+<rect x="72.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">GPU &amp; Parallel</text>
+<text x="86.0" y="318" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Computing</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-distributed-training" data-technology-id="tech.distributed-training">
+<title>여러 장치에 연산과 모델 상태를 분산해 모델을 훈련한다.</title>
+<rect x="385.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Distributed Training</text>
+<text x="399.0" y="318" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Systems</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-training-checkpointing" data-technology-id="tech.training-checkpointing">
+<title>훈련 중 활성값 재계산과 모델 상태의 저장 및 복구를 설계한다.</title>
+<rect x="72.0" y="358" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="386" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Training Checkpointing</text>
+<text x="86.0" y="413" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">&amp; Recovery</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-distributed-systems" data-technology-id="tech.distributed-systems">
+<title>실패하는 여러 프로세스의 통신과 일관성을 관리한다.</title>
+<rect x="385.0" y="358" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="386" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Distributed Systems</text>
+</a>
+</g>
+<g data-area-id="T3.2">
+<rect x="734" y="174" width="658" height="386" rx="16" fill="#eaf2fc" stroke="none"/>
+<a href="../topics/TECHNOLOGY_CATALOG.md#area-t3-2">
+<text x="758" y="206" font-size="19" font-weight="650" style="fill:#3267a1" text-anchor="start">T3.2</text>
+<text x="758" y="240" font-size="25" font-weight="650" style="fill:#23323d" text-anchor="start">Serving &amp; Decoding</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-model-serving" data-technology-id="tech.model-serving">
+<title>모델 요청을 받아 생성 결과를 서비스한다.</title>
+<rect x="758.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="772.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Model Serving</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-distributed-inference" data-technology-id="tech.distributed-inference">
+<title>모델 추론을 여러 장치와 노드에 배치한다.</title>
+<rect x="1071.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="1085.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Distributed Inference</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-prefill-decode" data-technology-id="tech.prefill-decode">
+<title>입력 처리와 토큰 생성 단계의 실행을 분리하고 조율한다.</title>
+<rect x="758.0" y="358" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="772.0" y="386" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Prefill, Decode &amp;</text>
+<text x="772.0" y="413" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Disaggregation</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-kv-cache" data-technology-id="tech.kv-cache">
+<title>이전 토큰의 key/value 상태를 저장해 재사용한다.</title>
+<rect x="1071.0" y="358" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="1085.0" y="386" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">KV Cache Management</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-speculative-decoding" data-technology-id="tech.speculative-decoding">
+<title>후보 생성과 검증으로 생성 속도를 높인다.</title>
+<rect x="758.0" y="453" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="772.0" y="481" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Speculative Decoding</text>
+</a>
+</g>
+<g data-area-id="T3.3">
+<rect x="48" y="588" width="658" height="386" rx="16" fill="#eaf2fc" stroke="none"/>
+<a href="../topics/TECHNOLOGY_CATALOG.md#area-t3-3">
+<text x="72" y="620" font-size="19" font-weight="650" style="fill:#3267a1" text-anchor="start">T3.3</text>
+<text x="72" y="654" font-size="25" font-weight="650" style="fill:#23323d" text-anchor="start">Kernels &amp; Compression</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-quantization" data-technology-id="tech.quantization">
+<title>낮은 정밀도로 모델과 연산의 자원 사용을 줄인다.</title>
+<rect x="72.0" y="677" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="705" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Quantization</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-model-compression" data-technology-id="tech.model-compression">
+<title>모델 표현과 연산을 줄이되 목표 품질을 유지한다.</title>
+<rect x="385.0" y="677" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="705" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Model Compression</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels" data-technology-id="tech.gpu-kernels">
+<title>장치 수준 연산 코드를 설계한다.</title>
+<rect x="72.0" y="772" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="800" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">GPU Kernels</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-triton" data-technology-id="tech.triton">
+<title>타일 기반 GPU kernel을 구현한다.</title>
+<rect x="385.0" y="772" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="800" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Triton Programming</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-ai-compilers" data-technology-id="tech.ai-compilers">
+<title>모델 그래프를 실행 가능한 최적화 코드로 변환한다.</title>
+<rect x="72.0" y="867" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="895" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">AI Compilers</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-profiling" data-technology-id="tech.profiling">
+<title>시간, 메모리, 연산, 통신의 병목을 측정한다.</title>
+<rect x="385.0" y="867" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="895" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Performance Profiling</text>
+<text x="399.0" y="922" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">&amp; Benchmarking</text>
+</a>
+</g>
+<g data-area-id="T3.4">
+<rect x="734" y="588" width="658" height="386" rx="16" fill="#eaf2fc" stroke="none"/>
+<a href="../topics/TECHNOLOGY_CATALOG.md#area-t3-4">
+<text x="758" y="620" font-size="19" font-weight="650" style="fill:#3267a1" text-anchor="start">T3.4</text>
+<text x="758" y="654" font-size="25" font-weight="650" style="fill:#23323d" text-anchor="start">Infrastructure &amp; Operations</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-gpu-clusters" data-technology-id="tech.gpu-clusters">
+<title>장치, 네트워크, 스케줄러를 운영한다.</title>
+<rect x="758.0" y="677" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="772.0" y="705" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">GPU Cluster</text>
+<text x="772.0" y="732" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Infrastructure</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-capacity-management" data-technology-id="tech.capacity-management">
+<title>요청 부하와 목표 지연에 맞춰 용량을 계획한다.</title>
+<rect x="1071.0" y="677" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="1085.0" y="705" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Capacity &amp; SLO</text>
+<text x="1085.0" y="732" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Management</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-inference-economics" data-technology-id="tech.inference-economics">
+<title>품질, 지연, 처리량과 실행 비용을 함께 최적화한다.</title>
+<rect x="758.0" y="772" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="772.0" y="800" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Inference Cost</text>
+<text x="772.0" y="827" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Optimization</text>
+</a>
+</g>
+<text x="48" y="1021" font-size="20" font-weight="400" style="fill:#61717d" text-anchor="start">기술 이름은 정의와 선수지식, 참고 자료로 이어진다. 다른 트랙의 기술은 각 트랙의 지도에서 살펴본다.</text>
+</svg>

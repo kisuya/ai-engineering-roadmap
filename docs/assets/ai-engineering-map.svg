@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1676" viewBox="0 0 1440 1676" role="img" aria-labelledby="title desc">
+<title id="title">AI Education and Competency Map</title>
+<desc id="desc">F0는 AI 문제 해결과 판단의 공통 역량이다. F1과 F2는 동등한 기반이며 여섯 전문 트랙과 도메인 및 모달리티를 목표에 맞춰 조합한다. P1부터 P5는 연령이 아닌 과업별 성취 수준이며 전체 지도의 일괄 수강 순서를 뜻하지 않는다.</desc>
+<rect width="1440" height="1676" fill="#ffffff"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#20262b}.muted{fill:#66717b}.label{fill:#64717a;letter-spacing:1px}.main{font-weight:600}</style>
+<text x="64" y="72" font-size="44" class="main" text-anchor="start">AI Education &amp; Competency Map</text>
+<text x="64" y="116" font-size="26" class="muted" text-anchor="start">AI 이해와 판단에서 활용과 제작, 엔지니어링과 연구까지</text>
+<rect x="64" y="152" width="1312" height="150" rx="20" fill="#edf3f4" stroke="none"/>
+<text x="90" y="191" font-size="22" class="label" text-anchor="start">UNIVERSAL FOUNDATION</text>
+<text x="90" y="235" font-size="32" class="main" text-anchor="start">F0 AI Problem Solving &amp; Judgment</text>
+<text x="90" y="276" font-size="25" class="" text-anchor="start">AI 이해 / 문제 정의 / AI 협업 / 검증과 판단 / Systems Thinking / 책임</text>
+<rect x="64" y="326" width="642" height="184" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="90" y="362" font-size="22" class="label" text-anchor="start">FOUNDATION 1</text>
+<text x="90" y="410" font-size="30" class="main" text-anchor="start">AI &amp; Computational Foundations</text>
+<text x="90" y="454" font-size="24" class="" text-anchor="start">수학과 알고리즘으로 AI의 원리를 설명하고 작은</text>
+<text x="90" y="484" font-size="24" class="" text-anchor="start">모델 실험을 해석한다.</text>
+<rect x="734" y="326" width="642" height="184" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="760" y="362" font-size="22" class="label" text-anchor="start">FOUNDATION 2</text>
+<text x="760" y="410" font-size="30" class="main" text-anchor="start">Modern Software Engineering</text>
+<text x="760" y="454" font-size="24" class="" text-anchor="start">요구를 코드와 검사로 연결하고 AI 도구가 만든</text>
+<text x="760" y="484" font-size="24" class="" text-anchor="start">변경도 직접 검증한다.</text>
+<text x="64" y="553" font-size="25" class="muted" text-anchor="start">진단 후 필요한 깊이와 전문 분야를 선택한다</text>
+<rect x="64" y="584" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="90" y="616" font-size="22" class="label" text-anchor="start">T1</text>
+<text x="90" y="656" font-size="32" class="main" text-anchor="start">Data &amp; Knowledge</text>
+<text x="90" y="690" font-size="22" class="muted" text-anchor="start">Data &amp; Knowledge Engineer</text>
+<rect x="734" y="584" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="760" y="616" font-size="22" class="label" text-anchor="start">T2</text>
+<text x="760" y="656" font-size="32" class="main" text-anchor="start">Models &amp; Training</text>
+<text x="760" y="690" font-size="22" class="muted" text-anchor="start">Model Engineer</text>
+<rect x="64" y="734" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="90" y="766" font-size="22" class="label" text-anchor="start">T3</text>
+<text x="90" y="806" font-size="32" class="main" text-anchor="start">AI Systems &amp; Inference</text>
+<text x="90" y="840" font-size="22" class="muted" text-anchor="start">AI Systems / Inference Engineer</text>
+<rect x="734" y="734" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="760" y="766" font-size="22" class="label" text-anchor="start">T4</text>
+<text x="760" y="806" font-size="32" class="main" text-anchor="start">Applications &amp; Agents</text>
+<text x="760" y="840" font-size="22" class="muted" text-anchor="start">Agent Engineer</text>
+<rect x="64" y="884" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="90" y="916" font-size="22" class="label" text-anchor="start">T5</text>
+<text x="90" y="956" font-size="32" class="main" text-anchor="start">Evaluation &amp; Trust</text>
+<text x="90" y="990" font-size="22" class="muted" text-anchor="start">Evaluation / Safety Engineer</text>
+<rect x="734" y="884" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="760" y="916" font-size="22" class="label" text-anchor="start">T6</text>
+<text x="760" y="956" font-size="32" class="main" text-anchor="start">AI Product &amp; Transformation</text>
+<text x="760" y="990" font-size="22" class="muted" text-anchor="start">AI Product Builder / AX Leader</text>
+<rect x="64" y="1036" width="1312" height="188" rx="20" fill="#f7f9fa" stroke="#dfe5e8"/>
+<text x="90" y="1077" font-size="27" class="main" text-anchor="start">목표 과업과 책임에 맞춰 적용하는 공통 품질 요건</text>
+<text x="90" y="1127" font-size="22" class="" text-anchor="start">Q1 Evaluation &amp; Reliability</text>
+<text x="517" y="1127" font-size="22" class="" text-anchor="start">Q2 Security &amp; Identity</text>
+<text x="944" y="1127" font-size="22" class="" text-anchor="start">Q3 Observability &amp; Operations</text>
+<text x="90" y="1178" font-size="22" class="" text-anchor="start">Q4 Data Governance</text>
+<text x="517" y="1178" font-size="22" class="" text-anchor="start">Q5 AI Economics</text>
+<text x="944" y="1178" font-size="22" class="" text-anchor="start">Q6 Human-AI Operations</text>
+<rect x="64" y="1248" width="642" height="110" rx="20" fill="#f3f5f6" stroke="none"/>
+<rect x="734" y="1248" width="642" height="110" rx="20" fill="#f3f5f6" stroke="none"/>
+<text x="90" y="1283" font-size="25" class="main" text-anchor="start">도메인</text>
+<text x="90" y="1316" font-size="23" class="" text-anchor="start">Enterprise / Robotics / Healthcare / Science</text>
+<text x="90" y="1344" font-size="22" class="muted" text-anchor="start">해결할 문제와 적용 환경에 맞춰 선택</text>
+<text x="760" y="1283" font-size="25" class="main" text-anchor="start">모달리티</text>
+<text x="760" y="1316" font-size="23" class="" text-anchor="start">Language / Vision / Video / Audio</text>
+<text x="760" y="1344" font-size="23" class="" text-anchor="start">Multimodal / Graph / Spatial</text>
+<rect x="64" y="1382" width="1312" height="88" rx="20" fill="#edf3f4" stroke="none"/>
+<text x="90" y="1420" font-size="29" class="main" text-anchor="start">학습자별 커리큘럼과 프로젝트</text>
+<text x="90" y="1452" font-size="24" class="" text-anchor="start">업무와 개발 / 전공과 연구 / 전문 엔지니어링</text>
+<rect x="64" y="1494" width="1312" height="162" rx="20" fill="#f7f9fa" stroke="#dfe5e8"/>
+<text x="90" y="1532" font-size="27" class="main" text-anchor="start">과업별 성취 수준: 연령과 학력에 고정하지 않는다</text>
+<text x="90" y="1575" font-size="22" class="label" text-anchor="start">P1</text>
+<text x="90" y="1607" font-size="22" class="main" text-anchor="start">Understand</text>
+<text x="343" y="1575" font-size="22" class="label" text-anchor="start">P2</text>
+<text x="343" y="1607" font-size="22" class="main" text-anchor="start">Use &amp; Collaborate</text>
+<text x="596" y="1575" font-size="22" class="label" text-anchor="start">P3</text>
+<text x="596" y="1607" font-size="22" class="main" text-anchor="start">Build</text>
+<text x="849" y="1575" font-size="22" class="label" text-anchor="start">P4</text>
+<text x="849" y="1607" font-size="22" class="main" text-anchor="start">Engineer</text>
+<text x="1102" y="1575" font-size="22" class="label" text-anchor="start">P5</text>
+<text x="1102" y="1607" font-size="22" class="main" text-anchor="start">Research &amp; Innovate</text>
+<text x="90" y="1635" font-size="22" class="muted" text-anchor="start">도움의 범위, 산출물과 독립 설명, 새로운 조건에서의 수행으로 확인</text>
+</svg>

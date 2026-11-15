@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.6.0",
+  "dataset_version": "0.7.1",
+  "as_of": "2026-11-15",
+  "timezone": "Asia/Seoul",
+  "institution_scope": [
+    "stanford"
+  ],
+  "research_scope": "13 anchor courses; not a Stanford-wide inventory",
+  "ontology_status": "design_proposal",
+  "coverage_semantics": "published teaching requirements and evidence-supported lower bounds; not student attainment",
+  "phase_1_status": "draft_complete",
+  "phase_2_status": "anchor_material_review_expanded_original_8_issues_rechecked"
+}

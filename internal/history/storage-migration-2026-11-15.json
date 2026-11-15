@@ -1,0 +1,315 @@
+{
+  "date": "2026-11-15",
+  "kind": "storage_reorganization",
+  "dataset_version_unchanged": "0.6.2",
+  "canonical_files": [
+    {
+      "from": "data/framework/areas.json",
+      "to": "internal/data/framework/areas.json",
+      "sha256": "707ff8ab4cb3b51dd3c19f183793b0e5a80999d7d7fa2748c33abad2688252b5"
+    },
+    {
+      "from": "data/framework/requirements.json",
+      "to": "internal/data/framework/requirements.json",
+      "sha256": "3e6d84eb2ea0aafec4f0703154f00fafb6167c9cd6ebf039f801e9990973e8cf"
+    },
+    {
+      "from": "data/framework/requirement_profiles.json",
+      "to": "internal/data/framework/requirement_profiles.json",
+      "sha256": "e003a75842f00a31be4b45e72dfa71017b141869d20117f37c8772b003520ccd"
+    },
+    {
+      "from": "data/technologies/technologies.json",
+      "to": "internal/data/technologies/technologies.json",
+      "sha256": "1fcdda41b98fb39d6c18b33412cc8a523bf239e087356e4d6cff4529b7f02b25"
+    },
+    {
+      "from": "data/competencies/competencies.json",
+      "to": "internal/data/competencies/competencies.json",
+      "sha256": "41c12b43eed4ca9b38af6a92aae6744ec63dcc278b572c9b84cf9915d89d33c6"
+    },
+    {
+      "from": "data/dependencies/dependencies.json",
+      "to": "internal/data/dependencies/dependencies.json",
+      "sha256": "0ad20d653a59c21eed609505e635e90d321a9ac43bebb05e058a5b418eccce14"
+    },
+    {
+      "from": "data/domains/facets.json",
+      "to": "internal/data/domains/facets.json",
+      "sha256": "6e11a26fa05d726808e0978535428be41f498f44a2ef278881dad94c999c1cac"
+    },
+    {
+      "from": "data/courses/courses.json",
+      "to": "internal/data/courses/courses.json",
+      "sha256": "3180c58a1f3ddcc1659575f73fbde3f71efc6a7ff730651132a34e0bc7ae99fd"
+    },
+    {
+      "from": "data/courses/offerings.json",
+      "to": "internal/data/courses/offerings.json",
+      "sha256": "d467fc28ba76ab6f8c3f0f55ceaa2b181144d99ba52f9bf57802d3cba6c4714d"
+    },
+    {
+      "from": "data/coverage/coverage.json",
+      "to": "internal/data/coverage/coverage.json",
+      "sha256": "fc902b6caf043fef3dcdf6fc7b0f975ff05794667925577946b1191750d03e58"
+    },
+    {
+      "from": "evidence/stanford/sources.json",
+      "to": "internal/data/evidence/stanford/sources.json",
+      "sha256": "a39f3897bf009da92fefe6ea69b66a62d82fceecde7ba26cdd99213d4670e231"
+    },
+    {
+      "from": "evidence/stanford/claims.json",
+      "to": "internal/data/evidence/stanford/claims.json",
+      "sha256": "9a2a91ca1a931145b3d5c0b4f607e3965f2cca9b7f6e5fb791a7e0a05b830ca2"
+    },
+    {
+      "from": "data/modules/modules.json",
+      "to": "internal/data/modules/modules.json",
+      "sha256": "4d479c061f4ede4d0902bb9a974bda4fc8b28bafd257ab0f0b80a2b088673340"
+    },
+    {
+      "from": "data/roadmaps/pathways.json",
+      "to": "internal/data/roadmaps/pathways.json",
+      "sha256": "d739ceeb564c525680b0c95aa9c1c3b4864a3ca388f35997d3f2d86f47bddbd8"
+    },
+    {
+      "from": "data/gaps/gaps.json",
+      "to": "internal/data/gaps/gaps.json",
+      "sha256": "b5111d41a83a34123e5b3a674a14cdc9b04efdad481b10c2a8a6befb2ddcaa94"
+    },
+    {
+      "from": "data/research_issues.json",
+      "to": "internal/data/research_issues.json",
+      "sha256": "ca0dfd0a51b3c0eb11bad80472185ce2f475f095330b6015b1d5cf930529888a"
+    },
+    {
+      "from": "data/metadata.json",
+      "to": "internal/data/metadata.json",
+      "sha256": "a6d9b167b63c05b182b410fb0aee28a45274d56194537f04a2632bc81e8d7c5a"
+    },
+    {
+      "from": "data/research_reviews.json",
+      "to": "internal/data/research_reviews.json",
+      "sha256": "9c4297ccb3b44099910c716bfb95c7680edf37577b6f9aa4e0df90f49f3608d3"
+    },
+    {
+      "from": "data/education/universal_competencies.json",
+      "to": "internal/data/education/universal_competencies.json",
+      "sha256": "fbb74d53ecc18b6caf511efe5eafb8e24b5cc46ecd7f9d011ad5c017f109bae3"
+    },
+    {
+      "from": "data/education/proficiency_levels.json",
+      "to": "internal/data/education/proficiency_levels.json",
+      "sha256": "85f13407cd3e6f47e7dd4ac3319ee9bc42f2590a0ae4e1824ab99eeb40ba05b0"
+    },
+    {
+      "from": "data/education/learner_profiles.json",
+      "to": "internal/data/education/learner_profiles.json",
+      "sha256": "8bea41140d5817886ea07624a395814c647f7085cf196f8ab59aa1ae7c487f50"
+    },
+    {
+      "from": "data/education/instructional_methods.json",
+      "to": "internal/data/education/instructional_methods.json",
+      "sha256": "f596b5ff5552b20ea24ebaceadc248d11642cdabd3d826326becd07c8b79056c"
+    },
+    {
+      "from": "data/education/references.json",
+      "to": "internal/data/education/references.json",
+      "sha256": "337d4a03785f63c1c45c5a33625a8dcd6c7acabe8d66a93e77c59fb2c044e97c"
+    },
+    {
+      "from": "data/education/learner_evidence.json",
+      "to": "internal/data/education/learner_evidence.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "preserved_history": [
+    {
+      "from": "history/0.3.0/snapshot.json",
+      "to": "internal/history/0.3.0/snapshot.json",
+      "sha256": "4aa68e8a0967c77792036cfc208d6949698927de14d2e740ae46c7799c96c094"
+    },
+    {
+      "from": "history/0.3.0/project-brief-original.md",
+      "to": "internal/history/0.3.0/project-brief-original.md",
+      "sha256": "4e3b39b921dff87c798ed4035c16357a2a561d72437f4e7953ec69c9923c7f1d"
+    },
+    {
+      "from": "history/0.3.1/snapshot.json",
+      "to": "internal/history/0.3.1/snapshot.json",
+      "sha256": "b6ac81687e5514079b52615c94556842f696493764b129accb2cfe99da4f49fd"
+    },
+    {
+      "from": "history/0.3.1/document-map.json",
+      "to": "internal/history/0.3.1/document-map.json",
+      "sha256": "d3576ac91ab403792f04c65258776bc1f4623aac3cbb3f98b164dc5aac02ac61"
+    },
+    {
+      "from": "history/0.6.2/snapshot.json",
+      "to": "internal/history/0.6.2/snapshot.json",
+      "sha256": "07e22681de3fc49be8bedbbf9ec13fb24acd3ddff612a832fa20fc4b8aaec7e0"
+    },
+    {
+      "from": "history/0.4.0/snapshot.json",
+      "to": "internal/history/0.4.0/snapshot.json",
+      "sha256": "f8e29c96d1a32e116b1e860c32b74351c5007b074ec850f8ab87c5b5c09bce83"
+    },
+    {
+      "from": "history/0.4.0/education-vision-original.txt",
+      "to": "internal/history/0.4.0/education-vision-original.txt",
+      "sha256": "8e64844aca5e724c649b9e95d331cd80a9567139c62bb63aa437021aaf8f8b3c"
+    },
+    {
+      "from": "history/0.4.0/education-extension-original.txt",
+      "to": "internal/history/0.4.0/education-extension-original.txt",
+      "sha256": "6011a3c29c9968f5a1323d4693495b90085aa6f33c6f9461549f597ca7aab66d"
+    },
+    {
+      "from": "history/0.1.0/snapshot.json",
+      "to": "internal/history/0.1.0/snapshot.json",
+      "sha256": "e9b3694a25b3411509a4dfa65c384d345f7bc9460b7a109f0fcc4e1130a6fd17"
+    },
+    {
+      "from": "history/0.5.0/snapshot.json",
+      "to": "internal/history/0.5.0/snapshot.json",
+      "sha256": "a518a71a52bcf450f64e2aebfe9f27be9c9750cb5a220cf283a0c7cbff683737"
+    },
+    {
+      "from": "history/0.5.0/education-production-intent-original.txt",
+      "to": "internal/history/0.5.0/education-production-intent-original.txt",
+      "sha256": "96e17bff1290a56a183b6fc1fb170b82196692f997e48870758c3dc38a115016"
+    },
+    {
+      "from": "history/0.2.0/snapshot.json",
+      "to": "internal/history/0.2.0/snapshot.json",
+      "sha256": "bf716dd3557b170ada1f2db395cdd6d68d0d2e9d22cce750a9f37d4bd31015d8"
+    },
+    {
+      "from": "history/0.6.1/snapshot.json",
+      "to": "internal/history/0.6.1/snapshot.json",
+      "sha256": "fa742cc908995c23c293e053527b31f48da02cfe481e68ccca3c7f614ad70b8e"
+    },
+    {
+      "from": "history/0.6.0/snapshot.json",
+      "to": "internal/history/0.6.0/snapshot.json",
+      "sha256": "9d59f17efe1913d17577f5d6c1cd3f440a5f8a0a2578f4cf480f167806bfb238"
+    }
+  ],
+  "archives": [
+    {
+      "path": "internal/history/document-snapshots.zip",
+      "entries": 146,
+      "sha256": "c25f37be6f0a2bbaf188e88d8e2d9aa962f972bf227e6e7966c769371cc0a12f",
+      "verified": "CRC and SHA256 of every original entry"
+    },
+    {
+      "path": "internal/history/research-materials.zip",
+      "entries": 361,
+      "sha256": "6473aaddd4982d6e5f6e9e38ffeb1704df210f700a22f97285b448c8fdf68d9b",
+      "verified": "CRC and SHA256 of every original entry"
+    }
+  ],
+  "document_paths": {
+    "data/framework/areas.json": "internal/data/framework/areas.json",
+    "data/framework/requirements.json": "internal/data/framework/requirements.json",
+    "data/framework/requirement_profiles.json": "internal/data/framework/requirement_profiles.json",
+    "data/technologies/technologies.json": "internal/data/technologies/technologies.json",
+    "data/competencies/competencies.json": "internal/data/competencies/competencies.json",
+    "data/dependencies/dependencies.json": "internal/data/dependencies/dependencies.json",
+    "data/domains/facets.json": "internal/data/domains/facets.json",
+    "data/courses/courses.json": "internal/data/courses/courses.json",
+    "data/courses/offerings.json": "internal/data/courses/offerings.json",
+    "data/coverage/coverage.json": "internal/data/coverage/coverage.json",
+    "evidence/stanford/sources.json": "internal/data/evidence/stanford/sources.json",
+    "evidence/stanford/claims.json": "internal/data/evidence/stanford/claims.json",
+    "data/modules/modules.json": "internal/data/modules/modules.json",
+    "data/roadmaps/pathways.json": "internal/data/roadmaps/pathways.json",
+    "data/gaps/gaps.json": "internal/data/gaps/gaps.json",
+    "data/research_issues.json": "internal/data/research_issues.json",
+    "data/metadata.json": "internal/data/metadata.json",
+    "data/research_reviews.json": "internal/data/research_reviews.json",
+    "data/education/universal_competencies.json": "internal/data/education/universal_competencies.json",
+    "data/education/proficiency_levels.json": "internal/data/education/proficiency_levels.json",
+    "data/education/learner_profiles.json": "internal/data/education/learner_profiles.json",
+    "data/education/instructional_methods.json": "internal/data/education/instructional_methods.json",
+    "data/education/references.json": "internal/data/education/references.json",
+    "data/education/learner_evidence.json": "internal/data/education/learner_evidence.json",
+    "data/CHANGELOG.md": "internal/CHANGELOG.md",
+    "docs/PROJECT_GUIDE.md": "internal/README.md",
+    "docs/DATA_MODEL.md": "internal/DATA_MODEL.md",
+    "docs/RESEARCH_GUIDE.md": "internal/RESEARCH_GUIDE.md",
+    "docs/DECISIONS.md": "internal/DECISIONS.md",
+    "docs/references/llm-stack-reference.png": "internal/references/llm-stack-reference.png",
+    "requirements.txt": "internal/requirements.txt",
+    "schemas/catalog.json": "internal/schemas/catalog.json",
+    "schemas/entities.schema.json": "internal/schemas/entities.schema.json",
+    "reports/learning-guide/AGENT_ENGINEER.md": "docs/learning/AGENT_ENGINEER.md",
+    "reports/learning-guide/F0_PROBLEM_SOLVING.md": "docs/learning/F0_PROBLEM_SOLVING.md",
+    "reports/teaching-guide/INSTRUCTOR_GUIDE.md": "internal/INSTRUCTOR_GUIDE.md",
+    "reports/REQUIREMENT_PROFILES.md": "docs/REQUIREMENT_PROFILES.md",
+    "evidence/stanford/README.md": "internal/reports/SOURCES.md",
+    "reports/RESEARCH_REPORT.md": "internal/reports/RESEARCH_REPORT.md",
+    "reports/course-inventory/ANCHOR_INVENTORY.md": "internal/reports/course-inventory/ANCHOR_INVENTORY.md",
+    "reports/coverage-analysis/coverage-matrix.csv": "internal/reports/coverage-analysis/coverage-matrix.csv",
+    "reports/coverage-analysis/MATRIX.md": "internal/reports/coverage-analysis/MATRIX.md",
+    "reports/coverage-analysis/EVIDENCE_LEDGER.md": "internal/reports/coverage-analysis/EVIDENCE_LEDGER.md",
+    "reports/dependency-map/dependencies.csv": "internal/reports/dependency-map/dependencies.csv",
+    "reports/dependency-map/DEPENDENCIES.md": "internal/reports/dependency-map/DEPENDENCIES.md",
+    "scripts/education_reports.py": "internal/scripts/education_reports.py",
+    "scripts/learner_reports.py": "internal/scripts/learner_reports.py",
+    "scripts/education_model.py": "internal/scripts/education_model.py",
+    "scripts/model.py": "internal/scripts/model.py",
+    "scripts/validate.py": "internal/scripts/validate.py",
+    "scripts/roadmap_views.py": "internal/scripts/roadmap_views.py",
+    "scripts/build_reports.py": "internal/scripts/build_reports.py",
+    "tests/test_integrity.py": "internal/tests/test_integrity.py",
+    "tests/test_education.py": "internal/tests/test_education.py",
+    "history/0.3.0/snapshot.json": "internal/history/0.3.0/snapshot.json",
+    "history/0.3.0/project-brief-original.md": "internal/history/0.3.0/project-brief-original.md",
+    "history/0.3.1/snapshot.json": "internal/history/0.3.1/snapshot.json",
+    "history/0.3.1/document-map.json": "internal/history/0.3.1/document-map.json",
+    "history/0.6.2/snapshot.json": "internal/history/0.6.2/snapshot.json",
+    "history/0.4.0/snapshot.json": "internal/history/0.4.0/snapshot.json",
+    "history/0.4.0/education-vision-original.txt": "internal/history/0.4.0/education-vision-original.txt",
+    "history/0.4.0/education-extension-original.txt": "internal/history/0.4.0/education-extension-original.txt",
+    "history/0.1.0/snapshot.json": "internal/history/0.1.0/snapshot.json",
+    "history/0.5.0/snapshot.json": "internal/history/0.5.0/snapshot.json",
+    "history/0.5.0/education-production-intent-original.txt": "internal/history/0.5.0/education-production-intent-original.txt",
+    "history/0.2.0/snapshot.json": "internal/history/0.2.0/snapshot.json",
+    "history/0.6.1/snapshot.json": "internal/history/0.6.1/snapshot.json",
+    "history/0.6.0/snapshot.json": "internal/history/0.6.0/snapshot.json"
+  },
+  "removed_unused_or_recreatable": [
+    "schemas/research_review.schema.json",
+    "schemas/pathway.schema.json",
+    "schemas/source.schema.json",
+    "schemas/technology.schema.json",
+    "schemas/gap.schema.json",
+    "schemas/coverage.schema.json",
+    "schemas/module.schema.json",
+    "schemas/offering.schema.json",
+    "schemas/competency.schema.json",
+    "schemas/course.schema.json",
+    "schemas/dependency.schema.json",
+    "schemas/evidence.schema.json",
+    "app",
+    ".cache/roadmap-chrome",
+    ".playwright-mcp",
+    ".playwright-cli",
+    ".cache/seed_design.py",
+    ".cache/seed_framework.py",
+    ".cache/seed_research.py",
+    ".cache/make_schemas.py",
+    ".cache/field-diagram-dom.html",
+    ".cache/field-diagram-check.html",
+    ".cache/field-t4.png",
+    ".cache/field-t4-v2.png",
+    ".cache/field-t2.png",
+    "docs/assets/learning-roadmap-555d85618bd1.svg",
+    "docs/assets/learning-roadmap-f9f6f0d7fff8.svg",
+    "docs/assets/learning-roadmap-1356faba20be.svg",
+    ".cache/reorganize_workspace.py (one-time migration helper)"
+  ],
+  "policy": "No canonical record or inspected evidence changed; historical bytes verified before consolidation."
+}

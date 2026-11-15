@@ -1,0 +1,52 @@
+[
+  {
+    "id": "P1",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "name": "Understand",
+    "definition": "AI의 가능성과 한계를 설명하고 주어진 사례의 주장과 근거를 구분한다.",
+    "expected_evidence": "설명과 사례 판정",
+    "transfer_check": "익숙한 사례를 바꿔도 판단 이유를 설명한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "P2",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "name": "Use & Collaborate",
+    "definition": "AI의 도움을 선택해 과업을 수행하고 결과를 직접 검증하며 수정한다.",
+    "expected_evidence": "협업 기록, 검증표와 수정 결과",
+    "transfer_check": "새 과업에서 역할과 검사 방법을 스스로 선택한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "P3",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "name": "Build",
+    "definition": "도구와 서비스, 보고서 등의 결과물을 만들고 요구와 검사 방법, 변경 이유를 설명한다.",
+    "expected_evidence": "동작하는 결과물과 테스트 및 설명",
+    "transfer_check": "새 요구를 반영하고 실패를 직접 수정한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "P4",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "name": "Engineer",
+    "definition": "복잡한 시스템을 재현 가능하게 설계하고 품질, 보안과 운영 책임을 검증한다.",
+    "expected_evidence": "시스템, 재현 기록과 운영 판단",
+    "transfer_check": "장애와 조건 변화에서도 책임 범위를 설명하고 대응한다.",
+    "status": "design_proposal"
+  },
+  {
+    "id": "P5",
+    "version": 1,
+    "updated_at": "2026-11-14",
+    "name": "Research & Innovate",
+    "definition": "한계를 분석해 개선 가설을 세우고 실험과 평가로 효과 및 한계를 밝힌다.",
+    "expected_evidence": "연구 가설, 비교 실험과 재현 가능한 결과",
+    "transfer_check": "대안 설명과 외적 타당성을 검토한다.",
+    "status": "design_proposal"
+  }
+]

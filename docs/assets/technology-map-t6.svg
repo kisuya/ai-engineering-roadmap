@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="874" viewBox="0 0 1440 874" role="img" aria-labelledby="title desc" data-map-kind="technology-classification">
+<title id="title">T6 AI Product &amp; Transformation 기술 지도</title><desc id="desc">큰 상자는 세부 영역이고 작은 상자는 그 영역에 속한 기술이다. 상자의 위치는 학습 순서나 필수 선수관계가 아니다.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#23323d}a:hover rect{stroke:#335d91;stroke-width:2}a:focus rect{stroke:#335d91;stroke-width:3}</style>
+<rect width="1440" height="874" fill="#fff"/>
+<defs><marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6c8191"/></marker></defs>
+<text x="48" y="56" font-size="34" font-weight="650" style="fill:#23323d" text-anchor="start">T6 AI Product &amp; Transformation</text>
+<text x="48" y="94" font-size="23" font-weight="400" style="fill:#61717d" text-anchor="start">세부 영역 안에서 기술의 위치와 갈래를 살펴본다.</text>
+<text x="48" y="131" font-size="21" font-weight="400" style="fill:#53677a" text-anchor="start">큰 상자 = 세부 영역     작은 상자 = 소속 기술     선수지식은 별도의 표에서 확인한다.</text>
+<g data-area-id="T6.1">
+<rect x="48" y="174" width="658" height="291" rx="16" fill="#eef2f5" stroke="none"/>
+<a href="../topics/TECHNOLOGY_CATALOG.md#area-t6-1">
+<text x="72" y="206" font-size="19" font-weight="650" style="fill:#53677a" text-anchor="start">T6.1</text>
+<text x="72" y="240" font-size="25" font-weight="650" style="fill:#23323d" text-anchor="start">Opportunity &amp; Discovery</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-opportunity-discovery" data-technology-id="tech.opportunity-discovery">
+<title>AI의 가치와 적합성을 가진 문제를 찾는다.</title>
+<rect x="72.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">AI Opportunity</text>
+<text x="86.0" y="318" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Discovery</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition" data-technology-id="tech.problem-definition">
+<title>범위, 사용자, 성공, 실패 조건을 정한다.</title>
+<rect x="385.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Problem Definition</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-user-research" data-technology-id="tech.user-research">
+<title>관찰과 인터뷰로 사용자의 작업과 요구를 조사한다.</title>
+<rect x="72.0" y="358" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="386" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">User Research</text>
+</a>
+</g>
+<g data-area-id="T6.2">
+<rect x="734" y="174" width="658" height="291" rx="16" fill="#eef2f5" stroke="none"/>
+<a href="../topics/TECHNOLOGY_CATALOG.md#area-t6-2">
+<text x="758" y="206" font-size="19" font-weight="650" style="fill:#53677a" text-anchor="start">T6.2</text>
+<text x="758" y="240" font-size="25" font-weight="650" style="fill:#23323d" text-anchor="start">AI Product Development</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-product-design" data-technology-id="tech.product-design">
+<title>확률적 기능의 사용자 경험, 통제, 오류를 설계한다.</title>
+<rect x="758.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="772.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">AI Product Design</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-product-engineering" data-technology-id="tech.product-engineering">
+<title>제품 가설을 작동하는 통합 시스템으로 만든다.</title>
+<rect x="1071.0" y="263" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="1085.0" y="291" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">AI Product Engineering</text>
+<text x="1085.0" y="318" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">&amp; Prototyping</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-human-ai-interaction" data-technology-id="tech.human-ai-interaction">
+<title>사람과 AI의 역할, 상호작용, 신뢰를 설계한다.</title>
+<rect x="758.0" y="358" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="772.0" y="386" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Human-AI Interaction</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation" data-technology-id="tech.product-evaluation">
+<title>기술 지표를 사용자의 결과와 연결한다.</title>
+<rect x="1071.0" y="358" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="1085.0" y="386" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Product Evaluation</text>
+</a>
+</g>
+<g data-area-id="T6.3">
+<rect x="48" y="493" width="658" height="291" rx="16" fill="#eef2f5" stroke="none"/>
+<a href="../topics/TECHNOLOGY_CATALOG.md#area-t6-3">
+<text x="72" y="525" font-size="19" font-weight="650" style="fill:#53677a" text-anchor="start">T6.3</text>
+<text x="72" y="559" font-size="25" font-weight="650" style="fill:#23323d" text-anchor="start">Transformation &amp; Economics</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign" data-technology-id="tech.workflow-redesign">
+<title>AI를 포함하도록 조직의 작업 흐름을 바꾼다.</title>
+<rect x="72.0" y="582" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="610" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Workflow &amp; Business</text>
+<text x="86.0" y="637" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Process Redesign</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-adoption-change" data-technology-id="tech.adoption-change">
+<title>도입, 훈련, 책임, 저항을 다룬다.</title>
+<rect x="385.0" y="582" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="610" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">AI Adoption &amp; Change</text>
+<text x="399.0" y="637" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Management</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-ai-economics" data-technology-id="tech.ai-economics">
+<title>비용, 효익, 불확실성을 사업 의사결정에 연결한다.</title>
+<rect x="72.0" y="677" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="86.0" y="705" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">AI Economics &amp; ROI</text>
+</a>
+<a href="../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-org" data-technology-id="tech.ai-native-org">
+<title>AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.</title>
+<rect x="385.0" y="677" width="297.0" height="79" rx="10" fill="#fff" stroke="#d6dee4"/>
+<text x="399.0" y="705" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">AI-Native</text>
+<text x="399.0" y="732" font-size="21" font-weight="400" style="fill:#23323d" text-anchor="start">Organizations</text>
+</a>
+</g>
+<text x="48" y="831" font-size="20" font-weight="400" style="fill:#61717d" text-anchor="start">기술 이름은 정의와 선수지식, 참고 자료로 이어진다. 다른 트랙의 기술은 각 트랙의 지도에서 살펴본다.</text>
+</svg>

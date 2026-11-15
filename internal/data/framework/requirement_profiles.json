@@ -1,0 +1,674 @@
+[
+  {
+    "id": "profile.F1.Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F1",
+    "requirement_id": "Q1",
+    "target_depth": 2,
+    "expected_artifact": "추정 오차와 재현 계산",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F1.Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F1",
+    "requirement_id": "Q2",
+    "target_depth": 2,
+    "expected_artifact": "실험 입력, 코드의 접근 경계",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F1.Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F1",
+    "requirement_id": "Q3",
+    "target_depth": 2,
+    "expected_artifact": "실험 seed, 설정, 실행 기록",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F1.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F1",
+    "requirement_id": "Q4",
+    "target_depth": 2,
+    "expected_artifact": "연습 데이터 출처와 이용 조건",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F1.Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F1",
+    "requirement_id": "Q5",
+    "target_depth": 2,
+    "expected_artifact": "실험 자원 예산",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F1.Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F1",
+    "requirement_id": "Q6",
+    "target_depth": 2,
+    "expected_artifact": "가정, 결론의 사람 검토",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F2.Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F2",
+    "requirement_id": "Q1",
+    "target_depth": 3,
+    "expected_artifact": "수용, 회귀 검사",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F2.Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F2",
+    "requirement_id": "Q2",
+    "target_depth": 3,
+    "expected_artifact": "인증, 권한, secret 관리",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F2.Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F2",
+    "requirement_id": "Q3",
+    "target_depth": 3,
+    "expected_artifact": "배포 관측과 rollback",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F2.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F2",
+    "requirement_id": "Q4",
+    "target_depth": 3,
+    "expected_artifact": "개발 입력의 보존과 삭제 정책",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F2.Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F2",
+    "requirement_id": "Q5",
+    "target_depth": 3,
+    "expected_artifact": "개발, 운영 비용 추적",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.F2.Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "F2",
+    "requirement_id": "Q6",
+    "target_depth": 3,
+    "expected_artifact": "PR 승인과 개발 책임",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T1.Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T1",
+    "requirement_id": "Q1",
+    "target_depth": 3,
+    "expected_artifact": "품질, 검색 relevance 검사",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T1.Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T1",
+    "requirement_id": "Q2",
+    "target_depth": 3,
+    "expected_artifact": "저장, 검색 접근 정책",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T1.Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T1",
+    "requirement_id": "Q3",
+    "target_depth": 3,
+    "expected_artifact": "pipeline freshness, 재처리",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T1.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T1",
+    "requirement_id": "Q4",
+    "target_depth": 3,
+    "expected_artifact": "lineage, 보존과 삭제, 동의",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T1.Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T1",
+    "requirement_id": "Q5",
+    "target_depth": 3,
+    "expected_artifact": "저장, 처리, 검색 단가",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T1.Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T1",
+    "requirement_id": "Q6",
+    "target_depth": 3,
+    "expected_artifact": "curation 검토, 에스컬레이션",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T2.Q1",
+    "version": 3,
+    "updated_at": "2026-11-15",
+    "area_id": "T2",
+    "requirement_id": "Q1",
+    "target_depth": 3,
+    "expected_artifact": "분할, 훈련, 회귀 검증",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T2.Q2",
+    "version": 3,
+    "updated_at": "2026-11-15",
+    "area_id": "T2",
+    "requirement_id": "Q2",
+    "target_depth": 3,
+    "expected_artifact": "훈련 데이터, 가중치 보호",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T2.Q3",
+    "version": 3,
+    "updated_at": "2026-11-15",
+    "area_id": "T2",
+    "requirement_id": "Q3",
+    "target_depth": 3,
+    "expected_artifact": "훈련 로그, checkpoint 복구",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T2.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T2",
+    "requirement_id": "Q4",
+    "target_depth": 3,
+    "expected_artifact": "데이터 권리, 혼합 이력",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T2.Q5",
+    "version": 3,
+    "updated_at": "2026-11-15",
+    "area_id": "T2",
+    "requirement_id": "Q5",
+    "target_depth": 3,
+    "expected_artifact": "훈련 FLOPs, GPU 예산",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T2.Q6",
+    "version": 3,
+    "updated_at": "2026-11-15",
+    "area_id": "T2",
+    "requirement_id": "Q6",
+    "target_depth": 3,
+    "expected_artifact": "훈련, 모델 공개 승인",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T3.Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T3",
+    "requirement_id": "Q1",
+    "target_depth": 3,
+    "expected_artifact": "정확성, 부하, tail latency 검사",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T3.Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T3",
+    "requirement_id": "Q2",
+    "target_depth": 3,
+    "expected_artifact": "tenant, 장치, serving 격리",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T3.Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T3",
+    "requirement_id": "Q3",
+    "target_depth": 3,
+    "expected_artifact": "SLO, profile, 장애 복구",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T3.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T3",
+    "requirement_id": "Q4",
+    "target_depth": 3,
+    "expected_artifact": "요청, cache 보존과 삭제",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T3.Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T3",
+    "requirement_id": "Q5",
+    "target_depth": 3,
+    "expected_artifact": "GPU, 요청당 원가",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T3.Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T3",
+    "requirement_id": "Q6",
+    "target_depth": 3,
+    "expected_artifact": "incident 책임, 운영 이관",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T4.Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T4",
+    "requirement_id": "Q1",
+    "target_depth": 3,
+    "expected_artifact": "작업 성공, 실패, 회귀 eval",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T4.Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T4",
+    "requirement_id": "Q2",
+    "target_depth": 3,
+    "expected_artifact": "agent identity, 도구 scope, OBO 경계",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T4.Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T4",
+    "requirement_id": "Q3",
+    "target_depth": 3,
+    "expected_artifact": "trace, 재시도, 중단, replay",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T4.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T4",
+    "requirement_id": "Q4",
+    "target_depth": 3,
+    "expected_artifact": "memory 수명, 사용자별 접근, 삭제",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T4.Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T4",
+    "requirement_id": "Q5",
+    "target_depth": 3,
+    "expected_artifact": "작업당 토큰, 도구, 시간 budget",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T4.Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T4",
+    "requirement_id": "Q6",
+    "target_depth": 3,
+    "expected_artifact": "사람 승인, escalation, 취소",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T5.Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T5",
+    "requirement_id": "Q1",
+    "target_depth": 3,
+    "expected_artifact": "측정 타당성, rater 신뢰도",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T5.Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T5",
+    "requirement_id": "Q2",
+    "target_depth": 3,
+    "expected_artifact": "공격 실험 격리, 권한",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T5.Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T5",
+    "requirement_id": "Q3",
+    "target_depth": 3,
+    "expected_artifact": "평가 버전, 재현 기록",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T5.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T5",
+    "requirement_id": "Q4",
+    "target_depth": 3,
+    "expected_artifact": "평가 집합 권리, 노출, 보존",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T5.Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T5",
+    "requirement_id": "Q5",
+    "target_depth": 3,
+    "expected_artifact": "측정당 비용, 표본 예산",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T5.Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T5",
+    "requirement_id": "Q6",
+    "target_depth": 3,
+    "expected_artifact": "rater 교육, 이견, 판정 책임",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T6.Q1",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T6",
+    "requirement_id": "Q1",
+    "target_depth": 3,
+    "expected_artifact": "제품 성공, 실패, 출시 기준",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T6.Q2",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T6",
+    "requirement_id": "Q2",
+    "target_depth": 3,
+    "expected_artifact": "제품 동의, 역할별 접근",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T6.Q3",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T6",
+    "requirement_id": "Q3",
+    "target_depth": 3,
+    "expected_artifact": "제품 지표, 장애 대응",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T6.Q4",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T6",
+    "requirement_id": "Q4",
+    "target_depth": 3,
+    "expected_artifact": "고객 연구, 제품 데이터 정책",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T6.Q5",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T6",
+    "requirement_id": "Q5",
+    "target_depth": 3,
+    "expected_artifact": "unit economics, ROI 가정",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  },
+  {
+    "id": "profile.T6.Q6",
+    "version": 2,
+    "updated_at": "2026-11-14",
+    "area_id": "T6",
+    "requirement_id": "Q6",
+    "target_depth": 3,
+    "expected_artifact": "프로세스 변경, 책임, adoption",
+    "acceptance_criteria": [
+      "설정에서 실행 결과까지 추적할 수 있는 기록",
+      "해당 범위의 실패 사례와 복구 또는 완화 조치의 근거"
+    ],
+    "status": "design_proposal"
+  }
+]

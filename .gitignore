@@ -1,0 +1,17 @@
+.cache/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+
+
+.playwright-cli/
+.playwright-mcp/
+internal/history/research-materials.zip
+
+# Local environment values; keep shareable examples.
+.env
+.env.*
+!.env.example
+!.env.template
