@@ -2,7 +2,7 @@
 
 실행을 추적하고 장애, 재시도, 복구를 관리한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#quality)
+[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
 
 ## 설명과 실습
 
@@ -21,15 +21,15 @@
 
 | 분야 | 학습 수준 | 확인할 결과물 |
 | --- | --- | --- |
-| [F1 AI & Computational Foundations](../foundations/ai-computational.md) | L2 | 실험 seed, 설정, 실행 기록 |
-| [F2 Modern Software Engineering](../foundations/software-engineering.md) | L3 | 배포 관측과 rollback |
-| [T1 Data & Knowledge](../tracks/data-knowledge.md) | L3 | pipeline freshness, 재처리 |
-| [T2 Models & Training](../tracks/models-training.md) | L3 | 훈련 로그, checkpoint 복구 |
-| [T3 AI Systems & Inference](../tracks/systems-inference.md) | L3 | SLO, profile, 장애 복구 |
-| [T4 Applications & Agents](../tracks/applications-agents.md) | L3 | trace, 재시도, 중단, replay |
-| [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | L3 | 평가 버전, 재현 기록 |
-| [T6 AI Product & Transformation](../tracks/product-transformation.md) | L3 | 제품 지표, 장애 대응 |
+| [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md) | L2 | 실험 seed, 설정, 실행 기록 |
+| [F2 Modern Software Engineering](../foundations/F2-software-engineering.md) | L3 | 배포 관측과 rollback |
+| [T1 Data & Knowledge](../tracks/T1-data-knowledge.md) | L3 | pipeline freshness, 재처리 |
+| [T2 Models & Training](../tracks/T2-models-training.md) | L3 | 훈련 로그, checkpoint 복구 |
+| [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) | L3 | SLO, profile, 장애 복구 |
+| [T4 Applications & Agents](../tracks/T4-applications-agents.md) | L3 | trace, 재시도, 중단, replay |
+| [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | L3 | 평가 버전, 재현 기록 |
+| [T6 AI Product & Transformation](../tracks/T6-product-transformation.md) | L3 | 제품 지표, 장애 대응 |
 
 [Agent Engineer에서 실습과 평가에 적용하기](../pathways/agent-engineer.md)
 
-[이 파트의 전체 구성](../../README.md#quality) / [전체 지도](../../README.md)
+[이 파트의 전체 구성](../../README.md#q-공통-엔지니어링-요건) / [전체 지도](../../README.md)

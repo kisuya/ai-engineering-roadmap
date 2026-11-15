@@ -2,7 +2,7 @@
 
 원천, 접근, 보존과 삭제, 감사를 관리한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#quality)
+[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
 
 ## 설명과 실습
 
@@ -21,15 +21,15 @@
 
 | 분야 | 학습 수준 | 확인할 결과물 |
 | --- | --- | --- |
-| [F1 AI & Computational Foundations](../foundations/ai-computational.md) | L2 | 연습 데이터 출처와 이용 조건 |
-| [F2 Modern Software Engineering](../foundations/software-engineering.md) | L3 | 개발 입력의 보존과 삭제 정책 |
-| [T1 Data & Knowledge](../tracks/data-knowledge.md) | L3 | lineage, 보존과 삭제, 동의 |
-| [T2 Models & Training](../tracks/models-training.md) | L3 | 데이터 권리, 혼합 이력 |
-| [T3 AI Systems & Inference](../tracks/systems-inference.md) | L3 | 요청, cache 보존과 삭제 |
-| [T4 Applications & Agents](../tracks/applications-agents.md) | L3 | memory 수명, 사용자별 접근, 삭제 |
-| [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | L3 | 평가 집합 권리, 노출, 보존 |
-| [T6 AI Product & Transformation](../tracks/product-transformation.md) | L3 | 고객 연구, 제품 데이터 정책 |
+| [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md) | L2 | 연습 데이터 출처와 이용 조건 |
+| [F2 Modern Software Engineering](../foundations/F2-software-engineering.md) | L3 | 개발 입력의 보존과 삭제 정책 |
+| [T1 Data & Knowledge](../tracks/T1-data-knowledge.md) | L3 | lineage, 보존과 삭제, 동의 |
+| [T2 Models & Training](../tracks/T2-models-training.md) | L3 | 데이터 권리, 혼합 이력 |
+| [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) | L3 | 요청, cache 보존과 삭제 |
+| [T4 Applications & Agents](../tracks/T4-applications-agents.md) | L3 | memory 수명, 사용자별 접근, 삭제 |
+| [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | L3 | 평가 집합 권리, 노출, 보존 |
+| [T6 AI Product & Transformation](../tracks/T6-product-transformation.md) | L3 | 고객 연구, 제품 데이터 정책 |
 
 [Agent Engineer에서 실습과 평가에 적용하기](../pathways/agent-engineer.md)
 
-[이 파트의 전체 구성](../../README.md#quality) / [전체 지도](../../README.md)
+[이 파트의 전체 구성](../../README.md#q-공통-엔지니어링-요건) / [전체 지도](../../README.md)

@@ -185,7 +185,7 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ## 필요한 기초
 
-[F1의 수학과 모델 원리](../foundations/ai-computational.md), [F2의 소프트웨어 개발과 검증](../foundations/software-engineering.md) 중 실습에 필요한 부분을 보충한다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서, 모듈의 준비 사항은 역할별 과정에서 확인한다.
+[F1의 수학과 모델 원리](../foundations/F1-ai-computational.md), [F2의 소프트웨어 개발과 검증](../foundations/F2-software-engineering.md) 중 실습에 필요한 부분을 보충한다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서, 모듈의 준비 사항은 역할별 과정에서 확인한다.
 
 <a id="study-flow"></a>
 
@@ -245,12 +245,12 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 제품 성공, 실패, 출시 기준 |
-| [Q2 Security & Identity](../quality/security-identity.md) | 제품 동의, 역할별 접근 |
-| [Q3 Observability & Operations](../quality/observability-operations.md) | 제품 지표, 장애 대응 |
-| [Q4 Data Governance](../quality/data-governance.md) | 고객 연구, 제품 데이터 정책 |
-| [Q5 AI Economics](../quality/ai-economics.md) | unit economics, ROI 가정 |
-| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | 프로세스 변경, 책임, adoption |
+| [Q1 Evaluation & Reliability](../quality/Q1-evaluation-reliability.md) | 제품 성공, 실패, 출시 기준 |
+| [Q2 Security & Identity](../quality/Q2-security-identity.md) | 제품 동의, 역할별 접근 |
+| [Q3 Observability & Operations](../quality/Q3-observability-operations.md) | 제품 지표, 장애 대응 |
+| [Q4 Data Governance](../quality/Q4-data-governance.md) | 고객 연구, 제품 데이터 정책 |
+| [Q5 AI Economics](../quality/Q5-ai-economics.md) | unit economics, ROI 가정 |
+| [Q6 Human-AI Operations](../quality/Q6-human-ai-operations.md) | 프로세스 변경, 책임, adoption |
 
 ## 관련 학습 과정
 

@@ -2,7 +2,7 @@
 
 성인의 문제 정의와 AI 결과 검증을 다루는 보충 모듈이다. 계산과 자료의 일관성, 목표와 활동 및 평가의 연결을 검토한 설계안이며 실제 수업은 아직 시행하지 않았다. 수업 효과와 적정 시간, 평가자 일치도는 파일럿에서 확인해야 한다.
 
-[학습자용 실습지와 사례 카드](../docs/foundations/ai-problem-solving.md) | [전체 지도](../README.md)
+[학습자용 실습지와 사례 카드](../docs/foundations/F0-ai-problem-solving.md) | [전체 지도](../README.md)
 
 ## 공통 모듈 설계
 

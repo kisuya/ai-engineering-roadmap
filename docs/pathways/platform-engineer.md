@@ -6,9 +6,9 @@
 
 | 구성 | 연결되는 분야 |
 | --- | --- |
-| 필요한 기반 | [F0 AI Problem Solving & Judgment](../foundations/ai-problem-solving.md), [F1 AI & Computational Foundations](../foundations/ai-computational.md), [F2 Modern Software Engineering](../foundations/software-engineering.md) |
-| 핵심 트랙 | [T3 AI Systems & Inference](../tracks/systems-inference.md) |
-| 함께 쓰는 분야 | [T1 Data & Knowledge](../tracks/data-knowledge.md), [F2 Modern Software Engineering](../foundations/software-engineering.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md) |
+| 필요한 기반 | [F0 AI Problem Solving & Judgment](../foundations/F0-ai-problem-solving.md), [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md), [F2 Modern Software Engineering](../foundations/F2-software-engineering.md) |
+| 핵심 트랙 | [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) |
+| 함께 쓰는 분야 | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [F2 Modern Software Engineering](../foundations/F2-software-engineering.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) |
 
 ## 학습 흐름과 주제
 
@@ -36,6 +36,6 @@
 
 **품질과 운영의 책임**: 서비스의 성능과 비용, 접근 통제, 관찰 및 복구를 검증한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#quality)
+[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
 
 [이 파트의 전체 구성](README.md) / [전체 지도](../../README.md)

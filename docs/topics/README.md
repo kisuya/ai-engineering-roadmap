@@ -95,7 +95,7 @@
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/ai-computational.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/F1-ai-computational.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-llm-foundations"></a>
 
@@ -163,7 +163,7 @@
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/ai-computational.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/F1-ai-computational.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-area-f2"></a>
 
@@ -230,7 +230,7 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-3) / [이 분야의 학습 흐름](../foundations/software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-3) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-coding-context"></a>
 
@@ -307,7 +307,7 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-5) / [이 분야의 학습 흐름](../foundations/software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-5) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-verification-delivery"></a>
 
@@ -383,7 +383,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-6) / [이 분야의 학습 흐름](../foundations/software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-6) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-area-t1"></a>
 
@@ -458,7 +458,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-1) / [이 분야의 학습 흐름](../tracks/data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-1) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-retrieval-ranking"></a>
 
@@ -526,7 +526,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-knowledge-graphs"></a>
 
@@ -593,7 +593,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-area-t2"></a>
 
@@ -668,7 +668,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-transformer"></a>
 
@@ -738,7 +738,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-pretraining"></a>
 
@@ -809,7 +809,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-scaling"></a>
 
@@ -875,7 +875,7 @@ Scaling Law는 정해진 조건에서 관측한 경향을 모델링한다. 작�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-finetuning"></a>
 
@@ -951,7 +951,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-preference-alignment"></a>
 
@@ -1021,7 +1021,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-verifiable-rewards"></a>
 
@@ -1087,7 +1087,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-distillation"></a>
 
@@ -1148,7 +1148,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-diffusion-flow"></a>
 
@@ -1216,7 +1216,7 @@ Diffusion은 노이즈를 더하는 과정과 이를 되돌리는 생성 과정�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-vision-multimodal"></a>
 
@@ -1283,7 +1283,7 @@ Vision은 모달리티이며 의료나 제조 같은 적용 도메인과는 별�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-area-t3"></a>
 
@@ -1360,7 +1360,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-distributed-training"></a>
 
@@ -1431,7 +1431,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-1) / [이 분야의 학습 흐름](../tracks/systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-1) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-serving-cache"></a>
 
@@ -1504,7 +1504,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-speculative-decoding"></a>
 
@@ -1571,7 +1571,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-quantization-compilers"></a>
 
@@ -1640,7 +1640,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-area-t4"></a>
 
@@ -1718,7 +1718,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-1) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-1) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-rag"></a>
 
@@ -1810,7 +1810,7 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-2) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-2) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-tools-mcp"></a>
 
@@ -1883,7 +1883,7 @@ MCP는 도구와 자료를 연결하는 프로토콜이다. 도구 호출을 텍
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-harness"></a>
 
@@ -1971,7 +1971,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-memory"></a>
 
@@ -2068,7 +2068,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 | --- | --- |
 | [CS 224V 2026 가을](https://web.stanford.edu/class/cs224v/)<br>[Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)<br>원 강의: L1 소개, 필수 (공개 예정) | [2026-09-28; 2026-11-11; 2026-11-16](https://web.stanford.edu/class/cs224v/schedule.html) |
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-planning"></a>
 
@@ -2137,7 +2137,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-self-improving"></a>
 
@@ -2206,7 +2206,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-agent-frontiers"></a>
 
@@ -2276,7 +2276,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-area-t5"></a>
 
@@ -2354,7 +2354,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-predictive-measurement"></a>
 
@@ -2420,7 +2420,7 @@ CS321M의 공개 competition은 예측 평가 모델을 구체적인 산출물�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-judging"></a>
 
@@ -2521,7 +2521,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-agent-evaluation"></a>
 
@@ -2592,7 +2592,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-reliability"></a>
 
@@ -2665,7 +2665,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-security"></a>
 
@@ -2736,7 +2736,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-area-t6"></a>
 
@@ -2804,7 +2804,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-1) / [이 분야의 학습 흐름](../tracks/product-transformation.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-1) / [이 분야의 학습 흐름](../tracks/T6-product-transformation.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="content-product"></a>
 
@@ -2872,7 +2872,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-2) / [이 분야의 학습 흐름](../tracks/product-transformation.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-2) / [이 분야의 학습 흐름](../tracks/T6-product-transformation.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
 
 <a id="stanford-placement"></a>
 

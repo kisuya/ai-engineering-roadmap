@@ -5,7 +5,7 @@ import unicodedata
 
 from model import indexed
 from roadmap_views import (overview_asset_path, overview_svg, roadmap_readme,
-                           track_connections_svg, track_technology_svg, track_prerequisites)
+                           track_connections_svg, track_technology_svg, track_prerequisites, TRACK_DOCUMENTS)
 from course_views import readable_source_url, course_material_url, track_course_section, offering_anchor
 
 
@@ -20,15 +20,6 @@ def tech_anchor(technology_id):
 def facet_anchor(facet_id):
     return 'facet-' + facet_id.replace('.', '-').lower()
 
-
-TRACK_DOCUMENTS = {
-    'T1': 'tracks/data-knowledge.md',
-    'T2': 'tracks/models-training.md',
-    'T3': 'tracks/systems-inference.md',
-    'T4': 'tracks/applications-agents.md',
-    'T5': 'tracks/evaluation-trust.md',
-    'T6': 'tracks/product-transformation.md',
-}
 
 
 def curriculum_link(area_id, prefix=''):

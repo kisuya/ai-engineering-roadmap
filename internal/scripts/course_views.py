@@ -3,6 +3,7 @@ from collections import defaultdict
 from urllib.parse import urlsplit, urlunsplit
 
 from model import indexed
+from roadmap_views import FOUNDATION_PAGES
 
 
 QUARTERS = {'autumn': '가을', 'winter': '겨울', 'spring': '봄', 'summer': '여름'}
@@ -179,7 +180,7 @@ def course_guide(data, table, track_documents):
                 if course['latest_reviewed_offering_id']]
 
     def area_link(aid):
-        foundations = {'F1': 'foundations/ai-computational.md', 'F2': 'foundations/software-engineering.md'}
+        foundations = {aid: 'foundations/' + path for aid, path in FOUNDATION_PAGES.items()}
         path = track_documents.get(aid) or foundations.get(aid) or 'TECHNOLOGY_CATALOG.md#area-' + aid.replace('.', '-').lower()
         return f'[{aid} {areas[aid]["name"]}](../{path})'
 

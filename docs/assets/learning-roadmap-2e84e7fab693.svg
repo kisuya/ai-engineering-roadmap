@@ -10,7 +10,7 @@
 <text x="78" y="112" font-size="24" class="heading" text-anchor="start">F0 공통 역량</text>
 <text x="300" y="112" font-size="24" class="" text-anchor="start">AI 이해 / 문제 정의 / 협업 / 검증과 판단 / 시스템 사고 / 책임</text>
 </g>
-<a href="../foundations/ai-problem-solving.md" xlink:href="../foundations/ai-problem-solving.md" aria-label="AI Problem Solving &amp; Judgment"><rect x="56" y="76" width="1488" height="56" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../foundations/F0-ai-problem-solving.md" xlink:href="../foundations/F0-ai-problem-solving.md" aria-label="AI Problem Solving &amp; Judgment"><rect x="56" y="76" width="1488" height="56" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g id="layer-foundations">
 <g>
 <rect x="56" y="152" width="732" height="128" rx="12" fill="#f2f5f8" stroke="none"/>
@@ -19,7 +19,7 @@
 <text x="78" y="218" font-size="23" class="muted" text-anchor="start">AI &amp; Computational Foundations</text>
 <text x="78" y="250" font-size="22" class="" text-anchor="start">AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한다.</text>
 </g>
-<a href="../foundations/ai-computational.md" xlink:href="../foundations/ai-computational.md" aria-label="AI &amp; Computational Foundations"><rect x="56" y="152" width="732" height="128" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../foundations/F1-ai-computational.md" xlink:href="../foundations/F1-ai-computational.md" aria-label="AI &amp; Computational Foundations"><rect x="56" y="152" width="732" height="128" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
 <rect x="812" y="152" width="732" height="128" rx="12" fill="#f2f5f8" stroke="none"/>
 <text x="834" y="188" font-size="28" class="heading" text-anchor="start">소프트웨어 엔지니어링</text>
@@ -28,7 +28,7 @@
 <text x="834" y="250" font-size="22" class="" text-anchor="start">요구를 명세하고 AI 도구와 함께 소프트웨어를 설계하고 개발한</text>
 <text x="834" y="276" font-size="22" class="" text-anchor="start">뒤 검증하고 운영한다.</text>
 </g>
-<a href="../foundations/software-engineering.md" xlink:href="../foundations/software-engineering.md" aria-label="Modern Software Engineering"><rect x="812" y="152" width="732" height="128" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../foundations/F2-software-engineering.md" xlink:href="../foundations/F2-software-engineering.md" aria-label="Modern Software Engineering"><rect x="812" y="152" width="732" height="128" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <path d="M422 280 V302 H1178 V280" class="structure"/>
 <path d="M800 302 V338" class="structure"/>
@@ -44,7 +44,7 @@
 <text x="86" y="502" font-size="24" class="" text-anchor="start">AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색,</text>
 <text x="86" y="535" font-size="24" class="" text-anchor="start">지식 표현을 설계한다.</text>
 </g>
-<a href="../tracks/data-knowledge.md" xlink:href="../tracks/data-knowledge.md" aria-label="T1 Data &amp; Knowledge"><rect x="64" y="414" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../tracks/T1-data-knowledge.md" xlink:href="../tracks/T1-data-knowledge.md" aria-label="T1 Data &amp; Knowledge"><rect x="64" y="414" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g id="field-t2">
 <g>
@@ -53,7 +53,7 @@
 <text x="834" y="502" font-size="24" class="" text-anchor="start">모델 구조와 훈련 방법을 설계하고, 사전훈련과 미세조정,</text>
 <text x="834" y="535" font-size="24" class="" text-anchor="start">정렬로 성능과 행동을 개선한다.</text>
 </g>
-<a href="../tracks/models-training.md" xlink:href="../tracks/models-training.md" aria-label="T2 Models &amp; Training"><rect x="812" y="414" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../tracks/T2-models-training.md" xlink:href="../tracks/T2-models-training.md" aria-label="T2 Models &amp; Training"><rect x="812" y="414" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g id="field-t3">
 <g>
@@ -62,7 +62,7 @@
 <text x="86" y="688" font-size="24" class="" text-anchor="start">모델의 훈련과 추론을 실행하는 시스템을 구축하고, 성능과</text>
 <text x="86" y="721" font-size="24" class="" text-anchor="start">자원 사용, 운영 안정성을 개선한다.</text>
 </g>
-<a href="../tracks/systems-inference.md" xlink:href="../tracks/systems-inference.md" aria-label="T3 AI Systems &amp; Inference"><rect x="64" y="600" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../tracks/T3-systems-inference.md" xlink:href="../tracks/T3-systems-inference.md" aria-label="T3 AI Systems &amp; Inference"><rect x="64" y="600" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g id="field-t4">
 <g>
@@ -71,7 +71,7 @@
 <text x="834" y="688" font-size="24" class="" text-anchor="start">모델과 데이터, 도구를 결합해 AI 애플리케이션과</text>
 <text x="834" y="721" font-size="24" class="" text-anchor="start">에이전트를 구현한다.</text>
 </g>
-<a href="../tracks/applications-agents.md" xlink:href="../tracks/applications-agents.md" aria-label="T4 Applications &amp; Agents"><rect x="812" y="600" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../tracks/T4-applications-agents.md" xlink:href="../tracks/T4-applications-agents.md" aria-label="T4 Applications &amp; Agents"><rect x="812" y="600" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g id="field-t5">
 <g>
@@ -80,7 +80,7 @@
 <text x="86" y="874" font-size="24" class="" text-anchor="start">모델과 에이전트의 성능, 안전성, 보안과 영향을 평가하는</text>
 <text x="86" y="907" font-size="24" class="" text-anchor="start">방법을 설계하고 검증한다.</text>
 </g>
-<a href="../tracks/evaluation-trust.md" xlink:href="../tracks/evaluation-trust.md" aria-label="T5 Evaluation &amp; Trust"><rect x="64" y="786" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../tracks/T5-evaluation-trust.md" xlink:href="../tracks/T5-evaluation-trust.md" aria-label="T5 Evaluation &amp; Trust"><rect x="64" y="786" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g id="field-t6">
 <g>
@@ -89,7 +89,7 @@
 <text x="834" y="874" font-size="24" class="" text-anchor="start">사용자 문제를 AI 제품으로 구체화하고, 업무 재설계와</text>
 <text x="834" y="907" font-size="24" class="" text-anchor="start">조직 도입, 비용과 효과를 다룬다.</text>
 </g>
-<a href="../tracks/product-transformation.md" xlink:href="../tracks/product-transformation.md" aria-label="T6 AI Product &amp; Transformation"><rect x="812" y="786" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../tracks/T6-product-transformation.md" xlink:href="../tracks/T6-product-transformation.md" aria-label="T6 AI Product &amp; Transformation"><rect x="812" y="786" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 </g>
 <path d="M800 994 V1036" class="structure"/>
@@ -103,37 +103,37 @@
 <g>
 <text x="78" y="1123" font-size="24" class="" text-anchor="start">Q1 평가와 신뢰성</text>
 </g>
-<a href="../quality/evaluation-reliability.md" xlink:href="../quality/evaluation-reliability.md" aria-label="Evaluation &amp; Reliability"><rect x="74" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/Q1-evaluation-reliability.md" xlink:href="../quality/Q1-evaluation-reliability.md" aria-label="Evaluation &amp; Reliability"><rect x="74" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g data-requirement-id="Q2">
 <g>
 <text x="570" y="1123" font-size="24" class="" text-anchor="start">Q2 보안과 신원</text>
 </g>
-<a href="../quality/security-identity.md" xlink:href="../quality/security-identity.md" aria-label="Security &amp; Identity"><rect x="566" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/Q2-security-identity.md" xlink:href="../quality/Q2-security-identity.md" aria-label="Security &amp; Identity"><rect x="566" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g data-requirement-id="Q3">
 <g>
 <text x="1062" y="1123" font-size="24" class="" text-anchor="start">Q3 관측과 운영</text>
 </g>
-<a href="../quality/observability-operations.md" xlink:href="../quality/observability-operations.md" aria-label="Observability &amp; Operations"><rect x="1058" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/Q3-observability-operations.md" xlink:href="../quality/Q3-observability-operations.md" aria-label="Observability &amp; Operations"><rect x="1058" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g data-requirement-id="Q4">
 <g>
 <text x="78" y="1159" font-size="24" class="" text-anchor="start">Q4 데이터 거버넌스</text>
 </g>
-<a href="../quality/data-governance.md" xlink:href="../quality/data-governance.md" aria-label="Data Governance"><rect x="74" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/Q4-data-governance.md" xlink:href="../quality/Q4-data-governance.md" aria-label="Data Governance"><rect x="74" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g data-requirement-id="Q5">
 <g>
 <text x="570" y="1159" font-size="24" class="" text-anchor="start">Q5 경제성</text>
 </g>
-<a href="../quality/ai-economics.md" xlink:href="../quality/ai-economics.md" aria-label="AI Economics"><rect x="566" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/Q5-ai-economics.md" xlink:href="../quality/Q5-ai-economics.md" aria-label="AI Economics"><rect x="566" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <g data-requirement-id="Q6">
 <g>
 <text x="1062" y="1159" font-size="24" class="" text-anchor="start">Q6 사람과 AI의 운영</text>
 </g>
-<a href="../quality/human-ai-operations.md" xlink:href="../quality/human-ai-operations.md" aria-label="Human-AI Operations"><rect x="1058" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/Q6-human-ai-operations.md" xlink:href="../quality/Q6-human-ai-operations.md" aria-label="Human-AI Operations"><rect x="1058" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 </g>
 <path d="M800 1184 V1210 H422 V1240" class="structure"/>

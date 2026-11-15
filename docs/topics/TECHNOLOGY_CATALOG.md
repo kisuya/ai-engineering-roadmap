@@ -28,7 +28,7 @@
 
 AI와 협업하면서 문제를 정의하고 해결책을 구성하며 결과를 검증하고 책임 있게 개선한다.
 
-[F0 학습 안내와 실습](../foundations/ai-problem-solving.md)에서 AI 문제 해결과 판단을 연습한다.
+[F0 학습 안내와 실습](../foundations/F0-ai-problem-solving.md)에서 AI 문제 해결과 판단을 연습한다.
 
 <a id="area-f0-1"></a>
 
@@ -38,9 +38,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 관찰할 행동 | 남길 결과물 |
 | --- | --- |
-| [AI의 동작 설명](../foundations/ai-problem-solving.md#uc-literacy-mechanism) | 작동 과정 그림과 한계 설명 |
-| [출력의 한계 식별](../foundations/ai-problem-solving.md#uc-literacy-limits) | 오류 및 미확인 항목 목록 |
-| [AI 사용 선택](../foundations/ai-problem-solving.md#uc-literacy-choice) | 사용 여부와 대안 비교표 |
+| [AI의 동작 설명](../foundations/F0-ai-problem-solving.md#uc-literacy-mechanism) | 작동 과정 그림과 한계 설명 |
+| [출력의 한계 식별](../foundations/F0-ai-problem-solving.md#uc-literacy-limits) | 오류 및 미확인 항목 목록 |
+| [AI 사용 선택](../foundations/F0-ai-problem-solving.md#uc-literacy-choice) | 사용 여부와 대안 비교표 |
 
 <a id="area-f0-2"></a>
 
@@ -50,9 +50,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 관찰할 행동 | 남길 결과물 |
 | --- | --- |
-| [문제와 증상 구분](../foundations/ai-problem-solving.md#uc-problem-need) | 사용자, 문제와 범위를 적은 문제 정의서 |
-| [제약조건 확인](../foundations/ai-problem-solving.md#uc-problem-constraints) | 출처가 연결된 제약조건 표 |
-| [검증 가능한 성공 기준](../foundations/ai-problem-solving.md#uc-problem-success) | 성공 기준과 통과 및 실패 예시 |
+| [문제와 증상 구분](../foundations/F0-ai-problem-solving.md#uc-problem-need) | 사용자, 문제와 범위를 적은 문제 정의서 |
+| [제약조건 확인](../foundations/F0-ai-problem-solving.md#uc-problem-constraints) | 출처가 연결된 제약조건 표 |
+| [검증 가능한 성공 기준](../foundations/F0-ai-problem-solving.md#uc-problem-success) | 성공 기준과 통과 및 실패 예시 |
 
 <a id="area-f0-3"></a>
 
@@ -62,9 +62,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 관찰할 행동 | 남길 결과물 |
 | --- | --- |
-| [맥락과 역할 전달](../foundations/ai-problem-solving.md#uc-collab-context) | 맥락과 역할을 포함한 협업 계획 |
-| [대안 비교와 수정](../foundations/ai-problem-solving.md#uc-collab-compare) | 대안 비교표와 수정 이력 |
-| [위임과 중단 경계](../foundations/ai-problem-solving.md#uc-collab-delegate) | 위임 범위와 중단 조건 |
+| [맥락과 역할 전달](../foundations/F0-ai-problem-solving.md#uc-collab-context) | 맥락과 역할을 포함한 협업 계획 |
+| [대안 비교와 수정](../foundations/F0-ai-problem-solving.md#uc-collab-compare) | 대안 비교표와 수정 이력 |
+| [위임과 중단 경계](../foundations/F0-ai-problem-solving.md#uc-collab-delegate) | 위임 범위와 중단 조건 |
 
 <a id="area-f0-4"></a>
 
@@ -74,9 +74,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 관찰할 행동 | 남길 결과물 |
 | --- | --- |
-| [주장 분해와 오류 발견](../foundations/ai-problem-solving.md#uc-verify-claims) | 주장별 판정과 계산 기록 |
-| [근거 확인](../foundations/ai-problem-solving.md#uc-verify-evidence) | 출처 ID와 위치가 있는 검증표 |
-| [판단과 재검사](../foundations/ai-problem-solving.md#uc-verify-decision) | 판단 이유와 재검사 결과 |
+| [주장 분해와 오류 발견](../foundations/F0-ai-problem-solving.md#uc-verify-claims) | 주장별 판정과 계산 기록 |
+| [근거 확인](../foundations/F0-ai-problem-solving.md#uc-verify-evidence) | 출처 ID와 위치가 있는 검증표 |
+| [판단과 재검사](../foundations/F0-ai-problem-solving.md#uc-verify-decision) | 판단 이유와 재검사 결과 |
 
 <a id="area-f0-5"></a>
 
@@ -86,9 +86,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 관찰할 행동 | 남길 결과물 |
 | --- | --- |
-| [구성요소와 정보 흐름](../foundations/ai-problem-solving.md#uc-system-flow) | 정보 흐름도 |
-| [예외와 실패 조건](../foundations/ai-problem-solving.md#uc-system-failure) | 예외 사례와 대응표 |
-| [해결책 경계와 개선](../foundations/ai-problem-solving.md#uc-system-boundary) | 책임 경계와 개선안 |
+| [구성요소와 정보 흐름](../foundations/F0-ai-problem-solving.md#uc-system-flow) | 정보 흐름도 |
+| [예외와 실패 조건](../foundations/F0-ai-problem-solving.md#uc-system-failure) | 예외 사례와 대응표 |
+| [해결책 경계와 개선](../foundations/F0-ai-problem-solving.md#uc-system-boundary) | 책임 경계와 개선안 |
 
 <a id="area-f0-6"></a>
 
@@ -98,9 +98,9 @@ AI 사용 여부와 정보 제공 범위를 결정하고 결과의 책임을 맡
 
 | 관찰할 행동 | 남길 결과물 |
 | --- | --- |
-| [정보와 권한 경계](../foundations/ai-problem-solving.md#uc-responsibility-data) | 정보 분류와 제공 범위 |
-| [사용 공개와 판단 책임](../foundations/ai-problem-solving.md#uc-responsibility-decide) | AI 사용 내역과 책임 메모 |
-| [영향과 직접 판단](../foundations/ai-problem-solving.md#uc-responsibility-impact) | 영향 검토와 사람에게 넘길 조건 |
+| [정보와 권한 경계](../foundations/F0-ai-problem-solving.md#uc-responsibility-data) | 정보 분류와 제공 범위 |
+| [사용 공개와 판단 책임](../foundations/F0-ai-problem-solving.md#uc-responsibility-decide) | AI 사용 내역과 책임 메모 |
+| [영향과 직접 판단](../foundations/F0-ai-problem-solving.md#uc-responsibility-impact) | 영향 검토와 사람에게 넘길 조건 |
 
 <a id="area-f1"></a>
 
@@ -108,7 +108,7 @@ AI 사용 여부와 정보 제공 범위를 결정하고 결과의 책임을 맡
 
 AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../foundations/ai-computational.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../foundations/F1-ai-computational.md)
 
 **세부 영역**
 
@@ -630,7 +630,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 요구를 명세하고 AI 도구와 함께 소프트웨어를 설계하고 개발한 뒤 검증하고 운영한다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../foundations/software-engineering.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md)
 
 **세부 영역**
 
@@ -852,7 +852,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 인증 흐름과 실패 경로 테스트
 
-**공통 엔지니어링 요건**: [Q2](../quality/security-identity.md)
+**공통 엔지니어링 요건**: [Q2](../quality/Q2-security-identity.md)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
@@ -1154,7 +1154,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 재현 절차와 검사 결과
 
-**공통 엔지니어링 요건**: [Q1](../quality/evaluation-reliability.md)
+**공통 엔지니어링 요건**: [Q1](../quality/Q1-evaluation-reliability.md)
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
 
@@ -1322,7 +1322,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 배포 매뉴얼과 운영 검사
 
-**공통 엔지니어링 요건**: [Q3](../quality/observability-operations.md)
+**공통 엔지니어링 요건**: [Q3](../quality/Q3-observability-operations.md)
 
 </details>
 
@@ -1384,7 +1384,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, 지식 표현을 설계한다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/data-knowledge.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md)
 
 **세부 영역**
 
@@ -1680,7 +1680,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **완성할 결과물**: lineage manifest와 재현 실행
 
-**공통 엔지니어링 요건**: [Q4](../quality/data-governance.md)
+**공통 엔지니어링 요건**: [Q4](../quality/Q4-data-governance.md)
 
 </details>
 
@@ -1877,7 +1877,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 모델 구조와 훈련 방법을 설계하고, 사전훈련과 미세조정, 정렬로 성능과 행동을 개선한다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/models-training.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/T2-models-training.md)
 
 **세부 영역**
 
@@ -2837,7 +2837,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 모델의 훈련과 추론을 실행하는 시스템을 구축하고, 성능과 자원 사용, 운영 안정성을 개선한다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/systems-inference.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md)
 
 **세부 영역**
 
@@ -3357,7 +3357,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 **완성할 결과물**: 재현 가능한 benchmark
 
-**공통 엔지니어링 요건**: [Q3](../quality/observability-operations.md)
+**공통 엔지니어링 요건**: [Q3](../quality/Q3-observability-operations.md)
 
 </details>
 
@@ -3451,7 +3451,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: 비용 모델과 serving 결과
 
-**공통 엔지니어링 요건**: [Q5](../quality/ai-economics.md)
+**공통 엔지니어링 요건**: [Q5](../quality/Q5-ai-economics.md)
 
 </details>
 
@@ -3469,7 +3469,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 모델과 데이터, 도구를 결합해 AI 애플리케이션과 에이전트를 구현한다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/applications-agents.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md)
 
 **세부 영역**
 
@@ -3909,7 +3909,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: runtime과 crash/replay 실험
 
-**공통 엔지니어링 요건**: [Q3](../quality/observability-operations.md)
+**공통 엔지니어링 요건**: [Q3](../quality/Q3-observability-operations.md)
 
 </details>
 
@@ -4027,7 +4027,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: memory subsystem과 평가
 
-**공통 엔지니어링 요건**: [Q4](../quality/data-governance.md)
+**공통 엔지니어링 요건**: [Q4](../quality/Q4-data-governance.md)
 
 **이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
 
@@ -4118,7 +4118,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: 승인 workflow와 audit trace
 
-**공통 엔지니어링 요건**: [Q6](../quality/human-ai-operations.md)
+**공통 엔지니어링 요건**: [Q6](../quality/Q6-human-ai-operations.md)
 
 **이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
 
@@ -4309,7 +4309,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 최적화 실험과 baseline
 
-**공통 엔지니어링 요건**: [Q5](../quality/ai-economics.md)
+**공통 엔지니어링 요건**: [Q5](../quality/Q5-ai-economics.md)
 
 </details>
 
@@ -4330,7 +4330,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 모델과 에이전트의 성능, 안전성, 보안과 영향을 평가하는 방법을 설계하고 검증한다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/evaluation-trust.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md)
 
 **세부 영역**
 
@@ -4580,7 +4580,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 모델 평가 harness와 결과
 
-**공통 엔지니어링 요건**: [Q1](../quality/evaluation-reliability.md)
+**공통 엔지니어링 요건**: [Q1](../quality/Q1-evaluation-reliability.md)
 
 </details>
 
@@ -4759,7 +4759,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 회귀 평가와 배포 gate
 
-**공통 엔지니어링 요건**: [Q1](../quality/evaluation-reliability.md)
+**공통 엔지니어링 요건**: [Q1](../quality/Q1-evaluation-reliability.md)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
@@ -4894,7 +4894,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: red-team 계획과 재현 근거
 
-**공통 엔지니어링 요건**: [Q2](../quality/security-identity.md)
+**공통 엔지니어링 요건**: [Q2](../quality/Q2-security-identity.md)
 
 </details>
 
@@ -4925,7 +4925,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 공격, 방어 평가와 trace
 
-**공통 엔지니어링 요건**: [Q2](../quality/security-identity.md)
+**공통 엔지니어링 요건**: [Q2](../quality/Q2-security-identity.md)
 
 </details>
 
@@ -4954,7 +4954,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: privacy model과 검사
 
-**공통 엔지니어링 요건**: [Q4](../quality/data-governance.md)
+**공통 엔지니어링 요건**: [Q4](../quality/Q4-data-governance.md)
 
 </details>
 
@@ -5000,7 +5000,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 사용자 문제를 AI 제품으로 구체화하고, 업무 재설계와 조직 도입, 비용과 효과를 다룬다.
 
-[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/product-transformation.md)
+[전체 분야 목록](#categories) / [전체 지도](../../README.md#fields) / [이 분야의 학습 흐름](../tracks/T6-product-transformation.md)
 
 **세부 영역**
 
@@ -5297,7 +5297,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **완성할 결과물**: 프로세스 지도와 전환 계획
 
-**공통 엔지니어링 요건**: [Q6](../quality/human-ai-operations.md)
+**공통 엔지니어링 요건**: [Q6](../quality/Q6-human-ai-operations.md)
 
 </details>
 
@@ -5354,7 +5354,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **완성할 결과물**: 경제성 모델과 가정 근거
 
-**공통 엔지니어링 요건**: [Q5](../quality/ai-economics.md)
+**공통 엔지니어링 요건**: [Q5](../quality/Q5-ai-economics.md)
 
 </details>
 
@@ -5388,7 +5388,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **완성할 결과물**: 운영 모델과 검증 계획
 
-**공통 엔지니어링 요건**: [Q6](../quality/human-ai-operations.md)
+**공통 엔지니어링 요건**: [Q6](../quality/Q6-human-ai-operations.md)
 
 </details>
 

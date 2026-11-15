@@ -26,13 +26,23 @@ FOUNDATION_LABELS = {
 }
 
 
-FOUNDATION_PAGES = {'F0': 'ai-problem-solving.md', 'F1': 'ai-computational.md',
-                    'F2': 'software-engineering.md'}
+FOUNDATION_PAGES = {'F0': 'F0-ai-problem-solving.md', 'F1': 'F1-ai-computational.md',
+                    'F2': 'F2-software-engineering.md'}
 QUALITY_PAGES = {
-    'Q1': 'quality/evaluation-reliability.md', 'Q2': 'quality/security-identity.md',
-    'Q3': 'quality/observability-operations.md', 'Q4': 'quality/data-governance.md',
-    'Q5': 'quality/ai-economics.md', 'Q6': 'quality/human-ai-operations.md',
+    'Q1': 'quality/Q1-evaluation-reliability.md', 'Q2': 'quality/Q2-security-identity.md',
+    'Q3': 'quality/Q3-observability-operations.md', 'Q4': 'quality/Q4-data-governance.md',
+    'Q5': 'quality/Q5-ai-economics.md', 'Q6': 'quality/Q6-human-ai-operations.md',
 }
+TRACK_DOCUMENTS = {
+    'T1': 'tracks/T1-data-knowledge.md',
+    'T2': 'tracks/T2-models-training.md',
+    'T3': 'tracks/T3-systems-inference.md',
+    'T4': 'tracks/T4-applications-agents.md',
+    'T5': 'tracks/T5-evaluation-trust.md',
+    'T6': 'tracks/T6-product-transformation.md',
+}
+Q_SECTION_FRAGMENT = 'q-공통-엔지니어링-요건'
+
 FACET_PAGES = {
     'dom.software': 'domains/software-engineering.md',
     'dom.enterprise': 'domains/enterprise-ai.md',
@@ -243,20 +253,20 @@ def roadmap_readme(data, table):
     text += '<a id="parts"></a>\n\n## 분야별 학습\n\n'
     text += '<a id="foundations"></a>\n\n### F 공통 역량과 기반\n\n'
     text += 'F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반입니다.\n\n'
-    text += '- [F0 AI 문제 해결과 판단](docs/foundations/ai-problem-solving.md): 문제 정의, 근거 확인과 결과 검증\n'
-    text += '- [F1 AI와 계산의 기반](docs/foundations/ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
-    text += '- [F2 소프트웨어 엔지니어링](docs/foundations/software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증\n\n'
+    text += '- [F0 AI 문제 해결과 판단](docs/foundations/F0-ai-problem-solving.md): 문제 정의, 근거 확인과 결과 검증\n'
+    text += '- [F1 AI와 계산의 기반](docs/foundations/F1-ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
+    text += '- [F2 소프트웨어 엔지니어링](docs/foundations/F2-software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증\n\n'
     text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n### T 전문 트랙\n\n'
     entries = [
-        ('T1', 'data-knowledge.md', '데이터 준비, 저장과 검색'),
-        ('T2', 'models-training.md', '모델 구조, 사전훈련과 미세조정'),
-        ('T3', 'systems-inference.md', '훈련 시스템, 추론 서빙과 성능 최적화'),
-        ('T4', 'applications-agents.md', '모델 API, RAG, 도구와 에이전트'),
-        ('T5', 'evaluation-trust.md', '평가 방법, 안전성과 보안 검증'),
-        ('T6', 'product-transformation.md', '사용자 문제, 제품 개발과 업무 전환'),
+        ('T1', '데이터 준비, 저장과 검색'),
+        ('T2', '모델 구조, 사전훈련과 미세조정'),
+        ('T3', '훈련 시스템, 추론 서빙과 성능 최적화'),
+        ('T4', '모델 API, RAG, 도구와 에이전트'),
+        ('T5', '평가 방법, 안전성과 보안 검증'),
+        ('T6', '사용자 문제, 제품 개발과 업무 전환'),
     ]
-    for aid, filename, scope in entries:
-        text += f'- [{aid} {areas[aid]["name"]}](docs/tracks/{filename}): {scope}\n'
+    for aid, scope in entries:
+        text += f'- [{aid} {areas[aid]["name"]}](docs/{TRACK_DOCUMENTS[aid]}): {scope}\n'
     text += '\n<a id="quality"></a>\n\n### Q 공통 엔지니어링 요건\n\n'
     text += '> 각 트랙의 설계와 구현, 운영에 함께 적용합니다.\n>\n'
     requirement_scopes = {
@@ -340,7 +350,7 @@ def overview_svg(data):
 
     text(56, 50, 'AI Education Roadmap', 38, 'heading')
     text(1544, 50, '기반 → 전문 트랙 → 공통 요건 → 적용 확장', 24, 'muted', 'end')
-    link('../foundations/ai-problem-solving.md')
+    link('../foundations/' + FOUNDATION_PAGES['F0'])
     rect(56, 76, 1488, 56, '#edf3f5')
     text(78, 112, 'F0 공통 역량', 24, 'heading')
     text(300, 112, 'AI 이해 / 문제 정의 / 협업 / 검증과 판단 / 시스템 사고 / 책임', 24)
@@ -349,7 +359,7 @@ def overview_svg(data):
     pieces.append('<g id="layer-foundations">')
     for x, aid in [(56, 'F1'), (812, 'F2')]:
         area = areas[aid]
-        link('../foundations/' + {'F1': 'ai-computational.md', 'F2': 'software-engineering.md'}[aid])
+        link('../foundations/' + FOUNDATION_PAGES[aid])
         rect(x, 152, 732, 128)
         text(x+22, 188, FOUNDATION_LABELS[aid], 28, 'heading')
         text(x+710, 188, aid, 22, 'muted', 'end')
@@ -367,7 +377,7 @@ def overview_svg(data):
     for i, aid in enumerate(a['id'] for a in data['area'] if a['kind'] == 'track'):
         x, y, area = 64+(i % 2)*748, 414+(i // 2)*186, areas[aid]
         pieces.append(f'<g id="field-{aid.lower()}">')
-        link('../tracks/' + {'T1': 'data-knowledge.md', 'T2': 'models-training.md', 'T3': 'systems-inference.md', 'T4': 'applications-agents.md', 'T5': 'evaluation-trust.md', 'T6': 'product-transformation.md'}[aid])
+        link('../' + TRACK_DOCUMENTS[aid])
         rect(x, y, 724, 166, '#edf2f8')
         text(x+22, y+42, aid + ' ' + area['name'], 28, 'heading')
         paragraph(x+22, y+88, area['definition'], 680, 24)

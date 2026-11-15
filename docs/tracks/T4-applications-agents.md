@@ -379,7 +379,7 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ## 필요한 기초
 
-[F1의 수학과 모델 원리](../foundations/ai-computational.md), [F2의 소프트웨어 개발과 검증](../foundations/software-engineering.md) 중 실습에 필요한 부분을 보충한다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서, 모듈의 준비 사항은 역할별 과정에서 확인한다.
+[F1의 수학과 모델 원리](../foundations/F1-ai-computational.md), [F2의 소프트웨어 개발과 검증](../foundations/F2-software-engineering.md) 중 실습에 필요한 부분을 보충한다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서, 모듈의 준비 사항은 역할별 과정에서 확인한다.
 
 <a id="study-flow"></a>
 
@@ -458,12 +458,12 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 작업 성공, 실패, 회귀 eval |
-| [Q2 Security & Identity](../quality/security-identity.md) | agent identity, 도구 scope, OBO 경계 |
-| [Q3 Observability & Operations](../quality/observability-operations.md) | trace, 재시도, 중단, replay |
-| [Q4 Data Governance](../quality/data-governance.md) | memory 수명, 사용자별 접근, 삭제 |
-| [Q5 AI Economics](../quality/ai-economics.md) | 작업당 토큰, 도구, 시간 budget |
-| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | 사람 승인, escalation, 취소 |
+| [Q1 Evaluation & Reliability](../quality/Q1-evaluation-reliability.md) | 작업 성공, 실패, 회귀 eval |
+| [Q2 Security & Identity](../quality/Q2-security-identity.md) | agent identity, 도구 scope, OBO 경계 |
+| [Q3 Observability & Operations](../quality/Q3-observability-operations.md) | trace, 재시도, 중단, replay |
+| [Q4 Data Governance](../quality/Q4-data-governance.md) | memory 수명, 사용자별 접근, 삭제 |
+| [Q5 AI Economics](../quality/Q5-ai-economics.md) | 작업당 토큰, 도구, 시간 budget |
+| [Q6 Human-AI Operations](../quality/Q6-human-ai-operations.md) | 사람 승인, escalation, 취소 |
 
 ## 관련 학습 과정
 

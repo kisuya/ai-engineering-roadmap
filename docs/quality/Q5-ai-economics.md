@@ -2,7 +2,7 @@
 
 토큰, GPU, 요청, 사업 단위의 비용과 가치를 측정한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#quality)
+[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
 
 ## 설명과 실습
 
@@ -20,15 +20,15 @@
 
 | 분야 | 학습 수준 | 확인할 결과물 |
 | --- | --- | --- |
-| [F1 AI & Computational Foundations](../foundations/ai-computational.md) | L2 | 실험 자원 예산 |
-| [F2 Modern Software Engineering](../foundations/software-engineering.md) | L3 | 개발, 운영 비용 추적 |
-| [T1 Data & Knowledge](../tracks/data-knowledge.md) | L3 | 저장, 처리, 검색 단가 |
-| [T2 Models & Training](../tracks/models-training.md) | L3 | 훈련 FLOPs, GPU 예산 |
-| [T3 AI Systems & Inference](../tracks/systems-inference.md) | L3 | GPU, 요청당 원가 |
-| [T4 Applications & Agents](../tracks/applications-agents.md) | L3 | 작업당 토큰, 도구, 시간 budget |
-| [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | L3 | 측정당 비용, 표본 예산 |
-| [T6 AI Product & Transformation](../tracks/product-transformation.md) | L3 | unit economics, ROI 가정 |
+| [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md) | L2 | 실험 자원 예산 |
+| [F2 Modern Software Engineering](../foundations/F2-software-engineering.md) | L3 | 개발, 운영 비용 추적 |
+| [T1 Data & Knowledge](../tracks/T1-data-knowledge.md) | L3 | 저장, 처리, 검색 단가 |
+| [T2 Models & Training](../tracks/T2-models-training.md) | L3 | 훈련 FLOPs, GPU 예산 |
+| [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) | L3 | GPU, 요청당 원가 |
+| [T4 Applications & Agents](../tracks/T4-applications-agents.md) | L3 | 작업당 토큰, 도구, 시간 budget |
+| [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | L3 | 측정당 비용, 표본 예산 |
+| [T6 AI Product & Transformation](../tracks/T6-product-transformation.md) | L3 | unit economics, ROI 가정 |
 
 [Agent Engineer에서 실습과 평가에 적용하기](../pathways/agent-engineer.md)
 
-[이 파트의 전체 구성](../../README.md#quality) / [전체 지도](../../README.md)
+[이 파트의 전체 구성](../../README.md#q-공통-엔지니어링-요건) / [전체 지도](../../README.md)

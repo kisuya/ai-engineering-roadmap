@@ -9,9 +9,9 @@ from tempfile import TemporaryDirectory
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from build_reports import outputs
 from model import load_dataset, validate_links
-from part_views import FILE_MOVES, PATHWAY_PAGES, relocate_document, relocated_target
+from part_views import FILE_MOVES, PATHWAY_PAGES, NUMBERED_DOCUMENTS, relocate_document, relocated_target
 from learner_reports import TRACK_DOCUMENTS, preview_coverage, preview_source_text
-from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES
+from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES, Q_SECTION_FRAGMENT
 
 
 class PartNavigationTests(unittest.TestCase):
@@ -62,7 +62,8 @@ class PartNavigationTests(unittest.TestCase):
         self.assertEqual(relocated_target('docs/TECHNOLOGY_CATALOG.md', 'facet-dom-robotics'),
                          ('docs/domains/robotics.md', ''))
         for folder in ['foundations', 'quality', 'domains', 'modalities']:
-            self.assertEqual(relocated_target(f'docs/{folder}/README.md'), ('README.md', folder))
+            fragment = Q_SECTION_FRAGMENT if folder == 'quality' else folder
+            self.assertEqual(relocated_target(f'docs/{folder}/README.md'), ('README.md', fragment))
         for qid, path in QUALITY_PAGES.items():
             for legacy in ['docs/quality/README.md', 'docs/quality/requirements.md', 'docs/REQUIREMENT_PROFILES.md']:
                 self.assertEqual(relocated_target(legacy, 'requirement-' + qid.lower()), ('docs/' + path, ''))
@@ -93,6 +94,20 @@ class PartNavigationTests(unittest.TestCase):
         agent = self.rendered['docs/pathways/agent-engineer.md']
         for i in ['entry', 'app', 'knowledge', 'harness', 'assurance', 'capstone']:
             self.assertIn(f'id="module-agent-{i}"', agent)
+
+    def test_numbered_pages_keep_legacy_routes_and_the_github_quality_heading(self):
+        self.assertEqual(len(NUMBERED_DOCUMENTS), 15)
+        for aid, path in NUMBERED_DOCUMENTS.items():
+            self.assertTrue(Path(path).name.startswith(aid + '-'), path)
+            self.assertIn(path, self.rendered)
+            old = path.replace('/' + aid + '-', '/', 1)
+            self.assertNotIn(old, self.rendered)
+            self.assertEqual(relocated_target(old, 'saved-section'), (path, 'saved-section'))
+        self.assertEqual(relocated_target('README.md', 'quality'), ('README.md', Q_SECTION_FRAGMENT))
+        self.assertIn('### Q 공통 엔지니어링 요건', self.rendered['README.md'])
+        for name, text in self.rendered.items():
+            if name.startswith('docs/'):
+                self.assertNotIn('README.md#quality)', text, name)
 
     def test_each_role_keeps_its_core_and_optional_topic_routes(self):
         for pathway in self.data['pathway']:
@@ -126,8 +141,7 @@ class PartNavigationTests(unittest.TestCase):
                 self.assertEqual(page.count(row), int(profile['requirement_id'] == q['id']))
 
     def test_field_lessons_are_visible_before_optional_maps_and_study_plans(self):
-        paths = {'F1': 'foundations/ai-computational.md',
-                 'F2': 'foundations/software-engineering.md', **TRACK_DOCUMENTS}
+        paths = {**{aid: 'foundations/' + FOUNDATION_PAGES[aid] for aid in ['F1', 'F2']}, **TRACK_DOCUMENTS}
         for aid, path in paths.items():
             page = self.rendered['docs/' + path]
             visible = page.split('<details>', 1)[0]

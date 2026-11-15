@@ -5,7 +5,7 @@ from collections import defaultdict
 from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
-from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES, FACET_SCOPES
+from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES, FACET_SCOPES, Q_SECTION_FRAGMENT
 from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
                              units_for_technologies, study_topic_sections)
 from course_views import course_guide
@@ -15,19 +15,27 @@ PATHWAY_PAGES = {'pathway.agent-engineer': 'agent-engineer.md',
                 'pathway.model-engineer': 'model-engineer.md',
                 'pathway.ai-platform-engineer': 'platform-engineer.md',
                 'pathway.applied-ai-ax': 'applied-ai-ax.md'}
+NUMBERED_DOCUMENTS = {**{aid: 'docs/foundations/' + path for aid, path in FOUNDATION_PAGES.items()},
+                      **{aid: 'docs/' + path for aid, path in TRACK_DOCUMENTS.items()},
+                      **{qid: 'docs/' + path for qid, path in QUALITY_PAGES.items()}}
 FILE_MOVES = {
     'docs/TECHNOLOGY_CATALOG.md': 'docs/topics/TECHNOLOGY_CATALOG.md',
     'docs/learning/CONTENTS.md': 'docs/topics/README.md',
     'docs/learning/AGENT_ENGINEER.md': 'docs/pathways/agent-engineer.md',
-    'docs/learning/F0_PROBLEM_SOLVING.md': 'docs/foundations/ai-problem-solving.md',
-    **{'docs/curriculum/' + path.split('/')[-1]: 'docs/' + path
-       for path in TRACK_DOCUMENTS.values()},
+    'docs/learning/F0_PROBLEM_SOLVING.md': NUMBERED_DOCUMENTS['F0'],
+    **{path.replace('/' + aid + '-', '/', 1): path for aid, path in NUMBERED_DOCUMENTS.items()},
+    **{'docs/curriculum/' + path.split('/')[-1].removeprefix(aid + '-'): 'docs/' + path
+       for aid, path in TRACK_DOCUMENTS.items()},
 }
+
+
 def relocated_target(path, fragment=''):
     """Resolve legacy section destinations without changing entity IDs."""
+    if path == 'README.md' and fragment == 'quality':
+        return path, Q_SECTION_FRAGMENT
     if path in {'docs/REQUIREMENT_PROFILES.md', 'docs/quality/requirements.md', 'docs/quality/README.md'}:
         qid = fragment.removeprefix('requirement-').upper()
-        return ('docs/' + QUALITY_PAGES[qid], '') if qid in QUALITY_PAGES else ('README.md', 'quality')
+        return ('docs/' + QUALITY_PAGES[qid], '') if qid in QUALITY_PAGES else ('README.md', Q_SECTION_FRAGMENT)
     if path in {'docs/TECHNOLOGY_CATALOG.md', 'docs/topics/TECHNOLOGY_CATALOG.md',
                 'docs/domains/README.md', 'docs/modalities/README.md'}:
         fid = fragment.removeprefix('facet-').replace('-', '.', 1)
@@ -45,7 +53,7 @@ def relocated_target(path, fragment=''):
         if fragment == 'framework':
             return 'README.md', 'connections'
         if fragment in {'parts', 'tracks', 'quality'}:
-            return 'README.md', fragment
+            return 'README.md', Q_SECTION_FRAGMENT if fragment == 'quality' else fragment
         if fragment in {'composition-f1', 'composition-f2'}:
             aid = fragment[-2:].upper()
             return 'docs/foundations/' + FOUNDATION_PAGES[aid], ''

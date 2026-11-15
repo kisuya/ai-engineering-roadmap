@@ -2,7 +2,7 @@
 
 신원, 권한, 비신뢰 입력과 도구 실행 경계를 통제한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#quality)
+[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
 
 ## 설명과 실습
 
@@ -21,15 +21,15 @@
 
 | 분야 | 학습 수준 | 확인할 결과물 |
 | --- | --- | --- |
-| [F1 AI & Computational Foundations](../foundations/ai-computational.md) | L2 | 실험 입력, 코드의 접근 경계 |
-| [F2 Modern Software Engineering](../foundations/software-engineering.md) | L3 | 인증, 권한, secret 관리 |
-| [T1 Data & Knowledge](../tracks/data-knowledge.md) | L3 | 저장, 검색 접근 정책 |
-| [T2 Models & Training](../tracks/models-training.md) | L3 | 훈련 데이터, 가중치 보호 |
-| [T3 AI Systems & Inference](../tracks/systems-inference.md) | L3 | tenant, 장치, serving 격리 |
-| [T4 Applications & Agents](../tracks/applications-agents.md) | L3 | agent identity, 도구 scope, OBO 경계 |
-| [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | L3 | 공격 실험 격리, 권한 |
-| [T6 AI Product & Transformation](../tracks/product-transformation.md) | L3 | 제품 동의, 역할별 접근 |
+| [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md) | L2 | 실험 입력, 코드의 접근 경계 |
+| [F2 Modern Software Engineering](../foundations/F2-software-engineering.md) | L3 | 인증, 권한, secret 관리 |
+| [T1 Data & Knowledge](../tracks/T1-data-knowledge.md) | L3 | 저장, 검색 접근 정책 |
+| [T2 Models & Training](../tracks/T2-models-training.md) | L3 | 훈련 데이터, 가중치 보호 |
+| [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) | L3 | tenant, 장치, serving 격리 |
+| [T4 Applications & Agents](../tracks/T4-applications-agents.md) | L3 | agent identity, 도구 scope, OBO 경계 |
+| [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | L3 | 공격 실험 격리, 권한 |
+| [T6 AI Product & Transformation](../tracks/T6-product-transformation.md) | L3 | 제품 동의, 역할별 접근 |
 
 [Agent Engineer에서 실습과 평가에 적용하기](../pathways/agent-engineer.md)
 
-[이 파트의 전체 구성](../../README.md#quality) / [전체 지도](../../README.md)
+[이 파트의 전체 구성](../../README.md#q-공통-엔지니어링-요건) / [전체 지도](../../README.md)

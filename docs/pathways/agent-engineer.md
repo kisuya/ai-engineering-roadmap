@@ -1,6 +1,6 @@
 # Agent Engineer 학습자 안내
 
-[역할별 과정](README.md) / [T4의 기술 지도](../tracks/applications-agents.md) / [주제별 학습](../topics/README.md)
+[역할별 과정](README.md) / [T4의 기술 지도](../tracks/T4-applications-agents.md) / [주제별 학습](../topics/README.md)
 
 범위가 정해진 기업 지식 agent를 설계하고 구현한 뒤 평가한다. 한계와 운영 책임을 설명한다.
 

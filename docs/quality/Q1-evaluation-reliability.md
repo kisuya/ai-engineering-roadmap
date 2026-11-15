@@ -2,7 +2,7 @@
 
 성능, 품질, 회귀를 측정하고 수용 기준을 검사한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#quality)
+[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
 
 ## 설명과 실습
 
@@ -22,17 +22,17 @@
 
 | 분야 | 학습 수준 | 확인할 결과물 |
 | --- | --- | --- |
-| [F1 AI & Computational Foundations](../foundations/ai-computational.md) | L2 | 추정 오차와 재현 계산 |
-| [F2 Modern Software Engineering](../foundations/software-engineering.md) | L3 | 수용, 회귀 검사 |
-| [T1 Data & Knowledge](../tracks/data-knowledge.md) | L3 | 품질, 검색 relevance 검사 |
-| [T2 Models & Training](../tracks/models-training.md) | L3 | 분할, 훈련, 회귀 검증 |
-| [T3 AI Systems & Inference](../tracks/systems-inference.md) | L3 | 정확성, 부하, tail latency 검사 |
-| [T4 Applications & Agents](../tracks/applications-agents.md) | L3 | 작업 성공, 실패, 회귀 eval |
-| [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | L3 | 측정 타당성, rater 신뢰도 |
-| [T6 AI Product & Transformation](../tracks/product-transformation.md) | L3 | 제품 성공, 실패, 출시 기준 |
+| [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md) | L2 | 추정 오차와 재현 계산 |
+| [F2 Modern Software Engineering](../foundations/F2-software-engineering.md) | L3 | 수용, 회귀 검사 |
+| [T1 Data & Knowledge](../tracks/T1-data-knowledge.md) | L3 | 품질, 검색 relevance 검사 |
+| [T2 Models & Training](../tracks/T2-models-training.md) | L3 | 분할, 훈련, 회귀 검증 |
+| [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) | L3 | 정확성, 부하, tail latency 검사 |
+| [T4 Applications & Agents](../tracks/T4-applications-agents.md) | L3 | 작업 성공, 실패, 회귀 eval |
+| [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | L3 | 측정 타당성, rater 신뢰도 |
+| [T6 AI Product & Transformation](../tracks/T6-product-transformation.md) | L3 | 제품 성공, 실패, 출시 기준 |
 
 T5는 평가 방법을 설계하는 전문 분야이고, Q1은 각 구현에 그 평가를 적용하는 공통 기준입니다.
 
 [Agent Engineer에서 실습과 평가에 적용하기](../pathways/agent-engineer.md)
 
-[이 파트의 전체 구성](../../README.md#quality) / [전체 지도](../../README.md)
+[이 파트의 전체 구성](../../README.md#q-공통-엔지니어링-요건) / [전체 지도](../../README.md)

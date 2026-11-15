@@ -4,10 +4,10 @@
 
 | 과정 | 핵심 트랙 | 함께 쓰는 분야 | 프로젝트 목표 |
 | --- | --- | --- | --- |
-| [Agent Engineer](agent-engineer.md) | [T4 Applications & Agents](../tracks/applications-agents.md) | [T1 Data & Knowledge](../tracks/data-knowledge.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | 근거와 승인, 복구 및 평가를 갖춘 기업 지식 agent |
-| [Model Engineer](model-engineer.md) | [T2 Models & Training](../tracks/models-training.md) | [T1 Data & Knowledge](../tracks/data-knowledge.md), [T3 AI Systems & Inference](../tracks/systems-inference.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | 모델 훈련 코드, baseline 비교와 오류 분석을 갖춘 실험 |
-| [AI Platform Engineer](platform-engineer.md) | [T3 AI Systems & Inference](../tracks/systems-inference.md) | [T1 Data & Knowledge](../tracks/data-knowledge.md), [F2 Modern Software Engineering](../foundations/software-engineering.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | 품질과 성능, 비용 및 장애 복구를 검증한 AI 실행 기반 |
-| [Applied AI / AX](applied-ai-ax.md) | [T6 AI Product & Transformation](../tracks/product-transformation.md) | [F2 Modern Software Engineering](../foundations/software-engineering.md), [T1 Data & Knowledge](../tracks/data-knowledge.md), [T4 Applications & Agents](../tracks/applications-agents.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md) | 사용자 문제, 수작업 기준과 효과 검증을 갖춘 AI 활용 프로젝트 |
+| [Agent Engineer](agent-engineer.md) | [T4 Applications & Agents](../tracks/T4-applications-agents.md) | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 근거와 승인, 복구 및 평가를 갖춘 기업 지식 agent |
+| [Model Engineer](model-engineer.md) | [T2 Models & Training](../tracks/T2-models-training.md) | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T3 AI Systems & Inference](../tracks/T3-systems-inference.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 모델 훈련 코드, baseline 비교와 오류 분석을 갖춘 실험 |
+| [AI Platform Engineer](platform-engineer.md) | [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [F2 Modern Software Engineering](../foundations/F2-software-engineering.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 품질과 성능, 비용 및 장애 복구를 검증한 AI 실행 기반 |
+| [Applied AI / AX](applied-ai-ax.md) | [T6 AI Product & Transformation](../tracks/T6-product-transformation.md) | [F2 Modern Software Engineering](../foundations/F2-software-engineering.md), [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T4 Applications & Agents](../tracks/T4-applications-agents.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 사용자 문제, 수작업 기준과 효과 검증을 갖춘 AI 활용 프로젝트 |
 
 Agent Engineer는 여섯 모듈의 실습과 평가 안내를 제공한다. 나머지 세 과정은 학습 주제와 프로젝트 개요까지 제공한다.
 

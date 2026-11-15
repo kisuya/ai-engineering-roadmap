@@ -32,7 +32,7 @@
 
 [강의 소개와 Syllabus](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
 
-**함께 공부할 분야**: [T2 Models & Training](../tracks/models-training.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md), [F1 AI & Computational Foundations](../foundations/ai-computational.md), [T4 Applications & Agents](../tracks/applications-agents.md)
+**함께 공부할 분야**: [T2 Models & Training](../tracks/T2-models-training.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md), [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md), [T4 Applications & Agents](../tracks/T4-applications-agents.md)
 
 ### 선수지식
 
@@ -48,7 +48,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T2 Models & Training](../tracks/models-training.md)**
+**[T2 Models & Training](../tracks/T2-models-training.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -57,21 +57,21 @@
 | [Training Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-training-optimization) | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) | L2 원리 설명, 필수 |
 | [Parameter-Efficient Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-peft), [LoRA](../topics/TECHNOLOGY_CATALOG.md#tech-lora) | [Lecture 9: PEFT, low-rank composition, PDF 23, 44, 46, 47, 49, 50쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf) | L2 원리 설명, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [LLM-as-a-Judge](../topics/TECHNOLOGY_CATALOG.md#tech-llm-judge), [Security Evaluation & Red Teaming](../topics/TECHNOLOGY_CATALOG.md#tech-security-evaluation) | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) | L3 구현 요구, 필수 |
 | [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis) | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) | L3 구현 요구, 필수 |
 
-**[F1 AI & Computational Foundations](../foundations/ai-computational.md)**
+**[F1 AI & Computational Foundations](../foundations/F1-ai-computational.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Neural Networks & Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks), [Deep Learning Practice](../topics/TECHNOLOGY_CATALOG.md#tech-deep-learning) | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) | L3 구현 요구, 필수 |
 | [Multivariable Calculus](../topics/TECHNOLOGY_CATALOG.md#tech-calculus), [Information Theory](../topics/TECHNOLOGY_CATALOG.md#tech-information-theory) | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) | L2 원리 설명, 필수 |
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -104,7 +104,7 @@
 
 [강의 소개와 Syllabus](https://cs336.stanford.edu/)
 
-**함께 공부할 분야**: [T2 Models & Training](../tracks/models-training.md), [T3 AI Systems & Inference](../tracks/systems-inference.md), [T1 Data & Knowledge](../tracks/data-knowledge.md), [T4 Applications & Agents](../tracks/applications-agents.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md)
+**함께 공부할 분야**: [T2 Models & Training](../tracks/T2-models-training.md), [T3 AI Systems & Inference](../tracks/T3-systems-inference.md), [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T4 Applications & Agents](../tracks/T4-applications-agents.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)
 
 ### 선수지식
 
@@ -118,7 +118,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T2 Models & Training](../tracks/models-training.md)**
+**[T2 Models & Training](../tracks/T2-models-training.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -127,25 +127,25 @@
 | [Scaling Laws](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws) | [A3 v26.0.5, overview / Scaling Laws Review, PDF 1, 2, 3쪽](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) | L3 구현 요구, 필수 |
 | [Supervised Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-sft), [Direct Preference Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-dpo), [Fine-Tuning & Model Adaptation](../topics/TECHNOLOGY_CATALOG.md#tech-finetuning), [Model Alignment](../topics/TECHNOLOGY_CATALOG.md#tech-model-alignment) | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) | L3 구현 요구, 선택 |
 
-**[T3 AI Systems & Inference](../tracks/systems-inference.md)**
+**[T3 AI Systems & Inference](../tracks/T3-systems-inference.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Performance Profiling & Benchmarking](../topics/TECHNOLOGY_CATALOG.md#tech-profiling), [Training Checkpointing & Recovery](../topics/TECHNOLOGY_CATALOG.md#tech-training-checkpointing), [Triton Programming](../topics/TECHNOLOGY_CATALOG.md#tech-triton), [GPU Kernels](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels), [Distributed Training Systems](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-training) | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) | L3 구현 요구, 필수 |
 
-**[T1 Data & Knowledge](../tracks/data-knowledge.md)**
+**[T1 Data & Knowledge](../tracks/T1-data-knowledge.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Data Collection & Processing](../topics/TECHNOLOGY_CATALOG.md#tech-data-collection), [Data Curation & Filtering](../topics/TECHNOLOGY_CATALOG.md#tech-data-curation), [Deduplication](../topics/TECHNOLOGY_CATALOG.md#tech-deduplication), [Data Engineering & Pipelines](../topics/TECHNOLOGY_CATALOG.md#tech-data-pipelines) | [Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) | L3 구현 요구, 필수 |
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Prompt & Context Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-prompt-context) | [Assignment 5 v26.0.0, overview / introduction, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) | L3 구현 요구, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -178,7 +178,7 @@
 
 [강의 소개](https://cme295.stanford.edu/) / [Syllabus와 강의계획](https://cme295.stanford.edu/syllabus/)
 
-**함께 공부할 분야**: [T2 Models & Training](../tracks/models-training.md), [T4 Applications & Agents](../tracks/applications-agents.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md), [F1 AI & Computational Foundations](../foundations/ai-computational.md), [T3 AI Systems & Inference](../tracks/systems-inference.md)
+**함께 공부할 분야**: [T2 Models & Training](../tracks/T2-models-training.md), [T4 Applications & Agents](../tracks/T4-applications-agents.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md), [F1 AI & Computational Foundations](../foundations/F1-ai-computational.md), [T3 AI Systems & Inference](../tracks/T3-systems-inference.md)
 
 ### 선수지식
 
@@ -192,7 +192,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T2 Models & Training](../tracks/models-training.md)**
+**[T2 Models & Training](../tracks/T2-models-training.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -200,26 +200,26 @@
 | [Tokenization](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization), [Embeddings](../topics/TECHNOLOGY_CATALOG.md#tech-embeddings), [Transformers & Attention](../topics/TECHNOLOGY_CATALOG.md#tech-transformers) | [Fall 2026 Lecture 1, PDF 24, 33, 56, 61, 66, 75쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf) | L2 원리 설명, 필수 |
 | [Neural Architectures & Mixture of Experts](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures) | [Fall 2026 Lecture 2, PDF 32, 42, 57, 74, 107, 121쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf) | L2 원리 설명, 필수 |
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Tool Use & Function Calling](../topics/TECHNOLOGY_CATALOG.md#tech-tool-use), [Model Context Protocol Integration](../topics/TECHNOLOGY_CATALOG.md#tech-mcp), [Agent Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory), [Retrieval-Augmented Generation](../topics/TECHNOLOGY_CATALOG.md#tech-rag), [Agent Harness](../topics/TECHNOLOGY_CATALOG.md#tech-agent-harness), [Prompt & Context Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-prompt-context), [Planning & Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-planning), [Coding Agent Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agents) | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) | L2 원리 설명, 필수 |
 | [Structured Output](../topics/TECHNOLOGY_CATALOG.md#tech-structured-output) | [Fall 2026 Lecture 2, PDF 32, 42, 57, 74, 107, 121쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf) | L2 원리 설명, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [LLM-as-a-Judge](../topics/TECHNOLOGY_CATALOG.md#tech-llm-judge), [Agent Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis) | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) | L2 원리 설명, 필수 |
 
-**[F1 AI & Computational Foundations](../foundations/ai-computational.md)**
+**[F1 AI & Computational Foundations](../foundations/F1-ai-computational.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [LLM Fundamentals](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals) | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) | L2 원리 설명, 필수 |
 
-**[T3 AI Systems & Inference](../tracks/systems-inference.md)**
+**[T3 AI Systems & Inference](../tracks/T3-systems-inference.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -260,7 +260,7 @@
 
 [강의 소개](https://cme296.stanford.edu/) / [Syllabus와 강의계획](https://cme296.stanford.edu/syllabus/)
 
-**함께 공부할 분야**: [T2 Models & Training](../tracks/models-training.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md)
+**함께 공부할 분야**: [T2 Models & Training](../tracks/T2-models-training.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)
 
 ### 선수지식
 
@@ -274,7 +274,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T2 Models & Training](../tracks/models-training.md)**
+**[T2 Models & Training](../tracks/T2-models-training.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -283,7 +283,7 @@
 | [Vision Models](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models), [Multimodal Models](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models) | [Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf)<br>[Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) | L2 원리 설명, 필수 |
 | [Fine-Tuning & Model Adaptation](../topics/TECHNOLOGY_CATALOG.md#tech-finetuning), [Supervised Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-sft), [LoRA](../topics/TECHNOLOGY_CATALOG.md#tech-lora), [Knowledge Distillation](../topics/TECHNOLOGY_CATALOG.md#tech-distillation), [Training Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-training-optimization) | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) | L2 원리 설명, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -310,7 +310,7 @@
 
 [강의 소개와 Syllabus](https://cs349e.github.io/) / [수강 안내와 평가](https://cs349e.github.io/course_info.html)
 
-**함께 공부할 분야**: [T3 AI Systems & Inference](../tracks/systems-inference.md)
+**함께 공부할 분야**: [T3 AI Systems & Inference](../tracks/T3-systems-inference.md)
 
 ### 선수지식
 
@@ -324,7 +324,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T3 AI Systems & Inference](../tracks/systems-inference.md)**
+**[T3 AI Systems & Inference](../tracks/T3-systems-inference.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -351,7 +351,7 @@
 
 [강의 소개와 Syllabus](https://cs329z.stanford.edu/) / [수강 안내와 평가](https://cs329z.stanford.edu/logistics.html) / [프로젝트 안내](https://cs329z.stanford.edu/project.html)
 
-**함께 공부할 분야**: [T4 Applications & Agents](../tracks/applications-agents.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md), [T1 Data & Knowledge](../tracks/data-knowledge.md)
+**함께 공부할 분야**: [T4 Applications & Agents](../tracks/T4-applications-agents.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md), [T1 Data & Knowledge](../tracks/T1-data-knowledge.md)
 
 ### 선수지식
 
@@ -365,7 +365,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -376,14 +376,14 @@
 | [Model Context Protocol Integration](../topics/TECHNOLOGY_CATALOG.md#tech-mcp), [Multi-Agent Systems](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent), [Agent Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-agent-optimization) | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) | L1 소개, 필수 |
 | [Agentic RAG](../topics/TECHNOLOGY_CATALOG.md#tech-agentic-rag) | [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)<br>[HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Agent Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [LLM-as-a-Judge](../topics/TECHNOLOGY_CATALOG.md#tech-llm-judge), [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis) | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) | L3 구현 요구, 필수 |
 | [Prompt Injection Defense](../topics/TECHNOLOGY_CATALOG.md#tech-prompt-injection) | [HW1 problems 13–14, PDF 20, 21, 22쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
 
-**[T1 Data & Knowledge](../tracks/data-knowledge.md)**
+**[T1 Data & Knowledge](../tracks/T1-data-knowledge.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -414,7 +414,7 @@
 
 [강의 소개](https://web.stanford.edu/class/cs224v/) / [Syllabus와 강의계획](https://web.stanford.edu/class/cs224v/schedule.html)
 
-**함께 공부할 분야**: [T4 Applications & Agents](../tracks/applications-agents.md), [T1 Data & Knowledge](../tracks/data-knowledge.md)
+**함께 공부할 분야**: [T4 Applications & Agents](../tracks/T4-applications-agents.md), [T1 Data & Knowledge](../tracks/T1-data-knowledge.md)
 
 ### 선수지식
 
@@ -428,7 +428,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -437,7 +437,7 @@
 | [Retrieval-Augmented Generation](../topics/TECHNOLOGY_CATALOG.md#tech-rag) | [Lecture 5: WikiChat, PDF 4, 20, 21, 33쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf) | L2 원리 설명, 필수 |
 | [Agent State](../topics/TECHNOLOGY_CATALOG.md#tech-agent-state), [Structured Output](../topics/TECHNOLOGY_CATALOG.md#tech-structured-output) | [Lecture 9: Task-Oriented Agents, PDF 4, 23, 40쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf) | L2 원리 설명, 필수 |
 
-**[T1 Data & Knowledge](../tracks/data-knowledge.md)**
+**[T1 Data & Knowledge](../tracks/T1-data-knowledge.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -470,7 +470,7 @@
 
 [강의 소개와 Syllabus](https://cs329a.stanford.edu/)
 
-**함께 공부할 분야**: [T4 Applications & Agents](../tracks/applications-agents.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md)
+**함께 공부할 분야**: [T4 Applications & Agents](../tracks/T4-applications-agents.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)
 
 ### 선수지식
 
@@ -484,7 +484,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -493,7 +493,7 @@
 | [Coding Agent Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) | L1 소개, 필수 |
 | [Agent Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) | L2 원리 설명, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -518,7 +518,7 @@
 
 [강의 소개와 Syllabus](https://aims.stanford.edu/cs321m)
 
-**함께 공부할 분야**: [T5 Evaluation & Trust](../tracks/evaluation-trust.md)
+**함께 공부할 분야**: [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)
 
 ### 선수지식
 
@@ -532,7 +532,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -560,7 +560,7 @@
 
 [강의 소개와 Syllabus](https://tijana-zrnic.github.io/stats357/)
 
-**함께 공부할 분야**: [T5 Evaluation & Trust](../tracks/evaluation-trust.md)
+**함께 공부할 분야**: [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)
 
 ### 선수지식
 
@@ -574,7 +574,7 @@
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -600,7 +600,7 @@
 
 [강의 소개](https://www.msande203.com/) / [Syllabus와 강의계획](https://www.msande203.com/syllabus/) / [프로젝트 안내](https://www.msande203.com/project/)
 
-**함께 공부할 분야**: [T6 AI Product & Transformation](../tracks/product-transformation.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md), [T4 Applications & Agents](../tracks/applications-agents.md)
+**함께 공부할 분야**: [T6 AI Product & Transformation](../tracks/T6-product-transformation.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md), [T4 Applications & Agents](../tracks/T4-applications-agents.md)
 
 ### 선수지식
 
@@ -616,14 +616,14 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[T6 AI Product & Transformation](../tracks/product-transformation.md)**
+**[T6 AI Product & Transformation](../tracks/T6-product-transformation.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [AI Opportunity Discovery](../topics/TECHNOLOGY_CATALOG.md#tech-opportunity-discovery), [Problem Definition](../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition), [User Research](../topics/TECHNOLOGY_CATALOG.md#tech-user-research), [AI Product Engineering & Prototyping](../topics/TECHNOLOGY_CATALOG.md#tech-product-engineering) | [Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) | L3 구현 요구, 필수 |
 | [Product Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation) | [Project gates](https://www.msande203.com/project/) | L3 구현 요구, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -632,7 +632,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 | [Evaluation Methodology](../topics/TECHNOLOGY_CATALOG.md#tech-evaluation-methodology) | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf)<br>[Exercise 1: evidence comparison](https://www.msande203.com/evals/coding-productivity/) | L3 구현 요구, 필수 |
 | [Human Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-human-evaluation), [Continuous Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-continuous-evaluation) | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) | L2 원리 설명, 필수 |
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -659,7 +659,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 
 [강의 소개와 Syllabus](https://themodernsoftware.dev/)
 
-**함께 공부할 분야**: [F2 Modern Software Engineering](../foundations/software-engineering.md), [T4 Applications & Agents](../tracks/applications-agents.md)
+**함께 공부할 분야**: [F2 Modern Software Engineering](../foundations/F2-software-engineering.md), [T4 Applications & Agents](../tracks/T4-applications-agents.md)
 
 ### 선수지식
 
@@ -675,7 +675,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[F2 Modern Software Engineering](../foundations/software-engineering.md)**
+**[F2 Modern Software Engineering](../foundations/F2-software-engineering.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -687,7 +687,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 | [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture) | [Week 4 Parts I–III](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md) | L2 원리 설명, 필수 |
 | [Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops) | [Week 5 Parts I–II](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md) | L2 원리 설명, 필수 |
 
-**[T4 Applications & Agents](../tracks/applications-agents.md)**
+**[T4 Applications & Agents](../tracks/T4-applications-agents.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -711,7 +711,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 
 [강의 소개](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/) / [Syllabus와 강의계획](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus)
 
-**함께 공부할 분야**: [F2 Modern Software Engineering](../foundations/software-engineering.md), [T6 AI Product & Transformation](../tracks/product-transformation.md), [T5 Evaluation & Trust](../tracks/evaluation-trust.md)
+**함께 공부할 분야**: [F2 Modern Software Engineering](../foundations/F2-software-engineering.md), [T6 AI Product & Transformation](../tracks/T6-product-transformation.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)
 
 ### 선수지식
 
@@ -725,7 +725,7 @@ AI 도구로 소프트웨어를 만들고 버그 보고서와 검증 결과를 �
 
 ### Syllabus에서 함께 볼 내용과 자료
 
-**[F2 Modern Software Engineering](../foundations/software-engineering.md)**
+**[F2 Modern Software Engineering](../foundations/F2-software-engineering.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
@@ -736,13 +736,13 @@ AI 도구로 소프트웨어를 만들고 버그 보고서와 검증 결과를 �
 | [State, Storage & Transactions](../topics/TECHNOLOGY_CATALOG.md#tech-state-storage) | [A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) | L3 구현 요구, 필수 |
 | [Authentication & OAuth Integration](../topics/TECHNOLOGY_CATALOG.md#tech-oauth-identity) | [A10 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/) | L2 원리 설명, 필수 |
 
-**[T6 AI Product & Transformation](../tracks/product-transformation.md)**
+**[T6 AI Product & Transformation](../tracks/T6-product-transformation.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [User Research](../topics/TECHNOLOGY_CATALOG.md#tech-user-research), [Problem Definition](../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition) | [A4 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/) | L3 구현 요구, 필수 |
 
-**[T5 Evaluation & Trust](../tracks/evaluation-trust.md)**
+**[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |

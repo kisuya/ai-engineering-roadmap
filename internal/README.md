@@ -10,7 +10,7 @@ README와 docs의 독자는 실제로 공부할 학습자다. 전체 지도, 분
 | 조사 결과와 판정 위치 | [조사 보고서](reports/RESEARCH_REPORT.md), [강의별 자료](reports/course-inventory/ANCHOR_INVENTORY.md), [판정 장부](reports/coverage-analysis/EVIDENCE_LEDGER.md), [출처 등록부](reports/SOURCES.md) |
 | 강사 진행과 평가 | [강사용 안내](INSTRUCTOR_GUIDE.md) |
 | 교육 내용과 배치 | [주제별 교육 콘텐츠](../docs/topics/README.md), [교육별 편성](../docs/pathways/README.md), [콘텐츠 작성 틀](INSTRUCTOR_GUIDE.md#content-template) |
-| 다섯 파트의 입구 | [F](../README.md#foundations), [T](../README.md#tracks), [Q](../README.md#quality), [도메인](../README.md#domains), [모달리티](../README.md#modalities). 개별 항목에서 상세 페이지로 바로 연결 |
+| 다섯 파트의 입구 | [F](../README.md#foundations), [T](../README.md#tracks), [Q](../README.md#q-공통-엔지니어링-요건), [도메인](../README.md#domains), [모달리티](../README.md#modalities). 개별 항목에서 상세 페이지로 바로 연결 |
 | 트랙별 상세와 과정 | `docs/tracks/`의 여섯 페이지, `docs/pathways/`의 네 역할별 과정 |
 | 학습자용 강의 안내와 Syllabus | [강의별 공통 안내](../docs/courses/README.md). 자료 학기, 교수자와 선수지식, 과제 및 평가, 연결된 학습 주제와 원문 위치 |
 | 변경 이유와 보관 이력 | [결정 기록](DECISIONS.md), [변경 이력](CHANGELOG.md), [보관 기준](history/README.md) |
@@ -198,7 +198,7 @@ Retrieval은 T1, retrieval과 generation의 앱 통합은 T4가 담당한다. �
 
 ## 공통 요구와 독립 분류 축
 
-Q1~Q6는 목표 과업과 책임에 맞춘 공통 수행 조건이다. T5는 평가 방법을 개발하고 검증하는 전문 트랙이며, Q1은 각 구현에서 품질을 확인해야 한다는 의무다. F1/F2와 전문 트랙의 목표 깊이와 산출물은 [여섯 Q 상세 페이지](../README.md#quality)에 48개 적용 프로필로 나누어 제공한다. F0에서는 같은 L 깊이를 일괄 요구하지 않고 근거 확인과 정보 입력, 사용 공개와 판단 책임을 대표 과업에 맞춰 정한다. 대학 자료의 일부 실습만으로 기업 운영 조건 전체를 충족했다고 판단하지 않는다.
+Q1~Q6는 목표 과업과 책임에 맞춘 공통 수행 조건이다. T5는 평가 방법을 개발하고 검증하는 전문 트랙이며, Q1은 각 구현에서 품질을 확인해야 한다는 의무다. F1/F2와 전문 트랙의 목표 깊이와 산출물은 [여섯 Q 상세 페이지](../README.md#q-공통-엔지니어링-요건)에 48개 적용 프로필로 나누어 제공한다. F0에서는 같은 L 깊이를 일괄 요구하지 않고 근거 확인과 정보 입력, 사용 공개와 판단 책임을 대표 과업에 맞춰 정한다. 대학 자료의 일부 실습만으로 기업 운영 조건 전체를 충족했다고 판단하지 않는다.
 
 도메인과 모달리티는 트랙과 독립된 축이다. 한 기술이나 강의에 여러 태그를 붙일 수 있다. 태그가 없다는 이유로 적용 불가능하다고 판단하지 않는다. Robotics의 Control/Dynamics와 Numerical Methods, Healthcare의 Clinical Context는 해당 도메인을 선택할 때 추가하는 선수역량이다. 실제 도메인 교육과정에는 전문가 검토가 필요하다.
 
@@ -278,7 +278,7 @@ Model Engineer, AI Platform Engineer와 Applied AI / AX의 구성 예시에는 �
 
 모듈은 역량에서 학습 목표, 활동과 평가, 수행 증거까지 연결한다. 목표와 이를 입증할 수행을 먼저 정하고 핵심 설명, 안내 실습, 문제 해결과 제작, 코칭과 수정, 독립 과제와 성찰을 선택한다. 교수법은 대상과 목표, 연구의 범위에 따라 고르며 명칭을 나열한 것을 효과 검증으로 취급하지 않는다.
 
-[F0 보충 모듈](../docs/foundations/ai-problem-solving.md)은 성인의 문제 정의와 AI 결과 검증을 다룬다. 팀 학습 행사 비교로 연습하고 다른 개인 과제와 지연 평가로 이어진다. [강사용 안내](INSTRUCTOR_GUIDE.md)에 준비와 수업 순서, 코칭 질문, 계산과 가상 답안, 평가와 보충 방법을 함께 둔다. 대표 전문 과정의 완성을 대신하는 우선 과제로 두지 않는다.
+[F0 보충 모듈](../docs/foundations/F0-ai-problem-solving.md)은 성인의 문제 정의와 AI 결과 검증을 다룬다. 팀 학습 행사 비교로 연습하고 다른 개인 과제와 지연 평가로 이어진다. [강사용 안내](INSTRUCTOR_GUIDE.md)에 준비와 수업 순서, 코칭 질문, 계산과 가상 답안, 평가와 보충 방법을 함께 둔다. 대표 전문 과정의 완성을 대신하는 우선 과제로 두지 않는다.
 
 진입 진단, 형성평가, 수행 평가, 독립 과제와 유지 및 전이 평가를 구분한다. AI가 허용된 수행과 AI 없이 설명할 부분, 사람에게 받은 도움을 기록한다. 결과물의 외형보다 문제와 제약, 검증 근거, 수정 이유와 책임을 관찰한다. 미관찰은 낮은 점수로 채우지 않으며 한 과업의 성취를 전체 P 수준으로 확대하지 않는다.
 
