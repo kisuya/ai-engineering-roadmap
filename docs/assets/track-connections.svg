@@ -31,7 +31,7 @@
 <title>Data &amp; Knowledge</title>
 <rect x="48" y="226" width="252" height="224" rx="16" fill="#e8f5f1" stroke="none"/>
 <text x="70" y="261" font-size="20" font-weight="650" style="fill:#207366" text-anchor="start">T1</text>
-<text x="70" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">데이터와 지식</text>
+<text x="70" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">Data &amp; Knowledge</text>
 <text x="70" y="405" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">훈련 데이터와 검색</text>
 <text x="70" y="431" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">가능한 지식</text>
 </a>
@@ -39,7 +39,8 @@
 <title>Models &amp; Training</title>
 <rect x="412" y="226" width="252" height="224" rx="16" fill="#f0ecfa" stroke="none"/>
 <text x="434" y="261" font-size="20" font-weight="650" style="fill:#7150a2" text-anchor="start">T2</text>
-<text x="434" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">모델과 훈련</text>
+<text x="434" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">Models &amp;</text>
+<text x="434" y="332" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">Training</text>
 <text x="434" y="405" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">모델 구조, 훈련과</text>
 <text x="434" y="431" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">적응</text>
 </a>
@@ -47,8 +48,8 @@
 <title>AI Systems &amp; Inference</title>
 <rect x="776" y="226" width="252" height="224" rx="16" fill="#eaf2fc" stroke="none"/>
 <text x="798" y="261" font-size="20" font-weight="650" style="fill:#3267a1" text-anchor="start">T3</text>
-<text x="798" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">AI 시스템과 추론</text>
-<text x="798" y="332" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">실행</text>
+<text x="798" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">AI Systems &amp;</text>
+<text x="798" y="332" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">Inference</text>
 <text x="798" y="405" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">모델 실행, 서빙과</text>
 <text x="798" y="431" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">성능</text>
 </a>
@@ -56,8 +57,8 @@
 <title>Applications &amp; Agents</title>
 <rect x="1140" y="226" width="252" height="224" rx="16" fill="#fff1e2" stroke="none"/>
 <text x="1162" y="261" font-size="20" font-weight="650" style="fill:#a45e1d" text-anchor="start">T4</text>
-<text x="1162" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">AI 애플리케이션과</text>
-<text x="1162" y="332" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">에이전트</text>
+<text x="1162" y="303" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">Applications &amp;</text>
+<text x="1162" y="332" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">Agents</text>
 <text x="1162" y="405" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">API, 검색과 도구를</text>
 <text x="1162" y="431" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">사용하는 앱</text>
 </a>
@@ -65,14 +66,14 @@
 <title>Evaluation &amp; Trust</title>
 <rect x="48" y="566" width="634" height="176" rx="16" fill="#fceef2" stroke="none"/>
 <text x="70" y="601" font-size="20" font-weight="650" style="fill:#a34865" text-anchor="start">T5</text>
-<text x="70" y="643" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">평가와 신뢰</text>
+<text x="70" y="643" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">Evaluation &amp; Trust</text>
 <text x="70" y="697" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">다른 트랙에서 사용할 평가 방법과 검증 도구</text>
 </a>
 <a href="../tracks/product-transformation.md" data-track-id="T6">
 <title>AI Product &amp; Transformation</title>
 <rect x="758" y="566" width="634" height="176" rx="16" fill="#eef2f5" stroke="none"/>
 <text x="780" y="601" font-size="20" font-weight="650" style="fill:#53677a" text-anchor="start">T6</text>
-<text x="780" y="643" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">AI 제품과 업무 및 조직 전환</text>
+<text x="780" y="643" font-size="23" font-weight="600" style="fill:#23323d" text-anchor="start">AI Product &amp; Transformation</text>
 <text x="780" y="697" font-size="20" font-weight="400" style="fill:#52616d" text-anchor="start">사용자 문제, 제품 요구와 효과 판단</text>
 </a>
 <text x="48" y="784" font-size="19" font-weight="400" style="fill:#61717d" text-anchor="start">기술 구조의 요약이며 전체 연결을 열거한 것은 아니다. T5의 전문 평가 방법과 Q1의 공통 품질 의무는 구분한다.</text>

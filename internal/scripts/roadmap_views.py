@@ -17,17 +17,12 @@ def overview_asset_path(data):
     return f'docs/assets/learning-roadmap-{digest}.svg'
 
 
-# Korean display labels supplement the canonical English area names.
+# Foundation display labels supplement the canonical English area names.
+# Track names always use Area.name without a translated display label.
 # Overview blocks describe scope; they never select technology prerequisites.
-AREA_LABELS = {
+FOUNDATION_LABELS = {
     'F1': 'AI와 계산의 기반',
     'F2': '소프트웨어 엔지니어링',
-    'T1': '데이터와 지식',
-    'T2': '모델과 훈련',
-    'T3': 'AI 시스템과 추론 실행',
-    'T4': 'AI 애플리케이션과 에이전트',
-    'T5': '평가와 신뢰',
-    'T6': 'AI 제품과 업무 및 조직 전환',
 }
 
 
@@ -123,7 +118,7 @@ def track_connections_svg(data, track_documents):
         canvas.parts.append('<title>' + escape(areas[aid]['name']) + '</title>')
         canvas.rect(x, y, width, height, fill, 'none')
         canvas.text(x + 22, y + 35, aid, 20, 650, accent)
-        canvas.lines(x + 22, y + 77, AREA_LABELS[aid], width - 44, 23, 29, weight=600)
+        canvas.lines(x + 22, y + 77, areas[aid]['name'], width - 44, 23, 29, weight=600)
         canvas.lines(x + 22, y + height - 45, examples[aid], width - 44, 20, 26, color='#52616d')
         canvas.parts.append('</a>')
     canvas.text(48, 784, '기술 구조의 요약이며 전체 연결을 열거한 것은 아니다. T5의 전문 평가 방법과 Q1의 공통 품질 의무는 구분한다.',
@@ -189,6 +184,7 @@ def track_prerequisites(data, aid):
 
 def roadmap_readme(data, table):
     """A compact atlas entrance; lesson content belongs to field pages."""
+    areas = indexed(data, 'area')
     text = '# AI Education Roadmap\n\n'
     text += 'AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요한 기술을 한눈에 보고 공부할 수 있는 로드맵입니다.\n\n'
     text += '<a id="learning-materials"></a>\n\n'
@@ -212,7 +208,7 @@ def roadmap_readme(data, table):
         ('T6', 'product-transformation.md', '사용자 문제, 제품 개발과 업무 전환'),
     ]
     for aid, filename, scope in entries:
-        text += f'- [{AREA_LABELS[aid]} ({aid})](docs/tracks/{filename}): {scope}\n'
+        text += f'- [{areas[aid]["name"]} ({aid})](docs/tracks/{filename}): {scope}\n'
     text += '\n### [공통 품질 요건](docs/quality/README.md)\n\n'
     text += '평가와 신뢰성, 보안, 관측과 운영, 데이터 거버넌스, 경제성, 사람과 AI의 운영을 모든 분야에 적용합니다.\n\n'
     text += '### 적용 분야와 데이터 유형\n\n'
@@ -290,7 +286,7 @@ def overview_svg(data):
         area = areas[aid]
         link('../foundations/' + {'F1': 'ai-computational.md', 'F2': 'software-engineering.md'}[aid])
         rect(x, 152, 732, 128)
-        text(x+22, 188, AREA_LABELS[aid], 28, 'heading')
+        text(x+22, 188, FOUNDATION_LABELS[aid], 28, 'heading')
         text(x+710, 188, aid, 22, 'muted', 'end')
         text(x+22, 218, area['name'], 23, 'muted')
         paragraph(x+22, 250, area['definition'], 688, 22, 26)
@@ -303,15 +299,14 @@ def overview_svg(data):
     rect(40, 344, 1520, 650, '#ffffff', '#d8e1eb')
     text(64, 385, 'T1~T6 전문 트랙', 28, 'heading')
     text(1540, 385, '두 기반 위에서 서로 연결되는 여섯 전문 분야', 24, 'muted', 'end')
-    for i, aid in enumerate(a for a in AREA_LABELS if a.startswith('T')):
+    for i, aid in enumerate(a['id'] for a in data['area'] if a['kind'] == 'track'):
         x, y, area = 64+(i % 2)*748, 414+(i // 2)*186, areas[aid]
         pieces.append(f'<g id="field-{aid.lower()}">')
         link('../tracks/' + {'T1': 'data-knowledge.md', 'T2': 'models-training.md', 'T3': 'systems-inference.md', 'T4': 'applications-agents.md', 'T5': 'evaluation-trust.md', 'T6': 'product-transformation.md'}[aid])
         rect(x, y, 724, 166, '#edf2f8')
-        text(x+22, y+36, AREA_LABELS[aid], 28, 'heading')
-        text(x+702, y+36, aid, 22, 'muted', 'end')
-        text(x+22, y+68, area['name'], 23, 'muted')
-        paragraph(x+22, y+108, area['definition'], 680, 24)
+        text(x+22, y+42, area['name'], 28, 'heading')
+        text(x+702, y+42, aid, 22, 'muted', 'end')
+        paragraph(x+22, y+88, area['definition'], 680, 24)
         end_link(x, y, 724, 166, area['name'])
         pieces.append('</g>')
     pieces.append('</g>')

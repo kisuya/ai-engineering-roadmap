@@ -10,9 +10,9 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 ## 전체 지도
 
-![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축](docs/assets/learning-roadmap-38683dcdda3c.svg)
+![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축](docs/assets/learning-roadmap-222256b65521.svg)
 
-[지도 크게 보기](docs/assets/learning-roadmap-38683dcdda3c.svg)
+[지도 크게 보기](docs/assets/learning-roadmap-222256b65521.svg)
 
 ## 분야별 학습
 
@@ -29,12 +29,12 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 ### [전문 분야](docs/tracks/README.md)
 
-- [데이터와 지식 (T1)](docs/tracks/data-knowledge.md): 데이터 준비, 저장과 검색
-- [모델과 훈련 (T2)](docs/tracks/models-training.md): 모델 구조, 사전훈련과 미세조정
-- [AI 시스템과 추론 실행 (T3)](docs/tracks/systems-inference.md): 훈련 시스템, 추론 서빙과 성능 최적화
-- [AI 애플리케이션과 에이전트 (T4)](docs/tracks/applications-agents.md): 모델 API, RAG, 도구와 에이전트
-- [평가와 신뢰 (T5)](docs/tracks/evaluation-trust.md): 평가 방법, 안전성과 보안 검증
-- [AI 제품과 업무 및 조직 전환 (T6)](docs/tracks/product-transformation.md): 사용자 문제, 제품 개발과 업무 전환
+- [Data & Knowledge (T1)](docs/tracks/data-knowledge.md): 데이터 준비, 저장과 검색
+- [Models & Training (T2)](docs/tracks/models-training.md): 모델 구조, 사전훈련과 미세조정
+- [AI Systems & Inference (T3)](docs/tracks/systems-inference.md): 훈련 시스템, 추론 서빙과 성능 최적화
+- [Applications & Agents (T4)](docs/tracks/applications-agents.md): 모델 API, RAG, 도구와 에이전트
+- [Evaluation & Trust (T5)](docs/tracks/evaluation-trust.md): 평가 방법, 안전성과 보안 검증
+- [AI Product & Transformation (T6)](docs/tracks/product-transformation.md): 사용자 문제, 제품 개발과 업무 전환
 
 ### [공통 품질 요건](docs/quality/README.md)
 
