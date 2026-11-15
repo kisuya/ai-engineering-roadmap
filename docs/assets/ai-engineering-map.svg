@@ -21,28 +21,22 @@
 <text x="760" y="484" font-size="24" class="" text-anchor="start">변경도 직접 검증한다.</text>
 <text x="64" y="553" font-size="25" class="muted" text-anchor="start">진단 후 필요한 깊이와 전문 분야를 선택한다</text>
 <rect x="64" y="584" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
-<text x="90" y="616" font-size="22" class="label" text-anchor="start">T1</text>
-<text x="90" y="656" font-size="32" class="main" text-anchor="start">Data &amp; Knowledge</text>
+<text x="90" y="636" font-size="32" class="main" text-anchor="start">T1 Data &amp; Knowledge</text>
 <text x="90" y="690" font-size="22" class="muted" text-anchor="start">Data &amp; Knowledge Engineer</text>
 <rect x="734" y="584" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
-<text x="760" y="616" font-size="22" class="label" text-anchor="start">T2</text>
-<text x="760" y="656" font-size="32" class="main" text-anchor="start">Models &amp; Training</text>
+<text x="760" y="636" font-size="32" class="main" text-anchor="start">T2 Models &amp; Training</text>
 <text x="760" y="690" font-size="22" class="muted" text-anchor="start">Model Engineer</text>
 <rect x="64" y="734" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
-<text x="90" y="766" font-size="22" class="label" text-anchor="start">T3</text>
-<text x="90" y="806" font-size="32" class="main" text-anchor="start">AI Systems &amp; Inference</text>
+<text x="90" y="786" font-size="32" class="main" text-anchor="start">T3 AI Systems &amp; Inference</text>
 <text x="90" y="840" font-size="22" class="muted" text-anchor="start">AI Systems / Inference Engineer</text>
 <rect x="734" y="734" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
-<text x="760" y="766" font-size="22" class="label" text-anchor="start">T4</text>
-<text x="760" y="806" font-size="32" class="main" text-anchor="start">Applications &amp; Agents</text>
+<text x="760" y="786" font-size="32" class="main" text-anchor="start">T4 Applications &amp; Agents</text>
 <text x="760" y="840" font-size="22" class="muted" text-anchor="start">Agent Engineer</text>
 <rect x="64" y="884" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
-<text x="90" y="916" font-size="22" class="label" text-anchor="start">T5</text>
-<text x="90" y="956" font-size="32" class="main" text-anchor="start">Evaluation &amp; Trust</text>
+<text x="90" y="936" font-size="32" class="main" text-anchor="start">T5 Evaluation &amp; Trust</text>
 <text x="90" y="990" font-size="22" class="muted" text-anchor="start">Evaluation / Safety Engineer</text>
 <rect x="734" y="884" width="642" height="128" rx="20" fill="#f3f5f6" stroke="none"/>
-<text x="760" y="916" font-size="22" class="label" text-anchor="start">T6</text>
-<text x="760" y="956" font-size="32" class="main" text-anchor="start">AI Product &amp; Transformation</text>
+<text x="760" y="936" font-size="32" class="main" text-anchor="start">T6 AI Product &amp; Transformation</text>
 <text x="760" y="990" font-size="22" class="muted" text-anchor="start">AI Product Builder / AX Leader</text>
 <rect x="64" y="1036" width="1312" height="188" rx="20" fill="#f7f9fa" stroke="#dfe5e8"/>
 <text x="90" y="1077" font-size="27" class="main" text-anchor="start">목표 과업과 책임에 맞춰 적용하는 공통 품질 요건</text>

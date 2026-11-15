@@ -285,8 +285,7 @@ def curriculum_map_svg(data):
     for i in range(6):
         aid=f'T{i+1}';x=64+(i%2)*670;y=584+(i//2)*150
         rect(x,y,642,128)
-        text(x+26,y+32,aid,22,'label')
-        text(x+26,y+72,areas[aid]['name'],32,'main')
+        text(x+26,y+52,aid+' '+areas[aid]['name'],32,'main')
         role=areas[aid].get('learning_outline',{}).get('role','')
         text(x+26,y+106,role,22,'muted')
     rect(64,1036,1312,188,'#f7f9fa','#dfe5e8')

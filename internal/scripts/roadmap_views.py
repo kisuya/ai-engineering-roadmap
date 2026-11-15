@@ -115,10 +115,9 @@ def track_connections_svg(data, track_documents):
     for aid, (x, y, width, height) in positions.items():
         fill, accent = TRACK_COLORS[aid]
         canvas.parts.append(f'<a href="../{track_documents[aid]}" data-track-id="{aid}">')
-        canvas.parts.append('<title>' + escape(areas[aid]['name']) + '</title>')
+        canvas.parts.append('<title>' + escape(aid + ' ' + areas[aid]['name']) + '</title>')
         canvas.rect(x, y, width, height, fill, 'none')
-        canvas.text(x + 22, y + 35, aid, 20, 650, accent)
-        canvas.lines(x + 22, y + 77, areas[aid]['name'], width - 44, 23, 29, weight=600)
+        canvas.lines(x + 22, y + 47, aid + ' ' + areas[aid]['name'], width - 44, 23, 29, weight=600)
         canvas.lines(x + 22, y + height - 45, examples[aid], width - 44, 20, 26, color='#52616d')
         canvas.parts.append('</a>')
     canvas.text(48, 784, '기술 구조의 요약이며 전체 연결을 열거한 것은 아니다. T5의 전문 평가 방법과 Q1의 공통 품질 의무는 구분한다.',
@@ -208,7 +207,7 @@ def roadmap_readme(data, table):
         ('T6', 'product-transformation.md', '사용자 문제, 제품 개발과 업무 전환'),
     ]
     for aid, filename, scope in entries:
-        text += f'- [{areas[aid]["name"]} ({aid})](docs/tracks/{filename}): {scope}\n'
+        text += f'- [{aid} {areas[aid]["name"]}](docs/tracks/{filename}): {scope}\n'
     text += '\n### [공통 품질 요건](docs/quality/README.md)\n\n'
     text += '평가와 신뢰성, 보안, 관측과 운영, 데이터 거버넌스, 경제성, 사람과 AI의 운영을 모든 분야에 적용합니다.\n\n'
     text += '### 적용 분야와 데이터 유형\n\n'
@@ -304,10 +303,9 @@ def overview_svg(data):
         pieces.append(f'<g id="field-{aid.lower()}">')
         link('../tracks/' + {'T1': 'data-knowledge.md', 'T2': 'models-training.md', 'T3': 'systems-inference.md', 'T4': 'applications-agents.md', 'T5': 'evaluation-trust.md', 'T6': 'product-transformation.md'}[aid])
         rect(x, y, 724, 166, '#edf2f8')
-        text(x+22, y+42, area['name'], 28, 'heading')
-        text(x+702, y+42, aid, 22, 'muted', 'end')
+        text(x+22, y+42, aid + ' ' + area['name'], 28, 'heading')
         paragraph(x+22, y+88, area['definition'], 680, 24)
-        end_link(x, y, 724, 166, area['name'])
+        end_link(x, y, 724, 166, aid + ' ' + area['name'])
         pieces.append('</g>')
     pieces.append('</g>')
     arrow('M800 994 V1036', 800, 1036)
