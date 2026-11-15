@@ -1,6 +1,6 @@
 # Stanford 출처 등록부
 
-> JSON에서 생성. 데이터 0.7.1; 기준일 2026-11-15 (Asia/Seoul). 직접 편집하지 않는다.
+> JSON에서 생성. 데이터 0.8.0; 기준일 2026-11-15 (Asia/Seoul). 직접 편집하지 않는다.
 
 원문 전체는 배포하지 않는다. 검토한 내용의 locator, 판정과 조회 응답의 SHA256을 보존한다. 원문이 바뀌면 해시가 달라질 수 있다. 외부 도메인은 담당자 자료로 분류하고 기관 카탈로그와 구분한다.
 
@@ -147,3 +147,16 @@
 | src.r2.cs329a-reading-planning | primary_reading | [cs329a reading planning](https://arxiv.org/pdf/2310.04406) | Primary author material explicitly assigned by this offering; reading availability and exposition support L2, not assignment implementation | 04c1e9cb00f384052739c53bcecb75626bf1f58f66c379cc289ea60ffc988635 |
 | src.r2.cs329a-reading-memgpt | primary_reading | [cs329a reading memgpt](https://arxiv.org/pdf/2310.08560) | Primary author material explicitly assigned by this offering; reading availability and exposition support L2, not assignment implementation | 9f674bcff69c86f11c813dcfad613d8841f5f8ed17979e3c4df06a91df7762e0 |
 | src.r2.cs329a-reading-ai-scientist | primary_reading | [cs329a reading ai scientist](https://arxiv.org/pdf/2408.06292v1) | Primary author material explicitly assigned by this offering; reading availability and exposition support L2, not assignment implementation | 670300c77b3a043b90c24223e96bcb664f2019073364eb6e7e7b633635ad0765 |
+| src.r3.syllabus.cs224n | institutional_course | [cs224n reviewed syllabus topics](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) | Fixed Stanford archive explicitly headed Winter 2026 | 51043804c40220ac498f76a20ca62d5042fe4a1ebb6d834650c6405cdf8e79a8 |
+| src.r3.syllabus.cs336 | institutional_course | [cs336 reviewed syllabus topics](https://cs336.stanford.edu/) | Stanford course site explicitly labelled Spring 2026 | bd57fae299fec60afedb5a22edb325a68107fa1af0cd83641695470587f7a4a7 |
+| src.r3.syllabus.cme295 | institutional_course | [cme295 reviewed syllabus topics](https://cme295.stanford.edu/syllabus/) | Stanford syllabus with dated Fall 2026 lectures | 7b8b59bea6b9e31e53cbd44a6a5410af72a3963c7bebce9ae8066e3d84c84061 |
+| src.r3.syllabus.cme296 | institutional_course | [cme296 reviewed syllabus topics](https://cme296.stanford.edu/syllabus/) | Dated Stanford syllabus linked from course home | 50dafe6cb2cf12579514f4619931e89327f3bcee341e9e27c2952c9690cf0f07 |
+| src.r3.syllabus.cs349e | course_staff_site | [cs349e reviewed syllabus topics](https://cs349e.github.io/) | External course site explicitly linked in official ExploreCourses description | e9a23ebbba5ae2d31fd77399c5880f2c21c4d3881c38c9e516fc725aff903048 |
+| src.r3.syllabus.cs329z | institutional_course | [cs329z reviewed syllabus topics](https://cs329z.stanford.edu/) | Stanford course site explicitly labelled Fall 2026 | b857b9b3616afba30c16708f11a1fe332912bb63a87371b0873d390e70c742b4 |
+| src.r3.syllabus.cs224v | institutional_course | [cs224v reviewed syllabus topics](https://web.stanford.edu/class/cs224v/schedule.html) | Linked dated Stanford schedule | a58c9ee88445f62e35fcd9d9a5caf80d93fed1805cd06e645fe65a77e20f59fc |
+| src.r3.syllabus.cs329a | institutional_course | [cs329a reviewed syllabus topics](https://cs329a.stanford.edu/) | Stanford course site explicitly labelled Autumn 2025 | 7669ce2a98bb7102255fdc63b700c2bc62294d163184536f27effd8708711d9a |
+| src.r3.syllabus.cs321m | institutional_course | [cs321m reviewed syllabus topics](https://aims.stanford.edu/cs321m) | Stanford AIMS course site explicitly labelled Spring 2026 | 439220af74b8f0a96f48ec0e5c6b7c8d47d8fd414dbcdac8f3a6aebec45c71a3 |
+| src.r3.syllabus.stats357 | faculty_site | [stats357 reviewed syllabus topics](https://tijana-zrnic.github.io/stats357/) | Instructor-authored site; course code, Spring 2026, instructor and cross-list match; Stanford faculty profile corroborates identity | 3eeb5390e25da963db24c3e2a6bf903dac409f67acd49ba4905a2dda908d2155 |
+| src.r3.syllabus.mse203 | course_staff_site | [mse203 reviewed syllabus topics](https://www.msande203.com/syllabus/) | Linked detailed syllabus on course-authored website | 74453a3cd3790d5b59cf6d7b18dbf30319e5a780f512bbed7d3b3888b4d9b81c |
+| src.r3.syllabus.cs146s | course_staff_site | [cs146s reviewed syllabus topics](https://themodernsoftware.dev/) | Course-authored site; code, quarter and lead instructor match official catalog; external hosting is explicit | ed02ea4c5a7340442e858e580f13fb69f66ea65dbd2f9e2aff05107c9942f0bf |
+| src.r3.syllabus.cs193v | institutional_course | [cs193v reviewed syllabus topics](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) | Stanford archived syllabus for the same Fall 2026 offering | 718fa755b66488772c9996470f861d7bec03c00c90575e9b33dcbda99ff7a094 |

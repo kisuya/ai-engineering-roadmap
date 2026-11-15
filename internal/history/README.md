@@ -4,7 +4,7 @@
 
 ## 기준 데이터와 최초 요청
 
-- `0.1.0/snapshot.json`부터 `0.7.0/snapshot.json`까지 보존한다. 각 파일은 당시 스키마와 메타데이터를 포함하며 현재 형식으로 덮어쓰지 않는다. 초기 `0.1.0/snapshot.json`은 조사 보고서의 비교 기준으로도 사용한다.
+- `0.1.0/snapshot.json`부터 `0.7.1/snapshot.json`까지 보존한다. 각 파일은 당시 스키마와 메타데이터를 포함하며 현재 형식으로 덮어쓰지 않는다. 초기 `0.1.0/snapshot.json`은 조사 보고서의 비교 기준으로도 사용한다.
 - [최초 요청](0.3.0/project-brief-original.md), [범용 역량 논의](0.4.0/education-vision-original.txt), [교육 설계 논의](0.4.0/education-extension-original.txt), [교육 생산 시스템의 의도](0.5.0/education-production-intent-original.txt)를 원형 그대로 보존한다.
 - [이전 문서 통합 기록](0.3.1/document-map.json)은 당시 경로의 기록이다. 해당 문서의 사본은 `document-snapshots.zip`에 있다.
 
@@ -27,3 +27,7 @@
 ## 이후 보관 기준
 
 데이터의 의미나 형식을 바꾸기 전에는 해당 버전 전체를 보존한다. 문서의 배치와 링크, 표현만 고칠 때에는 변경 이유를 CHANGELOG와 DECISIONS에 기록하며 문서 전체를 매번 복사하지 않는다. 임시 실행 파일과 재생성 가능한 캐시는 기준 데이터나 원문 근거로 취급하지 않는다.
+
+## Syllabus 학습 목차 추가
+
+0.7.1에는 학습 목차 개체를 추가하기 전의 데이터 전체와 스키마 및 파일 목록을 보존했다. [Syllabus 검토 기록](0.8.0/syllabus-review.json)에 13개 학기의 원문 URL과 응답 해시를 남겼다. CS146S는 Syllabus 탭을 열어 읽은 [표시 본문](0.8.0/cs146s-syllabus-dom.txt)을 보관했으며 HTML 응답 해시와 혼동하지 않는다. 강의계획의 주제 확인은 기존 구현 과제 및 교육 깊이 판정의 변경을 뜻하지 않는다.

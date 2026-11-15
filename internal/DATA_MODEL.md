@@ -1,4 +1,4 @@
-# 데이터 모델 v1.6.0
+# 데이터 모델 v1.7.0
 
 ## 설계 원칙
 
@@ -11,6 +11,8 @@ JSON을 기준 데이터로 사용한다. 지금 단계에는 DB, ORM을 추가�
 README와 `docs/`는 전체 지도, 분야별 상세와 커리큘럼, 품질 요건과 학습 안내를 제공한다. `internal/`에는 기준 데이터와 출처, 관리 문서와 강사 안내, 조사 보고서, 생성 도구와 검사, 필요한 이력을 모은다. 폴더 정리 단계에서는 데이터 0.6.2와 스키마 1.5.0, 모든 레코드와 ID를 유지했다. 0.7.0에서는 기존 데이터를 보존하며 교육 단위 개체를 추가했다.
 
 출처와 근거는 `internal/data/evidence/stanford/`에 합쳤다. 기준 JSON 24개와 이전 데이터 및 최초 요청 14개의 SHA256을 이전 위치의 파일과 대조했다. 위치 변경 기록과 중간 문서 및 조사 원문의 보관 방식은 [이력 보관 기준](history/README.md)에 있다.
+
+0.8.0에서는 기존 분류와 검증 판정을 유지하며 학습 목차용 Study Step 개체를 추가했다. 기준 JSON은 26개이고 스키마는 1.7.0이다.
 
 ## 개체와 저장 위치
 
@@ -31,6 +33,7 @@ README와 `docs/`는 전체 지도, 분야별 상세와 커리큘럼, 품질 요
 | Learning Pathways | `internal/data/roadmaps/pathways.json` | 역할, 입학 수준, 모듈, Q, 도메인, 수료 기준 |
 | Curriculum Modules | `internal/data/modules/modules.json` | competency 목표, 참고 offering, 선수 진단, 자료 근거, 실습, 평가, 시간 추정 |
 | Content Units | `internal/data/education/content_units.json` | 재사용할 주제별 목표와 해설, 실습안, 자료의 확인 범위와 교육 배치 |
+| Study Steps | `internal/data/education/study_steps.json` | 분야별 학습 목차, 세부 주제와 기술 및 본문 연결, 학기별 Syllabus 근거 |
 | Gaps | `internal/data/gaps/gaps.json` | 범위가 명시된 부족, 미확인, 자체 보강 제안 |
 | Research Issues | `internal/data/research_issues.json` | 불일치, 미해결 쟁점, 다음 검증 행동 |
 | Research Reviews | `internal/data/research_reviews.json` | 쟁점별 재확인, 강의별 자료 검토, 시도 결과, 남은 질문 |
@@ -234,3 +237,11 @@ validate는 기준 데이터 검사 뒤 현재 Markdown 문서와 SVG의 로컬 
 세부 영역은 Area.parent_id의 분류를 유지하고 교육 단위는 primary_area_id로 묶는다. 분야별 첫 화면에서 Content Unit.name과 summary를 보여주고 제목은 공통 본문으로 연결한다. 해당 영역에 주 본문이 없으면 기존 technology_ids의 교집합으로 연결된 주제를 안내하고 기술별 상세로 연결한다. 빈 영역에 새 커버리지나 교육 내용을 추정해 넣지 않는다.
 
 원문 예시는 Content Unit.coverage_ids 중 대상 기술이 해당 단위에 포함되고 evidence_supported 및 published인 행만 사용한다. 기술 참조 순서를 우선하고 같은 기술에서는 필수 여부와 깊이 순으로 한 행을 고른다. 이는 탐색용 예시의 선택이며 필수 교재 지정이나 새 커버리지 판정이 아니다. 선택한 행의 모든 evidence URL과 locator를 연결하고 대상 기술, 원 강의의 수준과 참여 조건을 표시한다. 원문의 필수 여부를 우리 과정의 의무로 바꾸지 않는다. 예정 자료는 별도 본문에서 유지하며 미리보기로 승격하지 않는다. 기존 기술 지도와 requires 표, 권장 단계와 프로젝트는 하단 details에 보존한다.
+
+## Syllabus에서 도출한 학습 목차
+
+Study Step은 area_id, order, name, summary, content_unit_ids와 topics를 갖는다. area_id는 F1/F2 또는 T1~T6이고 order는 해당 분야 안의 권장 정리 순서다. basis=curriculum_design_proposal로 실제 분류 및 기술 선수관계와 구분한다. 기존 39개 Content Unit의 본문과 실습은 복제하거나 수정하지 않는다.
+
+각 topic에는 안정 ID와 이름, technology_ids 및 source_refs를 둔다. source_ref는 같은 Offering의 verified Evidence를 참조하며 명시된 강의 날짜 scheduled_for와 목차 등재 또는 예정 상태 availability를 보존한다. 강의 식별용 카탈로그나 논문 목록만으로 세부 항목을 만들지 않는다. 목차의 명시 여부를 확인한 새 Evidence의 지원 깊이는 L1이며 기존 Coverage에 L2/L3 판정을 추가하거나 필수 과제를 추론하지 않는다.
+
+분야별 입구에서는 Step과 세부 항목을 먼저 보여주고 상세의 안정 anchor로 연결한다. 상세는 전체 분류를 별도로 안내한 뒤 각 Step의 기술, 기존 설명과 실습, 해당 학기의 원문 위치를 보여준다. Step의 순서는 requires나 recommended_before에 복사하지 않는다. 같은 학기의 교수자와 선수조건 및 과제 설명은 기존 강의 안내에 유지한다.

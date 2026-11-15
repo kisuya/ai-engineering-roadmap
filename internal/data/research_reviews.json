@@ -714,5 +714,526 @@
       "coverage.0157",
       "coverage.0158"
     ]
+  },
+  {
+    "id": "review.r3.syllabus.cs224n",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs224n",
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs224n.word",
+      "ev.r3.syllabus.cs224n.nn",
+      "ev.r3.syllabus.cs224n.rnn",
+      "ev.r3.syllabus.cs224n.transformer",
+      "ev.r3.syllabus.cs224n.pretrain",
+      "ev.r3.syllabus.cs224n.post",
+      "ev.r3.syllabus.cs224n.peft",
+      "ev.r3.syllabus.cs224n.tokens",
+      "ev.r3.syllabus.cs224n.interpret",
+      "ev.r3.syllabus.cs224n.impacts",
+      "ev.r3.syllabus.cs224n.multi"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs336",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs336",
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs336.resources",
+      "ev.r3.syllabus.cs336.arch",
+      "ev.r3.syllabus.cs336.gpu",
+      "ev.r3.syllabus.cs336.parallel",
+      "ev.r3.syllabus.cs336.scaling",
+      "ev.r3.syllabus.cs336.data",
+      "ev.r3.syllabus.cs336.rlvr",
+      "ev.r3.syllabus.cs336.multi",
+      "ev.r3.syllabus.cs336.a1"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://cs336.stanford.edu/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cme295",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cme295",
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cme295.1",
+      "ev.r3.syllabus.cme295.2",
+      "ev.r3.syllabus.cme295.3",
+      "ev.r3.syllabus.cme295.4",
+      "ev.r3.syllabus.cme295.5",
+      "ev.r3.syllabus.cme295.6",
+      "ev.r3.syllabus.cme295.7",
+      "ev.r3.syllabus.cme295.8"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://cme295.stanford.edu/syllabus/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cme296",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cme296",
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cme296.1",
+      "ev.r3.syllabus.cme296.2",
+      "ev.r3.syllabus.cme296.3",
+      "ev.r3.syllabus.cme296.4",
+      "ev.r3.syllabus.cme296.5",
+      "ev.r3.syllabus.cme296.6",
+      "ev.r3.syllabus.cme296.7",
+      "ev.r3.syllabus.cme296.8"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://cme296.stanford.edu/syllabus/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs349e",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs349e",
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs349e.quant",
+      "ev.r3.syllabus.cs349e.serving",
+      "ev.r3.syllabus.cs349e.hardware",
+      "ev.r3.syllabus.cs349e.cache",
+      "ev.r3.syllabus.cs349e.kernels",
+      "ev.r3.syllabus.cs349e.compilers",
+      "ev.r3.syllabus.cs349e.agent-kernels"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://cs349e.github.io/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs329z",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs329z",
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs329z.builders",
+      "ev.r3.syllabus.cs329z.rag",
+      "ev.r3.syllabus.cs329z.tools",
+      "ev.r3.syllabus.cs329z.frameworks",
+      "ev.r3.syllabus.cs329z.patterns",
+      "ev.r3.syllabus.cs329z.memory",
+      "ev.r3.syllabus.cs329z.multi",
+      "ev.r3.syllabus.cs329z.optimize",
+      "ev.r3.syllabus.cs329z.data",
+      "ev.r3.syllabus.cs329z.quality",
+      "ev.r3.syllabus.cs329z.eval",
+      "ev.r3.syllabus.cs329z.judge",
+      "ev.r3.syllabus.cs329z.safety",
+      "ev.r3.syllabus.cs329z.personal"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://cs329z.stanford.edu/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs224v",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs224v",
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs224v.curation",
+      "ev.r3.syllabus.cs224v.smt",
+      "ev.r3.syllabus.cs224v.rag",
+      "ev.r3.syllabus.cs224v.graph",
+      "ev.r3.syllabus.cs224v.research",
+      "ev.r3.syllabus.cs224v.hybrid",
+      "ev.r3.syllabus.cs224v.state",
+      "ev.r3.syllabus.cs224v.vision",
+      "ev.r3.syllabus.cs224v.long",
+      "ev.r3.syllabus.cs224v.context"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://web.stanford.edu/class/cs224v/schedule.html",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs329a",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs329a",
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs329a.compute",
+      "ev.r3.syllabus.cs329a.verifiers",
+      "ev.r3.syllabus.cs329a.feedback",
+      "ev.r3.syllabus.cs329a.planning",
+      "ev.r3.syllabus.cs329a.rl",
+      "ev.r3.syllabus.cs329a.evolution",
+      "ev.r3.syllabus.cs329a.search",
+      "ev.r3.syllabus.cs329a.code",
+      "ev.r3.syllabus.cs329a.memory",
+      "ev.r3.syllabus.cs329a.long",
+      "ev.r3.syllabus.cs329a.robotics"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://cs329a.stanford.edu/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs321m",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs321m",
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs321m.models",
+      "ev.r3.syllabus.cs321m.sample",
+      "ev.r3.syllabus.cs321m.noise",
+      "ev.r3.syllabus.cs321m.validity",
+      "ev.r3.syllabus.cs321m.governance",
+      "ev.r3.syllabus.cs321m.redteam",
+      "ev.r3.syllabus.cs321m.incentives"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://aims.stanford.edu/cs321m",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.stats357",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.stats357",
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.stats357.splits",
+      "ev.r3.syllabus.stats357.overfit",
+      "ev.r3.syllabus.stats357.validity",
+      "ev.r3.syllabus.stats357.shift",
+      "ev.r3.syllabus.stats357.calibration",
+      "ev.r3.syllabus.stats357.inference",
+      "ev.r3.syllabus.stats357.attribution"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://tijana-zrnic.github.io/stats357/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.mse203",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.mse203",
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.mse203.1",
+      "ev.r3.syllabus.mse203.2",
+      "ev.r3.syllabus.mse203.3",
+      "ev.r3.syllabus.mse203.4",
+      "ev.r3.syllabus.mse203.5",
+      "ev.r3.syllabus.mse203.6",
+      "ev.r3.syllabus.mse203.7",
+      "ev.r3.syllabus.mse203.8",
+      "ev.r3.syllabus.mse203.9",
+      "ev.r3.syllabus.mse203.10",
+      "ev.r3.syllabus.mse203.onboarding"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://www.msande203.com/syllabus/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs146s",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs146s",
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs146s.1",
+      "ev.r3.syllabus.cs146s.2",
+      "ev.r3.syllabus.cs146s.3",
+      "ev.r3.syllabus.cs146s.4",
+      "ev.r3.syllabus.cs146s.5",
+      "ev.r3.syllabus.cs146s.6",
+      "ev.r3.syllabus.cs146s.7",
+      "ev.r3.syllabus.cs146s.8",
+      "ev.r3.syllabus.cs146s.9",
+      "ev.r3.syllabus.cs146s.10"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://themodernsoftware.dev/",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Syllabus tab visible DOM captured"
+      }
+    ],
+    "related_coverage_ids": []
+  },
+  {
+    "id": "review.r3.syllabus.cs193v",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "review_type": "course",
+    "subject_id": "course.stanford.cs193v",
+    "offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "reviewed_at": "2026-11-15",
+    "result": "expanded",
+    "evidence_ids": [
+      "ev.r3.syllabus.cs193v.foundations",
+      "ev.r3.syllabus.cs193v.design",
+      "ev.r3.syllabus.cs193v.web",
+      "ev.r3.syllabus.cs193v.team",
+      "ev.r3.syllabus.cs193v.security"
+    ],
+    "findings": [
+      "같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.",
+      "주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.",
+      "학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다."
+    ],
+    "remaining_questions": [
+      "목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다."
+    ],
+    "attempts": [
+      {
+        "url": "https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus",
+        "http_status": 200,
+        "outcome": "read",
+        "notes": "Read course schedule and topic descriptions; no assignment depth inference"
+      }
+    ],
+    "related_coverage_ids": []
   }
 ]

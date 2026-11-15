@@ -100,9 +100,11 @@ class PartNavigationTests(unittest.TestCase):
                 if unit['primary_area_id'].split('.')[0] == aid:
                     self.assertIn(unit['name'], visible)
                     self.assertIn('#' + unit['id'].replace('.', '-'), visible)
-                    row = preview_coverage(self.data, unit)
-                    if row:
-                        self.assertIn(preview_source_text(self.data, row), visible)
+            for step in [s for s in self.data.get('study_step', []) if s['area_id'] == aid]:
+                self.assertIn(step['name'], visible)
+                for topic in step['topics']:
+                    self.assertIn(topic['name'], visible)
+                    self.assertIn('id="' + topic['id'].replace('.', '-') + '"', visible)
 
     def test_material_preview_never_promotes_pending_or_unrelated_coverage(self):
         data = copy.deepcopy(self.data)

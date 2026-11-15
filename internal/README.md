@@ -55,6 +55,8 @@ AI Education Roadmap은 전문가의 지식과 실제 강의 경험을 검증 �
 
 표현 참고로 [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap)과 연결된 [RAG 해설](https://outcomeschool.com/blog/retrieval-augmented-generation-rag), [메모리 해설](https://outcomeschool.com/blog/ai-agent-memory)을 2026-11-15에 읽었다. 주제에서 독립적인 설명 본문으로 이어지는 탐색 방식만 참고했다. 해당 사이트의 순서나 기술 주장을 검증된 강의 커버리지의 근거로 등록하지 않았다.
 
+Syllabus에서 도출한 학습 목차는 `internal/data/education/study_steps.json`에서 관리한다. 여섯 트랙과 두 기반에 53개 Step과 224개 세부 주제를 두고 분야별 첫 화면에서 공부할 내용을 먼저 보여준다. 각 주제는 기존 기술과 설명 및 실습, 같은 학기의 Syllabus 근거로 이어진다. 이 목차는 자료의 내용을 학습 항목으로 재구성한 설계이며 기존 구현 과제의 검증 범위나 학습자 성취를 늘리지 않는다.
+
 ## 시스템의 여섯 역할
 
 | 역할 | 산출물과 책임 |

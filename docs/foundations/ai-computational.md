@@ -4,66 +4,66 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 주제 제목에서 설명과 실습으로, 원문 링크에서 참고 강의의 자료로 바로 이동할 수 있습니다.
 
-<a id="study-area-f1-1"></a>
+## 세부 영역
 
-## Mathematics & Statistics
+- <a id="study-area-f1-1"></a>[Mathematics & Statistics](../topics/TECHNOLOGY_CATALOG.md#area-f1-1): 벡터와 미분, 확률과 통계, 최적화와 정보이론으로 AI의 계산과 불확실성을 다룬다.
+- <a id="study-area-f1-2"></a>[Algorithms & Artificial Intelligence](../topics/TECHNOLOGY_CATALOG.md#area-f1-2): 자료구조와 알고리즘, 상태 공간 탐색, 논리와 확률적 추론을 다룬다.
+- <a id="study-area-f1-3"></a>[Machine Learning & Neural Foundations](../topics/TECHNOLOGY_CATALOG.md#area-f1-3): Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작을 다룬다.
+- <a id="study-area-f1-4"></a>[Numerical Methods](../topics/TECHNOLOGY_CATALOG.md#area-f1-4): 연속 과정과 미분방정식을 수치적으로 계산하고 근사 오차를 다룬다.
 
-벡터와 미분, 확률과 통계, 최적화와 정보이론으로 AI의 계산과 불확실성을 다룬다.
+## 학습할 내용
 
-- [역전파와 신경망 실험](../topics/README.md#content-neural-foundations)
+Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.
 
-- [Linear Algebra](../topics/TECHNOLOGY_CATALOG.md#tech-linear-algebra)
-- [Multivariable Calculus](../topics/TECHNOLOGY_CATALOG.md#tech-calculus)
-- [Probability](../topics/TECHNOLOGY_CATALOG.md#tech-probability)
-- [Statistics & Inference](../topics/TECHNOLOGY_CATALOG.md#tech-statistics)
-- [Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-optimization)
-- [Information Theory](../topics/TECHNOLOGY_CATALOG.md#tech-information-theory)
+1. [신경망과 역전파](#study-f1-neural)
+2. [Language Model의 동작](#study-f1-language-models)
 
-<a id="study-area-f1-2"></a>
-
-## Algorithms & Artificial Intelligence
-
-자료구조와 알고리즘, 상태 공간 탐색, 논리와 확률적 추론을 다룬다.
-
-- [Algorithms & Data Structures](../topics/TECHNOLOGY_CATALOG.md#tech-algorithms)
-- [Artificial Intelligence & Search](../topics/TECHNOLOGY_CATALOG.md#tech-ai-search)
-- [Logic & Probabilistic Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-logic)
-
-기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
-
-<a id="study-area-f1-3"></a>
-
-## Machine Learning & Neural Foundations
-
-Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작을 다룬다.
+<a id="study-f1-neural"></a>
 
 <a id="study-content-neural-foundations"></a>
 
-### [역전파와 신경망 실험](../topics/README.md#content-neural-foundations)
+### Step 1. 신경망과 역전파
 
-손실, 미분과 역전파를 작은 신경망 실험으로 연결한다.
+행렬 연산과 미분을 신경망의 계산 및 파라미터 갱신으로 연결한다.
 
-- 원문 자료 예: [CS 224N 2026 겨울: A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) (Multivariable Calculus, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-f1-neural-vectors"></a>[벡터와 행렬 연산, 벡터화](../topics/TECHNOLOGY_CATALOG.md#tech-calculus) / [Neural Networks & Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks)
+- <a id="topic-f1-neural-backprop"></a>[계산 그래프와 Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-calculus) / [Neural Networks & Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks)
+- <a id="topic-f1-neural-gradients"></a>[RNN과 기울기 소실 문제](../topics/TECHNOLOGY_CATALOG.md#tech-deep-learning)
+- <a id="topic-f1-neural-torch"></a>[PyTorch로 신경망 계산하기](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks)
+
+**설명과 실습**: [역전파와 신경망 실험](../topics/README.md#content-neural-foundations)
+
+**강의에서 볼 부분**
+
+- [CS 224N 2026 겨울: Jan 13: Backpropagation and Neural Network Basics; Jan 16: PyTorch Tutorial Session](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CS 224N 2026 겨울: Jan 15: Language Models and RNNs](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CS 336 2026 봄: Lecture 2: PyTorch, FLOPs, memory, arithmetic intensity](https://cs336.stanford.edu/)
+
+<a id="study-f1-language-models"></a>
 
 <a id="study-content-llm-foundations"></a>
 
-### [LLM의 동작과 활용의 경계](../topics/README.md#content-llm-foundations)
+### Step 2. Language Model의 동작
 
-토큰 예측과 문맥, 샘플링을 이해하고 모델 훈련과 API 활용을 구분한다.
+문장 생성의 원리와 모델 활용의 범위를 살펴본다.
 
-- 원문 자료 예: [CME 295 2026 가을: Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (LLM Fundamentals, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-f1-language-models-next-token"></a>[Language Modeling과 다음 토큰 예측](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals)
+- <a id="topic-f1-language-models-pipeline"></a>[Pretraining과 Post-training의 역할](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals)
+- <a id="topic-f1-language-models-inference"></a>[추론 실행과 Test-time Compute](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals)
+- <a id="topic-f1-language-models-limits"></a>[Hallucination과 모델을 활용할 때의 한계](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-f1-3)
+**설명과 실습**: [LLM의 동작과 활용의 경계](../topics/README.md#content-llm-foundations)
 
-<a id="study-area-f1-4"></a>
+**강의에서 볼 부분**
 
-## Numerical Methods
+- [CS 224N 2026 겨울: Jan 15: Language Models and RNNs](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CME 295 2026 가을: Lecture 2: Large Language Models](https://cme295.stanford.edu/syllabus/)
+- [CS 329Z 2026 가을: Sep 28: LLMs for Builders](https://cs329z.stanford.edu/)
+- [CS 329A 2025 가을: Sep 26: Test-time Compute Scaling](https://cs329a.stanford.edu/)
+- [CS 224V 2026 가을: Oct 19: How to RAG without hallucination (WikiChat)](https://web.stanford.edu/class/cs224v/schedule.html)
+- [MS&E 203 2026 가을: Week 1: Why AI Products Are Different](https://www.msande203.com/syllabus/)
 
-연속 과정과 미분방정식을 수치적으로 계산하고 근사 오차를 다룬다.
-
-- [Numerical Methods & Differential Equations](../topics/TECHNOLOGY_CATALOG.md#tech-numerical-methods)
-
-기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
 <details>
 <summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>

@@ -6,83 +6,149 @@
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
-<a id="study-area-t3-1"></a>
+## 세부 영역
 
-## Compute & Training Systems
+- <a id="study-area-t3-1"></a>[Compute & Training Systems](../topics/TECHNOLOGY_CATALOG.md#area-t3-1): GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 다룬다.
+- <a id="study-area-t3-2"></a>[Serving & Decoding](../topics/TECHNOLOGY_CATALOG.md#area-t3-2): 모델 요청 처리와 분산 추론, 토큰 생성과 캐시, 디코딩 실행을 다룬다.
+- <a id="study-area-t3-3"></a>[Kernels & Compression](../topics/TECHNOLOGY_CATALOG.md#area-t3-3): 모델과 연산의 압축, GPU 커널과 컴파일러, 성능 측정과 최적화를 다룬다.
+- <a id="study-area-t3-4"></a>[Infrastructure & Operations](../topics/TECHNOLOGY_CATALOG.md#area-t3-4): GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비용을 다룬다.
 
-GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 다룬다.
+## 학습할 내용
 
-<a id="study-content-distributed-training"></a>
+Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.
 
-### [분산 훈련과 체크포인트](../topics/README.md#content-distributed-training)
+1. [GPU 계산과 성능 모델](#study-t3-hardware)
+2. [GPU Kernel과 Attention 최적화](#study-t3-kernels)
+3. [분산 훈련과 모델 상태](#study-t3-distributed)
+4. [모델 서빙과 KV Cache](#study-t3-serving)
+5. [Speculative Decoding](#study-t3-speculative)
+6. [양자화와 AI Compiler](#study-t3-compilers)
 
-여러 장치의 계산과 상태를 조율하고 중단 뒤 복구를 확인한다.
-
-- 원문 자료 예: [CS 336 2026 봄: Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) (Distributed Training Systems, 원 강의 L3 구현 요구, 필수)
-
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t3-1)
-
-<a id="study-area-t3-2"></a>
-
-## Serving & Decoding
-
-모델 요청 처리와 분산 추론, 토큰 생성과 캐시, 디코딩 실행을 다룬다.
-
-<a id="study-content-serving-cache"></a>
-
-### [모델 서빙, Prefill/Decode와 KV Cache](../topics/README.md#content-serving-cache)
-
-모델 요청의 처리 경로와 생성 단계, 캐시 및 분산 실행의 선택을 살펴본다.
-
-- 원문 자료 예: [CS 349E 2026 가을: Lectures 3–15](https://cs349e.github.io/); [CS 349E 2026 가을: Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/); [CS 349E 2026 가을: Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) (Model Serving, 원 강의 L2 원리 설명, 필수)
-
-<a id="study-content-speculative-decoding"></a>
-
-### [Speculative Decoding의 후보와 검증](../topics/README.md#content-speculative-decoding)
-
-후보 생성과 목표 모델의 검증을 나눠 생성 속도의 변화를 검토한다.
-
-- 원문 자료 예: [CS 349E 2026 가을: Lectures 3–15](https://cs349e.github.io/); [CS 349E 2026 가을: Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/); [CS 349E 2026 가을: Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) (Speculative Decoding, 원 강의 L2 원리 설명, 필수)
-
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t3-2)
-
-<a id="study-area-t3-3"></a>
-
-## Kernels & Compression
-
-모델과 연산의 압축, GPU 커널과 컴파일러, 성능 측정과 최적화를 다룬다.
+<a id="study-t3-hardware"></a>
 
 <a id="study-content-gpu-kernels"></a>
 
-### [GPU 계산, 커널과 성능 측정](../topics/README.md#content-gpu-kernels)
+### Step 1. GPU 계산과 성능 모델
 
-실행 병목을 측정하고 GPU 커널의 정확성과 성능을 함께 확인한다.
+하드웨어의 연산량과 메모리 대역폭으로 성능을 해석한다.
 
-- 원문 자료 예: [CS 349E 2026 가을: Lectures 3–15](https://cs349e.github.io/); [CS 349E 2026 가을: Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) (GPU & Parallel Computing, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-t3-hardware-devices"></a>[GPU와 TPU, Hardware Engine](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-computing)
+- <a id="topic-t3-hardware-roofline"></a>[Arithmetic Intensity와 Roofline 관점](../topics/TECHNOLOGY_CATALOG.md#tech-profiling)
+- <a id="topic-t3-hardware-accounting"></a>[FLOPs, Memory와 자원 사용량 계산](../topics/TECHNOLOGY_CATALOG.md#tech-profiling)
+- <a id="topic-t3-hardware-benchmark"></a>[Profiling과 Benchmarking](../topics/TECHNOLOGY_CATALOG.md#tech-profiling)
+
+**설명과 실습**: [GPU 계산, 커널과 성능 측정](../topics/README.md#content-gpu-kernels)
+
+**강의에서 볼 부분**
+
+- [CS 336 2026 봄: Lectures 5–6: GPUs, TPUs, kernels and Triton](https://cs336.stanford.edu/)
+- [CS 349E 2026 가을: Lectures 7–8: Modelling Hardware Performance and Hardware Engines](https://cs349e.github.io/)
+- [CS 336 2026 봄: Lecture 2: PyTorch, FLOPs, memory, arithmetic intensity](https://cs336.stanford.edu/)
+
+<a id="study-t3-kernels"></a>
+
+### Step 2. GPU Kernel과 Attention 최적화
+
+계산과 메모리 이동을 줄이는 Kernel의 구조를 공부한다.
+
+- <a id="topic-t3-kernels-triton"></a>[Triton과 Kernel Programming](../topics/TECHNOLOGY_CATALOG.md#tech-triton)
+- <a id="topic-t3-kernels-layouts"></a>[CuTe Layout과 Tensor 배치](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels)
+- <a id="topic-t3-kernels-flash"></a>[FlashAttention과 IO-aware 계산](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels)
+- <a id="topic-t3-kernels-fusion"></a>[Kernel Fusion과 Megakernel](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels)
+- <a id="topic-t3-kernels-agents"></a>[Agentic Kernel Generation](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels) (예정 강의 주제)
+
+**설명과 실습**: [GPU 계산, 커널과 성능 측정](../topics/README.md#content-gpu-kernels)
+
+**강의에서 볼 부분**
+
+- [CS 336 2026 봄: Lectures 5–6: GPUs, TPUs, kernels and Triton](https://cs336.stanford.edu/)
+- [CS 349E 2026 가을: Lectures 11–12: Kernel Languages and Kernel Optimization Techniques](https://cs349e.github.io/)
+- [CME 295 2026 가을: Lecture 5: LLM systems](https://cme295.stanford.edu/syllabus/)
+- [CS 349E 2026 가을: Lecture 16: Agentic Kernel Generation](https://cs349e.github.io/) (예정)
+
+<a id="study-t3-distributed"></a>
+
+<a id="study-content-distributed-training"></a>
+
+### Step 3. 분산 훈련과 모델 상태
+
+여러 장치로 모델 계산과 훈련 상태를 나눈다.
+
+- <a id="topic-t3-distributed-parallelism"></a>[분산 훈련의 Parallelism](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-training)
+- <a id="topic-t3-distributed-sharding"></a>[Sharding과 계산 그래프의 분할](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-training)
+- <a id="topic-t3-distributed-state"></a>[훈련 Loop와 모델 및 Optimizer 상태 저장](../topics/TECHNOLOGY_CATALOG.md#tech-training-checkpointing)
+
+**설명과 실습**: [분산 훈련과 체크포인트](../topics/README.md#content-distributed-training)
+
+**강의에서 볼 부분**
+
+- [CS 336 2026 봄: Lectures 7–8: Parallelism](https://cs336.stanford.edu/)
+- [CME 295 2026 가을: Lecture 5: LLM systems](https://cme295.stanford.edu/syllabus/)
+- [CS 349E 2026 가을: Lectures 14–15: ML Compilers - Frontends and Kernel Generation](https://cs349e.github.io/)
+- [CS 336 2026 봄: Assignment 1 Sections 1–2: BPE, Unicode encodings, subword tokenization, PDF 1, 3, 4, 5, 6, 7, 8, 9쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
+
+<a id="study-t3-serving"></a>
+
+<a id="study-content-serving-cache"></a>
+
+### Step 4. 모델 서빙과 KV Cache
+
+요청 처리와 토큰 생성, 캐시를 통해 추론 실행을 구성한다.
+
+- <a id="topic-t3-serving-prefill"></a>[Prefill과 Autoregressive Decode](../topics/TECHNOLOGY_CATALOG.md#tech-prefill-decode)
+- <a id="topic-t3-serving-cache"></a>[KV Cache와 PagedAttention](../topics/TECHNOLOGY_CATALOG.md#tech-kv-cache)
+- <a id="topic-t3-serving-distributed"></a>[Distributed Serving과 Disaggregation](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-inference)
+- <a id="topic-t3-serving-scheduling"></a>[동시 요청과 생성 스케줄링](../topics/TECHNOLOGY_CATALOG.md#tech-model-serving)
+- <a id="topic-t3-serving-tradeoffs"></a>[Latency, Throughput과 Hardware Trade-off](../topics/TECHNOLOGY_CATALOG.md#tech-model-serving)
+
+**설명과 실습**: [모델 서빙, Prefill/Decode와 KV Cache](../topics/README.md#content-serving-cache)
+
+**강의에서 볼 부분**
+
+- [CS 349E 2026 가을: Lectures 4–6: Distributed/disaggregated serving and autoregressive decode](https://cs349e.github.io/)
+- [CS 349E 2026 가을: Lecture 10: KV Cache Management](https://cs349e.github.io/)
+- [CME 295 2026 가을: Lecture 5: LLM systems](https://cme295.stanford.edu/syllabus/)
+- [CS 349E 2026 가을: Lectures 7–8: Modelling Hardware Performance and Hardware Engines](https://cs349e.github.io/)
+
+<a id="study-t3-speculative"></a>
+
+<a id="study-content-speculative-decoding"></a>
+
+### Step 5. Speculative Decoding
+
+후보 토큰을 만들고 검증하는 추론 실행을 공부한다.
+
+- <a id="topic-t3-speculative-draft"></a>[Draft Model의 후보 생성과 Target 검증](../topics/TECHNOLOGY_CATALOG.md#tech-speculative-decoding)
+- <a id="topic-t3-speculative-tradeoff"></a>[생성 품질과 속도 향상의 조건](../topics/TECHNOLOGY_CATALOG.md#tech-speculative-decoding)
+
+**설명과 실습**: [Speculative Decoding의 후보와 검증](../topics/README.md#content-speculative-decoding)
+
+**강의에서 볼 부분**
+
+- [CS 349E 2026 가을: Lectures 4–6: Distributed/disaggregated serving and autoregressive decode](https://cs349e.github.io/)
+- [CME 295 2026 가을: Lecture 5: LLM systems](https://cme295.stanford.edu/syllabus/)
+
+<a id="study-t3-compilers"></a>
 
 <a id="study-content-quantization-compilers"></a>
 
-### [양자화와 컴파일러](../topics/README.md#content-quantization-compilers)
+### Step 6. 양자화와 AI Compiler
 
-양자화와 컴파일러가 다루는 문제를 구분하고 추가로 확인할 자료를 정한다.
+모델 표현과 실행 그래프, Kernel 생성을 최적화한다.
 
-주제 개요와 참고 자료를 제공합니다.
+- <a id="topic-t3-compilers-quantization"></a>[Quantization의 정밀도와 정확도](../topics/TECHNOLOGY_CATALOG.md#tech-quantization)
+- <a id="topic-t3-compilers-sparsity"></a>[Sparsity와 연산 절감](../topics/TECHNOLOGY_CATALOG.md#tech-quantization)
+- <a id="topic-t3-compilers-frontends"></a>[PyTorch 2와 Graph Compilation](../topics/TECHNOLOGY_CATALOG.md#tech-ai-compilers)
+- <a id="topic-t3-compilers-lowering"></a>[MLIR과 Kernel Generation](../topics/TECHNOLOGY_CATALOG.md#tech-ai-compilers)
 
-- 원문 자료 예: [CS 349E 2026 가을: Lectures 3–15](https://cs349e.github.io/) (Quantization, 원 강의 L1 소개, 필수)
+**설명과 실습**: [양자화와 컴파일러](../topics/README.md#content-quantization-compilers)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t3-3)
+**강의에서 볼 부분**
 
-<a id="study-area-t3-4"></a>
+- [CS 349E 2026 가을: Lecture 3: Accuracy, Quantization, and Sparsity](https://cs349e.github.io/)
+- [CS 349E 2026 가을: Lectures 14–15: ML Compilers - Frontends and Kernel Generation](https://cs349e.github.io/)
 
-## Infrastructure & Operations
-
-GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비용을 다룬다.
-
-- [GPU Cluster Infrastructure](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-clusters)
-- [Capacity & SLO Management](../topics/TECHNOLOGY_CATALOG.md#tech-capacity-management)
-- [Inference Cost Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-inference-economics)
-
-기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
 <a id="courses"></a>
 

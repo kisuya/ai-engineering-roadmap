@@ -6,50 +6,117 @@
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
-<a id="study-area-t6-1"></a>
+## 세부 영역
 
-## Opportunity & Discovery
+- <a id="study-area-t6-1"></a>[Opportunity & Discovery](../topics/TECHNOLOGY_CATALOG.md#area-t6-1): AI 적용 기회를 찾고 사용자 조사로 문제의 범위와 성공 기준을 구체화한다.
+- <a id="study-area-t6-2"></a>[AI Product Development](../topics/TECHNOLOGY_CATALOG.md#area-t6-2): AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의 평가를 다룬다.
+- <a id="study-area-t6-3"></a>[Transformation & Economics](../topics/TECHNOLOGY_CATALOG.md#area-t6-3): 업무 흐름과 조직을 재설계하고 AI 도입과 변화 관리, 비용과 효과를 다룬다.
 
-AI 적용 기회를 찾고 사용자 조사로 문제의 범위와 성공 기준을 구체화한다.
+## 학습할 내용
+
+Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.
+
+1. [AI 문제 발견과 적용 판단](#study-t6-discovery)
+2. [제품 설계와 프로토타입](#study-t6-prototype)
+3. [제품 효과와 실패 사례](#study-t6-product-eval)
+4. [책임 있는 제품과 출시 판단](#study-t6-release)
+5. [AI-native 업무와 조직](#study-t6-adoption)
+
+<a id="study-t6-discovery"></a>
 
 <a id="study-content-discovery"></a>
 
-### [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
+### Step 1. AI 문제 발견과 적용 판단
 
-사용자의 작업을 조사해 AI 적용의 필요성과 성공 기준을 구체화한다.
+사용자 문제와 AI의 적합성을 먼저 구체화한다.
 
-- 원문 자료 예: [MS&E 203 2026 가을: Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) (AI Opportunity Discovery, 원 강의 L3 구현 요구, 필수)
+- <a id="topic-t6-discovery-fit"></a>[AI-fit과 확률적 시스템의 Trade-off](../topics/TECHNOLOGY_CATALOG.md#tech-opportunity-discovery)
+- <a id="topic-t6-discovery-needs"></a>[사용자 인터뷰와 Jobs-to-be-done](../topics/TECHNOLOGY_CATALOG.md#tech-user-research)
+- <a id="topic-t6-discovery-brief"></a>[Discovery Brief와 문제 정의](../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t6-1)
+**설명과 실습**: [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
 
-<a id="study-area-t6-2"></a>
+**강의에서 볼 부분**
 
-## AI Product Development
+- [MS&E 203 2026 가을: Week 1: Why AI Products Are Different](https://www.msande203.com/syllabus/)
+- [MS&E 203 2026 가을: Week 2: Product Discovery in the Age of AI](https://www.msande203.com/syllabus/)
 
-AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의 평가를 다룬다.
+<a id="study-t6-prototype"></a>
 
 <a id="study-content-product"></a>
 
-### [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
+### Step 2. 제품 설계와 프로토타입
 
-작동하는 프로토타입을 사용자와 평가 근거로 검토하고 출시 판단의 범위를 정한다.
+작동하는 작은 제품을 만들고 개선할 지점을 선택한다.
 
-- 원문 자료 예: [MS&E 203 2026 가을: Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) (AI Product Engineering & Prototyping, 원 강의 L3 구현 요구, 필수)
+- <a id="topic-t6-prototype-prototype"></a>[Working Prototype과 기술 선택](../topics/TECHNOLOGY_CATALOG.md#tech-product-engineering)
+- <a id="topic-t6-prototype-levers"></a>[Prompt, Retrieval, Scaffolding과 Fine-tuning의 선택](../topics/TECHNOLOGY_CATALOG.md#tech-product-design)
+- <a id="topic-t6-prototype-interaction"></a>[Human-AI Interaction과 정성적 사용자 경험](../topics/TECHNOLOGY_CATALOG.md#tech-human-ai-interaction)
+- <a id="topic-t6-prototype-research"></a>[Diary Study와 Synthetic User의 한계](../topics/TECHNOLOGY_CATALOG.md#tech-user-research)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t6-2)
+**설명과 실습**: [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
 
-<a id="study-area-t6-3"></a>
+**강의에서 볼 부분**
 
-## Transformation & Economics
+- [MS&E 203 2026 가을: Week 4: Improving the Product](https://www.msande203.com/syllabus/)
+- [MS&E 203 2026 가을: Week 6: User Research Beyond the Metrics](https://www.msande203.com/syllabus/)
 
-업무 흐름과 조직을 재설계하고 AI 도입과 변화 관리, 비용과 효과를 다룬다.
+<a id="study-t6-product-eval"></a>
 
-- [Workflow & Business Process Redesign](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign)
-- [AI Adoption & Change Management](../topics/TECHNOLOGY_CATALOG.md#tech-adoption-change)
-- [AI Economics & ROI](../topics/TECHNOLOGY_CATALOG.md#tech-ai-economics)
-- [AI-Native Organizations](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-org)
+### Step 3. 제품 효과와 실패 사례
 
-기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+사용자 관측과 시스템 평가를 제품의 개선 판단으로 연결한다.
+
+- <a id="topic-t6-product-eval-dimensions"></a>[제품의 성공 기준과 Evaluation Dimension](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation)
+- <a id="topic-t6-product-eval-turns"></a>[전체 상호작용과 Simulated User 평가](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation)
+- <a id="topic-t6-product-eval-failure"></a>[AI 제품의 실패와 대응 사례](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation)
+- <a id="topic-t6-product-eval-multimodal"></a>[Voice, Turn-taking과 Cross-modal Grounding](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation) (예정 강의 주제)
+
+**설명과 실습**: [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
+
+**강의에서 볼 부분**
+
+- [MS&E 203 2026 가을: Week 3: Evals Fundamentals](https://www.msande203.com/syllabus/)
+- [MS&E 203 2026 가을: Week 5: Multi-Turn Evaluation and Simulation](https://www.msande203.com/syllabus/)
+- [MS&E 203 2026 가을: Week 7: When AI Products Fail](https://www.msande203.com/syllabus/)
+- [MS&E 203 2026 가을: Week 9: Voice and Multimodal](https://www.msande203.com/syllabus/) (예정)
+
+<a id="study-t6-release"></a>
+
+### Step 4. 책임 있는 제품과 출시 판단
+
+작동 여부와 위험, 사용자 근거를 함께 검토한다.
+
+- <a id="topic-t6-release-safety"></a>[위험한 동작, Secret 유출과 Agentic Safety](../topics/TECHNOLOGY_CATALOG.md#tech-product-design)
+- <a id="topic-t6-release-review"></a>[Project Gate와 개선 근거 검토](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation)
+- <a id="topic-t6-release-ship"></a>[출시 또는 보류 판단과 다음 개선 계획](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation) (예정 강의 주제)
+
+**설명과 실습**: [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
+
+**강의에서 볼 부분**
+
+- [MS&E 203 2026 가을: Week 8: Responsible AI](https://www.msande203.com/syllabus/)
+- [MS&E 203 2026 가을: Week 5: Multi-Turn Evaluation and Simulation](https://www.msande203.com/syllabus/)
+- [MS&E 203 2026 가을: Week 10: Demo Day](https://www.msande203.com/syllabus/) (예정)
+
+<a id="study-t6-adoption"></a>
+
+### Step 5. AI-native 업무와 조직
+
+개발 업무를 Agent와 함께 수행하는 팀의 운영으로 확장한다.
+
+- <a id="topic-t6-adoption-workflows"></a>[Background Agent와 업무 흐름의 변화](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign)
+- <a id="topic-t6-adoption-factory"></a>[Software Factory라는 운영 모델](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-org) (예정 강의 주제)
+- <a id="topic-t6-adoption-adoption"></a>[AI-native Team과 조직 차원의 도입](../topics/TECHNOLOGY_CATALOG.md#tech-adoption-change) (예정 강의 주제)
+- <a id="topic-t6-adoption-cost"></a>[LLM Gateway, Model Routing과 비용 최적화](../topics/TECHNOLOGY_CATALOG.md#tech-ai-economics) (예정 강의 주제)
+
+**강의에서 볼 부분**
+
+- [CS 146S 2026 가을: Syllabus tab / Week 8: Background Agents](https://themodernsoftware.dev/)
+- [CS 146S 2026 가을: Syllabus tab / Week 9: The Software Factory](https://themodernsoftware.dev/) (예정)
+- [CS 146S 2026 가을: Syllabus tab / Week 10: The AI-Native Team + The Future](https://themodernsoftware.dev/) (예정)
+
+Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
 <a id="courses"></a>
 

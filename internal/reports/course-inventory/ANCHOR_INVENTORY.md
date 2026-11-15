@@ -1,6 +1,6 @@
 # Stanford 앵커 강의와 검토 결과
 
-> JSON에서 생성. 데이터 0.7.1; 기준일 2026-11-15 (Asia/Seoul). 직접 편집하지 않는다.
+> JSON에서 생성. 데이터 0.8.0; 기준일 2026-11-15 (Asia/Seoul). 직접 편집하지 않는다.
 
 13개 앵커의 식별을 확인했다. 20개 offering 중 현재 7, 예정 7, 과거 자료 6개다. 전수조사, 전체 이력 완료를 뜻하지 않는다.
 
@@ -66,12 +66,28 @@
 
 남은 확인: A4 표지 오류의 공식 정정; 나머지 lecture, final project 정밀 매핑
 
+**자료 검토 결과** (CS 224N 2026 winter)
+
+새 판정 13개, 기존 판정 갱신 3개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs224n home](https://web.stanford.edu/class/cs224n/), [cs224n a3](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf), [cs224n a4](https://web.stanford.edu/class/cs224n/assignments_w26/a4.pdf), [cs224n archive home](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/), [cs224n archive a4](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf), [cs224n a4 code](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip), [cs224n a1](https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip), [cs224n a2](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf), [cs224n peft](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf), [cs224n rag agents](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf)
+자료: [cs224n home](https://web.stanford.edu/class/cs224n/), [cs224n a3](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf), [cs224n a4](https://web.stanford.edu/class/cs224n/assignments_w26/a4.pdf), [cs224n archive home](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/), [cs224n archive a4](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf), [cs224n a4 code](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip), [cs224n a1](https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip), [cs224n a2](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf), [cs224n peft](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf), [cs224n rag agents](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf), [cs224n reviewed syllabus topics](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
 
 직접 근거 (CS 224N 2026 winter): [ev.r2.cs224n.a4](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) (A4 parts 2–4; fixed-archive association; cover/body mismatch remains; PDF p.1,3,4,5,6); [ev.r2.cs224n.a4-code](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) (ZIP cs224n-A4-student/README.md and task modules); [ev.r2.cs224n.vectors](https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip) (ZIP student/exploring_word_vectors.ipynb, Parts 1–2); [ev.r2.cs224n.nn](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) (A2 parts 1–3; PDF p.1,2,4,5,7,8); [ev.r2.cs224n.peft](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf) (Lecture 9: PEFT, low-rank composition; PDF p.23,44,46,47,49,50); [ev.r2.cs224n.agents](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) (Lecture 10 outline and agent architecture; PDF p.1,2,30,32,44,53)
+
+직접 근거 (CS 224N 2026 winter): [ev.r3.syllabus.cs224n.word](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Jan 8: Word Vectors); [ev.r3.syllabus.cs224n.nn](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Jan 13: Backpropagation and Neural Network Basics; Jan 16: PyTorch Tutorial Session); [ev.r3.syllabus.cs224n.rnn](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Jan 15: Language Models and RNNs); [ev.r3.syllabus.cs224n.transformer](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Jan 20: Transformers); [ev.r3.syllabus.cs224n.pretrain](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Jan 27: Pretraining (Scaling, Systems, Data)); [ev.r3.syllabus.cs224n.post](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Jan 29: Post-training (RLHF, SFT, DPO)); [ev.r3.syllabus.cs224n.peft](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Feb 3: Efficient Adaptation (Prompting + PEFT)); [ev.r3.syllabus.cs224n.tokens](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Feb 19: Tokenization and Multilinguality); [ev.r3.syllabus.cs224n.interpret](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Feb 24: Interpretability); [ev.r3.syllabus.cs224n.impacts](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Feb 26: Social and Broader Impacts of NLP (Risks)); [ev.r3.syllabus.cs224n.multi](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (Mar 3: Multimodality)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -92,16 +108,32 @@
 
 남은 확인: 필수 GRPO와 선택 SFT/DPO의 범위를 유지; 나머지 lecture 정밀 매핑
 
+**자료 검토 결과** (CS 336 2026 spring)
+
+새 판정 5개, 기존 판정 갱신 1개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs336 home](https://cs336.stanford.edu/), [cs336 a1](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf), [cs336 a2](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf), [cs336 a4](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf), [cs336 a5](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf), [cs336 a3](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf), [cs336 supplement2026](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)
+자료: [cs336 home](https://cs336.stanford.edu/), [cs336 a1](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf), [cs336 a2](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf), [cs336 a4](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf), [cs336 a5](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf), [cs336 a3](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf), [cs336 supplement2026](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf), [cs336 reviewed syllabus topics](https://cs336.stanford.edu/)
 
 직접 근거 (CS 336 2026 spring): [ev.r2.cs336.scaling](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) (A3 v26.0.5, overview / Scaling Laws Review; PDF p.1,2,3); [ev.r2.cs336.supplement](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) (A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections; PDF p.1,2,4,5,6)
 
 | 확인한 URL | 접근 결과 | 확인 범위 |
 | --- | --- | --- |
 | [원문](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2025_assignment5_supplement_safety_rlhf.pdf) | not_found | stale 2025 filename; found the explicitly optional 2026 replacement in the official repository |
+
+직접 근거 (CS 336 2026 spring): [ev.r3.syllabus.cs336.resources](https://cs336.stanford.edu/) (Lecture 2: PyTorch, FLOPs, memory, arithmetic intensity); [ev.r3.syllabus.cs336.arch](https://cs336.stanford.edu/) (Lectures 3–4: Architectures, hyperparameters, attention alternatives and mixture of experts); [ev.r3.syllabus.cs336.gpu](https://cs336.stanford.edu/) (Lectures 5–6: GPUs, TPUs, kernels and Triton); [ev.r3.syllabus.cs336.parallel](https://cs336.stanford.edu/) (Lectures 7–8: Parallelism); [ev.r3.syllabus.cs336.scaling](https://cs336.stanford.edu/) (Lectures 9 and 11: Scaling laws); [ev.r3.syllabus.cs336.data](https://cs336.stanford.edu/) (Lectures 13–14: Sources, datasets, filtering, deduplication, mixing, synthetic data); [ev.r3.syllabus.cs336.rlvr](https://cs336.stanford.edu/) (Lecture 16: Post-training - RLVR); [ev.r3.syllabus.cs336.multi](https://cs336.stanford.edu/) (Lecture 17: Alignment - multimodality); [ev.r3.syllabus.cs336.a1](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Assignment 1 Sections 1–2: BPE, Unicode encodings, subword tokenization; PDF p.1,3,4,5,6,7,8,9)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://cs336.stanford.edu/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -122,12 +154,28 @@ No homework; midterm and final.
 
 남은 확인: Lecture 4, 8, 9 및 시험 원문 보강; 미래 lecture는 아직 확정 매핑하지 않음
 
+**자료 검토 결과** (CME 295 2026 autumn)
+
+새 판정 17개, 기존 판정 갱신 5개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cme295 syllabus](https://cme295.stanford.edu/syllabus/), [cme295 home](https://cme295.stanford.edu/), [cme295 slides3](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf), [cme295 slides1](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf), [cme295 slides2](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf), [cme295 slides5](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf), [cme295 slides6](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf), [cme295 slides7](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf)
+자료: [cme295 syllabus](https://cme295.stanford.edu/syllabus/), [cme295 home](https://cme295.stanford.edu/), [cme295 slides3](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf), [cme295 slides1](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf), [cme295 slides2](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf), [cme295 slides5](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf), [cme295 slides6](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf), [cme295 slides7](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf), [cme295 reviewed syllabus topics](https://cme295.stanford.edu/syllabus/)
 
 직접 근거 (CME 295 2026 autumn): [ev.r2.cme295.l1](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf) (Fall 2026 Lecture 1; PDF p.24,33,56,61,66,75); [ev.r2.cme295.l2](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf) (Fall 2026 Lecture 2; PDF p.32,42,57,74,107,121); [ev.r2.cme295.l5](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) (Fall 2026 Lecture 5; PDF p.17,48,58,72,77,104,105,139,140); [ev.r2.cme295.l6](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) (Fall 2026 Lecture 6; PDF p.16,55,69,88,89,100,115,133); [ev.r2.cme295.l7](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) (Fall 2026 Lecture 7; PDF p.31,34,39,45,63,68,74,84)
+
+직접 근거 (CME 295 2026 autumn): [ev.r3.syllabus.cme295.1](https://cme295.stanford.edu/syllabus/) (Lecture 1: Transformers); [ev.r3.syllabus.cme295.2](https://cme295.stanford.edu/syllabus/) (Lecture 2: Large Language Models); [ev.r3.syllabus.cme295.3](https://cme295.stanford.edu/syllabus/) (Lecture 3: LLM training); [ev.r3.syllabus.cme295.4](https://cme295.stanford.edu/syllabus/) (Lecture 4: Reinforcement learning with LLMs); [ev.r3.syllabus.cme295.5](https://cme295.stanford.edu/syllabus/) (Lecture 5: LLM systems); [ev.r3.syllabus.cme295.6](https://cme295.stanford.edu/syllabus/) (Lecture 6: AI Agents); [ev.r3.syllabus.cme295.7](https://cme295.stanford.edu/syllabus/) (Lecture 7: LLM evaluation); [ev.r3.syllabus.cme295.8](https://cme295.stanford.edu/syllabus/) (Lecture 8: Diffusion LLMs)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://cme295.stanford.edu/syllabus/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -148,12 +196,28 @@ No homework; midterm and final.
 
 남은 확인: Lecture 2와 시험 원문 보강; 2027 운영 자료는 별도 대기
 
+**자료 검토 결과** (CME 296 2026 spring)
+
+새 판정 8개, 기존 판정 갱신 2개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cme296 home](https://cme296.stanford.edu/), [cme296 syllabus](https://cme296.stanford.edu/syllabus/), [cme296 faq](https://cme296.stanford.edu/faq/), [cme296 slides1](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf), [cme296 slides3](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf), [cme296 slides4](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf), [cme296 slides5](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf), [cme296 slides6](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf), [cme296 slides7](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf), [cme296 slides8](https://cme296.stanford.edu/slides/spring26-cme296-lecture8.pdf)
+자료: [cme296 home](https://cme296.stanford.edu/), [cme296 syllabus](https://cme296.stanford.edu/syllabus/), [cme296 faq](https://cme296.stanford.edu/faq/), [cme296 slides1](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf), [cme296 slides3](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf), [cme296 slides4](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf), [cme296 slides5](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf), [cme296 slides6](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf), [cme296 slides7](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf), [cme296 slides8](https://cme296.stanford.edu/slides/spring26-cme296-lecture8.pdf), [cme296 reviewed syllabus topics](https://cme296.stanford.edu/syllabus/)
 
 직접 근거 (CME 296 2026 spring): [ev.r2.cme296.l4](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf) (Spring 2026 Lecture 4; PDF p.55,66,72,79,104,116); [ev.r2.cme296.l5](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) (Spring 2026 Lecture 5; PDF p.25,43,51,80,85,115); [ev.r2.cme296.l6](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) (Spring 2026 Lecture 6; PDF p.14,40,49,58,63,72,80,89,113); [ev.r2.cme296.l7](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) (Spring 2026 Lecture 7; PDF p.23,35,38,52,53,58,97,103,109,118); [ev.r2.cme296.l8](https://cme296.stanford.edu/slides/spring26-cme296-lecture8.pdf) (Spring 2026 Lecture 8; PDF p.55,60,81,86)
+
+직접 근거 (CME 296 2026 spring): [ev.r3.syllabus.cme296.1](https://cme296.stanford.edu/syllabus/) (Lecture 1: Diffusion); [ev.r3.syllabus.cme296.2](https://cme296.stanford.edu/syllabus/) (Lecture 2: Score matching); [ev.r3.syllabus.cme296.3](https://cme296.stanford.edu/syllabus/) (Lecture 3: Flow matching); [ev.r3.syllabus.cme296.4](https://cme296.stanford.edu/syllabus/) (Lecture 4: Latent space and guidance); [ev.r3.syllabus.cme296.5](https://cme296.stanford.edu/syllabus/) (Lecture 5: Image generation architectures); [ev.r3.syllabus.cme296.6](https://cme296.stanford.edu/syllabus/) (Lecture 6: Model training); [ev.r3.syllabus.cme296.7](https://cme296.stanford.edu/syllabus/) (Lecture 7: Evaluation); [ev.r3.syllabus.cme296.8](https://cme296.stanford.edu/syllabus/) (Lecture 8: Image-to-video and trending topics)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://cme296.stanford.edu/syllabus/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -174,16 +238,32 @@ No homework; midterm and final.
 
 남은 확인: Ed 과제 상세, 담당자 lecture 원문, 공식 선수조건 미확인
 
+**자료 검토 결과** (CS 349E 2026 autumn)
+
+새 판정 2개, 기존 판정 갱신 4개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs349e home](https://cs349e.github.io/), [cs349e info](https://cs349e.github.io/course_info.html), [cs349e info](https://cs349e.github.io/course_info.html), [cs349e roofline](https://jax-ml.github.io/scaling-book/roofline/), [cs349e sharding](https://jax-ml.github.io/scaling-book/sharding/), [cs349e inference](https://jax-ml.github.io/scaling-book/inference/)
+자료: [cs349e home](https://cs349e.github.io/), [cs349e info](https://cs349e.github.io/course_info.html), [cs349e info](https://cs349e.github.io/course_info.html), [cs349e roofline](https://jax-ml.github.io/scaling-book/roofline/), [cs349e sharding](https://jax-ml.github.io/scaling-book/sharding/), [cs349e inference](https://jax-ml.github.io/scaling-book/inference/), [cs349e reviewed syllabus topics](https://cs349e.github.io/)
 
 직접 근거 (CS 349E 2026 autumn): [ev.r2.cs349e-roofline](https://jax-ml.github.io/scaling-book/roofline/) (Arithmetic intensity / matmul worked problems); [ev.r2.cs349e-sharding](https://jax-ml.github.io/scaling-book/sharding/) (Sharded matmul cases / tensor-parallel worked problems); [ev.r2.cs349e-inference](https://jax-ml.github.io/scaling-book/inference/) (Prefill / Generation / Sharding KV cache / Inference engine / Appendix D)
 
 | 확인한 URL | 접근 결과 | 확인 범위 |
 | --- | --- | --- |
 | [원문](https://cs349e.github.io/course_info.html) | restricted | public landing page inspected; task contents announced for Ed/Canvas were not read |
+
+직접 근거 (CS 349E 2026 autumn): [ev.r3.syllabus.cs349e.quant](https://cs349e.github.io/) (Lecture 3: Accuracy, Quantization, and Sparsity); [ev.r3.syllabus.cs349e.serving](https://cs349e.github.io/) (Lectures 4–6: Distributed/disaggregated serving and autoregressive decode); [ev.r3.syllabus.cs349e.hardware](https://cs349e.github.io/) (Lectures 7–8: Modelling Hardware Performance and Hardware Engines); [ev.r3.syllabus.cs349e.cache](https://cs349e.github.io/) (Lecture 10: KV Cache Management); [ev.r3.syllabus.cs349e.kernels](https://cs349e.github.io/) (Lectures 11–12: Kernel Languages and Kernel Optimization Techniques); [ev.r3.syllabus.cs349e.compilers](https://cs349e.github.io/) (Lectures 14–15: ML Compilers - Frontends and Kernel Generation); [ev.r3.syllabus.cs349e.agent-kernels](https://cs349e.github.io/) (Lecture 16: Agentic Kernel Generation)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://cs349e.github.io/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -204,12 +284,28 @@ No homework; midterm and final.
 
 남은 확인: HW2 상세 원문과 교수자의 과제 수 표기 정정 미확인
 
+**자료 검토 결과** (CS 329Z 2026 autumn)
+
+새 판정 7개, 기존 판정 갱신 5개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs329z home](https://cs329z.stanford.edu/), [cs329z logistics](https://cs329z.stanford.edu/logistics.html), [cs329z project](https://cs329z.stanford.edu/project.html), [cs329z logistics](https://cs329z.stanford.edu/logistics.html), [cs329z hw1](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)
+자료: [cs329z home](https://cs329z.stanford.edu/), [cs329z logistics](https://cs329z.stanford.edu/logistics.html), [cs329z project](https://cs329z.stanford.edu/project.html), [cs329z logistics](https://cs329z.stanford.edu/logistics.html), [cs329z hw1](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf), [cs329z reviewed syllabus topics](https://cs329z.stanford.edu/)
 
 직접 근거 (CS 329Z 2026 autumn): [ev.r2.cs329z.retrieval](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 3–4; PDF p.8,9,10); [ev.r2.cs329z.protocol](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 5–7; PDF p.11,12,13,14); [ev.r2.cs329z.memory](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 11–12; PDF p.19,20); [ev.r2.cs329z.guardrails](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 13–14; PDF p.20,21,22); [ev.r2.cs329z.evaluation](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 15–17; PDF p.22,23,24,25)
+
+직접 근거 (CS 329Z 2026 autumn): [ev.r3.syllabus.cs329z.builders](https://cs329z.stanford.edu/) (Sep 28: LLMs for Builders); [ev.r3.syllabus.cs329z.rag](https://cs329z.stanford.edu/) (Sep 30: Retrieval-Augmented Generation (RAG)); [ev.r3.syllabus.cs329z.tools](https://cs329z.stanford.edu/) (Oct 5: Tool Use & Function Calling); [ev.r3.syllabus.cs329z.frameworks](https://cs329z.stanford.edu/) (Oct 7: Frameworks & Orchestration); [ev.r3.syllabus.cs329z.patterns](https://cs329z.stanford.edu/) (Oct 12: Agent Design Patterns & Scaffolds); [ev.r3.syllabus.cs329z.memory](https://cs329z.stanford.edu/) (Oct 14: Agent Memory Architectures); [ev.r3.syllabus.cs329z.multi](https://cs329z.stanford.edu/) (Oct 19: Multi-Agent Systems); [ev.r3.syllabus.cs329z.optimize](https://cs329z.stanford.edu/) (Oct 21: Optimization); [ev.r3.syllabus.cs329z.data](https://cs329z.stanford.edu/) (Oct 28: What Data Do Agents Need?); [ev.r3.syllabus.cs329z.quality](https://cs329z.stanford.edu/) (Nov 2: Data Selection & Quality); [ev.r3.syllabus.cs329z.eval](https://cs329z.stanford.edu/) (Nov 4: Evaluation Fundamentals & Benchmark Design); [ev.r3.syllabus.cs329z.judge](https://cs329z.stanford.edu/) (Nov 11: LLM-as-Judge & Evaluation Infrastructure); [ev.r3.syllabus.cs329z.safety](https://cs329z.stanford.edu/) (Nov 18: Agent Safety & Guardrails); [ev.r3.syllabus.cs329z.personal](https://cs329z.stanford.edu/) (Dec 2: Personal Agents)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://cs329z.stanford.edu/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -230,12 +326,28 @@ Homeworks and substantial quarter-long project; individual homework contents not
 
 남은 확인: 개별 HW1/HW2 원문 미확인; 11월 16일 memory는 예정 상태 유지
 
+**자료 검토 결과** (CS 224V 2026 autumn)
+
+새 판정 5개, 기존 판정 갱신 2개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs224v home](https://web.stanford.edu/class/cs224v/), [cs224v schedule](https://web.stanford.edu/class/cs224v/schedule.html), [cs224v free text](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf), [cs224v agentic](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf), [cs224v worksheet](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf), [cs224v sliders](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf)
+자료: [cs224v home](https://web.stanford.edu/class/cs224v/), [cs224v schedule](https://web.stanford.edu/class/cs224v/schedule.html), [cs224v free text](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf), [cs224v agentic](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf), [cs224v worksheet](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf), [cs224v sliders](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf), [cs224v reviewed syllabus topics](https://web.stanford.edu/class/cs224v/schedule.html)
 
 직접 근거 (CS 224V 2026 autumn): [ev.r2.cs224v.rag](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf) (Lecture 5: WikiChat; PDF p.4,20,21,33); [ev.r2.cs224v.graphs](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) (Lecture 6: Graphs and Tables; PDF p.2,3,4,5); [ev.r2.cs224v.state](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf) (Lecture 9: Task-Oriented Agents; PDF p.4,23,40); [ev.r2.cs224v.long](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf) (Lecture 10: SLIDERS; PDF p.1,2,4,40,45,47,48)
+
+직접 근거 (CS 224V 2026 autumn): [ev.r3.syllabus.cs224v.curation](https://web.stanford.edu/class/cs224v/schedule.html) (Sep 28: Knowledge Curation (STORM / Co-STORM)); [ev.r3.syllabus.cs224v.smt](https://web.stanford.edu/class/cs224v/schedule.html) (Oct 5 and 12: Accountable AI and Constraint Satisfaction Based Retrievers); [ev.r3.syllabus.cs224v.rag](https://web.stanford.edu/class/cs224v/schedule.html) (Oct 19: How to RAG without hallucination (WikiChat)); [ev.r3.syllabus.cs224v.graph](https://web.stanford.edu/class/cs224v/schedule.html) (Oct 26: ReAct Agents for Querying Knowledge Bases and Graphs); [ev.r3.syllabus.cs224v.research](https://web.stanford.edu/class/cs224v/schedule.html) (Oct 28: Agentic Data-Driven Research (DataSTORM)); [ev.r3.syllabus.cs224v.hybrid](https://web.stanford.edu/class/cs224v/schedule.html) (Nov 2: Querying Hybrid Data (SUQL)); [ev.r3.syllabus.cs224v.state](https://web.stanford.edu/class/cs224v/schedule.html) (Nov 4: Minimizing hallucination in task-oriented agents (Genie Worksheet)); [ev.r3.syllabus.cs224v.vision](https://web.stanford.edu/class/cs224v/schedule.html) (Nov 9: VLMs for Transcription); [ev.r3.syllabus.cs224v.long](https://web.stanford.edu/class/cs224v/schedule.html) (Nov 11: Long-Context Long-Horizon Deep Researcher (SLIDERS)); [ev.r3.syllabus.cs224v.context](https://web.stanford.edu/class/cs224v/schedule.html) (Nov 16: Agent Context Management)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://web.stanford.edu/class/cs224v/schedule.html) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -256,12 +368,28 @@ Homeworks and substantial quarter-long project; individual homework contents not
 
 남은 확인: 과제 3개의 상세 원문, 연구 rubric 및 읽기 표제/링크 정정 미확인
 
+**자료 검토 결과** (CS 329A 2025 autumn)
+
+새 판정 0개, 기존 판정 갱신 3개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs329a home](https://cs329a.stanford.edu/), [cs329a home](https://cs329a.stanford.edu/), [cs329a reading self improve](https://arxiv.org/pdf/2505.22954), [cs329a reading planning](https://arxiv.org/pdf/2310.04406), [cs329a reading memgpt](https://arxiv.org/pdf/2310.08560), [cs329a reading ai scientist](https://arxiv.org/pdf/2408.06292v1)
+자료: [cs329a home](https://cs329a.stanford.edu/), [cs329a home](https://cs329a.stanford.edu/), [cs329a reading self improve](https://arxiv.org/pdf/2505.22954), [cs329a reading planning](https://arxiv.org/pdf/2310.04406), [cs329a reading memgpt](https://arxiv.org/pdf/2310.08560), [cs329a reading ai scientist](https://arxiv.org/pdf/2408.06292v1), [cs329a reviewed syllabus topics](https://cs329a.stanford.edu/)
 
 직접 근거 (CS 329A 2025 autumn): [ev.r2.cs329a-reading-planning](https://arxiv.org/pdf/2310.04406) (LATS method and Algorithm 1; 2025-10-06 reading; PDF p.2,4,15); [ev.r2.cs329a-reading-memgpt](https://arxiv.org/pdf/2310.08560) (MemGPT architecture; 2025-11-07 reading; PDF p.1,2,3,4); [ev.r2.cs329a-reading-ai-scientist](https://arxiv.org/pdf/2408.06292v1) (AI Scientist workflow; 2025-10-13 reading; PDF p.1,2,3,4)
+
+직접 근거 (CS 329A 2025 autumn): [ev.r3.syllabus.cs329a.compute](https://cs329a.stanford.edu/) (Sep 26: Test-time Compute Scaling); [ev.r3.syllabus.cs329a.verifiers](https://cs329a.stanford.edu/) (Sep 29: Robust Verification); [ev.r3.syllabus.cs329a.feedback](https://cs329a.stanford.edu/) (Oct 3: Learning from feedback with tools/code); [ev.r3.syllabus.cs329a.planning](https://cs329a.stanford.edu/) (Oct 6: Multi-step Reasoning/Planning); [ev.r3.syllabus.cs329a.rl](https://cs329a.stanford.edu/) (Oct 10: Train Time Scaling/Scaling RL); [ev.r3.syllabus.cs329a.evolution](https://cs329a.stanford.edu/) (Oct 13: Open-Ended Evolution of Self-Improving Agents); [ev.r3.syllabus.cs329a.search](https://cs329a.stanford.edu/) (Oct 17: Self improvement with Search & Deep Research Agents); [ev.r3.syllabus.cs329a.code](https://cs329a.stanford.edu/) (Nov 3: Agentic Frameworks for Software Engineering); [ev.r3.syllabus.cs329a.memory](https://cs329a.stanford.edu/) (Nov 7: Augmenting Agents with Memory); [ev.r3.syllabus.cs329a.long](https://cs329a.stanford.edu/) (Nov 17: Agentic Evaluations & Long-Horizon Tasks); [ev.r3.syllabus.cs329a.robotics](https://cs329a.stanford.edu/) (Dec 1: Multimodal AI Agents in Robotics)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://cs329a.stanford.edu/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -282,12 +410,28 @@ Validity analysis, predictive evaluation competition and separate final project.
 
 남은 확인: 추가 lecture, final-project rubric; competition 선택 해법을 전원 필수로 추론하지 않음
 
+**자료 검토 결과** (CS 321M 2026 spring)
+
+새 판정 2개, 기존 판정 갱신 2개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs321m home](https://aims.stanford.edu/cs321m), [cs321m validity](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view), [cs321m competition](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view), [cs321m lecture1](https://drive.google.com/file/d/1zrFSuDEXc7o1k0dpki9tM4Vwc5KRx4_Q/view)
+자료: [cs321m home](https://aims.stanford.edu/cs321m), [cs321m validity](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view), [cs321m competition](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view), [cs321m lecture1](https://drive.google.com/file/d/1zrFSuDEXc7o1k0dpki9tM4Vwc5KRx4_Q/view), [cs321m reviewed syllabus topics](https://aims.stanford.edu/cs321m)
 
 직접 근거 (CS 321M 2026 spring): [ev.r2.cs321m.validity](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) (Validity Analysis, sections 2–4; PDF p.1,2,3,4,5); [ev.r2.cs321m.competition](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view) (Competition sections 1–3, Grading 3.1; PDF p.1,2,3,4,5); [ev.r2.cs321m.foundation](https://drive.google.com/file/d/1zrFSuDEXc7o1k0dpki9tM4Vwc5KRx4_Q/view) (Lecture 1: Introduction & Foundations; PDF p.1,3,4,5)
+
+직접 근거 (CS 321M 2026 spring): [ev.r3.syllabus.cs321m.models](https://aims.stanford.edu/cs321m) (Lectures 2–4: Probabilistic Models I–III); [ev.r3.syllabus.cs321m.sample](https://aims.stanford.edu/cs321m) (Lecture 5: Sample-Efficient Measurement & Active Learning); [ev.r3.syllabus.cs321m.noise](https://aims.stanford.edu/cs321m) (Lectures 7–9 and 11: Measurement Noise and Generalizability Theory); [ev.r3.syllabus.cs321m.validity](https://aims.stanford.edu/cs321m) (Lecture 10: Measurement Validity; Lecture 16: Predictive Validity); [ev.r3.syllabus.cs321m.governance](https://aims.stanford.edu/cs321m) (Lectures 12–13: AI Evaluation Ecosystem and AI Measurement for AI Governance); [ev.r3.syllabus.cs321m.redteam](https://aims.stanford.edu/cs321m) (Lecture 14: AI Red-teaming); [ev.r3.syllabus.cs321m.incentives](https://aims.stanford.edu/cs321m) (Lecture 15: Mechanism Design for Robust AI Measurement)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://aims.stanford.edu/cs321m) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -308,16 +452,32 @@ Validity analysis, predictive evaluation competition and separate final project.
 
 남은 확인: Canvas 숙제, annotated slides 미확인; primary reading의 L2와 구분
 
+**자료 검토 결과** (STATS 357 2026 spring)
+
+새 판정 0개, 기존 판정 갱신 4개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [stats357 home](https://tijana-zrnic.github.io/stats357/), [stats357 profile](https://profiles.stanford.edu/tijana-zrnic), [stats357 home](https://tijana-zrnic.github.io/stats357/), [stats357 author](https://tijana-zrnic.github.io/), [stats357 reading validity](https://arxiv.org/pdf/2505.10573), [stats357 reading cv](https://arxiv.org/pdf/2104.00673), [stats357 reading shift](https://arxiv.org/pdf/2106.00170)
+자료: [stats357 home](https://tijana-zrnic.github.io/stats357/), [stats357 profile](https://profiles.stanford.edu/tijana-zrnic), [stats357 home](https://tijana-zrnic.github.io/stats357/), [stats357 author](https://tijana-zrnic.github.io/), [stats357 reading validity](https://arxiv.org/pdf/2505.10573), [stats357 reading cv](https://arxiv.org/pdf/2104.00673), [stats357 reading shift](https://arxiv.org/pdf/2106.00170), [stats357 reviewed syllabus topics](https://tijana-zrnic.github.io/stats357/)
 
 직접 근거 (STATS 357 2026 spring): [ev.r2.stats357-reading-validity](https://arxiv.org/pdf/2505.10573) (Validity-centered framework; course reading [6]; PDF p.4,6,9,10,12); [ev.r2.stats357-reading-cv](https://arxiv.org/pdf/2104.00673) (Sections 2–4; course reading [2]; PDF p.2,3,11,12,13); [ev.r2.stats357-reading-shift](https://arxiv.org/pdf/2106.00170) (Adaptive Conformal Inference; course reading [12]; PDF p.1,2,3,4)
 
 | 확인한 URL | 접근 결과 | 확인 범위 |
 | --- | --- | --- |
 | [원문](https://tijana-zrnic.github.io/stats357/) | restricted | public landing page inspected; task contents announced for Ed/Canvas were not read |
+
+직접 근거 (STATS 357 2026 spring): [ev.r3.syllabus.stats357.splits](https://tijana-zrnic.github.io/stats357/) (Lectures 1–2: Benchmarks, Holdout, Cross-validation, Bootstrap); [ev.r3.syllabus.stats357.overfit](https://tijana-zrnic.github.io/stats357/) (Lectures 3–4: Selection bias, reward hacking, benchmark contamination); [ev.r3.syllabus.stats357.validity](https://tijana-zrnic.github.io/stats357/) (Lecture 5: Internal, external, and construct validity); [ev.r3.syllabus.stats357.shift](https://tijana-zrnic.github.io/stats357/) (Lectures 7–9: Distribution shift and conformal prediction); [ev.r3.syllabus.stats357.calibration](https://tijana-zrnic.github.io/stats357/) (Lectures 10–11: Calibration, Multicalibration, Multiaccuracy); [ev.r3.syllabus.stats357.inference](https://tijana-zrnic.github.io/stats357/) (Lectures 13–14: Prediction-powered inference and AI-assisted annotation); [ev.r3.syllabus.stats357.attribution](https://tijana-zrnic.github.io/stats357/) (Lecture 15: Data attribution)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://tijana-zrnic.github.io/stats357/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -338,12 +498,28 @@ Discovery brief, working prototype and project gates with evaluation and ship de
 
 남은 확인: Canvas gate 마감, 운영 변경 미확인; 공개 card와 syllabus의 표현 차이 보존
 
+**자료 검토 결과** (MS&E 203 2026 autumn)
+
+새 판정 4개, 기존 판정 갱신 0개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [mse203 home](https://www.msande203.com/), [mse203 syllabus](https://www.msande203.com/syllabus/), [mse203 project](https://www.msande203.com/project/), [mse203 evals](https://www.msande203.com/evals/), [mse203 home](https://www.msande203.com/), [mse203 professor](https://web.stanford.edu/~udell/), [mse203 eval card](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf), [mse203 eval research](https://www.msande203.com/evals/coding-productivity/)
+자료: [mse203 home](https://www.msande203.com/), [mse203 syllabus](https://www.msande203.com/syllabus/), [mse203 project](https://www.msande203.com/project/), [mse203 evals](https://www.msande203.com/evals/), [mse203 home](https://www.msande203.com/), [mse203 professor](https://web.stanford.edu/~udell/), [mse203 eval card](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf), [mse203 eval research](https://www.msande203.com/evals/coding-productivity/), [mse203 reviewed syllabus topics](https://www.msande203.com/syllabus/)
 
 직접 근거 (MS&E 203 2026 autumn): [ev.r2.mse203.workflow](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) (Eval workflow card, steps 1–6; PDF p.1,2); [ev.r2.mse203.claims](https://www.msande203.com/evals/coding-productivity/) (Exercise 1: evidence comparison)
+
+직접 근거 (MS&E 203 2026 autumn): [ev.r3.syllabus.mse203.1](https://www.msande203.com/syllabus/) (Week 1: Why AI Products Are Different); [ev.r3.syllabus.mse203.2](https://www.msande203.com/syllabus/) (Week 2: Product Discovery in the Age of AI); [ev.r3.syllabus.mse203.3](https://www.msande203.com/syllabus/) (Week 3: Evals Fundamentals); [ev.r3.syllabus.mse203.4](https://www.msande203.com/syllabus/) (Week 4: Improving the Product); [ev.r3.syllabus.mse203.5](https://www.msande203.com/syllabus/) (Week 5: Multi-Turn Evaluation and Simulation); [ev.r3.syllabus.mse203.6](https://www.msande203.com/syllabus/) (Week 6: User Research Beyond the Metrics); [ev.r3.syllabus.mse203.7](https://www.msande203.com/syllabus/) (Week 7: When AI Products Fail); [ev.r3.syllabus.mse203.8](https://www.msande203.com/syllabus/) (Week 8: Responsible AI); [ev.r3.syllabus.mse203.9](https://www.msande203.com/syllabus/) (Week 9: Voice and Multimodal); [ev.r3.syllabus.mse203.10](https://www.msande203.com/syllabus/) (Week 10: Demo Day); [ev.r3.syllabus.mse203.onboarding](https://www.msande203.com/syllabus/) (Onboarding Module 2: APIs, Data, and Hosting (equivalent background permits exemption))
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://www.msande203.com/syllabus/) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>
 
@@ -364,12 +540,28 @@ Reviewed 2026 weeks 1–3 assignments; no blanket claim for later weeks or whole
 
 남은 확인: Week 6 이후 과제, lecture 원문; 학점, 역할 표현 차이
 
+**자료 검토 결과** (CS 146S 2026 autumn)
+
+새 판정 3개, 기존 판정 갱신 1개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs146s home](https://themodernsoftware.dev/), [cs146s bulletin](https://bulletin.stanford.edu/courses/2274401), [cs146s repo](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/master/README.md), [cs146s assignment1](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week1/assignment.md), [cs146s assignment2](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md), [cs146s assignment3](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week3/assignment.md), [cs146s week4](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md), [cs146s week5](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md)
+자료: [cs146s home](https://themodernsoftware.dev/), [cs146s bulletin](https://bulletin.stanford.edu/courses/2274401), [cs146s repo](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/master/README.md), [cs146s assignment1](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week1/assignment.md), [cs146s assignment2](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md), [cs146s assignment3](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week3/assignment.md), [cs146s week4](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md), [cs146s week5](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md), [cs146s reviewed syllabus topics](https://themodernsoftware.dev/)
 
 직접 근거 (CS 146S 2026 autumn): [ev.r2.cs146s.context](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md) (Week 4 Parts I–III); [ev.r2.cs146s.readiness](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md) (Week 5 Parts I–II)
+
+직접 근거 (CS 146S 2026 autumn): [ev.r3.syllabus.cs146s.1](https://themodernsoftware.dev/) (Syllabus tab / Week 1: The Internals of Coding Agents); [ev.r3.syllabus.cs146s.2](https://themodernsoftware.dev/) (Syllabus tab / Week 2: Advanced Context Engineering); [ev.r3.syllabus.cs146s.3](https://themodernsoftware.dev/) (Syllabus tab / Week 3: Agent Skills and CLI); [ev.r3.syllabus.cs146s.4](https://themodernsoftware.dev/) (Syllabus tab / Week 4: Customizing Your Agent and Repository); [ev.r3.syllabus.cs146s.5](https://themodernsoftware.dev/) (Syllabus tab / Week 5: Agent-Ready Codebases); [ev.r3.syllabus.cs146s.6](https://themodernsoftware.dev/) (Syllabus tab / Week 6: Agentic Code Review); [ev.r3.syllabus.cs146s.7](https://themodernsoftware.dev/) (Syllabus tab / Week 7: Security); [ev.r3.syllabus.cs146s.8](https://themodernsoftware.dev/) (Syllabus tab / Week 8: Background Agents); [ev.r3.syllabus.cs146s.9](https://themodernsoftware.dev/) (Syllabus tab / Week 9: The Software Factory); [ev.r3.syllabus.cs146s.10](https://themodernsoftware.dev/) (Syllabus tab / Week 10: The AI-Native Team + The Future)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://themodernsoftware.dev/) | read | Syllabus tab visible DOM captured |
 
 </details>
 
@@ -390,11 +582,27 @@ AI-assisted making, bug reports and verification; no requirement to write/read c
 
 남은 확인: 최종 팀 프로젝트 정밀 매핑; 직접 코드 작성, 설계 review 역량은 입문 실습과 별도
 
+**자료 검토 결과** (CS 193V 2026 autumn)
+
+새 판정 7개, 기존 판정 갱신 1개.
+
+- 같은 학기의 Syllabus와 주차별 주제를 읽고 학습 항목으로 재구성했다.
+- 주제의 명시 여부는 L1 근거이며 기존 강의 커버리지의 구현 깊이와 필수 및 선택 판정은 변경하지 않았다.
+- 학습 항목의 묶음과 번호는 교육 설계이며 실제 requires 또는 대학의 공식 수강 순서가 아니다.
+
+남은 확인: 목차에만 제시된 세부 주제의 해설과 구현 자료는 해당 원문을 추가 검토하며 보강한다.
+
 <details>
 <summary>원문 자료와 검토 근거</summary>
 
-자료: [cs193v home](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/), [cs193v syllabus](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus), [cs193v a2](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/), [cs193v a3](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a3/), [cs193v a4](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/), [cs193v a5](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/), [cs193v a6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a6/), [cs193v a7](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a7/), [cs193v a8](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/), [cs193v a9](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/), [cs193v a10](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/)
+자료: [cs193v home](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/), [cs193v syllabus](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus), [cs193v a2](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/), [cs193v a3](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a3/), [cs193v a4](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/), [cs193v a5](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/), [cs193v a6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a6/), [cs193v a7](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a7/), [cs193v a8](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/), [cs193v a9](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/), [cs193v a10](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/), [cs193v reviewed syllabus topics](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus)
 
 직접 근거 (CS 193V 2026 autumn): [ev.r2.cs193v.research](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/) (A4 Steps 2–6); [ev.r2.cs193v.design](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/) (A5 Steps 2–6); [ev.r2.cs193v.architecture](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a6/) (A6 Steps 3–5); [ev.r2.cs193v.secrets](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a7/) (A7 Steps 2–4); [ev.r2.cs193v.delivery](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/) (A8 Steps 2–6); [ev.r2.cs193v.storage](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) (A9 Steps 3–6); [ev.r2.cs193v.security](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/) (A10 Steps 3–6)
+
+직접 근거 (CS 193V 2026 autumn): [ev.r3.syllabus.cs193v.foundations](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) (What Will We Cover? Weeks 1–2: Technical Foundations; lecture links Sep 24–Oct 1); [ev.r3.syllabus.cs193v.design](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) (Week 3: Asking for What You Want); [ev.r3.syllabus.cs193v.web](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) (Weeks 4–6: Data, API keys, web applications, deployment; lecture links Oct 13–27); [ev.r3.syllabus.cs193v.team](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) (Week 7: Working in a Team; issue tracking, pull requests and CI); [ev.r3.syllabus.cs193v.security](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) (Week 8: Privacy and security; containers, VMs, Lethal Trifecta)
+
+| 확인한 URL | 접근 결과 | 확인 범위 |
+| --- | --- | --- |
+| [원문](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) | read | Read course schedule and topic descriptions; no assignment depth inference |
 
 </details>

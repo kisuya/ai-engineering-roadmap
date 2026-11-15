@@ -1,0 +1,231 @@
+Course Schedule
+Week 1: The Internals of Coding Agents
+
+Topics
+
+•
+What an LLM actually is, and what the agent loop looks like under the hood
+•
+The core tool set (read, write, edit, bash) and how tasks flow through it
+•
+How production coding agents structure their system prompts and tool definitions
+
+Reading
+
+•
+Building a Coding Agent
+•
+Lessons from Building Claude Code
+•
+Dive into Claude Code
+
+Tue 9/22: Course intro + build Claude Code in 200 lines - Slides - Completed code
+
+Thu 9/24: How state-of-the-art coding agents are designed: deep dive into the system prompts that define the agent - Slides - Prompts - Transcript
+
+Week 2: Advanced Context Engineering
+
+Topics
+
+•
+Advanced prompting techniques and when each applies
+•
+RePPIT (Research, Propose, Plan, Implement, Test) and spec-driven development
+•
+MCP fundamentals: servers, clients, tools, and transport
+•
+Designing tools for agent ergonomics
+
+Reading
+
+•
+The Context Tax: When to Compact
+•
+OpenSpec
+•
+Superpowers
+•
+Enterprise MCP (Cloudflare)
+
+Tue 9/29: Advanced prompting + agentic dev frameworks (RePPIT, spec-driven development) - Slides - Transcript
+
+Thu 10/1: Full introduction to MCP and tool-calling (theory, setup, and advanced tool design) - Slides - Skills - Transcript
+
+Week 3: Agent Skills and CLI
+
+Topics
+
+•
+What skills are and how SKILL.md + scripts encode a workflow
+•
+Web skills and extending agent capability beyond the repo
+•
+Working effectively from the CLI
+
+Reading
+
+•
+pstack
+•
+Matt Pocock's Skills
+•
+browse.sh
+
+Tue 10/6: All about agent skills (including web skills) - Slides
+
+Thu 10/8: Guest: Lee Robinson (Model Behavior @ SpaceX) - Slides
+
+Week 4: Customizing Your Agent and Repository
+
+Topics
+
+•
+CLAUDE.md and AGENTS.md: what to put where
+•
+Hooks for lint gates, test runs, and guardrails
+•
+Subagent patterns (planner / implementer / reviewer)
+
+Reading
+
+•
+I Still Prefer MCP Over Skills
+•
+AGENTS.md (Factory Docs)
+•
+Steering Claude Code: Skills, Hooks, Rules, Subagents, and More
+•
+Writing a Good CLAUDE.md
+
+Tue 10/13: Customizing your agentic setup (CLAUDE.md, AGENTS.md, hooks) - Slides
+
+Thu 10/15: Guest: Boris Cherny (Creator of Claude Code @ Anthropic)
+
+Week 5: Agent-Ready Codebases
+
+Topics
+
+•
+What makes a repo agent-ready: structure, docs, tests, and checks
+•
+Scoring and auditing readiness
+•
+Common gaps that block agents in real repos
+
+Reading
+
+•
+Making Codebases Agent Ready
+•
+Making Ergonomic Repositories
+
+Tue 10/20: Agent readiness in your repos (structure, docs, and checks that make repos agent-friendly) - Slides
+
+Thu 10/22: Guest: Eno Reyes (CTO @ Factory) - Slides
+
+Week 6: Agentic Code Review
+
+Topics
+
+•
+What AI review catches well, and what it misses
+•
+Review architectures and custom rules
+•
+Fitting AI review into a team's PR workflow
+
+Reading
+
+•
+Layered Code Review and Risk-Based Human Oversight
+•
+Coordinating Specialist Review Agents at Scale
+•
+Beyond the Diff: Context, Testing, and Model Selection
+
+Tue 10/27: Agentic code review: best practices and architectures - Slides
+
+Thu 10/29: Guest: Silas Alberti (Chief Research Officer @ Cognition)
+
+Week 7: Security
+
+Topics
+
+•
+SAST / SCA, dependency and secret-leak vulnerabilities
+•
+Prompt injection and agent-specific attack surfaces
+•
+Agent-assisted triage and remediation
+
+Tue 11/3: No class - University holiday
+
+Thu 11/5: Guest: Isaac Evans (CEO @ Semgrep)
+
+Week 8: Background Agents
+
+Topics
+
+•
+Async, cloud-delegated agents
+•
+Managing fleets of parallel agents
+•
+Issue-to-PR pipelines and triggers (Slack, Linear, GitHub)
+
+Reading
+
+•
+Spotify: From Migration Scripts to Agent Fleets
+•
+Stripe: From Slack Message to Review-Ready PR
+•
+Ramp: Giving Agents the Tools to Prove Their Work
+•
+LangChain: Inside an Open-Source Software Factory
+
+Tue 11/10: Background agents: launching tasks asynchronously - Slides
+
+Thu 11/12: Guest: Rajesh Bhatia (Senior Director @ Cloudflare)
+
+Week 9: The Software Factory
+
+Topics
+
+•
+The software factory as an operating model
+•
+Self-running, self-improving software systems
+•
+Running and securing agents post-deployment
+
+Tue 11/17: The Software Factory and self-improving software systems
+
+Thu 11/19: Guest: Michele Catasta (President @ Replit)
+
+Week 10: The AI-Native Team + The Future
+
+Topics
+
+•
+MCP portals and centralized, permissioned tool access
+•
+LLM gateways, model routing, and cost optimization
+•
+Org-wide adoption patterns
+•
+Software taste and the enduring role of human judgment
+
+Tue 12/1: Building the AI-native team (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)
+
+Thu 12/3: Software taste and what's left for humans
+
+Grading
+Final Project
+50%
+Weekly Assignments
+15%
+Open Source Contributions
+30%
+Class Participation
+5%

@@ -1,0 +1,125 @@
+{
+  "reviewed_at": "2026-11-15",
+  "timezone": "Asia/Seoul",
+  "scope": "13 reviewed offering syllabi; topic extraction, not new implementation coverage",
+  "sources": [
+    {
+      "source_id": "src.r2.cs224n-archive-home",
+      "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/",
+      "resolved_url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/",
+      "http_status": 200,
+      "sha256": "51043804c40220ac498f76a20ca62d5042fe4a1ebb6d834650c6405cdf8e79a8",
+      "bytes": 63891,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cs336-home",
+      "url": "https://cs336.stanford.edu/",
+      "resolved_url": "https://cs336.stanford.edu/",
+      "http_status": 200,
+      "sha256": "bd57fae299fec60afedb5a22edb325a68107fa1af0cd83641695470587f7a4a7",
+      "bytes": 33995,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cme295-syllabus",
+      "url": "https://cme295.stanford.edu/syllabus/",
+      "resolved_url": "https://cme295.stanford.edu/syllabus/",
+      "http_status": 200,
+      "sha256": "7b8b59bea6b9e31e53cbd44a6a5410af72a3963c7bebce9ae8066e3d84c84061",
+      "bytes": 13461,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cme296-syllabus",
+      "url": "https://cme296.stanford.edu/syllabus/",
+      "resolved_url": "https://cme296.stanford.edu/syllabus/",
+      "http_status": 200,
+      "sha256": "50dafe6cb2cf12579514f4619931e89327f3bcee341e9e27c2952c9690cf0f07",
+      "bytes": 12549,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cs349e-home",
+      "url": "https://cs349e.github.io/",
+      "resolved_url": "https://cs349e.github.io/",
+      "http_status": 200,
+      "sha256": "e9a23ebbba5ae2d31fd77399c5880f2c21c4d3881c38c9e516fc725aff903048",
+      "bytes": 19582,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cs329z-home",
+      "url": "https://cs329z.stanford.edu/",
+      "resolved_url": "https://cs329z.stanford.edu/",
+      "http_status": 200,
+      "sha256": "b857b9b3616afba30c16708f11a1fe332912bb63a87371b0873d390e70c742b4",
+      "bytes": 41080,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cs224v-schedule",
+      "url": "https://web.stanford.edu/class/cs224v/schedule.html",
+      "resolved_url": "https://web.stanford.edu/class/cs224v/schedule.html",
+      "http_status": 200,
+      "sha256": "a58c9ee88445f62e35fcd9d9a5caf80d93fed1805cd06e645fe65a77e20f59fc",
+      "bytes": 11089,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cs329a-home",
+      "url": "https://cs329a.stanford.edu/",
+      "resolved_url": "https://cs329a.stanford.edu/",
+      "http_status": 200,
+      "sha256": "7669ce2a98bb7102255fdc63b700c2bc62294d163184536f27effd8708711d9a",
+      "bytes": 25940,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cs321m-home",
+      "url": "https://aims.stanford.edu/cs321m",
+      "resolved_url": "https://aims.stanford.edu/cs321m",
+      "http_status": 200,
+      "sha256": "439220af74b8f0a96f48ec0e5c6b7c8d47d8fd414dbcdac8f3a6aebec45c71a3",
+      "bytes": 609704,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.stats357-home",
+      "url": "https://tijana-zrnic.github.io/stats357/",
+      "resolved_url": "https://tijana-zrnic.github.io/stats357/",
+      "http_status": 200,
+      "sha256": "3eeb5390e25da963db24c3e2a6bf903dac409f67acd49ba4905a2dda908d2155",
+      "bytes": 14460,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.mse203-syllabus",
+      "url": "https://www.msande203.com/syllabus/",
+      "resolved_url": "https://www.msande203.com/syllabus/",
+      "http_status": 200,
+      "sha256": "74453a3cd3790d5b59cf6d7b18dbf30319e5a780f512bbed7d3b3888b4d9b81c",
+      "bytes": 19056,
+      "representation": "HTTP response HTML"
+    },
+    {
+      "source_id": "src.cs146s-home",
+      "url": "https://themodernsoftware.dev/",
+      "resolved_url": "https://themodernsoftware.dev/",
+      "http_status": 200,
+      "sha256": "ed02ea4c5a7340442e858e580f13fb69f66ea65dbd2f9e2aff05107c9942f0bf",
+      "bytes": 4771,
+      "representation": "Visible Syllabus tab text",
+      "snapshot": "cs146s-syllabus-dom.txt"
+    },
+    {
+      "source_id": "src.cs193v-syllabus",
+      "url": "https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus",
+      "resolved_url": "https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus",
+      "http_status": 200,
+      "sha256": "718fa755b66488772c9996470f861d7bec03c00c90575e9b33dcbda99ff7a094",
+      "bytes": 28103,
+      "representation": "HTTP response HTML"
+    }
+  ]
+}

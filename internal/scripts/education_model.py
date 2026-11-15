@@ -1,4 +1,6 @@
 """Validate instructional alignment without deriving attainment from course coverage."""
+from collections import defaultdict
+from datetime import date
 
 
 def validate_education(data, by_kind):
@@ -36,6 +38,41 @@ def validate_education(data, by_kind):
         for connection in row.get('design_connections', []):
             for aid in connection['area_ids']:
                 ref(aid, 'area', row['id'])
+    step_orders, topic_ids = defaultdict(list), set()
+    for step in data.get('study_step', []):
+        ref(step['area_id'], 'area', step['id'])
+        area = by_kind['area'].get(step['area_id'])
+        if area and area['kind'] not in {'foundation', 'track'}:
+            errors.append(f"{step['id']}: study steps belong to a foundation or track")
+        step_orders[step['area_id']].append(step['order'])
+        check_list(step, 'content_unit_ids', 'content_unit')
+        for topic in step['topics']:
+            owner = topic['id']
+            if owner in topic_ids:
+                errors.append(f'{owner}: duplicate study topic ID')
+            topic_ids.add(owner)
+            check_list(topic, 'technology_ids', 'technology')
+            if not any(by_kind['technology'].get(tid, {}).get('area_id', '').split('.')[0] == step['area_id']
+                       for tid in topic['technology_ids']):
+                errors.append(f'{owner}: study topic needs a technology owned by its field')
+            for source in topic['source_refs']:
+                ref(source['offering_id'], 'offering', owner)
+                ref(source['evidence_id'], 'evidence', owner)
+                evidence = by_kind['evidence'].get(source['evidence_id'])
+                offering = by_kind['offering'].get(source['offering_id'])
+                if evidence and (evidence['status'] != 'verified' or source['offering_id'] not in evidence['offering_ids']):
+                    errors.append(f'{owner}: syllabus reference must match verified evidence and offering')
+                if evidence and evidence['kind'] not in {'syllabus', 'lecture', 'assignment', 'project'}:
+                    errors.append(f'{owner}: course identity or reading lists alone cannot supply study topic details')
+                if offering and offering['materials_status'] != 'reviewed':
+                    errors.append(f'{owner}: study topics cannot copy an unreviewed offering')
+                scheduled_for = source['scheduled_for']
+                if (scheduled_for and date.fromisoformat(scheduled_for) > date.fromisoformat(data['metadata']['as_of'])
+                        and source['availability'] != 'scheduled'):
+                    errors.append(f'{owner}: future syllabus topic must remain scheduled')
+    for aid, orders in step_orders.items():
+        if sorted(orders) != list(range(1, len(orders) + 1)):
+            errors.append(f'{aid}: study step order must be unique and contiguous')
     for unit in data.get('content_unit', []):
         ref(unit['primary_area_id'], 'area', unit['id'])
         check_list(unit, 'technology_ids', 'technology')

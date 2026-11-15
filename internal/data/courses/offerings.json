@@ -75,8 +75,8 @@
   },
   {
     "id": "offering.stanford.cme295.2026-autumn",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cme295",
     "academic_year": "2026-2027",
     "year": 2026,
@@ -103,7 +103,8 @@
       "src.r2.cme295-slides2",
       "src.r2.cme295-slides5",
       "src.r2.cme295-slides6",
-      "src.r2.cme295-slides7"
+      "src.r2.cme295-slides7",
+      "src.r3.syllabus.cme295"
     ],
     "evidence_ids": [
       "ev.catalog.cme295",
@@ -114,7 +115,15 @@
       "ev.r2.cme295.l2",
       "ev.r2.cme295.l5",
       "ev.r2.cme295.l6",
-      "ev.r2.cme295.l7"
+      "ev.r2.cme295.l7",
+      "ev.r3.syllabus.cme295.1",
+      "ev.r3.syllabus.cme295.2",
+      "ev.r3.syllabus.cme295.3",
+      "ev.r3.syllabus.cme295.4",
+      "ev.r3.syllabus.cme295.5",
+      "ev.r3.syllabus.cme295.6",
+      "ev.r3.syllabus.cme295.7",
+      "ev.r3.syllabus.cme295.8"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -176,8 +185,8 @@
   },
   {
     "id": "offering.stanford.cs349e.2026-autumn",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs349e",
     "academic_year": "2026-2027",
     "year": 2026,
@@ -204,7 +213,8 @@
       "src.r2.cs349e-info",
       "src.r2.cs349e-roofline",
       "src.r2.cs349e-sharding",
-      "src.r2.cs349e-inference"
+      "src.r2.cs349e-inference",
+      "src.r3.syllabus.cs349e"
     ],
     "evidence_ids": [
       "ev.catalog.cs349e",
@@ -214,7 +224,14 @@
       "ev.r2.restricted",
       "ev.r2.cs349e-roofline",
       "ev.r2.cs349e-sharding",
-      "ev.r2.cs349e-inference"
+      "ev.r2.cs349e-inference",
+      "ev.r3.syllabus.cs349e.quant",
+      "ev.r3.syllabus.cs349e.serving",
+      "ev.r3.syllabus.cs349e.hardware",
+      "ev.r3.syllabus.cs349e.cache",
+      "ev.r3.syllabus.cs349e.kernels",
+      "ev.r3.syllabus.cs349e.compilers",
+      "ev.r3.syllabus.cs349e.agent-kernels"
     ],
     "prerequisites": {
       "status": "unconfirmed",
@@ -230,8 +247,8 @@
   },
   {
     "id": "offering.stanford.cs329z.2026-autumn",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs329z",
     "academic_year": "2026-2027",
     "year": 2026,
@@ -256,7 +273,8 @@
       "src.cs329z-logistics",
       "src.cs329z-project",
       "src.r2.cs329z-logistics",
-      "src.r2.cs329z-hw1"
+      "src.r2.cs329z-hw1",
+      "src.r3.syllabus.cs329z"
     ],
     "evidence_ids": [
       "ev.catalog.cs329z",
@@ -268,7 +286,21 @@
       "ev.r2.cs329z.protocol",
       "ev.r2.cs329z.memory",
       "ev.r2.cs329z.guardrails",
-      "ev.r2.cs329z.evaluation"
+      "ev.r2.cs329z.evaluation",
+      "ev.r3.syllabus.cs329z.builders",
+      "ev.r3.syllabus.cs329z.rag",
+      "ev.r3.syllabus.cs329z.tools",
+      "ev.r3.syllabus.cs329z.frameworks",
+      "ev.r3.syllabus.cs329z.patterns",
+      "ev.r3.syllabus.cs329z.memory",
+      "ev.r3.syllabus.cs329z.multi",
+      "ev.r3.syllabus.cs329z.optimize",
+      "ev.r3.syllabus.cs329z.data",
+      "ev.r3.syllabus.cs329z.quality",
+      "ev.r3.syllabus.cs329z.eval",
+      "ev.r3.syllabus.cs329z.judge",
+      "ev.r3.syllabus.cs329z.safety",
+      "ev.r3.syllabus.cs329z.personal"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -311,8 +343,8 @@
   },
   {
     "id": "offering.stanford.cs224v.2026-autumn",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs224v",
     "academic_year": "2026-2027",
     "year": 2026,
@@ -336,7 +368,8 @@
       "src.r2.cs224v-free-text",
       "src.r2.cs224v-agentic",
       "src.r2.cs224v-worksheet",
-      "src.r2.cs224v-sliders"
+      "src.r2.cs224v-sliders",
+      "src.r3.syllabus.cs224v"
     ],
     "evidence_ids": [
       "ev.catalog.cs224v",
@@ -346,7 +379,17 @@
       "ev.r2.cs224v.rag",
       "ev.r2.cs224v.graphs",
       "ev.r2.cs224v.state",
-      "ev.r2.cs224v.long"
+      "ev.r2.cs224v.long",
+      "ev.r3.syllabus.cs224v.curation",
+      "ev.r3.syllabus.cs224v.smt",
+      "ev.r3.syllabus.cs224v.rag",
+      "ev.r3.syllabus.cs224v.graph",
+      "ev.r3.syllabus.cs224v.research",
+      "ev.r3.syllabus.cs224v.hybrid",
+      "ev.r3.syllabus.cs224v.state",
+      "ev.r3.syllabus.cs224v.vision",
+      "ev.r3.syllabus.cs224v.long",
+      "ev.r3.syllabus.cs224v.context"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -534,8 +577,8 @@
   },
   {
     "id": "offering.stanford.mse203.2026-autumn",
-    "version": 3,
-    "updated_at": "2026-11-14",
+    "version": 4,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.mse203",
     "academic_year": "2026-2027",
     "year": 2026,
@@ -563,7 +606,8 @@
       "src.r2.mse203-home",
       "src.r2.mse203-professor",
       "src.r2.mse203-eval-card",
-      "src.r2.mse203-eval-research"
+      "src.r2.mse203-eval-research",
+      "src.r3.syllabus.mse203"
     ],
     "evidence_ids": [
       "ev.catalog.mse203",
@@ -573,7 +617,18 @@
       "ev.r2.mse203.operating",
       "ev.r2.authority.mse203",
       "ev.r2.mse203.workflow",
-      "ev.r2.mse203.claims"
+      "ev.r2.mse203.claims",
+      "ev.r3.syllabus.mse203.1",
+      "ev.r3.syllabus.mse203.2",
+      "ev.r3.syllabus.mse203.3",
+      "ev.r3.syllabus.mse203.4",
+      "ev.r3.syllabus.mse203.5",
+      "ev.r3.syllabus.mse203.6",
+      "ev.r3.syllabus.mse203.7",
+      "ev.r3.syllabus.mse203.8",
+      "ev.r3.syllabus.mse203.9",
+      "ev.r3.syllabus.mse203.10",
+      "ev.r3.syllabus.mse203.onboarding"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -604,8 +659,8 @@
   },
   {
     "id": "offering.stanford.cs146s.2026-autumn",
-    "version": 3,
-    "updated_at": "2026-11-14",
+    "version": 4,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs146s",
     "academic_year": "2026-2027",
     "year": 2026,
@@ -633,7 +688,8 @@
       "src.cs146s-assignment2",
       "src.cs146s-assignment3",
       "src.r2.cs146s-week4",
-      "src.r2.cs146s-week5"
+      "src.r2.cs146s-week5",
+      "src.r3.syllabus.cs146s"
     ],
     "evidence_ids": [
       "ev.catalog.cs146s",
@@ -642,7 +698,17 @@
       "ev.r2.catalog.cs146s",
       "ev.r2.cs146s.operating",
       "ev.r2.cs146s.context",
-      "ev.r2.cs146s.readiness"
+      "ev.r2.cs146s.readiness",
+      "ev.r3.syllabus.cs146s.1",
+      "ev.r3.syllabus.cs146s.2",
+      "ev.r3.syllabus.cs146s.3",
+      "ev.r3.syllabus.cs146s.4",
+      "ev.r3.syllabus.cs146s.5",
+      "ev.r3.syllabus.cs146s.6",
+      "ev.r3.syllabus.cs146s.7",
+      "ev.r3.syllabus.cs146s.8",
+      "ev.r3.syllabus.cs146s.9",
+      "ev.r3.syllabus.cs146s.10"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -677,8 +743,8 @@
   },
   {
     "id": "offering.stanford.cs193v.2026-autumn",
-    "version": 3,
-    "updated_at": "2026-11-14",
+    "version": 4,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs193v",
     "academic_year": "2026-2027",
     "year": 2026,
@@ -707,7 +773,8 @@
       "src.r2.cs193v-a7",
       "src.r2.cs193v-a8",
       "src.r2.cs193v-a9",
-      "src.r2.cs193v-a10"
+      "src.r2.cs193v-a10",
+      "src.r3.syllabus.cs193v"
     ],
     "evidence_ids": [
       "ev.catalog.cs193v",
@@ -720,7 +787,12 @@
       "ev.r2.cs193v.secrets",
       "ev.r2.cs193v.delivery",
       "ev.r2.cs193v.storage",
-      "ev.r2.cs193v.security"
+      "ev.r2.cs193v.security",
+      "ev.r3.syllabus.cs193v.foundations",
+      "ev.r3.syllabus.cs193v.design",
+      "ev.r3.syllabus.cs193v.web",
+      "ev.r3.syllabus.cs193v.team",
+      "ev.r3.syllabus.cs193v.security"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -782,8 +854,8 @@
   },
   {
     "id": "offering.stanford.cs224n.2026-winter",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs224n",
     "academic_year": "2025-2026",
     "year": 2026,
@@ -812,7 +884,8 @@
       "src.r2.cs224n-a1",
       "src.r2.cs224n-a2",
       "src.r2.cs224n-peft",
-      "src.r2.cs224n-rag-agents"
+      "src.r2.cs224n-rag-agents",
+      "src.r3.syllabus.cs224n"
     ],
     "evidence_ids": [
       "ev.site.cs224n",
@@ -823,7 +896,18 @@
       "ev.r2.cs224n.vectors",
       "ev.r2.cs224n.nn",
       "ev.r2.cs224n.peft",
-      "ev.r2.cs224n.agents"
+      "ev.r2.cs224n.agents",
+      "ev.r3.syllabus.cs224n.word",
+      "ev.r3.syllabus.cs224n.nn",
+      "ev.r3.syllabus.cs224n.rnn",
+      "ev.r3.syllabus.cs224n.transformer",
+      "ev.r3.syllabus.cs224n.pretrain",
+      "ev.r3.syllabus.cs224n.post",
+      "ev.r3.syllabus.cs224n.peft",
+      "ev.r3.syllabus.cs224n.tokens",
+      "ev.r3.syllabus.cs224n.interpret",
+      "ev.r3.syllabus.cs224n.impacts",
+      "ev.r3.syllabus.cs224n.multi"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -853,8 +937,8 @@
   },
   {
     "id": "offering.stanford.cs336.2026-spring",
-    "version": 3,
-    "updated_at": "2026-11-14",
+    "version": 4,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs336",
     "academic_year": "2025-2026",
     "year": 2026,
@@ -880,13 +964,23 @@
       "src.cs336-a4",
       "src.cs336-a5",
       "src.r2.cs336-a3",
-      "src.r2.cs336-supplement2026"
+      "src.r2.cs336-supplement2026",
+      "src.r3.syllabus.cs336"
     ],
     "evidence_ids": [
       "ev.site.cs336",
       "ev.r2.history.cs336",
       "ev.r2.cs336.scaling",
-      "ev.r2.cs336.supplement"
+      "ev.r2.cs336.supplement",
+      "ev.r3.syllabus.cs336.resources",
+      "ev.r3.syllabus.cs336.arch",
+      "ev.r3.syllabus.cs336.gpu",
+      "ev.r3.syllabus.cs336.parallel",
+      "ev.r3.syllabus.cs336.scaling",
+      "ev.r3.syllabus.cs336.data",
+      "ev.r3.syllabus.cs336.rlvr",
+      "ev.r3.syllabus.cs336.multi",
+      "ev.r3.syllabus.cs336.a1"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -915,8 +1009,8 @@
   },
   {
     "id": "offering.stanford.cme296.2026-spring",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cme296",
     "academic_year": "2025-2026",
     "year": 2026,
@@ -945,7 +1039,8 @@
       "src.r2.cme296-slides5",
       "src.r2.cme296-slides6",
       "src.r2.cme296-slides7",
-      "src.r2.cme296-slides8"
+      "src.r2.cme296-slides8",
+      "src.r3.syllabus.cme296"
     ],
     "evidence_ids": [
       "ev.site.cme296",
@@ -954,7 +1049,15 @@
       "ev.r2.cme296.l5",
       "ev.r2.cme296.l6",
       "ev.r2.cme296.l7",
-      "ev.r2.cme296.l8"
+      "ev.r2.cme296.l8",
+      "ev.r3.syllabus.cme296.1",
+      "ev.r3.syllabus.cme296.2",
+      "ev.r3.syllabus.cme296.3",
+      "ev.r3.syllabus.cme296.4",
+      "ev.r3.syllabus.cme296.5",
+      "ev.r3.syllabus.cme296.6",
+      "ev.r3.syllabus.cme296.7",
+      "ev.r3.syllabus.cme296.8"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -979,8 +1082,8 @@
   },
   {
     "id": "offering.stanford.cs329a.2025-autumn",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs329a",
     "academic_year": "2025-2026",
     "year": 2025,
@@ -1005,7 +1108,8 @@
       "src.r2.cs329a-reading-self-improve",
       "src.r2.cs329a-reading-planning",
       "src.r2.cs329a-reading-memgpt",
-      "src.r2.cs329a-reading-ai-scientist"
+      "src.r2.cs329a-reading-ai-scientist",
+      "src.r3.syllabus.cs329a"
     ],
     "evidence_ids": [
       "ev.site.cs329a",
@@ -1014,7 +1118,18 @@
       "ev.r2.cs329a.reading-mismatch",
       "ev.r2.cs329a-reading-planning",
       "ev.r2.cs329a-reading-memgpt",
-      "ev.r2.cs329a-reading-ai-scientist"
+      "ev.r2.cs329a-reading-ai-scientist",
+      "ev.r3.syllabus.cs329a.compute",
+      "ev.r3.syllabus.cs329a.verifiers",
+      "ev.r3.syllabus.cs329a.feedback",
+      "ev.r3.syllabus.cs329a.planning",
+      "ev.r3.syllabus.cs329a.rl",
+      "ev.r3.syllabus.cs329a.evolution",
+      "ev.r3.syllabus.cs329a.search",
+      "ev.r3.syllabus.cs329a.code",
+      "ev.r3.syllabus.cs329a.memory",
+      "ev.r3.syllabus.cs329a.long",
+      "ev.r3.syllabus.cs329a.robotics"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -1043,8 +1158,8 @@
   },
   {
     "id": "offering.stanford.cs321m.2026-spring",
-    "version": 3,
-    "updated_at": "2026-11-14",
+    "version": 4,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.cs321m",
     "academic_year": "2025-2026",
     "year": 2026,
@@ -1066,14 +1181,22 @@
       "src.cs321m-home",
       "src.r2.cs321m-validity",
       "src.r2.cs321m-competition",
-      "src.r2.cs321m-lecture1"
+      "src.r2.cs321m-lecture1",
+      "src.r3.syllabus.cs321m"
     ],
     "evidence_ids": [
       "ev.site.cs321m",
       "ev.r2.history.cs321m",
       "ev.r2.cs321m.validity",
       "ev.r2.cs321m.competition",
-      "ev.r2.cs321m.foundation"
+      "ev.r2.cs321m.foundation",
+      "ev.r3.syllabus.cs321m.models",
+      "ev.r3.syllabus.cs321m.sample",
+      "ev.r3.syllabus.cs321m.noise",
+      "ev.r3.syllabus.cs321m.validity",
+      "ev.r3.syllabus.cs321m.governance",
+      "ev.r3.syllabus.cs321m.redteam",
+      "ev.r3.syllabus.cs321m.incentives"
     ],
     "prerequisites": {
       "status": "source_stated",
@@ -1100,8 +1223,8 @@
   },
   {
     "id": "offering.stanford.stats357.2026-spring",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-15",
     "course_id": "course.stanford.stats357",
     "academic_year": "2025-2026",
     "year": 2026,
@@ -1126,7 +1249,8 @@
       "src.r2.stats357-author",
       "src.r2.stats357-reading-validity",
       "src.r2.stats357-reading-cv",
-      "src.r2.stats357-reading-shift"
+      "src.r2.stats357-reading-shift",
+      "src.r3.syllabus.stats357"
     ],
     "evidence_ids": [
       "ev.site.stats357",
@@ -1135,7 +1259,14 @@
       "ev.r2.authority.stats357",
       "ev.r2.stats357-reading-validity",
       "ev.r2.stats357-reading-cv",
-      "ev.r2.stats357-reading-shift"
+      "ev.r2.stats357-reading-shift",
+      "ev.r3.syllabus.stats357.splits",
+      "ev.r3.syllabus.stats357.overfit",
+      "ev.r3.syllabus.stats357.validity",
+      "ev.r3.syllabus.stats357.shift",
+      "ev.r3.syllabus.stats357.calibration",
+      "ev.r3.syllabus.stats357.inference",
+      "ev.r3.syllabus.stats357.attribution"
     ],
     "prerequisites": {
       "status": "source_stated",

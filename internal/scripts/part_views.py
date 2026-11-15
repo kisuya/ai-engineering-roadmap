@@ -6,7 +6,7 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
 from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
-                             units_for_technologies, study_topic_sections)
+                             units_for_technologies, study_topic_sections, study_steps_index)
 from course_views import track_course_list, course_guide
 
 
@@ -169,13 +169,14 @@ def part_outputs(data, table):
         result[owner] = text
 
     owner = 'docs/tracks/README.md'
-    text = '# 전문 분야\n\n분야별 주제에서 개념 설명과 실습을, 참고 강의에서 교수자와 선수지식, 과제 및 평가를 볼 수 있습니다. Syllabus 링크는 해당 학기의 강의계획으로 이어집니다.\n\n'
-    text += '강의는 여러 분야에 걸쳐 연결됩니다. 각 분야에 해당하는 읽을 부분은 트랙 상세와 [강의별 안내](../courses/README.md)에서 확인할 수 있습니다.\n\n'
+    text = '# 전문 분야\n\n여섯 분야에서 공부할 내용을 Step별로 정리했습니다. 각 항목을 열면 관련 기술과 설명, 실습 및 강의자료를 볼 수 있습니다.\n\n'
+    text += ' / '.join(f'[{aid} {areas[aid]["name"]}](#track-{aid.lower()})' for aid in TRACK_DOCUMENTS) + '\n\n'
     for aid in TRACK_DOCUMENTS:
+        text += f'<a id="track-{aid.lower()}"></a>\n\n'
         text += '## ' + area(owner, aid) + '\n\n' + areas[aid]['definition'] + '\n\n'
-        text += '\n'.join('- ' + topic(owner, u) for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid) + '\n\n'
-        text += '**Stanford 강의와 Syllabus**\n\n' + track_course_list(data, aid)
-        text += link(owner, area_page(aid) + '#courses', '이 분야의 강의별 학습 내용') + '\n\n'
+        text += study_steps_index(data, aid, TRACK_DOCUMENTS[aid].split('/')[-1])
+        text += link(owner, area_page(aid) + '#courses', '이 분야의 참고 강의와 Syllabus') + '\n\n'
+        text += '<details>\n<summary>Stanford 강의 목록</summary>\n\n' + track_course_list(data, aid) + '</details>\n\n'
     text += link(owner, 'docs/CURRICULUM.md#framework', '트랙 사이의 기능 연결') + ' / ' + link(owner, 'docs/pathways/README.md', '여러 트랙을 조합한 역할별 과정') + '\n' + footer(owner, owner)
     result[owner] = text
 

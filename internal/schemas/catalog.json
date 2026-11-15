@@ -23,5 +23,6 @@
   "internal/data/education/instructional_methods.json": "instructional_method",
   "internal/data/education/references.json": "education_reference",
   "internal/data/education/learner_evidence.json": "learner_evidence",
-  "internal/data/education/content_units.json": "content_unit"
+  "internal/data/education/content_units.json": "content_unit",
+  "internal/data/education/study_steps.json": "study_step"
 }

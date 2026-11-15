@@ -2984,5 +2984,2256 @@
     "reviewed_at": "2026-11-14",
     "maximum_supported_depth": 1,
     "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.word",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Jan 8: Word Vectors의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Jan 8: Word Vectors",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.nn",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Jan 13: Backpropagation and Neural Network Basics; PyTorch tutorial의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Jan 13: Backpropagation and Neural Network Basics; Jan 16: PyTorch Tutorial Session",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.rnn",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Jan 15: Language Models and RNNs의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Jan 15: Language Models and RNNs",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.transformer",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Jan 20: Transformers의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Jan 20: Transformers",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.pretrain",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Jan 27: Pretraining (Scaling, Systems, Data)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Jan 27: Pretraining (Scaling, Systems, Data)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.post",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Jan 29: Post-training (RLHF, SFT, DPO)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Jan 29: Post-training (RLHF, SFT, DPO)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.peft",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Feb 3: Efficient Adaptation (Prompting + PEFT)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Feb 3: Efficient Adaptation (Prompting + PEFT)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.tokens",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Feb 19: Tokenization and Multilinguality의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Feb 19: Tokenization and Multilinguality",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.interpret",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Feb 24: Interpretability의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Feb 24: Interpretability",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.impacts",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Feb 26: Social and Broader Impacts of NLP (Risks)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Feb 26: Social and Broader Impacts of NLP (Risks)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224n.multi",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224n",
+    "kind": "syllabus",
+    "summary": "cs224n의 강의계획에서 Mar 3: Multimodality의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Mar 3: Multimodality",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224n.2026-winter"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.resources",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lecture 2: PyTorch, FLOPs, memory, arithmetic intensity의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 2: PyTorch, FLOPs, memory, arithmetic intensity",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.arch",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lectures 3–4: Architectures, hyperparameters, attention alternatives and mixture of experts의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 3–4: Architectures, hyperparameters, attention alternatives and mixture of experts",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.gpu",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lectures 5–6: GPUs, TPUs, kernels and Triton의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 5–6: GPUs, TPUs, kernels and Triton",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.parallel",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lectures 7–8: Parallelism의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 7–8: Parallelism",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.scaling",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lectures 9 and 11: Scaling laws의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 9 and 11: Scaling laws",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.data",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lectures 13–14: Sources, datasets, filtering, deduplication, mixing, synthetic data의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 13–14: Sources, datasets, filtering, deduplication, mixing, synthetic data",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.rlvr",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lecture 16: Post-training - RLVR의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 16: Post-training - RLVR",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.multi",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs336",
+    "kind": "syllabus",
+    "summary": "cs336의 강의계획에서 Lecture 17: Alignment - multimodality의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 17: Alignment - multimodality",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.1",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 1: Transformers의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 1: Transformers",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.2",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 2: Large Language Models의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 2: Large Language Models",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.3",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 3: LLM training의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 3: LLM training",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.4",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 4: Reinforcement learning with LLMs의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 4: Reinforcement learning with LLMs",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.5",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 5: LLM systems의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 5: LLM systems",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.6",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 6: AI Agents의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 6: AI Agents",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.7",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 7: LLM evaluation의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 7: LLM evaluation",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme295.8",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme295",
+    "kind": "syllabus",
+    "summary": "cme295의 강의계획에서 Lecture 8: Diffusion LLMs의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 8: Diffusion LLMs",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme295.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.1",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 1: Diffusion의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 1: Diffusion",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.2",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 2: Score matching의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 2: Score matching",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.3",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 3: Flow matching의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 3: Flow matching",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.4",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 4: Latent space and guidance의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 4: Latent space and guidance",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.5",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 5: Image generation architectures의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 5: Image generation architectures",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.6",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 6: Model training의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 6: Model training",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.7",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 7: Evaluation의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 7: Evaluation",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cme296.8",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cme296",
+    "kind": "syllabus",
+    "summary": "cme296의 강의계획에서 Lecture 8: Image-to-video and trending topics의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 8: Image-to-video and trending topics",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cme296.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs349e.quant",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs349e",
+    "kind": "syllabus",
+    "summary": "cs349e의 강의계획에서 Lecture 3: Accuracy, Quantization, and Sparsity의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 3: Accuracy, Quantization, and Sparsity",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs349e.serving",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs349e",
+    "kind": "syllabus",
+    "summary": "cs349e의 강의계획에서 Lectures 4–6: Distributed/disaggregated serving and autoregressive decode의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 4–6: Distributed/disaggregated serving and autoregressive decode",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs349e.hardware",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs349e",
+    "kind": "syllabus",
+    "summary": "cs349e의 강의계획에서 Lectures 7–8: Modelling Hardware Performance and Hardware Engines의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 7–8: Modelling Hardware Performance and Hardware Engines",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs349e.cache",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs349e",
+    "kind": "syllabus",
+    "summary": "cs349e의 강의계획에서 Lecture 10: KV Cache Management의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 10: KV Cache Management",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs349e.kernels",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs349e",
+    "kind": "syllabus",
+    "summary": "cs349e의 강의계획에서 Lectures 11–12: Kernel Languages and Kernel Optimization Techniques의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 11–12: Kernel Languages and Kernel Optimization Techniques",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs349e.compilers",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs349e",
+    "kind": "syllabus",
+    "summary": "cs349e의 강의계획에서 Lectures 14–15: ML Compilers - Frontends and Kernel Generation의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 14–15: ML Compilers - Frontends and Kernel Generation",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs349e.agent-kernels",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs349e",
+    "kind": "syllabus",
+    "summary": "cs349e의 강의계획에서 Lecture 16: Agentic Kernel Generation의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 16: Agentic Kernel Generation",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs349e.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.builders",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Sep 28: LLMs for Builders의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Sep 28: LLMs for Builders",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.rag",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Sep 30: Retrieval-Augmented Generation (RAG)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Sep 30: Retrieval-Augmented Generation (RAG)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.tools",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Oct 5: Tool Use & Function Calling의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 5: Tool Use & Function Calling",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.frameworks",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Oct 7: Frameworks & Orchestration의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 7: Frameworks & Orchestration",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.patterns",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Oct 12: Agent Design Patterns & Scaffolds의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 12: Agent Design Patterns & Scaffolds",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.memory",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Oct 14: Agent Memory Architectures의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 14: Agent Memory Architectures",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.multi",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Oct 19: Multi-Agent Systems의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 19: Multi-Agent Systems",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.optimize",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Oct 21: Optimization의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 21: Optimization",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.data",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Oct 28: What Data Do Agents Need?의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 28: What Data Do Agents Need?",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.quality",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Nov 2: Data Selection & Quality의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 2: Data Selection & Quality",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.eval",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Nov 4: Evaluation Fundamentals & Benchmark Design의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 4: Evaluation Fundamentals & Benchmark Design",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.judge",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Nov 11: LLM-as-Judge & Evaluation Infrastructure의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 11: LLM-as-Judge & Evaluation Infrastructure",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.safety",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Nov 18: Agent Safety & Guardrails의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 18: Agent Safety & Guardrails",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329z.personal",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329z",
+    "kind": "syllabus",
+    "summary": "cs329z의 강의계획에서 Dec 2: Personal Agents의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Dec 2: Personal Agents",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329z.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.curation",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Sep 28: Knowledge Curation (STORM / Co-STORM)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Sep 28: Knowledge Curation (STORM / Co-STORM)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.smt",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Oct 5 and 12: Accountable AI and Constraint Satisfaction Based Retrievers의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 5 and 12: Accountable AI and Constraint Satisfaction Based Retrievers",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.rag",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Oct 19: How to RAG without hallucination (WikiChat)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 19: How to RAG without hallucination (WikiChat)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.graph",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Oct 26: ReAct Agents for Querying Knowledge Bases and Graphs의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 26: ReAct Agents for Querying Knowledge Bases and Graphs",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.research",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Oct 28: Agentic Data-Driven Research (DataSTORM)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 28: Agentic Data-Driven Research (DataSTORM)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.hybrid",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Nov 2: Querying Hybrid Data (SUQL)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 2: Querying Hybrid Data (SUQL)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.state",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Nov 4: Minimizing hallucination in task-oriented agents (Genie Worksheet)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 4: Minimizing hallucination in task-oriented agents (Genie Worksheet)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.vision",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Nov 9: VLMs for Transcription의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 9: VLMs for Transcription",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.long",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Nov 11: Long-Context Long-Horizon Deep Researcher (SLIDERS)의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 11: Long-Context Long-Horizon Deep Researcher (SLIDERS)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs224v.context",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs224v",
+    "kind": "syllabus",
+    "summary": "cs224v의 강의계획에서 Nov 16: Agent Context Management의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 16: Agent Context Management",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs224v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.compute",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Sep 26: Test-time Compute Scaling의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Sep 26: Test-time Compute Scaling",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.verifiers",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Sep 29: Robust Verification의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Sep 29: Robust Verification",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.feedback",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Oct 3: Learning from feedback with tools/code의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 3: Learning from feedback with tools/code",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.planning",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Oct 6: Multi-step Reasoning/Planning의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 6: Multi-step Reasoning/Planning",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.rl",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Oct 10: Train Time Scaling/Scaling RL의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 10: Train Time Scaling/Scaling RL",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.evolution",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Oct 13: Open-Ended Evolution of Self-Improving Agents의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 13: Open-Ended Evolution of Self-Improving Agents",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.search",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Oct 17: Self improvement with Search & Deep Research Agents의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Oct 17: Self improvement with Search & Deep Research Agents",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.code",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Nov 3: Agentic Frameworks for Software Engineering의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 3: Agentic Frameworks for Software Engineering",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.memory",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Nov 7: Augmenting Agents with Memory의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 7: Augmenting Agents with Memory",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.long",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Nov 17: Agentic Evaluations & Long-Horizon Tasks의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Nov 17: Agentic Evaluations & Long-Horizon Tasks",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs329a.robotics",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs329a",
+    "kind": "syllabus",
+    "summary": "cs329a의 강의계획에서 Dec 1: Multimodal AI Agents in Robotics의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Dec 1: Multimodal AI Agents in Robotics",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs321m.models",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs321m",
+    "kind": "syllabus",
+    "summary": "cs321m의 강의계획에서 Lectures 2–4: Probabilistic Models I–III의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 2–4: Probabilistic Models I–III",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs321m.sample",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs321m",
+    "kind": "syllabus",
+    "summary": "cs321m의 강의계획에서 Lecture 5: Sample-Efficient Measurement & Active Learning의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 5: Sample-Efficient Measurement & Active Learning",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs321m.noise",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs321m",
+    "kind": "syllabus",
+    "summary": "cs321m의 강의계획에서 Lectures 7–9 and 11: Measurement Noise and Generalizability Theory의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 7–9 and 11: Measurement Noise and Generalizability Theory",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs321m.validity",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs321m",
+    "kind": "syllabus",
+    "summary": "cs321m의 강의계획에서 Lecture 10: Measurement Validity; Lecture 16: Predictive Validity의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 10: Measurement Validity; Lecture 16: Predictive Validity",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs321m.governance",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs321m",
+    "kind": "syllabus",
+    "summary": "cs321m의 강의계획에서 Lectures 12–13: AI Evaluation Ecosystem and AI Measurement for AI Governance의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 12–13: AI Evaluation Ecosystem and AI Measurement for AI Governance",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs321m.redteam",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs321m",
+    "kind": "syllabus",
+    "summary": "cs321m의 강의계획에서 Lecture 14: AI Red-teaming의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 14: AI Red-teaming",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs321m.incentives",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs321m",
+    "kind": "syllabus",
+    "summary": "cs321m의 강의계획에서 Lecture 15: Mechanism Design for Robust AI Measurement의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 15: Mechanism Design for Robust AI Measurement",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs321m.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.stats357.splits",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.stats357",
+    "kind": "syllabus",
+    "summary": "stats357의 강의계획에서 Lectures 1–2: Benchmarks, Holdout, Cross-validation, Bootstrap의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 1–2: Benchmarks, Holdout, Cross-validation, Bootstrap",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.stats357.overfit",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.stats357",
+    "kind": "syllabus",
+    "summary": "stats357의 강의계획에서 Lectures 3–4: Selection bias, reward hacking, benchmark contamination의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 3–4: Selection bias, reward hacking, benchmark contamination",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.stats357.validity",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.stats357",
+    "kind": "syllabus",
+    "summary": "stats357의 강의계획에서 Lecture 5: Internal, external, and construct validity의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 5: Internal, external, and construct validity",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.stats357.shift",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.stats357",
+    "kind": "syllabus",
+    "summary": "stats357의 강의계획에서 Lectures 7–9: Distribution shift and conformal prediction의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 7–9: Distribution shift and conformal prediction",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.stats357.calibration",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.stats357",
+    "kind": "syllabus",
+    "summary": "stats357의 강의계획에서 Lectures 10–11: Calibration, Multicalibration, Multiaccuracy의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 10–11: Calibration, Multicalibration, Multiaccuracy",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.stats357.inference",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.stats357",
+    "kind": "syllabus",
+    "summary": "stats357의 강의계획에서 Lectures 13–14: Prediction-powered inference and AI-assisted annotation의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lectures 13–14: Prediction-powered inference and AI-assisted annotation",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.stats357.attribution",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.stats357",
+    "kind": "syllabus",
+    "summary": "stats357의 강의계획에서 Lecture 15: Data attribution의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Lecture 15: Data attribution",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.stats357.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs336.a1",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.cs336-a1",
+    "kind": "assignment",
+    "summary": "cs336의 강의계획에서 Assignment 1 Sections 1–2: BPE, Unicode encodings, subword tokenization의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Assignment 1 Sections 1–2: BPE, Unicode encodings, subword tokenization",
+      "pages": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "offering_ids": [
+      "offering.stanford.cs336.2026-spring"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.1",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 1: Why AI Products Are Different의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 1: Why AI Products Are Different",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.2",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 2: Product Discovery in the Age of AI의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 2: Product Discovery in the Age of AI",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.3",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 3: Evals Fundamentals의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 3: Evals Fundamentals",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.4",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 4: Improving the Product의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 4: Improving the Product",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.5",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 5: Multi-Turn Evaluation and Simulation의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 5: Multi-Turn Evaluation and Simulation",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.6",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 6: User Research Beyond the Metrics의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 6: User Research Beyond the Metrics",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.7",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 7: When AI Products Fail의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 7: When AI Products Fail",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.8",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 8: Responsible AI의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 8: Responsible AI",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.9",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 9: Voice and Multimodal의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 9: Voice and Multimodal",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.10",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "mse203의 강의계획에서 Week 10: Demo Day의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 10: Demo Day",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.1",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 1: The Internals of Coding Agents의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 1: The Internals of Coding Agents",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.2",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 2: Advanced Context Engineering의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 2: Advanced Context Engineering",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.3",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 3: Agent Skills and CLI의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 3: Agent Skills and CLI",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.4",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 4: Customizing Your Agent and Repository의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 4: Customizing Your Agent and Repository",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.5",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 5: Agent-Ready Codebases의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 5: Agent-Ready Codebases",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.6",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 6: Agentic Code Review의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 6: Agentic Code Review",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.7",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 7: Security의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 7: Security",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.8",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 8: Background Agents의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 8: Background Agents",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.9",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 9: The Software Factory의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 9: The Software Factory",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs146s.10",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs146s",
+    "kind": "syllabus",
+    "summary": "cs146s의 강의계획에서 Syllabus tab / Week 10: The AI-Native Team + The Future의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Syllabus tab / Week 10: The AI-Native Team + The Future",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs146s.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs193v.foundations",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs193v",
+    "kind": "syllabus",
+    "summary": "cs193v의 강의계획에서 What Will We Cover? Weeks 1–2: Technical Foundations; lecture links Sep 24–Oct 1의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "What Will We Cover? Weeks 1–2: Technical Foundations; lecture links Sep 24–Oct 1",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs193v.design",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs193v",
+    "kind": "syllabus",
+    "summary": "cs193v의 강의계획에서 Week 3: Asking for What You Want의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 3: Asking for What You Want",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs193v.web",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs193v",
+    "kind": "syllabus",
+    "summary": "cs193v의 강의계획에서 Weeks 4–6: Data, API keys, web applications, deployment; lecture links Oct 13–27의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Weeks 4–6: Data, API keys, web applications, deployment; lecture links Oct 13–27",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs193v.team",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs193v",
+    "kind": "syllabus",
+    "summary": "cs193v의 강의계획에서 Week 7: Working in a Team; issue tracking, pull requests and CI의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 7: Working in a Team; issue tracking, pull requests and CI",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.cs193v.security",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.cs193v",
+    "kind": "syllabus",
+    "summary": "cs193v의 강의계획에서 Week 8: Privacy and security; containers, VMs, Lethal Trifecta의 주제를 확인했다. 학습 목차의 근거이며 구현 요구나 교육 깊이 상향을 뜻하지 않는다.",
+    "locator": {
+      "section": "Week 8: Privacy and security; containers, VMs, Lethal Trifecta",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs193v.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
+  },
+  {
+    "id": "ev.r3.syllabus.mse203.onboarding",
+    "version": 1,
+    "updated_at": "2026-11-15",
+    "source_id": "src.r3.syllabus.mse203",
+    "kind": "syllabus",
+    "summary": "Onboarding Module 2의 모델 API 호출을 학습 항목의 근거로 확인했다. 동등한 배경이 있으면 면제 가능한 조건은 유지한다.",
+    "locator": {
+      "section": "Onboarding Module 2: APIs, Data, and Hosting (equivalent background permits exemption)",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.mse203.2026-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-15",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
   }
 ]

@@ -84,6 +84,8 @@ def preview_source_text(data, row):
 
 def study_topic_sections(data, aid, content_path, catalog_path):
     """Topic titles lead to shared lessons; examples lead directly to original material."""
+    if any(step['area_id'] == aid for step in data.get('study_step', [])):
+        return study_steps_detail(data, aid, content_path, catalog_path)
     techs = indexed(data, 'technology')
     text = ''
     for child in [a for a in data['area'] if a['parent_id'] == aid]:
@@ -109,6 +111,79 @@ def study_topic_sections(data, aid, content_path, catalog_path):
             text += '\n'.join(f'- [{t["name"]}]({catalog_path}#{tech_anchor(t["id"])})' for t in owned) + '\n\n'
             if not related:
                 text += '기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.\n\n'
+    return text
+
+
+def study_steps_for(data, aid):
+    return sorted((step for step in data.get('study_step', []) if step['area_id'] == aid),
+                  key=lambda step: step['order'])
+
+
+def scheduled_topic(topic):
+    return all(source['availability'] == 'scheduled' for source in topic['source_refs'])
+
+
+def study_steps_index(data, aid, path):
+    text = ''
+    for step in study_steps_for(data, aid):
+        anchor = step['id'].replace('.', '-')
+        text += f'### [Step {step["order"]}. {step["name"]}]({path}#{anchor})\n\n'
+        for topic in step['topics']:
+            pending = ' (예정 강의 주제)' if scheduled_topic(topic) else ''
+            text += f'- [{topic["name"]}]({path}#{topic["id"].replace(".", "-")}){pending}\n'
+        text += '\n'
+    return text
+
+
+def study_steps_detail(data, aid, content_path, catalog_path):
+    areas, technologies = indexed(data, 'area'), indexed(data, 'technology')
+    units, evidence = indexed(data, 'content_unit'), indexed(data, 'evidence')
+    sources, offerings = indexed(data, 'source'), indexed(data, 'offering')
+    courses = indexed(data, 'course')
+    text = '## 세부 영역\n\n'
+    for child in [a for a in areas.values() if a['parent_id'] == aid]:
+        text += f'- <a id="study-{area_anchor(child["id"])}"></a>[{child["name"]}]({catalog_path}#{area_anchor(child["id"])}): {child["definition"]}\n'
+    text += '\n## 학습할 내용\n\n'
+    text += 'Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.\n\n'
+    for step in study_steps_for(data, aid):
+        text += f'{step["order"]}. [{step["name"]}](#{step["id"].replace(".", "-")})\n'
+    text += '\n'
+    seen_units = set()
+    for step in study_steps_for(data, aid):
+        text += f'<a id="{step["id"].replace(".", "-")}"></a>\n\n'
+        for uid in step['content_unit_ids']:
+            if uid not in seen_units:
+                text += f'<a id="study-{uid.replace(".", "-")}"></a>\n\n'
+                seen_units.add(uid)
+        text += f'### Step {step["order"]}. {step["name"]}\n\n{step["summary"]}\n\n'
+        refs = []
+        for topic in step['topics']:
+            first, *others = topic['technology_ids']
+            pending = ' (예정 강의 주제)' if scheduled_topic(topic) else ''
+            text += f'- <a id="{topic["id"].replace(".", "-")}"></a>[{topic["name"]}]({catalog_path}#{tech_anchor(first)}){pending}'
+            if others:
+                text += ' / ' + ', '.join(f'[{technologies[tid]["name"]}]({catalog_path}#{tech_anchor(tid)})' for tid in others)
+            text += '\n'
+            for ref in topic['source_refs']:
+                if ref not in refs:
+                    refs.append(ref)
+        text += '\n'
+        if step['content_unit_ids']:
+            text += '**설명과 실습**: ' + ', '.join(content_link(units[uid], content_path) for uid in step['content_unit_ids']) + '\n\n'
+        text += '**강의에서 볼 부분**\n\n'
+        for ref in refs:
+            ev = evidence[ref['evidence_id']]
+            offering = offerings[ref['offering_id']]
+            course = courses[offering['course_id']]
+            term = {'autumn': '가을', 'winter': '겨울', 'spring': '봄', 'summer': '여름'}[offering['quarter']]
+            locator = ev['locator']['section']
+            if ev['locator']['pages']:
+                locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
+            pending = ' (예정)' if ref['availability'] == 'scheduled' else ''
+            label = f'{course["canonical_code"]} {offering["year"]} {term}: {locator}'
+            text += f'- [{label}]({readable_source_url(sources[ev["source_id"]]["url"])}){pending}\n'
+        text += '\n'
+    text += 'Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.\n\n'
     return text
 
 

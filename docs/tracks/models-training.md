@@ -6,117 +6,259 @@
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
-<a id="study-area-t2-1"></a>
+## 세부 영역
 
-## Model Architectures
+- <a id="study-area-t2-1"></a>[Model Architectures](../topics/TECHNOLOGY_CATALOG.md#area-t2-1): 입력의 토큰화와 임베딩, Attention과 Transformer, 신경망 구조를 다룬다.
+- <a id="study-area-t2-2"></a>[Pretraining & Optimization](../topics/TECHNOLOGY_CATALOG.md#area-t2-2): 모델의 사전훈련과 최적화, 데이터와 연산 규모에 따른 성능 변화를 다룬다.
+- <a id="study-area-t2-3"></a>[Adaptation & Alignment](../topics/TECHNOLOGY_CATALOG.md#area-t2-3): 미세조정과 파라미터 효율화, 강화학습과 선호 최적화, 증류와 모델 정렬을 다룬다.
+- <a id="study-area-t2-4"></a>[Modality-Specific Models](../topics/TECHNOLOGY_CATALOG.md#area-t2-4): 이미지와 음성, 그래프와 복합 입력을 다루는 모델 및 생성 모델군을 다룬다.
 
-입력의 토큰화와 임베딩, Attention과 Transformer, 신경망 구조를 다룬다.
+## 학습할 내용
+
+Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.
+
+1. [토큰화와 임베딩](#study-t2-representations)
+2. [Attention과 Transformer](#study-t2-transformer)
+3. [Language Model의 생성 과정](#study-t2-generation)
+4. [사전훈련과 최적화](#study-t2-pretraining)
+5. [Scaling Laws와 자원 배분](#study-t2-scaling)
+6. [미세조정과 PEFT](#study-t2-finetuning)
+7. [선호 데이터와 모델 정렬](#study-t2-alignment)
+8. [Reasoning RL과 지식 증류](#study-t2-reasoning-distillation)
+9. [Diffusion과 Flow Matching](#study-t2-diffusion)
+10. [Vision과 멀티모달 모델](#study-t2-vision)
+
+<a id="study-t2-representations"></a>
 
 <a id="study-content-representations"></a>
 
-### [토큰화와 임베딩](../topics/README.md#content-representations)
+### Step 1. 토큰화와 임베딩
 
-입력을 모델의 기호와 벡터 표현으로 바꾸고 표현 선택의 영향을 확인한다.
+텍스트를 토큰과 벡터로 표현하는 방법을 공부한다.
 
-- 원문 자료 예: [CS 336 2026 봄: Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Tokenization, 원 강의 L3 구현 요구, 필수)
+- <a id="topic-t2-representations-unicode"></a>[Unicode, UTF-8과 Byte-level Tokenization](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
+- <a id="topic-t2-representations-bpe"></a>[Subword Tokenization과 BPE](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
+- <a id="topic-t2-representations-vocabulary"></a>[Vocabulary, Token ID와 인코딩 및 디코딩](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
+- <a id="topic-t2-representations-word-vectors"></a>[Word2vec, GloVe와 Word Embedding](../topics/TECHNOLOGY_CATALOG.md#tech-embeddings)
+- <a id="topic-t2-representations-multilingual"></a>[다국어 토큰화와 언어별 토큰 비용](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
+
+**설명과 실습**: [토큰화와 임베딩](../topics/README.md#content-representations)
+
+**강의에서 볼 부분**
+
+- [CS 336 2026 봄: Assignment 1 Sections 1–2: BPE, Unicode encodings, subword tokenization, PDF 1, 3, 4, 5, 6, 7, 8, 9쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
+- [CS 224N 2026 겨울: Jan 8: Word Vectors](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CME 295 2026 가을: Lecture 1: Transformers](https://cme295.stanford.edu/syllabus/)
+- [CS 224N 2026 겨울: Feb 19: Tokenization and Multilinguality](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+
+<a id="study-t2-transformer"></a>
 
 <a id="study-content-transformer"></a>
 
-### [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer)
+### Step 2. Attention과 Transformer
 
-Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으로 연결한다.
+Transformer의 구성과 현대 Language Model의 구조를 살펴본다.
 
-- 원문 자료 예: [CS 224N 2026 겨울: Assignment 3, part 3; PDF heading Winter 2026, PDF 1, 4, 5, 6쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf) (Transformers & Attention, 원 강의 L3 구현 요구, 필수)
+- <a id="topic-t2-transformer-attention"></a>[Attention Mechanism과 Transformer Architecture](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
+- <a id="topic-t2-transformer-families"></a>[Transformer Model Family와 구조 선택](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
+- <a id="topic-t2-transformer-heads"></a>[MHA, MQA와 GQA](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
+- <a id="topic-t2-transformer-positions"></a>[Position Embedding과 RoPE](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
+- <a id="topic-t2-transformer-moe"></a>[Mixture of Experts와 Attention 대안](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-1)
+**설명과 실습**: [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer)
 
-<a id="study-area-t2-2"></a>
+**강의에서 볼 부분**
 
-## Pretraining & Optimization
+- [CME 295 2026 가을: Lecture 1: Transformers](https://cme295.stanford.edu/syllabus/)
+- [CS 224N 2026 겨울: Jan 20: Transformers](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CME 295 2026 가을: Lecture 2: Large Language Models](https://cme295.stanford.edu/syllabus/)
+- [CS 336 2026 봄: Lectures 3–4: Architectures, hyperparameters, attention alternatives and mixture of experts](https://cs336.stanford.edu/)
 
-모델의 사전훈련과 최적화, 데이터와 연산 규모에 따른 성능 변화를 다룬다.
+<a id="study-t2-generation"></a>
+
+<a id="study-content-llm-foundations"></a>
+
+### Step 3. Language Model의 생성 과정
+
+학습된 모델이 다음 토큰을 선택하는 방식과 문맥 제약을 공부한다.
+
+- <a id="topic-t2-generation-rnn"></a>[RNN Language Model과 Transformer 비교](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
+- <a id="topic-t2-generation-sampling"></a>[Temperature와 Sampling Strategy](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
+- <a id="topic-t2-generation-context"></a>[Context Length와 생성 제어](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
+- <a id="topic-t2-generation-masked"></a>[Autoregressive Model과 Masked Language Model](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
+
+**설명과 실습**: [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer), [LLM의 동작과 활용의 경계](../topics/README.md#content-llm-foundations)
+
+**강의에서 볼 부분**
+
+- [CS 224N 2026 겨울: Jan 15: Language Models and RNNs](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CME 295 2026 가을: Lecture 1: Transformers](https://cme295.stanford.edu/syllabus/)
+- [CME 295 2026 가을: Lecture 2: Large Language Models](https://cme295.stanford.edu/syllabus/)
+- [CS 329Z 2026 가을: Sep 28: LLMs for Builders](https://cs329z.stanford.edu/)
+- [CS 224N 2026 겨울: Jan 27: Pretraining (Scaling, Systems, Data)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+
+<a id="study-t2-pretraining"></a>
 
 <a id="study-content-pretraining"></a>
 
-### [사전훈련과 최적화 실험](../topics/README.md#content-pretraining)
+### Step 4. 사전훈련과 최적화
 
-작은 언어 모델의 훈련을 재현하고 손실과 자원 사용, 안정성을 비교한다.
+모델 훈련의 목적과 계산 과정을 실험으로 연결한다.
 
-- 원문 자료 예: [CS 336 2026 봄: Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Pretraining, 원 강의 L3 구현 요구, 필수)
+- <a id="topic-t2-pretraining-objective"></a>[Language Modeling 목적과 Cross-entropy Loss](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining)
+- <a id="topic-t2-pretraining-optimizer"></a>[Optimizer와 훈련 Hyperparameter](../topics/TECHNOLOGY_CATALOG.md#tech-training-optimization)
+- <a id="topic-t2-pretraining-loop"></a>[훈련 Loop와 모델 상태 저장](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining)
+- <a id="topic-t2-pretraining-lifecycle"></a>[Pretraining, Continued Training과 Curriculum](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining)
+
+**설명과 실습**: [사전훈련과 최적화 실험](../topics/README.md#content-pretraining)
+
+**강의에서 볼 부분**
+
+- [CS 336 2026 봄: Assignment 1 Sections 1–2: BPE, Unicode encodings, subword tokenization, PDF 1, 3, 4, 5, 6, 7, 8, 9쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
+- [CS 336 2026 봄: Lectures 3–4: Architectures, hyperparameters, attention alternatives and mixture of experts](https://cs336.stanford.edu/)
+- [CME 295 2026 가을: Lecture 3: LLM training](https://cme295.stanford.edu/syllabus/)
+- [CME 296 2026 봄: Lecture 6: Model training](https://cme296.stanford.edu/syllabus/)
+
+<a id="study-t2-scaling"></a>
 
 <a id="study-content-scaling"></a>
 
-### [Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling)
+### Step 5. Scaling Laws와 자원 배분
 
-작은 실험에서 데이터와 모델, 연산량의 관계를 추정하고 가정을 검토한다.
+모델과 데이터, 계산량의 관계로 훈련 규모를 판단한다.
 
-- 원문 자료 예: [CS 336 2026 봄: A3 v26.0.5, overview / Scaling Laws Review, PDF 1, 2, 3쪽](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) (Scaling Laws, 원 강의 L3 구현 요구, 필수)
+- <a id="topic-t2-scaling-resources"></a>[FLOPs와 Memory 계산](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws)
+- <a id="topic-t2-scaling-laws"></a>[Scaling Law의 적합과 성능 예측](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws)
+- <a id="topic-t2-scaling-allocation"></a>[모델 크기, 데이터와 계산 예산의 선택](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-2)
+**설명과 실습**: [Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling)
 
-<a id="study-area-t2-3"></a>
+**강의에서 볼 부분**
 
-## Adaptation & Alignment
+- [CS 336 2026 봄: Lecture 2: PyTorch, FLOPs, memory, arithmetic intensity](https://cs336.stanford.edu/)
+- [CS 336 2026 봄: Lectures 9 and 11: Scaling laws](https://cs336.stanford.edu/)
 
-미세조정과 파라미터 효율화, 강화학습과 선호 최적화, 증류와 모델 정렬을 다룬다.
+<a id="study-t2-finetuning"></a>
 
 <a id="study-content-finetuning"></a>
 
-### [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning)
+### Step 6. 미세조정과 PEFT
 
-이미 훈련된 모델을 과업에 맞게 조정하고 전체 갱신과 파라미터 효율화 방법을 비교한다.
+목적에 맞춘 모델 적응과 조정할 파라미터 범위를 공부한다.
 
-- 원문 자료 예: [CME 296 2026 봄: Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) (Fine-Tuning & Model Adaptation, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-t2-finetuning-sft"></a>[Supervised Fine-Tuning과 Instruction Data](../topics/TECHNOLOGY_CATALOG.md#tech-sft)
+- <a id="topic-t2-finetuning-peft"></a>[Parameter-efficient Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-peft)
+- <a id="topic-t2-finetuning-lora"></a>[LoRA와 효율적인 모델 적응](../topics/TECHNOLOGY_CATALOG.md#tech-lora)
+- <a id="topic-t2-finetuning-vision"></a>[DreamBooth와 이미지 모델의 미세조정](../topics/TECHNOLOGY_CATALOG.md#tech-finetuning)
+
+**설명과 실습**: [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning)
+
+**강의에서 볼 부분**
+
+- [CME 295 2026 가을: Lecture 3: LLM training](https://cme295.stanford.edu/syllabus/)
+- [CS 224N 2026 겨울: Jan 29: Post-training (RLHF, SFT, DPO)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CS 224N 2026 겨울: Feb 3: Efficient Adaptation (Prompting + PEFT)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CME 296 2026 봄: Lecture 6: Model training](https://cme296.stanford.edu/syllabus/)
+
+<a id="study-t2-alignment"></a>
 
 <a id="study-content-preference-alignment"></a>
 
-### [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment)
+### Step 7. 선호 데이터와 모델 정렬
 
-선호와 보상, 정책 최적화가 모델 행동을 바꾸는 방식을 비교한다.
+피드백과 보상, 선호 비교를 모델의 행동 조정에 사용한다.
 
-- 원문 자료 예: [CME 295 2026 가을: Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (RLHF, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-t2-alignment-rlhf"></a>[RLHF, Reward와 PPO](../topics/TECHNOLOGY_CATALOG.md#tech-rlhf)
+- <a id="topic-t2-alignment-dpo"></a>[선호 비교와 Direct Preference Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-dpo)
+- <a id="topic-t2-alignment-constitution"></a>[Constitutional AI와 피드백 기반 정렬](../topics/TECHNOLOGY_CATALOG.md#tech-model-alignment)
+- <a id="topic-t2-alignment-hacking"></a>[Reward Hacking과 보상 최적화의 한계](../topics/TECHNOLOGY_CATALOG.md#tech-model-alignment)
+
+**설명과 실습**: [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment)
+
+**강의에서 볼 부분**
+
+- [CME 295 2026 가을: Lecture 4: Reinforcement learning with LLMs](https://cme295.stanford.edu/syllabus/)
+- [CS 224N 2026 겨울: Jan 29: Post-training (RLHF, SFT, DPO)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CME 295 2026 가을: Lecture 3: LLM training](https://cme295.stanford.edu/syllabus/)
+- [CS 329A 2025 가을: Oct 3: Learning from feedback with tools/code](https://cs329a.stanford.edu/)
+- [STATS 357 2026 봄: Lectures 3–4: Selection bias, reward hacking, benchmark contamination](https://tijana-zrnic.github.io/stats357/)
+
+<a id="study-t2-reasoning-distillation"></a>
 
 <a id="study-content-verifiable-rewards"></a>
 
-### [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards)
-
-정답을 검사할 수 있는 과업에서 보상과 정책 갱신을 구현하고 실패를 분석한다.
-
-- 원문 자료 예: [CS 336 2026 봄: Assignment 5 v26.0.0, overview / introduction, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) (Reasoning RL & GRPO, 원 강의 L3 구현 요구, 필수)
-
 <a id="study-content-distillation"></a>
 
-### [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation)
+### Step 8. Reasoning RL과 지식 증류
 
-교사 모델에서 만든 신호를 학생 모델에 전달하고 전이의 범위를 검토한다.
+검증 가능한 보상과 추론, Teacher의 행동을 활용한 훈련을 공부한다.
 
-- 원문 자료 예: [CME 295 2026 가을: Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Knowledge Distillation, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-t2-reasoning-distillation-reward"></a>[검증 가능한 Reward와 Policy Gradient](../topics/TECHNOLOGY_CATALOG.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-grpo"></a>[GRPO와 RLVR 기반 Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-scaling-rl"></a>[Train-time Scaling과 Reasoning RL](../topics/TECHNOLOGY_CATALOG.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-distill"></a>[Teacher와 Student Model의 지식 증류](../topics/TECHNOLOGY_CATALOG.md#tech-distillation)
+- <a id="topic-t2-reasoning-distillation-opd"></a>[On-policy Distillation](../topics/TECHNOLOGY_CATALOG.md#tech-distillation)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-3)
+**설명과 실습**: [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards), [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation)
 
-<a id="study-area-t2-4"></a>
+**강의에서 볼 부분**
 
-## Modality-Specific Models
+- [CS 336 2026 봄: Lecture 16: Post-training - RLVR](https://cs336.stanford.edu/)
+- [CME 295 2026 가을: Lecture 4: Reinforcement learning with LLMs](https://cme295.stanford.edu/syllabus/)
+- [CS 329A 2025 가을: Oct 10: Train Time Scaling/Scaling RL](https://cs329a.stanford.edu/)
+- [CME 295 2026 가을: Lecture 3: LLM training](https://cme295.stanford.edu/syllabus/)
+- [CME 296 2026 봄: Lecture 6: Model training](https://cme296.stanford.edu/syllabus/)
 
-이미지와 음성, 그래프와 복합 입력을 다루는 모델 및 생성 모델군을 다룬다.
+<a id="study-t2-diffusion"></a>
 
 <a id="study-content-diffusion-flow"></a>
 
-### [Diffusion과 Flow Matching](../topics/README.md#content-diffusion-flow)
+### Step 9. Diffusion과 Flow Matching
 
-생성 과정을 분포와 연속 변화의 관점에서 비교한다.
+확산 모델과 연속적인 생성 경로의 훈련 및 샘플링을 공부한다.
 
-- 원문 자료 예: [CME 296 2026 봄: Lecture 1: DDPM derivation, PDF 78, 82, 111쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf) (Diffusion & Score-Based Models, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-t2-diffusion-ddpm"></a>[DDPM, ELBO와 DDIM Sampling](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion)
+- <a id="topic-t2-diffusion-score"></a>[Score Matching, Denoising과 SDE](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion)
+- <a id="topic-t2-diffusion-flow"></a>[Conditional Flow Matching과 Rectified Flow](../topics/TECHNOLOGY_CATALOG.md#tech-flow-matching)
+- <a id="topic-t2-diffusion-guidance"></a>[Latent Diffusion과 Classifier-free Guidance](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion)
+- <a id="topic-t2-diffusion-language"></a>[Continuous, Discrete와 Masked Diffusion LLM](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion) (예정 강의 주제)
+
+**설명과 실습**: [Diffusion과 Flow Matching](../topics/README.md#content-diffusion-flow)
+
+**강의에서 볼 부분**
+
+- [CME 296 2026 봄: Lecture 1: Diffusion](https://cme296.stanford.edu/syllabus/)
+- [CME 296 2026 봄: Lecture 2: Score matching](https://cme296.stanford.edu/syllabus/)
+- [CME 296 2026 봄: Lecture 3: Flow matching](https://cme296.stanford.edu/syllabus/)
+- [CME 296 2026 봄: Lecture 4: Latent space and guidance](https://cme296.stanford.edu/syllabus/)
+- [CME 295 2026 가을: Lecture 8: Diffusion LLMs](https://cme295.stanford.edu/syllabus/) (예정)
+
+<a id="study-t2-vision"></a>
 
 <a id="study-content-vision-multimodal"></a>
 
-### [Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal)
+### Step 10. Vision과 멀티모달 모델
 
-이미지와 언어 등 서로 다른 입력의 표현과 결합을 다룬다.
+이미지와 텍스트의 표현을 연결하고 생성 모델로 확장한다.
 
-- 원문 자료 예: [CME 296 2026 봄: Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf); [CME 296 2026 봄: Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) (Vision Models, 원 강의 L2 원리 설명, 필수)
+- <a id="topic-t2-vision-contrastive"></a>[Contrastive Learning, CLIP과 SigLIP](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models)
+- <a id="topic-t2-vision-architectures"></a>[U-Net, DiT와 Multimodal DiT](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models)
+- <a id="topic-t2-vision-unified"></a>[언어와 이미지의 통합 모델 구조](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models)
+- <a id="topic-t2-vision-video"></a>[Image Generation에서 Video Generation으로 확장](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models)
+- <a id="topic-t2-vision-transcription"></a>[Vision-Language Model을 이용한 Transcription](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models)
 
-[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-4)
+**설명과 실습**: [Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal)
+
+**강의에서 볼 부분**
+
+- [CME 296 2026 봄: Lecture 4: Latent space and guidance](https://cme296.stanford.edu/syllabus/)
+- [CME 296 2026 봄: Lecture 5: Image generation architectures](https://cme296.stanford.edu/syllabus/)
+- [CS 224N 2026 겨울: Mar 3: Multimodality](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+- [CS 336 2026 봄: Lecture 17: Alignment - multimodality](https://cs336.stanford.edu/)
+- [CME 296 2026 봄: Lecture 8: Image-to-video and trending topics](https://cme296.stanford.edu/syllabus/)
+- [CS 224V 2026 가을: Nov 9: VLMs for Transcription](https://web.stanford.edu/class/cs224v/schedule.html)
+
+Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
 <a id="courses"></a>
 
