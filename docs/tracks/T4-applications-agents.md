@@ -247,6 +247,61 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
+## 구현과 운영에서 함께 볼 내용
+
+<a id="engineering-q3"></a>
+
+### 관측과 복구
+
+- [Agent Runtime](../topics/TECHNOLOGY_CATALOG.md#tech-agent-runtime): 에이전트의 실행, 복구, 격리, 수명주기를 관리한다.
+
+**함께 볼 내용**: [T3 AI Systems & Inference](T3-systems-inference.md#engineering-q3), [F2 Modern Software Engineering](../foundations/F2-software-engineering.md#engineering-q3)
+
+<a id="engineering-q4"></a>
+
+### 데이터의 출처와 관리
+
+- [Agent Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory): 과업 간 유용한 정보를 저장하고 필요할 때 회수하거나 갱신한다.
+
+**설명과 실습**: [에이전트 상태와 장기 메모리](../topics/README.md#content-memory)
+
+**함께 볼 내용**: [T1 Data & Knowledge](T1-data-knowledge.md#engineering-q4), [T5 Evaluation & Trust](T5-evaluation-trust.md#engineering-q4)
+
+<a id="engineering-q5"></a>
+
+### 비용과 자원
+
+- [Agent Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-agent-optimization): prompt, 도구, harness, 정책의 조합을 개선한다.
+
+**설명과 실습**: [Multi-agent와 Agent Optimization](../topics/README.md#content-agent-frontiers)
+
+**함께 볼 내용**: [T3 AI Systems & Inference](T3-systems-inference.md#engineering-q5), [T6 AI Product & Transformation](T6-product-transformation.md#engineering-q5)
+
+<a id="engineering-q6"></a>
+
+### 사람의 승인과 책임
+
+- [Human-in-the-Loop Systems](../topics/TECHNOLOGY_CATALOG.md#tech-human-in-loop): 사람의 승인, 수정, 이관을 실행에 포함한다.
+
+**설명과 실습**: [Agent Harness와 사람의 승인](../topics/README.md#content-harness)
+
+**함께 볼 내용**: [T6 AI Product & Transformation](T6-product-transformation.md#engineering-q6)
+
+<a id="project-assessment"></a>
+
+## 프로젝트 평가 기준
+
+각 분야에서 확인할 학습 목표와 결과물입니다. 실제 서비스의 운영 조건은 적용 환경과 책임 범위에 맞춰 별도로 확인합니다.
+
+| 확인할 항목 | 학습 수준 | 확인할 결과물 |
+| --- | --- | --- |
+| <a id="assessment-q1"></a>[품질과 회귀 검사](T5-evaluation-trust.md#quality-assurance) | L3 | 작업 성공, 실패, 회귀 eval |
+| <a id="assessment-q2"></a>[보안과 권한](T5-evaluation-trust.md#engineering-q2) | L3 | agent identity, 도구 scope, OBO 경계 |
+| <a id="assessment-q3"></a>[관측과 복구](#engineering-q3) | L3 | trace, 재시도, 중단, replay |
+| <a id="assessment-q4"></a>[데이터의 출처와 관리](#engineering-q4) | L3 | memory 수명, 사용자별 접근, 삭제 |
+| <a id="assessment-q5"></a>[비용과 자원](#engineering-q5) | L3 | 작업당 토큰, 도구, 시간 budget |
+| <a id="assessment-q6"></a>[사람의 승인과 책임](#engineering-q6) | L3 | 사람 승인, escalation, 취소 |
+
 <a id="courses"></a>
 
 ## Stanford 강의와 Syllabus
@@ -330,9 +385,7 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ![T4의 세부 영역과 소속 기술](../assets/technology-map-t4.svg)
 
-[기술 지도 크게 보기](../assets/technology-map-t4.svg)
-
-큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. 크게 보기에서 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.
+큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. 지도를 열어 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.
 
 <details>
 <summary>세부 영역의 범위</summary>
@@ -453,17 +506,6 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 ## 통합 프로젝트
 
 근거, 도구 권한, 실패 복구와 평가를 갖춘 agent
-
-### 프로젝트에서 확인할 것
-
-| 품질 요건 | 확인할 결과물 |
-| --- | --- |
-| [Q1 Evaluation & Reliability](../quality/Q1-evaluation-reliability.md) | 작업 성공, 실패, 회귀 eval |
-| [Q2 Security & Identity](../quality/Q2-security-identity.md) | agent identity, 도구 scope, OBO 경계 |
-| [Q3 Observability & Operations](../quality/Q3-observability-operations.md) | trace, 재시도, 중단, replay |
-| [Q4 Data Governance](../quality/Q4-data-governance.md) | memory 수명, 사용자별 접근, 삭제 |
-| [Q5 AI Economics](../quality/Q5-ai-economics.md) | 작업당 토큰, 도구, 시간 budget |
-| [Q6 Human-AI Operations](../quality/Q6-human-ai-operations.md) | 사람 승인, escalation, 취소 |
 
 ## 관련 학습 과정
 

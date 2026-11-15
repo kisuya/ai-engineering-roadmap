@@ -5235,5 +5235,24 @@
     "reviewed_at": "2026-11-15",
     "maximum_supported_depth": 1,
     "independent_research_verified": false
+  },
+  {
+    "id": "ev.r4.docs.cs329a.domains",
+    "version": 1,
+    "updated_at": "2026-11-16",
+    "source_id": "src.r4.docs.cs329a",
+    "kind": "syllabus",
+    "summary": "Autumn 2025 강의 소개는 Coding Agent, STEM 연구 보조 에이전트와 로보틱스의 자율 시스템을 응용 사례로 명시한다. 도구와 코드, 메모리 및 다단계 추론을 다루고 독립 연구 프로젝트를 수행하지만 특정 도메인의 프로젝트를 모든 수강생에게 요구한다고 명시하지는 않는다.",
+    "locator": {
+      "section": "Course Overview, paragraphs 2–3",
+      "pages": []
+    },
+    "offering_ids": [
+      "offering.stanford.cs329a.2025-autumn"
+    ],
+    "status": "verified",
+    "reviewed_at": "2026-11-16",
+    "maximum_supported_depth": 1,
+    "independent_research_verified": false
   }
 ]

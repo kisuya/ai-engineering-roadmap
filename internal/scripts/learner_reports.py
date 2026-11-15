@@ -5,8 +5,9 @@ import unicodedata
 
 from model import indexed
 from roadmap_views import (overview_asset_path, overview_svg, roadmap_readme,
-                           track_connections_svg, track_technology_svg, track_prerequisites, TRACK_DOCUMENTS)
-from course_views import readable_source_url, course_material_url, track_course_section, offering_anchor
+                           track_connections_svg, track_technology_svg, track_prerequisites, TRACK_DOCUMENTS,
+                           ASSESSMENT_LABELS, area_document, requirement_document)
+from course_views import readable_source_url, course_material_url, track_course_section, offering_anchor, study_evidence_summary
 
 
 def area_anchor(area_id):
@@ -37,6 +38,43 @@ def content_link(unit, prefix='learning/CONTENTS.md'):
 def units_for_technologies(data, technology_ids):
     targets = set(technology_ids)
     return [unit for unit in data.get('content_unit', []) if targets.intersection(unit['technology_ids'])]
+
+
+def course_fact_examples(data, unit):
+    """Select teaching facts already verified for this unit and offering."""
+    coverage = indexed(data, 'coverage')
+    evidence = indexed(data, 'evidence')
+    sources = indexed(data, 'source')
+    groups = defaultdict(list)
+    for cid in unit['coverage_ids']:
+        row = coverage[cid]
+        if row['technology_id'] not in unit['technology_ids'] or row['verification_status'] != 'evidence_supported' or row['temporal_status'] != 'published':
+            continue
+        for eid in row['evidence_ids']:
+            ev = evidence[eid]
+            if ev['status'] != 'verified' or ev['kind'] not in {'assignment', 'lecture', 'reading', 'project', 'syllabus'}:
+                continue
+            if sources[ev['source_id']]['status'] != 'retrieved' or row['offering_id'] not in ev['offering_ids']:
+                continue
+            if study_evidence_summary(ev) is None:
+                continue
+            groups[row['offering_id']].append((ev, row))
+    priority = {'assignment': 0, 'lecture': 1, 'project': 2, 'reading': 3, 'syllabus': 4}
+    order = sorted(groups, key=lambda oid: (min(priority[e['kind']] for e, _ in groups[oid]),
+                                           -max(r['depth'] for _, r in groups[oid]), oid))
+    result = []
+    for oid in order[:2]:
+        chosen = []
+        seen = set()
+        for ev, row in sorted(groups[oid], key=lambda pair: (priority[pair[0]['kind']], -pair[1]['depth'], pair[0]['id'])):
+            if ev['summary'] in seen:
+                continue
+            seen.add(ev['summary'])
+            chosen.append({'evidence_id': ev['id'], 'coverage_id': row['id']})
+            if len(chosen) == 3:
+                break
+        result.append({'offering_id': oid, 'facts': chosen})
+    return result
 
 
 def preview_coverage(data, unit):
@@ -170,6 +208,43 @@ def curriculum_readme(data, table):
     return roadmap_readme(data, table)
 
 
+def engineering_sections(data, aid, table):
+    """Place shared material with its owning field; keep criteria per project."""
+    technologies = indexed(data, 'technology')
+    areas = indexed(data, 'area')
+    text = ''
+    if aid == 'T5':
+        text += '<a id="quality-assurance"></a>\n\n## 평가와 품질보증\n\n'
+        text += '평가 체계를 설계하고 테스트와 회귀 검사, 안전성과 보안 검증으로 구현 결과를 확인합니다. 각 분야의 프로젝트에는 해당 분야의 평가 기준을 적용합니다.\n\n'
+    if aid != 'T5' and any(technologies[tid]['area_id'].split('.')[0] == aid for q in data['requirement'] for tid in q['exemplar_technology_ids']):
+        text += '## 구현과 운영에서 함께 볼 내용\n\n'
+    for requirement in data['requirement']:
+        qid = requirement['id']
+        owned = [tid for tid in requirement['exemplar_technology_ids'] if technologies[tid]['area_id'].split('.')[0] == aid]
+        if not owned:
+            continue
+        text += f'<a id="engineering-{qid.lower()}"></a>\n\n### {ASSESSMENT_LABELS[qid]}\n\n'
+        text += '\n'.join('- [' + technologies[tid]['name'] + '](../TECHNOLOGY_CATALOG.md#' + tech_anchor(tid) + '): ' + technologies[tid]['definition'] for tid in owned) + '\n\n'
+        units = units_for_technologies(data, owned)
+        if units:
+            text += '**설명과 실습**: ' + ', '.join(content_link(u, '../learning/CONTENTS.md') for u in units) + '\n\n'
+        others = list(dict.fromkeys(technologies[tid]['area_id'].split('.')[0] for tid in requirement['exemplar_technology_ids'] if tid not in owned))
+        if others:
+            text += '**함께 볼 내용**: ' + ', '.join(f'[{other} {areas[other]["name"]}](../{area_document(other)}#engineering-{qid.lower()})' for other in others) + '\n\n'
+    text += '<a id="project-assessment"></a>\n\n## 프로젝트 평가 기준\n\n'
+    text += '각 분야에서 확인할 학습 목표와 결과물입니다. 실제 서비스의 운영 조건은 적용 환경과 책임 범위에 맞춰 별도로 확인합니다.\n\n'
+    rows = []
+    for profile in data['requirement_profile']:
+        if profile['area_id'] != aid:
+            continue
+        qid = profile['requirement_id']
+        owns = any(technologies[tid]['area_id'].split('.')[0] == aid for tid in indexed(data, 'requirement')[qid]['exemplar_technology_ids'])
+        path, anchor = (area_document(aid), 'engineering-' + qid.lower()) if owns else requirement_document(qid)
+        label = f'<a id="assessment-{qid.lower()}"></a>[{ASSESSMENT_LABELS[qid]}](../{path}#{anchor})'
+        rows.append([label, f'L{profile["target_depth"]}', profile['expected_artifact']])
+    return text + table(['확인할 항목', '학습 수준', '확인할 결과물'], rows) + '\n'
+
+
 def track_curricula(data, table):
     """Separate study plans for the six tracks; shared lesson bodies stay linked."""
     areas = indexed(data, 'area')
@@ -190,14 +265,14 @@ def track_curricula(data, table):
                  '[Stanford 강의와 Syllabus](#courses)\n\n')
         text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
         text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
+        text += engineering_sections(data, aid, table)
         text += track_course_section(data, aid)
         text += '<details>\n<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>\n\n'
         text += '## 학습 목표\n\n' + outline['goal'] + '\n\n'
         text += '<a id="technology-map"></a>\n\n## 세부 기술 지도\n\n'
         text += f'![{aid}의 세부 영역과 소속 기술](../assets/technology-map-{aid.lower()}.svg)\n\n'
-        text += f'[기술 지도 크게 보기](../assets/technology-map-{aid.lower()}.svg)\n\n'
         text += ('큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. '
-                 '크게 보기에서 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.\n\n')
+                 '지도를 열어 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.\n\n')
         text += '<details>\n<summary>세부 영역의 범위</summary>\n\n'
         text += table(['세부 영역', '배우는 내용'], [
             [f'[{child["name"]}](../TECHNOLOGY_CATALOG.md#{area_anchor(child["id"])})', child['definition']]
@@ -249,11 +324,6 @@ def track_curricula(data, table):
                     text += '**' + child['name'] + '**\n\n'
                     text += '\n'.join('- ' + content_link(unit, '../learning/CONTENTS.md') for unit in units) + '\n\n'
         text += '## 통합 프로젝트\n\n' + outline['capstone'] + '\n\n'
-        text += '### 프로젝트에서 확인할 것\n\n'
-        text += table(['품질 요건', '확인할 결과물'], [
-            [f'[{profile["requirement_id"]} {requirements[profile["requirement_id"]]["name"]}]'
-             f'(../REQUIREMENT_PROFILES.md#requirement-{profile["requirement_id"].lower()})', profile['expected_artifact']]
-            for profile in data['requirement_profile'] if profile['area_id'] == aid]) + '\n'
         text += '## 관련 학습 과정\n\n'
         rows = []
         for pathway in data['pathway']:
@@ -279,74 +349,6 @@ def track_curricula(data, table):
 
 def learning_roadmap_svg(data):
     return overview_svg(data)
-
-
-def curriculum_map_svg(data):
-    areas=indexed(data,'area')
-    width,height=1440,1676
-    pieces=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
-            '<title id="title">AI Education and Competency Map</title>',
-            '<desc id="desc">F0는 AI 문제 해결과 판단의 공통 역량이다. F1과 F2는 동등한 기반이며 여섯 전문 트랙과 도메인 및 모달리티를 목표에 맞춰 조합한다. P1부터 P5는 연령이 아닌 과업별 성취 수준이며 전체 지도의 일괄 수강 순서를 뜻하지 않는다.</desc>',
-            '<rect width="1440" height="1676" fill="#ffffff"/>',
-            '<style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#20262b}.muted{fill:#66717b}.label{fill:#64717a;letter-spacing:1px}.main{font-weight:600}</style>']
-    def rect(x,y,w,h,fill='#f3f5f6',stroke='none',radius=20):
-        pieces.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{fill}" stroke="{stroke}"/>')
-    def text(x,y,value,size=26,cls='',anchor='start'):
-        pieces.append(f'<text x="{x}" y="{y}" font-size="{size}" class="{cls}" text-anchor="{anchor}">{escape(value)}</text>')
-    def wrap(value,limit=48):
-        lines=[];line='';units=0
-        for word in value.split():
-            word_units=sum(2 if unicodedata.east_asian_width(c) in 'WF' else 1 for c in word)
-            if line and units+word_units+1>limit:
-                lines.append(line);line=word;units=word_units
-            else:line+=(' ' if line else '')+word;units+=word_units+1
-        if line:lines.append(line)
-        return lines
-    text(64,72,'AI Education & Competency Map',44,'main')
-    text(64,116,'AI 이해와 판단에서 활용과 제작, 엔지니어링과 연구까지',26,'muted')
-    rect(64,152,1312,150,'#edf3f4')
-    text(90,191,'UNIVERSAL FOUNDATION',22,'label')
-    text(90,235,'F0 '+areas['F0']['name'],32,'main')
-    text(90,276,'AI 이해 / 문제 정의 / AI 협업 / 검증과 판단 / Systems Thinking / 책임',25)
-    for i,aid in enumerate(['F1','F2']):
-        x=64+i*670;rect(x,326,642,184)
-        text(x+26,362,f'FOUNDATION {i+1}',22,'label')
-        text(x+26,410,areas[aid]['name'],30,'main')
-        goal=areas[aid].get('learning_outline',{}).get('goal',areas[aid]['definition'])
-        for row,line in enumerate(wrap(goal)):
-            text(x+26,454+row*30,line,24)
-    text(64,553,'진단 후 필요한 깊이와 전문 분야를 선택한다',25,'muted')
-    for i in range(6):
-        aid=f'T{i+1}';x=64+(i%2)*670;y=584+(i//2)*150
-        rect(x,y,642,128)
-        text(x+26,y+52,aid+' '+areas[aid]['name'],32,'main')
-        role=areas[aid].get('learning_outline',{}).get('role','')
-        text(x+26,y+106,role,22,'muted')
-    rect(64,1036,1312,188,'#f7f9fa','#dfe5e8')
-    text(90,1077,'Q 공통 엔지니어링 요건',27,'main')
-    text(1350,1077,'각 전문 트랙의 과업과 책임에 맞춰 적용',22,'muted','end')
-    for i,q in enumerate(data['requirement']):
-        x=90+(i%3)*427;y=1127+(i//3)*51
-        text(x,y,f'{q["id"]} {q["name"]}',22)
-    for i in range(2):rect(64+i*670,1248,642,110)
-    text(90,1283,'도메인',25,'main')
-    text(90,1316,'Enterprise / Robotics / Healthcare / Science',23)
-    text(90,1344,'해결할 문제와 적용 환경에 맞춰 선택',22,'muted')
-    text(760,1283,'모달리티',25,'main')
-    text(760,1316,'Language / Vision / Video / Audio',23)
-    text(760,1344,'Multimodal / Graph / Spatial',23)
-    rect(64,1382,1312,88,'#edf3f4')
-    text(90,1420,'학습자별 커리큘럼과 프로젝트',29,'main')
-    text(90,1452,'업무와 개발 / 전공과 연구 / 전문 엔지니어링',24)
-    rect(64,1494,1312,162,'#f7f9fa','#dfe5e8')
-    text(90,1532,'과업별 성취 수준: 연령과 학력에 고정하지 않는다',27,'main')
-    for i,p in enumerate(data['proficiency_level']):
-        x=90+i*253
-        text(x,1575,p['id'],22,'label')
-        text(x,1607,p['name'],22,'main')
-    text(90,1635,'도움의 범위, 산출물과 독립 설명, 새로운 조건에서의 수행으로 확인',22,'muted')
-    pieces.append('</svg>')
-    return '\n'.join(pieces)+'\n'
 
 
 def navigation_outputs(data, table):
@@ -524,8 +526,8 @@ def navigation_outputs(data, table):
                 text += '**연습 목표 (L3 구현)**: ' + comp['observable_outcome'] + '\n\n'
                 text += '**완성할 결과물**: ' + comp['assessment_artifact'] + '\n\n'
                 if comp['requirement_ids']:
-                    text += '**공통 엔지니어링 요건**: ' + ', '.join(
-                        f'[{qid}](REQUIREMENT_PROFILES.md#requirement-{qid.lower()})'
+                    text += '**관련 평가 기준**: ' + ', '.join(
+                        f'[{ASSESSMENT_LABELS[qid]}](REQUIREMENT_PROFILES.md#requirement-{qid.lower()})'
                         for qid in comp['requirement_ids']) + '\n\n'
             if modules_by_tech[tid]:
                 text += '**이 기술을 연습하는 모듈**: ' + ', '.join(
@@ -597,9 +599,7 @@ def navigation_outputs(data, table):
             **{f'docs/assets/technology-map-{aid.lower()}.svg': track_technology_svg(data, aid)
                for aid in TRACK_DOCUMENTS},
             'docs/learning/CONTENTS.md': content_library(data, table),
-            overview_asset_path(data): learning_roadmap_svg(data),
-            'docs/assets/learning-roadmap.svg': learning_roadmap_svg(data),
-            'docs/assets/ai-engineering-map.svg': curriculum_map_svg(data)}
+            overview_asset_path(data): learning_roadmap_svg(data)}
 
 
 def learner_outputs(data, table):
@@ -698,8 +698,8 @@ def learner_outputs(data, table):
         guide += table(['실습', '제출할 산출물', '확인할 기준'], [
             [p['title'], p['artifact'], '<br>'.join(p['acceptance_criteria'])] for p in mg['practices']])
         guide += '\n### 구현할 때 함께 확인할 것\n\n'
-        guide += table(['Q', '학습자가 할 일'], [
-            [f'{a["requirement_id"]} {requirements[a["requirement_id"]]["name"]}', a['action']]
+        guide += table(['확인할 항목', '학습자가 할 일'], [
+            [ASSESSMENT_LABELS[a['requirement_id']], a['action']]
             for a in mg['q_applications']])
         guide += f'\n**다음 단계로 넘어가기 전에**: {mg["readiness_check"]}\n'
     electives = [(unit, placement) for unit in data.get('content_unit', [])
@@ -742,6 +742,8 @@ def content_library(data, table):
         return f'{courses[offering["course_id"]]["canonical_code"]} {offering["year"]} {quarters[offering["quarter"]]}'
 
     def course_link(oid):
+        if courses[offerings[oid]['course_id']]['latest_reviewed_offering_id'] == oid:
+            return f'[{source_label(oid)}](../courses/README.md#{offering_anchor(oid)})'
         url = course_material_url(offerings[oid], sources, evidence)
         return f'[{source_label(oid)}]({url})' if url else source_label(oid)
 
@@ -823,6 +825,23 @@ def content_library(data, table):
                 text += '**입력**: ' + example['input'] + '\n\n'
                 text += '\n'.join(f'{i}. {step}' for i, step in enumerate(example['walkthrough'], 1)) + '\n\n'
                 text += '**확인할 결과**\n\n' + '\n'.join('- ' + item for item in example['expected_observations']) + '\n\n'
+            examples = course_fact_examples(data, unit)
+            if examples:
+                text += '#### Stanford 강의에서 배우는 내용\n\n'
+                text += '이 주제와 연결된 공개 자료에서 먼저 읽을 부분입니다. 원 강의에서 확인한 내용이며, 아래의 자체 실습과 구분합니다. 전체 자료는 참고 목록에서 볼 수 있습니다.\n\n'
+                kinds = {'assignment': '공식 과제', 'lecture': '강의자료', 'reading': '지정 읽기', 'project': '프로젝트 요구', 'syllabus': '강의계획'}
+                for example in examples:
+                    text += '**' + course_link(example['offering_id']) + '**\n\n'
+                    for fact in example['facts']:
+                        ev = evidence[fact['evidence_id']]
+                        row = coverage[fact['coverage_id']]
+                        source = sources[ev['source_id']]
+                        text += '- **' + kinds[ev['kind']] + '**: ' + study_evidence_summary(ev) + '\n\n'
+                        text += '  대상: ' + tech_link(row['technology_id']) + f' / L{row["depth"]} {depth[row["depth"]]}, {participation[row["participation"]]} / '
+                        text += '[원문 자료](' + readable_source_url(source['url']) + ')'
+                        if ev['locator']['pages']:
+                            text += ' / PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
+                        text += '\n\n'
             practice = unit['practice']
             text += '#### 실습과 확인 기준\n\n' + practice['task'] + '\n\n'
             text += '**제출물**: ' + practice['assessment_artifact'] + '\n\n'

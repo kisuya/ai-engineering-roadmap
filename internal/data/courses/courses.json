@@ -187,8 +187,8 @@
   },
   {
     "id": "course.stanford.cs329a",
-    "version": 2,
-    "updated_at": "2026-11-14",
+    "version": 3,
+    "updated_at": "2026-11-16",
     "institution_id": "stanford",
     "canonical_code": "CS 329A",
     "all_codes": [
@@ -199,15 +199,21 @@
     "verification_status": "verified",
     "evidence_ids": [
       "ev.catalog.cs329a",
-      "ev.r2.catalog.cs329a"
+      "ev.r2.catalog.cs329a",
+      "ev.r4.docs.cs329a.domains"
     ],
     "history_completeness": "partial",
     "modality_ids": [
       "mod.language"
     ],
-    "domain_ids": [],
+    "domain_ids": [
+      "dom.software",
+      "dom.science",
+      "dom.robotics"
+    ],
     "notes": [
-      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다."
+      "태그는 공개 주제에 대한 연구자 분류이며 모든 관련 도메인의 전문 선수지식을 가르친다는 뜻이 아니다.",
+      "도메인 태그는 공식 강의 소개의 응용 사례를 분류한 것이며 해당 도메인의 필수 교육이나 L3 구현 커버리지를 뜻하지 않는다."
     ],
     "latest_reviewed_offering_id": "offering.stanford.cs329a.2025-autumn"
   },

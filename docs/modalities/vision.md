@@ -19,6 +19,12 @@
 - [Flow Matching](../topics/TECHNOLOGY_CATALOG.md#tech-flow-matching): 분포를 잇는 velocity field를 학습한다.
 - [Vision Models](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models): 이미지 특징, 인식, 생성 구조를 다룬다.
 
+## Stanford 참고 강의
+
+- [CME 296 Diffusion and Large Vision Models](../courses/README.md#offering-stanford-cme296-2026-spring) / 2026 봄
+
+관련 주제와 응용 사례를 읽는 자료입니다. 이 연결이 도메인 전체의 교육이나 모든 수강생의 필수 구현 과제를 뜻하지는 않습니다.
+
 [도메인](../../README.md#domains)에서 다른 적용 축을 살펴볼 수 있습니다.
 
 [이 파트의 전체 구성](../../README.md#modalities) / [전체 지도](../../README.md)

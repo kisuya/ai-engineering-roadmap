@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1392" viewBox="0 0 1600 1392" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1188" viewBox="0 0 1600 1188" role="img" aria-labelledby="title desc">
 <title id="title">AI Education Roadmap: 전체 구조</title>
-<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, Q1부터 Q6까지를 담은 하나의 공통 엔지니어링 영역, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>
+<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. T5는 평가와 품질보증을 다룬다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>
 <rect width="1600" height="1392" fill="#ffffff"/>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#202a34}.muted{fill:#596777}.heading{font-weight:650}.structure{fill:none;stroke:#263f56;stroke-width:3.5}a:hover rect{fill:#4d6f94;fill-opacity:.08}</style>
 <text x="56" y="50" font-size="38" class="heading" text-anchor="start">AI Education Roadmap</text>
-<text x="1544" y="50" font-size="24" class="muted" text-anchor="end">기반 → 전문 트랙 → 공통 요건 → 적용 확장</text>
+<text x="1544" y="50" font-size="24" class="muted" text-anchor="end">기반 → 전문 트랙 → 도메인과 모달리티</text>
 <g>
 <rect x="56" y="76" width="1488" height="56" rx="12" fill="#edf3f5" stroke="none"/>
 <text x="78" y="112" font-size="24" class="heading" text-anchor="start">F0 공통 역량</text>
@@ -79,6 +79,7 @@
 <text x="86" y="828" font-size="28" class="heading" text-anchor="start">T5 Evaluation &amp; Trust</text>
 <text x="86" y="874" font-size="24" class="" text-anchor="start">모델과 에이전트의 성능, 안전성, 보안과 영향을 평가하는</text>
 <text x="86" y="907" font-size="24" class="" text-anchor="start">방법을 설계하고 검증한다.</text>
+<text x="86" y="934" font-size="19" class="muted" text-anchor="start">평가 설계 / 테스트와 회귀 검증 / 품질보증</text>
 </g>
 <a href="../tracks/T5-evaluation-trust.md" xlink:href="../tracks/T5-evaluation-trust.md" aria-label="T5 Evaluation &amp; Trust"><rect x="64" y="786" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
@@ -92,68 +93,24 @@
 <a href="../tracks/T6-product-transformation.md" xlink:href="../tracks/T6-product-transformation.md" aria-label="T6 AI Product &amp; Transformation"><rect x="812" y="786" width="724" height="166" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 </g>
-<path d="M800 994 V1036" class="structure"/>
-<polygon fill="#263f56" points="800,1036 794,1025 806,1025"/>
-<g id="layer-quality" data-area-kind="shared-engineering-requirements">
-<rect x="56" y="1042" width="1488" height="142" rx="12" fill="#f8f7f2" stroke="#d8d0b7"/>
-<text x="78" y="1080" font-size="28" class="heading" text-anchor="start">Q 공통 엔지니어링 요건</text>
-<text x="1522" y="1080" font-size="24" class="muted" text-anchor="end">모든 전문 트랙에 함께 적용</text>
-<path d="M78 1095 H1522" fill="none" stroke="#d8d0b7"/>
-<g data-requirement-id="Q1">
-<g>
-<text x="78" y="1123" font-size="24" class="" text-anchor="start">Q1 평가와 신뢰성</text>
-</g>
-<a href="../quality/Q1-evaluation-reliability.md" xlink:href="../quality/Q1-evaluation-reliability.md" aria-label="Evaluation &amp; Reliability"><rect x="74" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
-</g>
-<g data-requirement-id="Q2">
-<g>
-<text x="570" y="1123" font-size="24" class="" text-anchor="start">Q2 보안과 신원</text>
-</g>
-<a href="../quality/Q2-security-identity.md" xlink:href="../quality/Q2-security-identity.md" aria-label="Security &amp; Identity"><rect x="566" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
-</g>
-<g data-requirement-id="Q3">
-<g>
-<text x="1062" y="1123" font-size="24" class="" text-anchor="start">Q3 관측과 운영</text>
-</g>
-<a href="../quality/Q3-observability-operations.md" xlink:href="../quality/Q3-observability-operations.md" aria-label="Observability &amp; Operations"><rect x="1058" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
-</g>
-<g data-requirement-id="Q4">
-<g>
-<text x="78" y="1159" font-size="24" class="" text-anchor="start">Q4 데이터 거버넌스</text>
-</g>
-<a href="../quality/Q4-data-governance.md" xlink:href="../quality/Q4-data-governance.md" aria-label="Data Governance"><rect x="74" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
-</g>
-<g data-requirement-id="Q5">
-<g>
-<text x="570" y="1159" font-size="24" class="" text-anchor="start">Q5 경제성</text>
-</g>
-<a href="../quality/Q5-ai-economics.md" xlink:href="../quality/Q5-ai-economics.md" aria-label="AI Economics"><rect x="566" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
-</g>
-<g data-requirement-id="Q6">
-<g>
-<text x="1062" y="1159" font-size="24" class="" text-anchor="start">Q6 사람과 AI의 운영</text>
-</g>
-<a href="../quality/Q6-human-ai-operations.md" xlink:href="../quality/Q6-human-ai-operations.md" aria-label="Human-AI Operations"><rect x="1058" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
-</g>
-</g>
-<path d="M800 1184 V1210 H422 V1240" class="structure"/>
-<polygon fill="#263f56" points="422,1240 416,1229 428,1229"/>
-<path d="M800 1210 H1178 V1240" class="structure"/>
-<polygon fill="#263f56" points="1178,1240 1172,1229 1184,1229"/>
+<path d="M800 994 V1010 H422 V1036" class="structure"/>
+<polygon fill="#263f56" points="422,1036 416,1025 428,1025"/>
+<path d="M800 1010 H1178 V1036" class="structure"/>
+<polygon fill="#263f56" points="1178,1036 1172,1025 1184,1025"/>
 <g id="layer-application-axes">
 <g>
-<rect x="56" y="1246" width="732" height="122" rx="12" fill="#f5f7f8" stroke="none"/>
-<text x="78" y="1282" font-size="26" class="heading" text-anchor="start">도메인: 적용하는 업무와 산업</text>
-<text x="78" y="1318" font-size="22" class="" text-anchor="start">Enterprise / Software / Healthcare / Science / Robotics</text>
-<text x="78" y="1346" font-size="22" class="" text-anchor="start">도메인별 추가 기반과 제약조건</text>
+<rect x="56" y="1042" width="732" height="122" rx="12" fill="#f5f7f8" stroke="none"/>
+<text x="78" y="1078" font-size="26" class="heading" text-anchor="start">도메인: 적용하는 업무와 산업</text>
+<text x="78" y="1114" font-size="22" class="" text-anchor="start">Enterprise / Software / Healthcare / Science / Robotics</text>
+<text x="78" y="1142" font-size="22" class="" text-anchor="start">도메인별 추가 기반과 제약조건</text>
 </g>
-<a href="../../README.md#domains" xlink:href="../../README.md#domains" aria-label="도메인: 적용하는 업무와 산업"><rect x="56" y="1246" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../../README.md#domains" xlink:href="../../README.md#domains" aria-label="도메인: 적용하는 업무와 산업"><rect x="56" y="1042" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
-<rect x="812" y="1246" width="732" height="122" rx="12" fill="#f5f7f8" stroke="none"/>
-<text x="834" y="1282" font-size="26" class="heading" text-anchor="start">모달리티: 데이터의 유형과 표현</text>
-<text x="834" y="1318" font-size="22" class="" text-anchor="start">Language / Vision / Video / Audio</text>
-<text x="834" y="1346" font-size="22" class="" text-anchor="start">Multimodal / Graph / Spatial</text>
+<rect x="812" y="1042" width="732" height="122" rx="12" fill="#f5f7f8" stroke="none"/>
+<text x="834" y="1078" font-size="26" class="heading" text-anchor="start">모달리티: 데이터의 유형과 표현</text>
+<text x="834" y="1114" font-size="22" class="" text-anchor="start">Language / Vision / Video / Audio</text>
+<text x="834" y="1142" font-size="22" class="" text-anchor="start">Multimodal / Graph / Spatial</text>
 </g>
-<a href="../../README.md#modalities" xlink:href="../../README.md#modalities" aria-label="모달리티: 데이터의 유형과 표현"><rect x="812" y="1246" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../../README.md#modalities" xlink:href="../../README.md#modalities" aria-label="모달리티: 데이터의 유형과 표현"><rect x="812" y="1042" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 </svg>

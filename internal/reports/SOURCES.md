@@ -1,6 +1,6 @@
 # Stanford 출처 등록부
 
-> JSON에서 생성. 데이터 0.8.0; 기준일 2026-11-15 (Asia/Seoul). 직접 편집하지 않는다.
+> JSON에서 생성. 데이터 0.8.1; 기준일 2026-11-16 (Asia/Seoul). 직접 편집하지 않는다.
 
 원문 전체는 배포하지 않는다. 검토한 내용의 locator, 판정과 조회 응답의 SHA256을 보존한다. 원문이 바뀌면 해시가 달라질 수 있다. 외부 도메인은 담당자 자료로 분류하고 기관 카탈로그와 구분한다.
 
@@ -160,3 +160,4 @@
 | src.r3.syllabus.mse203 | course_staff_site | [mse203 reviewed syllabus topics](https://www.msande203.com/syllabus/) | Linked detailed syllabus on course-authored website | 74453a3cd3790d5b59cf6d7b18dbf30319e5a780f512bbed7d3b3888b4d9b81c |
 | src.r3.syllabus.cs146s | course_staff_site | [cs146s reviewed syllabus topics](https://themodernsoftware.dev/) | Course-authored site; code, quarter and lead instructor match official catalog; external hosting is explicit | ed02ea4c5a7340442e858e580f13fb69f66ea65dbd2f9e2aff05107c9942f0bf |
 | src.r3.syllabus.cs193v | institutional_course | [cs193v reviewed syllabus topics](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus) | Stanford archived syllabus for the same Fall 2026 offering | 718fa755b66488772c9996470f861d7bec03c00c90575e9b33dcbda99ff7a094 |
+| src.r4.docs.cs329a | institutional_course | [CS329A Autumn 2025 official course overview revisited](https://cs329a.stanford.edu/) | Stanford course site explicitly labelled Autumn 2025 | 7669ce2a98bb7102255fdc63b700c2bc62294d163184536f27effd8708711d9a |

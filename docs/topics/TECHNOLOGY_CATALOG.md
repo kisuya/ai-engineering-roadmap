@@ -852,7 +852,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 인증 흐름과 실패 경로 테스트
 
-**공통 엔지니어링 요건**: [Q2](../quality/Q2-security-identity.md)
+**관련 평가 기준**: [보안과 권한](../tracks/T5-evaluation-trust.md#engineering-q2)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
@@ -1154,7 +1154,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 재현 절차와 검사 결과
 
-**공통 엔지니어링 요건**: [Q1](../quality/Q1-evaluation-reliability.md)
+**관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
 
@@ -1322,7 +1322,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 배포 매뉴얼과 운영 검사
 
-**공통 엔지니어링 요건**: [Q3](../quality/Q3-observability-operations.md)
+**관련 평가 기준**: [관측과 복구](../tracks/T3-systems-inference.md#engineering-q3)
 
 </details>
 
@@ -1680,7 +1680,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **완성할 결과물**: lineage manifest와 재현 실행
 
-**공통 엔지니어링 요건**: [Q4](../quality/Q4-data-governance.md)
+**관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
 
 </details>
 
@@ -3357,7 +3357,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 **완성할 결과물**: 재현 가능한 benchmark
 
-**공통 엔지니어링 요건**: [Q3](../quality/Q3-observability-operations.md)
+**관련 평가 기준**: [관측과 복구](../tracks/T3-systems-inference.md#engineering-q3)
 
 </details>
 
@@ -3451,7 +3451,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: 비용 모델과 serving 결과
 
-**공통 엔지니어링 요건**: [Q5](../quality/Q5-ai-economics.md)
+**관련 평가 기준**: [비용과 자원](../tracks/T3-systems-inference.md#engineering-q5)
 
 </details>
 
@@ -3909,7 +3909,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: runtime과 crash/replay 실험
 
-**공통 엔지니어링 요건**: [Q3](../quality/Q3-observability-operations.md)
+**관련 평가 기준**: [관측과 복구](../tracks/T3-systems-inference.md#engineering-q3)
 
 </details>
 
@@ -4027,7 +4027,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: memory subsystem과 평가
 
-**공통 엔지니어링 요건**: [Q4](../quality/Q4-data-governance.md)
+**관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
 
 **이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
 
@@ -4118,7 +4118,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: 승인 workflow와 audit trace
 
-**공통 엔지니어링 요건**: [Q6](../quality/Q6-human-ai-operations.md)
+**관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
 
 **이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
 
@@ -4309,7 +4309,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 최적화 실험과 baseline
 
-**공통 엔지니어링 요건**: [Q5](../quality/Q5-ai-economics.md)
+**관련 평가 기준**: [비용과 자원](../tracks/T3-systems-inference.md#engineering-q5)
 
 </details>
 
@@ -4580,7 +4580,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 모델 평가 harness와 결과
 
-**공통 엔지니어링 요건**: [Q1](../quality/Q1-evaluation-reliability.md)
+**관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
 
 </details>
 
@@ -4759,7 +4759,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 회귀 평가와 배포 gate
 
-**공통 엔지니어링 요건**: [Q1](../quality/Q1-evaluation-reliability.md)
+**관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
@@ -4894,7 +4894,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: red-team 계획과 재현 근거
 
-**공통 엔지니어링 요건**: [Q2](../quality/Q2-security-identity.md)
+**관련 평가 기준**: [보안과 권한](../tracks/T5-evaluation-trust.md#engineering-q2)
 
 </details>
 
@@ -4925,7 +4925,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 공격, 방어 평가와 trace
 
-**공통 엔지니어링 요건**: [Q2](../quality/Q2-security-identity.md)
+**관련 평가 기준**: [보안과 권한](../tracks/T5-evaluation-trust.md#engineering-q2)
 
 </details>
 
@@ -4954,7 +4954,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: privacy model과 검사
 
-**공통 엔지니어링 요건**: [Q4](../quality/Q4-data-governance.md)
+**관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
 
 </details>
 
@@ -5297,7 +5297,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **완성할 결과물**: 프로세스 지도와 전환 계획
 
-**공통 엔지니어링 요건**: [Q6](../quality/Q6-human-ai-operations.md)
+**관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
 
 </details>
 
@@ -5354,7 +5354,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **완성할 결과물**: 경제성 모델과 가정 근거
 
-**공통 엔지니어링 요건**: [Q5](../quality/Q5-ai-economics.md)
+**관련 평가 기준**: [비용과 자원](../tracks/T3-systems-inference.md#engineering-q5)
 
 </details>
 
@@ -5388,7 +5388,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **완성할 결과물**: 운영 모델과 검증 계획
 
-**공통 엔지니어링 요건**: [Q6](../quality/Q6-human-ai-operations.md)
+**관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
 
 </details>
 

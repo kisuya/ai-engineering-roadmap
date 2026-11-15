@@ -36,6 +36,6 @@
 
 **품질과 운영의 책임**: 서비스의 성능과 비용, 접근 통제, 관찰 및 복구를 검증한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
+[평가와 품질보증](../tracks/T5-evaluation-trust.md#quality-assurance)
 
 [이 파트의 전체 구성](README.md) / [전체 지도](../../README.md)

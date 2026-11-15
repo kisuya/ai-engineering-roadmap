@@ -126,6 +126,31 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
+## 구현과 운영에서 함께 볼 내용
+
+<a id="engineering-q4"></a>
+
+### 데이터의 출처와 관리
+
+- [Data Lineage & Provenance](../topics/TECHNOLOGY_CATALOG.md#tech-data-lineage): 원천부터 변환을 거쳐 사용까지 데이터 이력을 추적한다.
+
+**함께 볼 내용**: [T5 Evaluation & Trust](T5-evaluation-trust.md#engineering-q4), [T4 Applications & Agents](T4-applications-agents.md#engineering-q4)
+
+<a id="project-assessment"></a>
+
+## 프로젝트 평가 기준
+
+각 분야에서 확인할 학습 목표와 결과물입니다. 실제 서비스의 운영 조건은 적용 환경과 책임 범위에 맞춰 별도로 확인합니다.
+
+| 확인할 항목 | 학습 수준 | 확인할 결과물 |
+| --- | --- | --- |
+| <a id="assessment-q1"></a>[품질과 회귀 검사](T5-evaluation-trust.md#quality-assurance) | L3 | 품질, 검색 relevance 검사 |
+| <a id="assessment-q2"></a>[보안과 권한](T5-evaluation-trust.md#engineering-q2) | L3 | 저장, 검색 접근 정책 |
+| <a id="assessment-q3"></a>[관측과 복구](T3-systems-inference.md#engineering-q3) | L3 | pipeline freshness, 재처리 |
+| <a id="assessment-q4"></a>[데이터의 출처와 관리](#engineering-q4) | L3 | lineage, 보존과 삭제, 동의 |
+| <a id="assessment-q5"></a>[비용과 자원](T3-systems-inference.md#engineering-q5) | L3 | 저장, 처리, 검색 단가 |
+| <a id="assessment-q6"></a>[사람의 승인과 책임](T4-applications-agents.md#engineering-q6) | L3 | curation 검토, 에스컬레이션 |
+
 <a id="courses"></a>
 
 ## Stanford 강의와 Syllabus
@@ -169,9 +194,7 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ![T1의 세부 영역과 소속 기술](../assets/technology-map-t1.svg)
 
-[기술 지도 크게 보기](../assets/technology-map-t1.svg)
-
-큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. 크게 보기에서 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.
+큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. 지도를 열어 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.
 
 <details>
 <summary>세부 영역의 범위</summary>
@@ -266,17 +289,6 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 ## 통합 프로젝트
 
 품질 검사와 검색 평가를 갖춘 지식 pipeline
-
-### 프로젝트에서 확인할 것
-
-| 품질 요건 | 확인할 결과물 |
-| --- | --- |
-| [Q1 Evaluation & Reliability](../quality/Q1-evaluation-reliability.md) | 품질, 검색 relevance 검사 |
-| [Q2 Security & Identity](../quality/Q2-security-identity.md) | 저장, 검색 접근 정책 |
-| [Q3 Observability & Operations](../quality/Q3-observability-operations.md) | pipeline freshness, 재처리 |
-| [Q4 Data Governance](../quality/Q4-data-governance.md) | lineage, 보존과 삭제, 동의 |
-| [Q5 AI Economics](../quality/Q5-ai-economics.md) | 저장, 처리, 검색 단가 |
-| [Q6 Human-AI Operations](../quality/Q6-human-ai-operations.md) | curation 검토, 에스컬레이션 |
 
 ## 관련 학습 과정
 

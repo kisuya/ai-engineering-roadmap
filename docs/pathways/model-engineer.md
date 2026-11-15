@@ -54,6 +54,6 @@
 
 **품질과 운영의 책임**: 훈련 데이터와 실험, 평가의 재현성과 한계를 검증한다.
 
-[Q 공통 엔지니어링 요건](../../README.md#q-공통-엔지니어링-요건)
+[평가와 품질보증](../tracks/T5-evaluation-trust.md#quality-assurance)
 
 [이 파트의 전체 구성](README.md) / [전체 지도](../../README.md)

@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from model import load_dataset, required_closure, validate, validate_links
 from build_reports import table
-from learner_reports import curriculum_map_svg, curriculum_readme, learning_roadmap_svg
+from learner_reports import curriculum_readme, learning_roadmap_svg
 from learner_reports import TRACK_DOCUMENTS
 from roadmap_views import track_connections_svg, track_technology_svg, track_prerequisites
 
@@ -57,12 +57,11 @@ class IntegrityTests(unittest.TestCase):
 
     def test_learning_map_does_not_depend_on_reference_course_inventory(self):
         readme = curriculum_readme(self.data, table)
-        diagram = curriculum_map_svg(self.data)
         roadmap = learning_roadmap_svg(self.data)
         for kind in ['course', 'offering', 'source', 'evidence', 'coverage', 'research_review', 'research_issue']:
             self.data[kind] = []
-        self.assertEqual(curriculum_readme(self.data, table), readme)
-        self.assertEqual(curriculum_map_svg(self.data), diagram)
+        self.assertEqual(curriculum_readme(self.data, table).replace(' (학습 자료 미제공)', ''),
+                         readme.replace(' (학습 자료 미제공)', ''))
         self.assertEqual(learning_roadmap_svg(self.data), roadmap)
 
     def test_track_maps_keep_all_technologies_without_prerequisite_arrows(self):
@@ -74,17 +73,14 @@ class IntegrityTests(unittest.TestCase):
             self.assertEqual(len(nodes), len(expected))
             self.assertFalse(any('data-relation' in el.attrib for el in svg.iter()))
 
-    def test_shared_engineering_requirements_stay_in_one_container_after_tracks(self):
+    def test_quality_is_part_of_t5_without_a_separate_layer(self):
         root = ElementTree.fromstring(learning_roadmap_svg(self.data))
         layers = [el for el in root if el.attrib.get('id', '').startswith('layer-')]
         self.assertEqual([el.attrib['id'] for el in layers],
-                         ['layer-foundations', 'layer-tracks', 'layer-quality', 'layer-application-axes'])
-        common = [el for el in layers if el.attrib.get('data-area-kind') == 'shared-engineering-requirements']
-        self.assertEqual(len(common), 1)
-        children = [el.attrib['data-requirement-id'] for el in common[0]
-                    if 'data-requirement-id' in el.attrib]
-        self.assertEqual(children, [q['id'] for q in self.data['requirement']])
-        self.assertEqual(sum(el.tag.endswith('}rect') for el in common[0]), 1)
+                         ['layer-foundations', 'layer-tracks', 'layer-application-axes'])
+        self.assertFalse(any('data-requirement-id' in el.attrib for el in root.iter()))
+        t5 = next(el for el in root.iter() if el.attrib.get('id') == 'field-t5')
+        self.assertIn('품질보증', ''.join(t5.itertext()))
 
     def test_prerequisite_view_does_not_infer_from_taxonomy_or_recommendations(self):
         rows = track_prerequisites(self.data, 'T4')

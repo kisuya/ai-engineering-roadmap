@@ -28,7 +28,7 @@ FOUNDATION_LABELS = {
 
 FOUNDATION_PAGES = {'F0': 'F0-ai-problem-solving.md', 'F1': 'F1-ai-computational.md',
                     'F2': 'F2-software-engineering.md'}
-QUALITY_PAGES = {
+LEGACY_QUALITY_PAGES = {
     'Q1': 'quality/Q1-evaluation-reliability.md', 'Q2': 'quality/Q2-security-identity.md',
     'Q3': 'quality/Q3-observability-operations.md', 'Q4': 'quality/Q4-data-governance.md',
     'Q5': 'quality/Q5-ai-economics.md', 'Q6': 'quality/Q6-human-ai-operations.md',
@@ -41,7 +41,26 @@ TRACK_DOCUMENTS = {
     'T5': 'tracks/T5-evaluation-trust.md',
     'T6': 'tracks/T6-product-transformation.md',
 }
-Q_SECTION_FRAGMENT = 'q-공통-엔지니어링-요건'
+LEGACY_Q_SECTION = 'q-공통-엔지니어링-요건'
+REQUIREMENT_ROUTES = {
+    'Q1': ('T5', 'quality-assurance'), 'Q2': ('T5', 'engineering-q2'),
+    'Q3': ('T3', 'engineering-q3'), 'Q4': ('T1', 'engineering-q4'),
+    'Q5': ('T3', 'engineering-q5'), 'Q6': ('T4', 'engineering-q6'),
+}
+ASSESSMENT_LABELS = {
+    'Q1': '품질과 회귀 검사', 'Q2': '보안과 권한', 'Q3': '관측과 복구',
+    'Q4': '데이터의 출처와 관리', 'Q5': '비용과 자원', 'Q6': '사람의 승인과 책임',
+}
+
+
+def area_document(aid):
+    return 'foundations/' + FOUNDATION_PAGES[aid] if aid in FOUNDATION_PAGES else TRACK_DOCUMENTS[aid]
+
+
+def requirement_document(qid):
+    aid, anchor = REQUIREMENT_ROUTES[qid]
+    return area_document(aid), anchor
+
 
 FACET_PAGES = {
     'dom.software': 'domains/software-engineering.md',
@@ -174,7 +193,7 @@ def track_connections_svg(data, track_documents):
         canvas.lines(x + 22, y + 47, aid + ' ' + areas[aid]['name'], width - 44, 23, 29, weight=600)
         canvas.lines(x + 22, y + height - 45, examples[aid], width - 44, 20, 26, color='#52616d')
         canvas.parts.append('</a>')
-    canvas.text(48, 784, '기술 구조의 요약이며 전체 연결을 열거한 것은 아니다. T5의 전문 평가 방법과 Q1의 공통 품질 의무는 구분한다.',
+    canvas.text(48, 784, '기술 구조의 요약이며 전체 연결을 열거한 것은 아니다. T5의 평가와 품질보증은 각 트랙의 프로젝트 검증에 연결된다.',
                 19, color='#61717d')
     return canvas.finish()
 
@@ -246,7 +265,7 @@ def roadmap_readme(data, table):
     text += '- [기술별 참고](docs/topics/TECHNOLOGY_CATALOG.md): 기술의 정의와 분류, 구현 선수지식과 참고 강의\n\n'
     text += '<a id="fields"></a>\n\n## 전체 지도\n\n'
     asset_path = overview_asset_path(data)
-    text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 엔지니어링 요건과 두 적용 축]({asset_path})\n\n'
+    text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야와 두 적용 축]({asset_path})\n\n'
     text += '<a id="connections"></a>\n\n## 트랙 사이의 연결\n\n'
     text += '![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)\n\n'
     text += '화살표는 자료와 기능이 전달되는 방향입니다. 수강 순서나 필수 선수관계를 뜻하지 않습니다. 모델 API와 검색 자료를 쓰는 앱은 사전훈련 구현 없이도 만들 수 있습니다.\n\n'
@@ -262,24 +281,11 @@ def roadmap_readme(data, table):
         ('T2', '모델 구조, 사전훈련과 미세조정'),
         ('T3', '훈련 시스템, 추론 서빙과 성능 최적화'),
         ('T4', '모델 API, RAG, 도구와 에이전트'),
-        ('T5', '평가 방법, 안전성과 보안 검증'),
+        ('T5', '평가 설계, 테스트와 품질보증, 안전성과 보안 검증'),
         ('T6', '사용자 문제, 제품 개발과 업무 전환'),
     ]
     for aid, scope in entries:
         text += f'- [{aid} {areas[aid]["name"]}](docs/{TRACK_DOCUMENTS[aid]}): {scope}\n'
-    text += '\n<a id="quality"></a>\n\n### Q 공통 엔지니어링 요건\n\n'
-    text += '> 각 트랙의 설계와 구현, 운영에 함께 적용합니다.\n>\n'
-    requirement_scopes = {
-        'Q1': '성능과 품질 측정, 회귀 검사와 수용 기준',
-        'Q2': '신원과 권한, 비신뢰 입력과 도구 실행 경계',
-        'Q3': '실행 추적, 장애 대응과 재시도, 복구',
-        'Q4': '데이터 원천과 접근, 보존과 삭제, 감사',
-        'Q5': '토큰과 GPU, 요청 비용 및 사업 가치',
-        'Q6': '사람의 승인과 이관, 책임과 업무 변경',
-    }
-    for requirement in data['requirement']:
-        qid = requirement['id']
-        text += f'> - [{qid} {requirement["name"]}](docs/{QUALITY_PAGES[qid]}): {requirement_scopes[qid]}\n'
     for kind, folder, title, description, field in [
         ('domain', 'domains', '도메인', 'AI를 적용하는 업무와 산업, 연구 환경입니다.', 'domain_ids'),
         ('modality', 'modalities', '모달리티', 'AI가 다루는 데이터의 유형과 표현 방식입니다.', 'modality_ids'),
@@ -288,7 +294,8 @@ def roadmap_readme(data, table):
         for facet in [f for f in data['facet'] if f['kind'] == kind]:
             fid = facet['id']
             scope = FACET_SCOPES[fid]
-            if not facet['prerequisite_technology_ids'] and not any(fid in t[field] for t in data['technology']):
+            if (not facet['prerequisite_technology_ids'] and not any(fid in t[field] for t in data['technology'])
+                    and not any(fid in c[field] and c['latest_reviewed_offering_id'] for c in data['course'])):
                 scope += ' (학습 자료 미제공)'
             text += f'- [{facet["name"]}](docs/{FACET_PAGES[fid]}): {scope}\n'
     return text.rstrip() + '\n'
@@ -298,9 +305,9 @@ def overview_svg(data):
     import unicodedata
     areas = indexed(data, 'area')
     pieces = [
-        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1392" viewBox="0 0 1600 1392" role="img" aria-labelledby="title desc">',
+        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1188" viewBox="0 0 1600 1188" role="img" aria-labelledby="title desc">',
         '<title id="title">AI Education Roadmap: 전체 구조</title>',
-        '<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, Q1부터 Q6까지를 담은 하나의 공통 엔지니어링 영역, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>',
+        '<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. T5는 평가와 품질보증을 다룬다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>',
         '<rect width="1600" height="1392" fill="#ffffff"/>',
         '<style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#202a34}.muted{fill:#596777}.heading{font-weight:650}.structure{fill:none;stroke:#263f56;stroke-width:3.5}a:hover rect{fill:#4d6f94;fill-opacity:.08}</style>',
     ]
@@ -349,7 +356,7 @@ def overview_svg(data):
         pieces.append(f'<polygon fill="#263f56" points="{x},{y} {x-6},{y-11} {x+6},{y-11}"/>')
 
     text(56, 50, 'AI Education Roadmap', 38, 'heading')
-    text(1544, 50, '기반 → 전문 트랙 → 공통 요건 → 적용 확장', 24, 'muted', 'end')
+    text(1544, 50, '기반 → 전문 트랙 → 도메인과 모달리티', 24, 'muted', 'end')
     link('../foundations/' + FOUNDATION_PAGES['F0'])
     rect(56, 76, 1488, 56, '#edf3f5')
     text(78, 112, 'F0 공통 역량', 24, 'heading')
@@ -381,38 +388,24 @@ def overview_svg(data):
         rect(x, y, 724, 166, '#edf2f8')
         text(x+22, y+42, aid + ' ' + area['name'], 28, 'heading')
         paragraph(x+22, y+88, area['definition'], 680, 24)
+        if aid == 'T5':
+            text(x+22, y+148, '평가 설계 / 테스트와 회귀 검증 / 품질보증', 19, 'muted')
         end_link(x, y, 724, 166, aid + ' ' + area['name'])
         pieces.append('</g>')
     pieces.append('</g>')
-    arrow('M800 994 V1036', 800, 1036)
-
-    pieces.append('<g id="layer-quality" data-area-kind="shared-engineering-requirements">')
-    rect(56, 1042, 1488, 142, '#f8f7f2', '#d8d0b7')
-    text(78, 1080, 'Q 공통 엔지니어링 요건', 28, 'heading')
-    text(1522, 1080, '모든 전문 트랙에 함께 적용', 24, 'muted', 'end')
-    pieces.append('<path d="M78 1095 H1522" fill="none" stroke="#d8d0b7"/>')
-    labels = ['평가와 신뢰성', '보안과 신원', '관측과 운영', '데이터 거버넌스', '경제성', '사람과 AI의 운영']
-    for i, requirement in enumerate(data['requirement']):
-        x, y = 78+(i % 3)*492, 1123+(i // 3)*36
-        pieces.append(f'<g data-requirement-id="{requirement["id"]}">')
-        link('../' + QUALITY_PAGES[requirement['id']])
-        text(x, y, requirement['id']+' '+labels[i], 24)
-        end_link(x-4, y-26, 476, 34, requirement['name'])
-        pieces.append('</g>')
-    pieces.append('</g>')
-    arrow('M800 1184 V1210 H422 V1240', 422, 1240)
-    arrow('M800 1210 H1178 V1240', 1178, 1240)
+    arrow('M800 994 V1010 H422 V1036', 422, 1036)
+    arrow('M800 1010 H1178 V1036', 1178, 1036)
     pieces.append('<g id="layer-application-axes">')
     for x, title, rows in [
         (56, '도메인: 적용하는 업무와 산업', ['Enterprise / Software / Healthcare / Science / Robotics', '도메인별 추가 기반과 제약조건']),
         (812, '모달리티: 데이터의 유형과 표현', ['Language / Vision / Video / Audio', 'Multimodal / Graph / Spatial']),
     ]:
         link('../../README.md#domains' if x == 56 else '../../README.md#modalities')
-        rect(x, 1246, 732, 122, '#f5f7f8')
-        text(x+22, 1282, title, 26, 'heading')
+        rect(x, 1042, 732, 122, '#f5f7f8')
+        text(x+22, 1078, title, 26, 'heading')
         for i, value in enumerate(rows):
-            text(x+22, 1318+i*28, value, 22)
-        end_link(x, 1246, 732, 122, title)
+            text(x+22, 1114+i*28, value, 22)
+        end_link(x, 1042, 732, 122, title)
     pieces.append('</g>')
     pieces.append('</svg>')
     return '\n'.join(pieces)+'\n'

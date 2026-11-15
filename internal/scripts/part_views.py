@@ -5,10 +5,10 @@ from collections import defaultdict
 from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
-from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES, FACET_SCOPES, Q_SECTION_FRAGMENT
+from roadmap_views import FOUNDATION_PAGES, LEGACY_QUALITY_PAGES, FACET_PAGES, FACET_SCOPES, LEGACY_Q_SECTION, requirement_document
 from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
-                             units_for_technologies, study_topic_sections)
-from course_views import course_guide
+                             units_for_technologies, study_topic_sections, engineering_sections)
+from course_views import course_guide, offering_anchor, QUARTERS
 
 
 PATHWAY_PAGES = {'pathway.agent-engineer': 'agent-engineer.md',
@@ -16,8 +16,16 @@ PATHWAY_PAGES = {'pathway.agent-engineer': 'agent-engineer.md',
                 'pathway.ai-platform-engineer': 'platform-engineer.md',
                 'pathway.applied-ai-ax': 'applied-ai-ax.md'}
 NUMBERED_DOCUMENTS = {**{aid: 'docs/foundations/' + path for aid, path in FOUNDATION_PAGES.items()},
-                      **{aid: 'docs/' + path for aid, path in TRACK_DOCUMENTS.items()},
-                      **{qid: 'docs/' + path for qid, path in QUALITY_PAGES.items()}}
+                      **{aid: 'docs/' + path for aid, path in TRACK_DOCUMENTS.items()}}
+LEGACY_REQUIREMENT_FILES = {path: qid for qid, relative in LEGACY_QUALITY_PAGES.items()
+                            for path in ['docs/' + relative, 'docs/' + relative.replace('/' + qid + '-', '/', 1)]}
+
+
+def requirement_target(qid):
+    path, fragment = requirement_document(qid)
+    return 'docs/' + path, fragment
+
+
 FILE_MOVES = {
     'docs/TECHNOLOGY_CATALOG.md': 'docs/topics/TECHNOLOGY_CATALOG.md',
     'docs/learning/CONTENTS.md': 'docs/topics/README.md',
@@ -31,11 +39,13 @@ FILE_MOVES = {
 
 def relocated_target(path, fragment=''):
     """Resolve legacy section destinations without changing entity IDs."""
-    if path == 'README.md' and fragment == 'quality':
-        return path, Q_SECTION_FRAGMENT
+    if path == 'README.md' and fragment in {'quality', LEGACY_Q_SECTION}:
+        return 'docs/' + TRACK_DOCUMENTS['T5'], 'quality-assurance'
+    if path in LEGACY_REQUIREMENT_FILES:
+        return requirement_target(LEGACY_REQUIREMENT_FILES[path])
     if path in {'docs/REQUIREMENT_PROFILES.md', 'docs/quality/requirements.md', 'docs/quality/README.md'}:
         qid = fragment.removeprefix('requirement-').upper()
-        return ('docs/' + QUALITY_PAGES[qid], '') if qid in QUALITY_PAGES else ('README.md', Q_SECTION_FRAGMENT)
+        return requirement_target(qid) if qid in LEGACY_QUALITY_PAGES else ('docs/' + TRACK_DOCUMENTS['T5'], 'quality-assurance')
     if path in {'docs/TECHNOLOGY_CATALOG.md', 'docs/topics/TECHNOLOGY_CATALOG.md',
                 'docs/domains/README.md', 'docs/modalities/README.md'}:
         fid = fragment.removeprefix('facet-').replace('-', '.', 1)
@@ -53,7 +63,7 @@ def relocated_target(path, fragment=''):
         if fragment == 'framework':
             return 'README.md', 'connections'
         if fragment in {'parts', 'tracks', 'quality'}:
-            return 'README.md', Q_SECTION_FRAGMENT if fragment == 'quality' else fragment
+            return ('docs/' + TRACK_DOCUMENTS['T5'], 'quality-assurance') if fragment == 'quality' else ('README.md', fragment)
         if fragment in {'composition-f1', 'composition-f2'}:
             aid = fragment[-2:].upper()
             return 'docs/foundations/' + FOUNDATION_PAGES[aid], ''
@@ -143,6 +153,7 @@ def part_outputs(data, table):
         text = f'# {aid} {areas[aid]["name"]}\n\n{areas[aid]["definition"]}\n\n'
         text += '주제 제목에서 설명과 실습으로, 원문 링크에서 참고 강의의 자료로 바로 이동할 수 있습니다.\n\n'
         text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
+        text += engineering_sections(data, aid, table)
         text += '<details>\n<summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>\n\n## 세부 영역\n\n'
         text += table(['영역', '다루는 내용', '기술'], [[link(owner, 'docs/TECHNOLOGY_CATALOG.md#' + area_anchor(child['id']), child['id'] + ' ' + child['name']), child['definition'], ', '.join(technology(owner, t['id']) for t in data['technology'] if t['area_id'] == child['id'])] for child in data['area'] if child['parent_id'] == aid])
         text += '\n위 묶음은 분류다. 실제 구현 선수지식은 각 기술의 설명에서 따로 확인한다.\n\n## 학습 흐름\n\n' + outline['goal'] + '\n\n'
@@ -151,31 +162,10 @@ def part_outputs(data, table):
         units = [u for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid]
         text += '\n## 개념과 실습\n\n' + (', '.join(topic(owner, u) for u in units) if units else '이 기반의 공통 학습 본문은 아직 제공하지 않는다. 각 기술의 참고 자료를 확인할 수 있다.') + '\n\n'
         text += '## 통합 프로젝트\n\n' + outline['capstone'] + '\n\n'
-        text += '</details>\n\n' + link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 엔지니어링 요건과 결과물') + '\n' + footer(owner, 'docs/foundations/README.md')
+        text += '</details>\n\n' + footer(owner, 'docs/foundations/README.md')
         result[owner] = text
 
     result.update(course_guide(data, table, TRACK_DOCUMENTS))
-
-    for q in data['requirement']:
-        qid = q['id']
-        owner = 'docs/' + QUALITY_PAGES[qid]
-        text = f'# {qid} {q["name"]}\n\n{q["definition"]}\n\n'
-        text += link(owner, 'README.md#quality', 'Q 공통 엔지니어링 요건') + '\n\n'
-        text += '## 설명과 실습\n\n'
-        units = units_for_technologies(data, q['exemplar_technology_ids'])
-        text += '\n'.join('- ' + topic(owner, u) + ': ' + u['summary'] for u in units) + '\n\n'
-        text += '## 관련 기술과 원문 자료\n\n'
-        text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in q['exemplar_technology_ids']) + '\n\n'
-        text += '## 분야별로 확인할 결과물\n\n'
-        text += '아래 수준과 결과물은 각 분야의 학습 목표입니다. 실제 서비스의 운영 기준은 환경과 책임 범위에 맞게 별도로 확인합니다.\n\n'
-        text += table(['분야', '학습 수준', '확인할 결과물'], [
-            [area(owner, profile['area_id']), f'L{profile["target_depth"]}', profile['expected_artifact']]
-            for profile in data['requirement_profile'] if profile['requirement_id'] == qid]) + '\n'
-        if qid == 'Q1':
-            text += 'T5는 평가 방법을 설계하는 전문 분야이고, Q1은 각 구현에 그 평가를 적용하는 공통 기준입니다.\n\n'
-        text += link(owner, 'docs/pathways/agent-engineer.md', 'Agent Engineer에서 실습과 평가에 적용하기') + '\n'
-        text += footer(owner, 'README.md#quality')
-        result[owner] = text
 
     for facet in data['facet']:
         fid = facet['id']
@@ -185,6 +175,7 @@ def part_outputs(data, table):
         text = f'# {facet["name"]}\n\n{FACET_SCOPES[fid]}\n\n'
         text += link(owner, 'README.md#' + folder, title) + '\n\n'
         tids = [t['id'] for t in data['technology'] if fid in t[field]]
+        courses = [c for c in data['course'] if fid in c[field] and c['latest_reviewed_offering_id']]
         if tids or facet['prerequisite_technology_ids']:
             text += ('적용 환경에 필요한 지식과 관련 기술을 함께 살펴봅니다.\n\n' if domain else '이 데이터 유형과 연결된 기술을 살펴봅니다. 도메인은 별도의 적용 축입니다.\n\n')
         if facet['prerequisite_technology_ids']:
@@ -198,8 +189,24 @@ def part_outputs(data, table):
             text += '## 관련 기술과 원문 자료\n\n'
             text += '각 기술에서 정의와 구현 선수지식, 참고 강의와 원문 자료를 볼 수 있습니다. 이 목록은 적용 분류이며 학습 순서를 뜻하지 않습니다.\n\n'
             text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in tids) + '\n\n'
-        else:
+        elif not courses:
             text += '이 항목의 기술 연결과 학습 자료는 아직 제공하지 않는다.\n\n'
+        if courses:
+            evidence = indexed(data, 'evidence')
+            sources = indexed(data, 'source')
+            offerings = indexed(data, 'offering')
+            text += '## Stanford 참고 강의\n\n'
+            for course in courses:
+                oid = course['latest_reviewed_offering_id']
+                offering = offerings[oid]
+                text += '- ' + link(owner, 'docs/courses/README.md#' + offering_anchor(oid), course['canonical_code'] + ' ' + course['catalog_title'])
+                text += f' / {offering["year"]} {QUARTERS[offering["quarter"]]}\n\n'
+                for eid in course['evidence_ids']:
+                    ev = evidence[eid]
+                    if ev['kind'] == 'syllabus' and ev['status'] == 'verified' and oid in ev['offering_ids']:
+                        source = sources[ev['source_id']]
+                        text += '  ' + ev['summary'] + ' [' + ev['locator']['section'] + '](' + source['url'] + ')\n\n'
+            text += '관련 주제와 응용 사례를 읽는 자료입니다. 이 연결이 도메인 전체의 교육이나 모든 수강생의 필수 구현 과제를 뜻하지는 않습니다.\n\n'
         other = 'modalities' if domain else 'domains'
         text += link(owner, 'README.md#' + other, '모달리티' if domain else '도메인') + '에서 다른 적용 축을 살펴볼 수 있습니다.\n'
         text += footer(owner, 'README.md#' + folder)
@@ -237,6 +244,6 @@ def part_outputs(data, table):
                 if blocks[kind]:
                     text += '**' + label + '**: ' + ', '.join(topic(owner, u) for u in blocks[kind]) + '\n\n'
         text += '## 통합 프로젝트\n\n' + outline['capstone_goal'] + '\n\n**품질과 운영의 책임**: ' + outline['q_responsibility'] + '\n\n'
-        text += link(owner, 'docs/quality/README.md', 'Q 공통 엔지니어링 요건') + '\n' + footer(owner, 'docs/pathways/README.md')
+        text += link(owner, 'docs/' + TRACK_DOCUMENTS['T5'] + '#quality-assurance', '평가와 품질보증') + '\n' + footer(owner, 'docs/pathways/README.md')
         result[owner] = text
     return result

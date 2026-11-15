@@ -1,8 +1,8 @@
 [
   {
     "id": "pathway.agent-engineer",
-    "version": 5,
-    "updated_at": "2026-11-15",
+    "version": 6,
+    "updated_at": "2026-11-16",
     "name": "Agent Engineer",
     "role": "Agent Engineer",
     "audience": "직접 프로그래밍과 기본 개발 경험을 갖춘 학습자",
@@ -37,7 +37,7 @@
     "completion_criteria": [
       "모듈별 산출물을 직접 재현하고 코드, 실패 처리, 판단 근거를 설명한다.",
       "capstone에서 baseline 대비 효과, 실패, 비용, 운영 한계를 비교한다.",
-      "선택 도메인의 Q1~Q6 수용 기준과 미충족 조건에 대한 후속 계획을 제출한다."
+      "선택 도메인의 프로젝트 평가 기준과 미충족 조건에 대한 후속 계획을 제출한다."
     ],
     "expected_outcome": "범위가 정해진 기업 지식 agent를 설계하고 구현한 뒤 평가한다. 한계와 운영 책임을 설명한다.",
     "status": "design_proposal",
@@ -84,8 +84,8 @@
   },
   {
     "id": "pathway.model-engineer",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-16",
     "name": "Model Engineer",
     "role": "Model Engineer",
     "audience": "출발 역량과 목표 과업을 진단해 필요한 범위를 선택하는 학습자",
@@ -107,7 +107,7 @@
     "estimated_hours": null,
     "completion_criteria": [
       "선택한 목표 과업의 산출물, 과정과 독립 설명을 근거로 수행을 확인한다.",
-      "모듈과 평가를 구체화할 때 선택 도메인과 Q 책임에 맞춰 기준을 정한다."
+      "모듈과 평가를 구체화할 때 선택 도메인과 평가 책임에 맞춰 기준을 정한다."
     ],
     "expected_outcome": "모델 훈련 코드, baseline 비교와 오류 분석을 갖춘 실험",
     "status": "design_proposal",
@@ -147,8 +147,8 @@
   },
   {
     "id": "pathway.ai-platform-engineer",
-    "version": 1,
-    "updated_at": "2026-11-14",
+    "version": 2,
+    "updated_at": "2026-11-16",
     "name": "AI Platform Engineer",
     "role": "AI Platform Engineer",
     "audience": "출발 역량과 목표 과업을 진단해 필요한 범위를 선택하는 학습자",
@@ -170,7 +170,7 @@
     "estimated_hours": null,
     "completion_criteria": [
       "선택한 목표 과업의 산출물, 과정과 독립 설명을 근거로 수행을 확인한다.",
-      "모듈과 평가를 구체화할 때 선택 도메인과 Q 책임에 맞춰 기준을 정한다."
+      "모듈과 평가를 구체화할 때 선택 도메인과 평가 책임에 맞춰 기준을 정한다."
     ],
     "expected_outcome": "품질과 성능, 비용 및 장애 복구를 검증한 AI 실행 기반",
     "status": "design_proposal",
@@ -208,8 +208,8 @@
   },
   {
     "id": "pathway.applied-ai-ax",
-    "version": 1,
-    "updated_at": "2026-11-14",
+    "version": 2,
+    "updated_at": "2026-11-16",
     "name": "Applied AI / AX",
     "role": "Applied AI / AX",
     "audience": "출발 역량과 목표 과업을 진단해 필요한 범위를 선택하는 학습자",
@@ -228,7 +228,7 @@
     "estimated_hours": null,
     "completion_criteria": [
       "선택한 목표 과업의 산출물, 과정과 독립 설명을 근거로 수행을 확인한다.",
-      "모듈과 평가를 구체화할 때 선택 도메인과 Q 책임에 맞춰 기준을 정한다."
+      "모듈과 평가를 구체화할 때 선택 도메인과 평가 책임에 맞춰 기준을 정한다."
     ],
     "expected_outcome": "사용자 문제, 수작업 기준과 효과 검증을 갖춘 AI 활용 프로젝트",
     "status": "design_proposal",

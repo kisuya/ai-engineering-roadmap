@@ -201,6 +201,59 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
+<a id="quality-assurance"></a>
+
+## 평가와 품질보증
+
+평가 체계를 설계하고 테스트와 회귀 검사, 안전성과 보안 검증으로 구현 결과를 확인합니다. 각 분야의 프로젝트에는 해당 분야의 평가 기준을 적용합니다.
+
+<a id="engineering-q1"></a>
+
+### 품질과 회귀 검사
+
+- [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation): 고정한 입력과 작업에서 모델 성능을 평가한다.
+- [Continuous Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-continuous-evaluation): 변경하거나 운영하는 동안 평가를 지속하고 회귀를 탐지한다.
+
+**설명과 실습**: [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging), [신뢰도, 분포 변화와 지속 평가](../topics/README.md#content-reliability)
+
+**함께 볼 내용**: [F2 Modern Software Engineering](../foundations/F2-software-engineering.md#engineering-q1)
+
+<a id="engineering-q2"></a>
+
+### 보안과 권한
+
+- [Prompt Injection Defense](../topics/TECHNOLOGY_CATALOG.md#tech-prompt-injection): 비신뢰 입력이 지시와 권한 경계를 넘는 것을 방어한다.
+- [Security Evaluation & Red Teaming](../topics/TECHNOLOGY_CATALOG.md#tech-security-evaluation): 공격 관점에서 시스템의 보안 실패를 찾는다.
+
+**설명과 실습**: [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
+
+**함께 볼 내용**: [F2 Modern Software Engineering](../foundations/F2-software-engineering.md#engineering-q2)
+
+<a id="engineering-q4"></a>
+
+### 데이터의 출처와 관리
+
+- [Privacy Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-privacy): 개인정보의 수집, 사용, 보존, 누출을 통제한다.
+
+**설명과 실습**: [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
+
+**함께 볼 내용**: [T1 Data & Knowledge](T1-data-knowledge.md#engineering-q4), [T4 Applications & Agents](T4-applications-agents.md#engineering-q4)
+
+<a id="project-assessment"></a>
+
+## 프로젝트 평가 기준
+
+각 분야에서 확인할 학습 목표와 결과물입니다. 실제 서비스의 운영 조건은 적용 환경과 책임 범위에 맞춰 별도로 확인합니다.
+
+| 확인할 항목 | 학습 수준 | 확인할 결과물 |
+| --- | --- | --- |
+| <a id="assessment-q1"></a>[품질과 회귀 검사](#engineering-q1) | L3 | 측정 타당성, rater 신뢰도 |
+| <a id="assessment-q2"></a>[보안과 권한](#engineering-q2) | L3 | 공격 실험 격리, 권한 |
+| <a id="assessment-q3"></a>[관측과 복구](T3-systems-inference.md#engineering-q3) | L3 | 평가 버전, 재현 기록 |
+| <a id="assessment-q4"></a>[데이터의 출처와 관리](#engineering-q4) | L3 | 평가 집합 권리, 노출, 보존 |
+| <a id="assessment-q5"></a>[비용과 자원](T3-systems-inference.md#engineering-q5) | L3 | 측정당 비용, 표본 예산 |
+| <a id="assessment-q6"></a>[사람의 승인과 책임](T4-applications-agents.md#engineering-q6) | L3 | rater 교육, 이견, 판정 책임 |
+
 <a id="courses"></a>
 
 ## Stanford 강의와 Syllabus
@@ -300,9 +353,7 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ![T5의 세부 영역과 소속 기술](../assets/technology-map-t5.svg)
 
-[기술 지도 크게 보기](../assets/technology-map-t5.svg)
-
-큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. 크게 보기에서 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.
+큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. 지도를 열어 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.
 
 <details>
 <summary>세부 영역의 범위</summary>
@@ -412,17 +463,6 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 ## 통합 프로젝트
 
 평가 도구, 타당성 근거와 실패 분석 보고서
-
-### 프로젝트에서 확인할 것
-
-| 품질 요건 | 확인할 결과물 |
-| --- | --- |
-| [Q1 Evaluation & Reliability](../quality/Q1-evaluation-reliability.md) | 측정 타당성, rater 신뢰도 |
-| [Q2 Security & Identity](../quality/Q2-security-identity.md) | 공격 실험 격리, 권한 |
-| [Q3 Observability & Operations](../quality/Q3-observability-operations.md) | 평가 버전, 재현 기록 |
-| [Q4 Data Governance](../quality/Q4-data-governance.md) | 평가 집합 권리, 노출, 보존 |
-| [Q5 AI Economics](../quality/Q5-ai-economics.md) | 측정당 비용, 표본 예산 |
-| [Q6 Human-AI Operations](../quality/Q6-human-ai-operations.md) | rater 교육, 이견, 판정 책임 |
 
 ## 관련 학습 과정
 

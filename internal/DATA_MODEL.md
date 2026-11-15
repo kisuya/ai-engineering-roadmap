@@ -148,7 +148,7 @@ CourseCode는 `course.all_codes`로 내장 저장한다. 다대다 관계는 ID 
 
 **Learner Evidence**: 현재 등록 결과는 없다. 향후 실제 기록에는 가명 learner_id, module_id와 lesson_variant_id, assessment_id, competency_id와 proficiency_id, 평가 시점 및 평가자, 산출물 URI와 SHA256, 루브릭별 관찰, AI 및 사람의 도움, 판정과 다음 행동을 요구한다. 해당 모듈과 평가에 없는 목표를 인증하지 않는다. demonstrated는 독립 또는 전이 평가의 실제 산출물과 관찰, 독립 설명과 해당 기준의 충족을 요구한다. 형성평가와 도움을 받은 실습은 독립 성취로 바꾸지 않는다. 하나의 행동 기록만으로 모듈 전체나 학습자 전체의 P 수준을 확정하지 않는다.
 
-전체 구조와 파트 간 연결은 메인 README에서 함께 보여준다. 중복된 CURRICULUM.md 페이지는 생성하지 않는다. 이전 framework 링크는 README의 connections 절로, 문서 전체 링크는 README로 변환한다. 다섯 파트의 공통 입구는 최상위 README다. F0/F1/F2와 여섯 트랙, Q의 여섯 세부 요건, 도메인 10개와 모달리티 7개는 각각 별도 상세 페이지로 바로 연결한다. 파트별 목록 README와 품질 프로필 통합 페이지는 생성하지 않는다. Q의 48개 적용 프로필은 해당 요건별 페이지에 한 번씩 생성한다. 도메인과 모달리티의 기존 태그와 추가 선수지식은 해당 항목의 페이지에 보존한다. 이전 파일과 anchor 링크는 새 페이지로 변환하며 분류 및 기준 데이터의 ID는 바꾸지 않는다. 역할별 과정과 L/P 기준은 `docs/pathways/`, 공통 학습 본문과 기술 카드는 `docs/topics/`에 둔다. F0 학습자 자료와 강사용 진행안은 별도로 출력한다. 조사 요약과 쟁점, 공백은 `internal/reports/RESEARCH_REPORT.md`에 모으고 강의별 검토는 앵커 인벤토리에 포함한다. 모두 `internal/scripts/build_reports.py`로 생성하며 출력 파일은 직접 편집하지 않는다.
+전체 구조와 트랙 간 연결은 메인 README에서 함께 보여준다. F, T, 도메인과 모달리티가 학습자의 네 파트다. 평가와 품질보증은 T5에서 학습하며 Q는 독립된 학습 파트가 아니다. F0/F1/F2와 여섯 트랙, 도메인 10개와 모달리티 7개는 개별 상세 페이지로 연결한다. 기존 Q1~Q6와 48개 Requirement Profile 레코드는 내부 기준으로 유지하며 각 F1/F2 및 T1~T6 페이지의 프로젝트 평가 표에 한 번씩 생성한다. 구현과 운영 자료는 Exemplar Technology의 기존 area_id 소속에 따라 연결하고 다른 분야의 자료로도 이어진다. 기술의 소속과 requires, 강의 커버리지는 바꾸지 않는다. 이전 Q 페이지와 README의 Q anchor는 T5의 품질보증 또는 해당 분야의 관련 절로 변환한다. 역할별 과정은 docs/pathways, 공통 본문과 기술 카드는 docs/topics에 유지하고 내부 조사 및 강사 운영 자료는 internal에 둔다.
 
 트랙 페이지의 목표와 권장 단계 및 프로젝트는 기존 Area.learning_outline, 세부 영역은 Area.parent_id, 주제는 Content Unit에서 가져온다. 역할별 연결은 Pathway.curriculum_outline, 품질 요건은 기존 Requirement Profile을 사용한다. 단계에 포함된 기술이 뒤 단계의 기술을 requires로 참조할 때에는 필요한 최소 깊이와 해당 단계 링크를 표시한다. 분류나 권장 단계를 새로운 필수 선수관계로 저장하지 않는다. 기술 카탈로그와 주제별 본문에서 트랙 페이지로 연결한다. 기존 composition-t1부터 composition-t6까지의 링크와 삭제한 트랙 목록의 track-t1부터 track-t6까지의 링크는 해당 트랙 상세로 변환한다. 목록 링크는 최상위 README의 tracks 절로 변환한다. 이 분리에서는 기준 데이터와 스키마를 변경하지 않는다.
 
@@ -158,11 +158,11 @@ CourseCode는 `course.all_codes`로 내장 저장한다. 다대다 관계는 ID 
 
 README와 `docs/topics/TECHNOLOGY_CATALOG.md`의 탐색 계층은 기존 Area의 parent_id와 Technology의 area_id를 따른다. 관련 분야는 related_area_ids, 별도 태그 탐색은 modality_ids와 domain_ids를 사용한다. 기술의 자료 연결은 같은 technology_id의 Coverage에서 Offering과 Evidence, Source로 이어진다. HTML anchor는 안정 ID에서 생성하고 같은 기술 카드는 한 번만 만든다.
 
-README는 전체 지도와 공통 역량 및 두 기반, 여섯 전문 분야, 품질 요건과 두 적용 축의 입구로 구성한다. 지도에서 보이는 범위를 설명 표와 긴 문장으로 반복하지 않는다. 출발점 진단과 목표 선택, 공부 방법과 실습 진행 지침을 사용하지 않는다. 역할별 편성과 모듈, 교육 깊이와 성취 수준의 상세 안내는 pathways에 둔다. 관리 정보와 조사 현황은 README에 넣지 않는다. F0~F2와 Q1~Q6는 ID를 맨 앞에 둔다. 다섯 파트의 입구는 이름 링크와 짧은 범위 설명으로 통일하고 Q, 도메인과 모달리티도 개별 항목의 본문으로 바로 연결한다. 해당 도메인에 연결된 기술과 추가 선수지식이 모두 없으면 학습 자료 미제공으로 표시한다.
+README는 전체 지도와 공통 역량 및 두 기반, 여섯 전문 분야와 두 적용 축의 입구로 구성한다. 지도에서 보이는 범위를 설명 표와 긴 문장으로 반복하지 않는다. 출발점 진단과 목표 선택, 공부 방법과 실습 진행 지침을 사용하지 않는다. 역할별 편성과 모듈, 교육 깊이와 성취 수준의 상세 안내는 pathways에 둔다. 관리 정보와 조사 현황은 README에 넣지 않는다. F0~F2와 T1~T6는 ID를 맨 앞에 둔다. 네 파트의 입구는 이름 링크와 짧은 범위 설명으로 통일하고 도메인과 모달리티도 개별 항목의 본문으로 바로 연결하고 프로젝트 평가 기준은 각 분야에 둔다. 해당 도메인에 연결된 기술과 추가 선수지식, 검토한 강의가 모두 없으면 학습 자료 미제공으로 표시한다.
 
 README와 지도, 분야별 페이지의 T1~T6 트랙 이름은 항상 `T1 Data & Knowledge`처럼 기존 ID를 맨 앞에 두고 Area.name의 영어 원문을 이어 쓴다. 한국어로 번역한 트랙 이름은 붙이지 않고 범위 설명과 학습 내용은 한국어로 제공한다. Area.name과 Requirement.name 및 기준 ID는 바꾸지 않는다. 분야별 페이지는 세부 영역의 소개, 연결된 교육 단위의 제목과 요약 및 원문 자료 예시를 먼저 제공한다. 교육 단위의 본문은 복제하지 않고 같은 안정 ID의 anchor로 연결한다. 트랙 사이의 기능 전달은 주요 연결의 설명이며 새로운 requires나 권장 수강 순서가 아니다. 기술별 참고, 공통 학습 본문, 역할별 과정과 강의별 참고 자료의 목적지를 구분한다.
 
-`docs/assets/learning-roadmap.svg`는 README의 전체 지도다. F0와 나란한 F1/F2, 여섯 전문 트랙의 블록과 범위 설명, Q1~Q6를 담은 하나의 공통 엔지니어링 영역과 두 적용 축을 표시한다. README에서도 여섯 요건을 한 영역 안에 묶으며 전문 트랙과 구분한다. Q ID와 quality 폴더, 상세 내용 및 48개 적용 프로필은 유지한다. F, T, Q의 개별 문서 파일명은 기존 ID를 앞에 붙이며 이전 이름의 내부 링크는 새 경로로 변환한다. Q 공통 영역의 링크는 GitHub 제목 anchor인 q-공통-엔지니어링-요건으로 통일하고 이전 quality anchor는 호환용으로 남긴다. 트랙의 이름과 설명은 Area.name과 Area.definition에서 가져온다. `internal/scripts/roadmap_views.py`의 한글 표시명은 F1/F2에만 사용한다. 전체 지도에는 세부 기술이나 선수관계선을 넣지 않는다. 기술을 선택해 좁은 고정 격자에 맞추던 이전 표현은 폐기했다.
+`docs/assets/learning-roadmap-<hash>.svg`는 README의 전체 지도다. 현재 그림의 내용에서 해시를 계산해 변경된 파일을 바로 참조한다. 중복되는 고정 이름 SVG는 생성하지 않는다. F0와 동등한 F1/F2, 여섯 전문 트랙의 블록과 두 적용 축을 표시한다. T5에 평가와 품질보증을 포함하며 Q의 별도 블록은 생성하지 않는다. F와 T의 문서 파일명은 기존 ID를 앞에 붙인다. 트랙의 이름과 설명은 Area.name과 Area.definition에서 가져온다. `internal/scripts/roadmap_views.py`의 한글 표시명은 F1/F2에만 사용한다. 전체 지도에는 세부 기술이나 선수관계선을 넣지 않는다. 기술을 선택해 좁은 고정 격자에 맞추던 이전 표현은 폐기했다.
 
 README의 이미지와 확대 링크는 같은 SVG 내용의 SHA256 앞 12자리를 파일 이름에 넣은 `docs/assets/learning-roadmap-<hash>.svg`를 참조한다. 지도 내용이 바뀌면 이미지 참조도 바뀌게 하여 문서 미리보기에서 같은 경로의 이전 그림을 재사용하는 영향을 줄인다. 고정 경로의 SVG도 호환용으로 같은 내용으로 생성한다. 이는 출력 파일의 식별 방식이며 기준 데이터의 버전과 별개다.
 
@@ -172,7 +172,7 @@ README의 이미지와 확대 링크는 같은 SVG 내용의 SHA256 앞 12자리
 
 기술 상세의 소속 분류는 Area.parent_id와 Technology.area_id에서, 상위 및 하위 개념은 Dependency의 is_a에서 가져온다. 구현 선수 기술은 requires의 target_id와 minimum_depth를 사용하며 분류를 선수조건으로 전파하지 않는다. requires를 역조회한 후속 구현과 recommended_before의 권장 순서, 관련 분야와 적용 태그는 별도의 펼침 영역에 둔다. L3 목표와 평가 산출물은 교육 설계 영역으로 접어 자료 탐색과 구분한다. 기술 정의와 구현 선수 기술, 확인한 원문 자료는 기본 본문에 표시한다. 자료 표는 두 열에 강의 및 교육 요구와 직접 자료 및 위치를 묶으며 기존 Offering과 Evidence 및 Source 연결을 유지한다. 필수 및 선택, 공개 요구와 예정 주제, 판정 범위를 보존한다. 판정 장부에는 coverage ID의 명시적 anchor를 생성해 제목 anchor의 자동 생성 여부와 무관하게 같은 판정 위치로 연결한다.
 
-`docs/assets/track-connections.svg`는 메인 README에서 트랙 간 자료 및 기능 전달을 보여준다. 선택한 기능 연결을 설명하는 요약도이며 완전한 관계 목록이나 canonical requires가 아니다. 데이터와 모델, 추론 API의 연결, 검색 자료의 직접 활용, 평가 방법과 제품 요구의 전달을 구분한다. 기존 역량 분류 도식 `docs/assets/ai-engineering-map.svg`는 이전 링크의 호환용으로 유지한다. 전체 지도와 분야의 분류는 참고 강의의 조사 목록에 의존하지 않는다.
+`docs/assets/track-connections.svg`는 메인 README에서 트랙 간 자료 및 기능 전달을 보여준다. 선택한 기능 연결을 설명하는 요약도이며 완전한 관계 목록이나 canonical requires가 아니다. 데이터와 모델, 추론 API의 연결, 검색 자료의 직접 활용, 평가 방법과 제품 요구의 전달을 구분한다. 이전 역량 분류 SVG는 별도 구조를 중복 표시하므로 제거했다. 이전 내용은 Git 이력에 보존한다. 전체 지도와 분야의 분류는 참고 강의의 조사 목록에 의존하지 않는다.
 
 `docs/assets/technology-map-t1.svg`부터 `technology-map-t6.svg`까지는 Area.parent_id와 Technology.area_id를 따라 세부 영역과 소속 기술을 모두 표시한다. 상자 안의 소속이 분류를 나타내며 위치나 선으로 requires를 암시하지 않는다. 직접 구현의 선수관계는 별도 표에 source_id를 구현할 기술, target_id를 필요한 기술로 표시하고 minimum_depth를 보존한다. is_a와 part_of, recommended_before, enables나 improves에서 선수조건을 만들지 않는다. 기술 이름은 전체를 표시하고 필요한 높이에 맞춰 상자를 늘린다. SVG를 크게 열면 소속 기술의 카탈로그 본문으로 이동할 수 있다.
 
@@ -230,7 +230,7 @@ validate는 기준 데이터 검사 뒤 현재 Markdown 문서와 SVG의 로컬 
 
 이번 정리는 출력 경로와 탐색 구조의 변경이다. 데이터 0.7.1과 스키마 1.6.0 및 기준 JSON 25개의 내용은 변경하지 않는다. facets는 domain_ids와 modality_ids의 기존 연결만 사용하며, 로보틱스와 의료의 추가 선수 기술을 유지한다. 연결이 없는 적용 축에 새 커버리지나 강의를 추정해 넣지 않는다.
 
-`internal/scripts/part_views.py`는 다섯 파트와 역할별 입구를 생성하고 기존 생성기의 논리 경로를 현재 공개 경로로 변환한다. 문서 소유 위치를 기준으로 상대 링크와 SVG href를 다시 계산하며, 이전 CURRICULUM의 기반과 역할별 anchor 및 카탈로그의 facet anchor는 해당 파트로 연결한다. 외부 원문 URL과 locator, 레코드 ID는 바꾸지 않는다. 새 출력 경로가 겹치면 생성에 실패한다. 이전 공개 문서의 중복 사본은 두지 않으며 경로 및 해시 대조 기록은 [파트 탐색 구조 변경 기록](history/part-navigation-2026-11-15.json)에 보존한다. 이 기록은 저장소 내부 링크의 이동 기준이며 외부에 공유된 이전 파일 경로의 자동 리디렉션을 제공하지 않는다.
+`internal/scripts/part_views.py`는 네 파트와 역할별 입구를 생성하고 기존 생성기의 논리 경로를 현재 공개 경로로 변환한다. 문서 소유 위치를 기준으로 상대 링크와 SVG href를 다시 계산하며, 이전 CURRICULUM의 기반과 역할별 anchor 및 카탈로그의 facet anchor는 해당 파트로 연결한다. 외부 원문 URL과 locator, 레코드 ID는 바꾸지 않는다. 새 출력 경로가 겹치면 생성에 실패한다. 이전 공개 문서의 중복 사본은 두지 않으며 경로 및 해시 대조 기록은 [파트 탐색 구조 변경 기록](history/part-navigation-2026-11-15.json)에 보존한다. 이 기록은 저장소 내부 링크의 이동 기준이며 외부에 공유된 이전 파일 경로의 자동 리디렉션을 제공하지 않는다.
 
 ## 학습 주제와 원문 자료의 미리보기
 
@@ -245,3 +245,9 @@ Study Step은 area_id, order, name, summary, content_unit_ids와 topics를 갖�
 각 topic에는 안정 ID와 이름, technology_ids 및 source_refs를 둔다. source_ref는 같은 Offering의 verified Evidence를 참조하며 명시된 강의 날짜 scheduled_for와 목차 등재 또는 예정 상태 availability를 보존한다. 강의 식별용 카탈로그나 논문 목록만으로 세부 항목을 만들지 않는다. 목차의 명시 여부를 확인한 새 Evidence의 지원 깊이는 L1이며 기존 Coverage에 L2/L3 판정을 추가하거나 필수 과제를 추론하지 않는다.
 
 최상위 README의 전문 트랙 절은 여섯 트랙의 이름과 짧은 소개, 상세 문서 링크만 보여준다. 개별 트랙 문서에서 Step과 세부 항목, 전체 분류와 기존 설명 및 실습, 해당 학기의 원문 위치를 제공한다. Step의 순서는 requires나 recommended_before에 복사하지 않는다. 같은 학기의 교수자와 선수조건 및 과제 설명은 기존 강의 안내에 유지한다.
+
+Stanford 학습 내용 예시는 Content Unit에 연결된 Coverage와 Evidence의 기존 요약을 사용한다. 같은 offering이며 대상 technology_id가 단위에 포함되고 evidence_supported 및 published인 행만 선택한다. Evidence는 verified, Source는 retrieved여야 한다. 공식 과제와 강의자료, 지정 읽기 및 강의계획을 구분하고 원문 locator와 학기, L 깊이 및 참여 조건을 표시한다. 이 표시는 새 구현 과제나 수강생 성취를 추가하는 판정이 아니다. 최대 두 강의의 서로 다른 요약을 우선 제공하고 전체 기존 자료 표와 예정 자료는 보존한다.
+
+도메인과 모달리티의 참고 강의는 Course의 기존 domain_ids 및 modality_ids와 latest_reviewed_offering_id를 사용한다. CS329A의 응용 사례는 같은 2025 autumn 소개의 L1 근거를 추가해 연구자가 태그로 분류했다. 분야 전체의 커버리지나 도메인 필수 과제, L3 구현으로 해석하지 않는다.
+
+근거 요약에 해시 대조나 archive 연결 확인 등 관리용 설명이 포함된 경우 course_views의 정확한 기존 문장 대응표에서 학습자 문장으로 표시한다. 순수 자료 연결용 근거는 학습 내용 예시에서 제외하고 원 기록과 전체 참고 자료에는 보존한다. 이 표시는 기존 사실과 범위를 줄이거나 과제 요구를 확대하지 않는다.

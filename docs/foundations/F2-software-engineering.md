@@ -169,6 +169,53 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
 
+## 구현과 운영에서 함께 볼 내용
+
+<a id="engineering-q1"></a>
+
+### 품질과 회귀 검사
+
+- [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing): 결함을 재현하고 요구 충족 여부와 회귀를 검증한다.
+
+**설명과 실습**: [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
+
+**함께 볼 내용**: [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md#engineering-q1)
+
+<a id="engineering-q2"></a>
+
+### 보안과 권한
+
+- [Authentication & OAuth Integration](../topics/TECHNOLOGY_CATALOG.md#tech-oauth-identity): 인증, 토큰, 권한 범위를 소프트웨어에 통합한다.
+
+**설명과 실습**: [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
+
+**함께 볼 내용**: [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md#engineering-q2)
+
+<a id="engineering-q3"></a>
+
+### 관측과 복구
+
+- [Release & Delivery Operations](../topics/TECHNOLOGY_CATALOG.md#tech-delivery-operations): 환경, 설정, 버전, 서비스 상태를 관리한다.
+
+**설명과 실습**: [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
+
+**함께 볼 내용**: [T3 AI Systems & Inference](../tracks/T3-systems-inference.md#engineering-q3), [T4 Applications & Agents](../tracks/T4-applications-agents.md#engineering-q3)
+
+<a id="project-assessment"></a>
+
+## 프로젝트 평가 기준
+
+각 분야에서 확인할 학습 목표와 결과물입니다. 실제 서비스의 운영 조건은 적용 환경과 책임 범위에 맞춰 별도로 확인합니다.
+
+| 확인할 항목 | 학습 수준 | 확인할 결과물 |
+| --- | --- | --- |
+| <a id="assessment-q1"></a>[품질과 회귀 검사](#engineering-q1) | L3 | 수용, 회귀 검사 |
+| <a id="assessment-q2"></a>[보안과 권한](#engineering-q2) | L3 | 인증, 권한, secret 관리 |
+| <a id="assessment-q3"></a>[관측과 복구](#engineering-q3) | L3 | 배포 관측과 rollback |
+| <a id="assessment-q4"></a>[데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4) | L3 | 개발 입력의 보존과 삭제 정책 |
+| <a id="assessment-q5"></a>[비용과 자원](../tracks/T3-systems-inference.md#engineering-q5) | L3 | 개발, 운영 비용 추적 |
+| <a id="assessment-q6"></a>[사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6) | L3 | PR 승인과 개발 책임 |
+
 <details>
 <summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>
 
@@ -212,6 +259,5 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 </details>
 
-[분야별 엔지니어링 요건과 결과물](../../README.md#q-공통-엔지니어링-요건)
 
 [이 파트의 전체 구성](../../README.md#foundations) / [전체 지도](../../README.md)

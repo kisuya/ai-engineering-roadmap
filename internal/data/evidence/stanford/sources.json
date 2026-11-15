@@ -3339,5 +3339,25 @@
     "snapshot_retained": false,
     "access": "public",
     "status": "retrieved"
+  },
+  {
+    "id": "src.r4.docs.cs329a",
+    "version": 1,
+    "updated_at": "2026-11-16",
+    "title": "CS329A Autumn 2025 official course overview revisited",
+    "url": "https://cs329a.stanford.edu/",
+    "resolved_url": "https://cs329a.stanford.edu/",
+    "institution_id": "stanford",
+    "kind": "institutional_course",
+    "authority_basis": "Stanford course site explicitly labelled Autumn 2025",
+    "linked_from_source_id": "src.r3.syllabus.cs329a",
+    "checked_at": "2026-11-16",
+    "retrieval_method": "direct_http",
+    "http_status": 200,
+    "content_sha256": "7669ce2a98bb7102255fdc63b700c2bc62294d163184536f27effd8708711d9a",
+    "revision": null,
+    "snapshot_retained": false,
+    "access": "public",
+    "status": "retrieved"
   }
 ]

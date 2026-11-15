@@ -1,6 +1,6 @@
 # 참고 강의 조사 결과와 검증 대기
 
-> JSON에서 생성. 데이터 0.8.0; 기준일 2026-11-15 (Asia/Seoul). 직접 편집하지 않는다.
+> JSON에서 생성. 데이터 0.8.1; 기준일 2026-11-16 (Asia/Seoul). 직접 편집하지 않는다.
 
 Stanford 앵커 13개의 공식 식별과 Phase 2 자료 검토 결과를 정리했다. 이 자료는 학습 내용을 보강하는 참고 사례이며 전체 교육 지도와 커리큘럼의 범위를 정하지 않는다. 해당 대학의 모든 강의나 과제를 검토한 결과도 아니다. [강의별 자료와 검토 결과](course-inventory/ANCHOR_INVENTORY.md), [판정별 직접 근거](coverage-analysis/EVIDENCE_LEDGER.md)를 함께 확인한다.
 
@@ -9,10 +9,10 @@ Stanford 앵커 13개의 공식 식별과 Phase 2 자료 검토 결과를 정리
 | 기술과 역량 | 139쌍 |
 | 관계와 공통 요구 | 관계 352개, Q 적용 프로필 48개 |
 | 강의와 학기 | 앵커 13개, offering 20개: 현재 7, 예정 7, 과거 6 |
-| 출처와 근거 | 출처 154개, 근거 263개 |
+| 출처와 근거 | 출처 155개, 근거 264개 |
 | 커버리지 | 판정 158개: 근거 연결 157, 잠정 0, 예정 1 |
 | 참여 조건 | 필수 152, 선택 5, 조건부 1 |
-| 검토 기록 | 쟁점별 8개, 강의별 26개 |
+| 검토 기록 | 쟁점별 8개, 강의별 39개 |
 | 열린 쟁점 | 10개 |
 
 <a id="next"></a>
@@ -31,12 +31,12 @@ Stanford 앵커 13개의 공식 식별과 Phase 2 자료 검토 결과를 정리
 
 ## Phase 2 변경 요약
 
-0.1.0 대비 새 판정 73개, 기존 판정 갱신 33개, 이 중 깊이 상향 21개다. 문체 편집은 조사 갱신에 포함하지 않는다.
+0.1.0 대비 새 판정 73개, 기존 판정 갱신 62개, 이 중 깊이 상향 21개다. 문체 편집은 조사 갱신에 포함하지 않는다.
 
-| 지표 | 0.1.0 | 0.8.0 |
+| 지표 | 0.1.0 | 0.8.1 |
 | --- | --- | --- |
-| 출처 | 55 | 154 |
-| 근거 | 64 | 263 |
+| 출처 | 55 | 155 |
+| 근거 | 64 | 264 |
 | 커버리지 | 85 | 158 |
 | 조사 쟁점 | 8 | 10 |
 
@@ -338,10 +338,27 @@ Automated design of agentic systems라는 표제가 DGM 논문을 가리킨다. 
 
 | 판정 | 강의와 학기 | 기술 | 이전 | 현재 | 직접 근거 |
 | --- | --- | --- | --- | --- | --- |
+| coverage.0001 | CS 224N 2026 winter | Transformers & Attention | L3 / evidence_supported | L3 / evidence_supported | [ev.cs224n.transformer](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf) (Assignment 3, part 3; PDF heading Winter 2026; PDF p.1,4,5,6) |
 | coverage.0002 | CS 224N 2026 winter | Model Evaluation | L3 / provisional | L3 / evidence_supported | [ev.r2.cs224n.archive](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (heading Winter 2026; Schedule A4 links); [ev.r2.cs224n.a4](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) (A4 parts 2–4; fixed-archive association; cover/body mismatch remains; PDF p.1,3,4,5,6); [ev.r2.cs224n.a4-code](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) (ZIP cs224n-A4-student/README.md and task modules) |
 | coverage.0003 | CS 224N 2026 winter | LLM-as-a-Judge | L3 / provisional | L3 / evidence_supported | [ev.r2.cs224n.archive](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (heading Winter 2026; Schedule A4 links); [ev.r2.cs224n.a4](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) (A4 parts 2–4; fixed-archive association; cover/body mismatch remains; PDF p.1,3,4,5,6); [ev.r2.cs224n.a4-code](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) (ZIP cs224n-A4-student/README.md and task modules) |
 | coverage.0004 | CS 224N 2026 winter | Security Evaluation & Red Teaming | L3 / provisional | L3 / evidence_supported | [ev.r2.cs224n.archive](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (heading Winter 2026; Schedule A4 links); [ev.r2.cs224n.a4](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) (A4 parts 2–4; fixed-archive association; cover/body mismatch remains; PDF p.1,3,4,5,6); [ev.r2.cs224n.a4-code](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) (ZIP cs224n-A4-student/README.md and task modules) |
+| coverage.0005 | CS 336 2026 spring | Tokenization | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.basics](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Assignment 1 v26.0.3, overview; PDF p.1) |
+| coverage.0006 | CS 336 2026 spring | Transformers & Attention | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.basics](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Assignment 1 v26.0.3, overview; PDF p.1) |
+| coverage.0007 | CS 336 2026 spring | Training Optimization | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.basics](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Assignment 1 v26.0.3, overview; PDF p.1) |
+| coverage.0008 | CS 336 2026 spring | Pretraining | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.basics](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Assignment 1 v26.0.3, overview; PDF p.1) |
+| coverage.0014 | CS 336 2026 spring | Data Collection & Processing | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.data](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) (Assignment 4 v26.0.1, overview; PDF p.1,2) |
+| coverage.0015 | CS 336 2026 spring | Data Curation & Filtering | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.data](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) (Assignment 4 v26.0.1, overview; PDF p.1,2) |
+| coverage.0016 | CS 336 2026 spring | Deduplication | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.data](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) (Assignment 4 v26.0.1, overview; PDF p.1,2) |
+| coverage.0017 | CS 336 2026 spring | Data Engineering & Pipelines | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.data](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) (Assignment 4 v26.0.1, overview; PDF p.1,2) |
+| coverage.0018 | CS 336 2026 spring | Reasoning RL & GRPO | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.rl](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) (Assignment 5 v26.0.0, overview / introduction; PDF p.1,2) |
+| coverage.0019 | CS 336 2026 spring | Prompt & Context Engineering | L3 / evidence_supported | L3 / evidence_supported | [ev.cs336.rl](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) (Assignment 5 v26.0.0, overview / introduction; PDF p.1,2) |
 | coverage.0020 | CS 336 2026 spring | Scaling Laws | L1 / evidence_supported | L3 / evidence_supported | [ev.r2.cs336.scaling](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) (A3 v26.0.5, overview / Scaling Laws Review; PDF p.1,2,3) |
+| coverage.0021 | CME 295 2026 autumn | Pretraining | L2 / evidence_supported | L2 / evidence_supported | [ev.cme295.adaptation](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Lecture 3: training and adaptation; PDF p.11,12,42,43,53,54,55,70,71,87,88,128,129) |
+| coverage.0022 | CME 295 2026 autumn | Supervised Fine-Tuning | L2 / evidence_supported | L2 / evidence_supported | [ev.cme295.adaptation](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Lecture 3: training and adaptation; PDF p.11,12,42,43,53,54,55,70,71,87,88,128,129) |
+| coverage.0023 | CME 295 2026 autumn | LoRA | L2 / evidence_supported | L2 / evidence_supported | [ev.cme295.adaptation](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Lecture 3: training and adaptation; PDF p.11,12,42,43,53,54,55,70,71,87,88,128,129) |
+| coverage.0024 | CME 295 2026 autumn | RLHF | L2 / evidence_supported | L2 / evidence_supported | [ev.cme295.adaptation](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Lecture 3: training and adaptation; PDF p.11,12,42,43,53,54,55,70,71,87,88,128,129) |
+| coverage.0025 | CME 295 2026 autumn | Direct Preference Optimization | L2 / evidence_supported | L2 / evidence_supported | [ev.cme295.adaptation](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Lecture 3: training and adaptation; PDF p.11,12,42,43,53,54,55,70,71,87,88,128,129) |
+| coverage.0026 | CME 295 2026 autumn | Knowledge Distillation | L2 / evidence_supported | L2 / evidence_supported | [ev.cme295.adaptation](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Lecture 3: training and adaptation; PDF p.11,12,42,43,53,54,55,70,71,87,88,128,129) |
 | coverage.0027 | CME 295 2026 autumn | Tool Use & Function Calling | L1 / evidence_supported | L2 / evidence_supported | [ev.r2.cme295.l6](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) (Fall 2026 Lecture 6; PDF p.16,55,69,88,89,100,115,133) |
 | coverage.0028 | CME 295 2026 autumn | Model Context Protocol Integration | L1 / evidence_supported | L2 / evidence_supported | [ev.r2.cme295.l6](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) (Fall 2026 Lecture 6; PDF p.16,55,69,88,89,100,115,133) |
 | coverage.0029 | CME 295 2026 autumn | Agent Memory | L1 / evidence_supported | L2 / evidence_supported | [ev.r2.cme295.l6](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) (Fall 2026 Lecture 6; PDF p.16,55,69,88,89,100,115,133) |
@@ -358,19 +375,31 @@ Automated design of agentic systems라는 표제가 DGM 논문을 가리킨다. 
 | coverage.0045 | CS 329Z 2026 autumn | Agent Harness | L3 / evidence_supported | L3 / evidence_supported | [ev.r2.cs329z.protocol](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 5–7; PDF p.11,12,13,14) |
 | coverage.0046 | CS 329Z 2026 autumn | Agent Memory | L3 / evidence_supported | L3 / evidence_supported | [ev.r2.cs329z.memory](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 11–12; PDF p.19,20) |
 | coverage.0047 | CS 329Z 2026 autumn | Human-in-the-Loop Systems | L3 / evidence_supported | L3 / evidence_supported | [ev.r2.cs329z.guardrails](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (HW1 problems 13–14; PDF p.20,21,22) |
+| coverage.0048 | CS 329Z 2026 autumn | Agent Evaluation | L3 / evidence_supported | L3 / evidence_supported | [ev.cs329z.homework](https://cs329z.stanford.edu/logistics.html) (Coursework: HW1 / HW2) |
+| coverage.0049 | CS 329Z 2026 autumn | LLM-as-a-Judge | L3 / evidence_supported | L3 / evidence_supported | [ev.cs329z.homework](https://cs329z.stanford.edu/logistics.html) (Coursework: HW1 / HW2) |
+| coverage.0050 | CS 329Z 2026 autumn | Error Analysis | L3 / evidence_supported | L3 / evidence_supported | [ev.cs329z.homework](https://cs329z.stanford.edu/logistics.html) (Coursework: HW1 / HW2) |
 | coverage.0054 | CS 224V 2026 autumn | Knowledge Applications | L1 / evidence_supported | L2 / evidence_supported | [ev.r2.cs224v.graphs](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) (Lecture 6: Graphs and Tables; PDF p.2,3,4,5) |
 | coverage.0055 | CS 224V 2026 autumn | Long-Horizon Agents | L1 / evidence_supported | L2 / evidence_supported | [ev.r2.cs224v.long](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf) (Lecture 10: SLIDERS; PDF p.1,2,4,40,45,47,48) |
 | coverage.0057 | CS 329A 2025 autumn | Self-Improving Agents | L1 / evidence_supported | L2 / evidence_supported | [ev.cs329a.schedule](https://cs329a.stanford.edu/) (Schedule / Homework Assignments / Research Projects); [ev.r2.cs329a-reading-ai-scientist](https://arxiv.org/pdf/2408.06292v1) (AI Scientist workflow; 2025-10-13 reading; PDF p.1,2,3,4) |
 | coverage.0058 | CS 329A 2025 autumn | Planning & Reasoning | L1 / evidence_supported | L2 / evidence_supported | [ev.cs329a.schedule](https://cs329a.stanford.edu/) (Schedule / Homework Assignments / Research Projects); [ev.r2.cs329a-reading-planning](https://arxiv.org/pdf/2310.04406) (LATS method and Algorithm 1; 2025-10-06 reading; PDF p.2,4,15) |
+| coverage.0059 | CS 329A 2025 autumn | Coding Agent Engineering | L1 / evidence_supported | L1 / evidence_supported | [ev.cs329a.schedule](https://cs329a.stanford.edu/) (Schedule / Homework Assignments / Research Projects) |
 | coverage.0060 | CS 329A 2025 autumn | Agent Memory | L1 / evidence_supported | L2 / evidence_supported | [ev.cs329a.schedule](https://cs329a.stanford.edu/) (Schedule / Homework Assignments / Research Projects); [ev.r2.cs329a-reading-memgpt](https://arxiv.org/pdf/2310.08560) (MemGPT architecture; 2025-11-07 reading; PDF p.1,2,3,4) |
+| coverage.0061 | CS 329A 2025 autumn | Agent Evaluation | L1 / evidence_supported | L1 / evidence_supported | [ev.cs329a.schedule](https://cs329a.stanford.edu/) (Schedule / Homework Assignments / Research Projects) |
 | coverage.0062 | CS 321M 2026 spring | Measurement Validity | L3 / evidence_supported | L3 / evidence_supported | [ev.r2.cs321m.validity](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) (Validity Analysis, sections 2–4; PDF p.1,2,3,4,5) |
 | coverage.0063 | CS 321M 2026 spring | Predictive Measurement Models | L3 / evidence_supported | L3 / evidence_supported | [ev.r2.cs321m.competition](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view) (Competition sections 1–3, Grading 3.1; PDF p.1,2,3,4,5) |
 | coverage.0066 | STATS 357 2026 spring | Model Evaluation | L1 / evidence_supported | L2 / evidence_supported | [ev.stats357.schedule](https://tijana-zrnic.github.io/stats357/) (Syllabus / Logistics); [ev.r2.stats357-reading-cv](https://arxiv.org/pdf/2104.00673) (Sections 2–4; course reading [2]; PDF p.2,3,11,12,13) |
 | coverage.0067 | STATS 357 2026 spring | Measurement Validity | L1 / evidence_supported | L2 / evidence_supported | [ev.stats357.schedule](https://tijana-zrnic.github.io/stats357/) (Syllabus / Logistics); [ev.r2.stats357-reading-validity](https://arxiv.org/pdf/2505.10573) (Validity-centered framework; course reading [6]; PDF p.4,6,9,10,12) |
 | coverage.0068 | STATS 357 2026 spring | Distribution Shift & Robustness | L1 / evidence_supported | L2 / evidence_supported | [ev.stats357.schedule](https://tijana-zrnic.github.io/stats357/) (Syllabus / Logistics); [ev.r2.stats357-reading-shift](https://arxiv.org/pdf/2106.00170) (Adaptive Conformal Inference; course reading [12]; PDF p.1,2,3,4) |
 | coverage.0069 | STATS 357 2026 spring | Statistical Reliability | L1 / evidence_supported | L2 / evidence_supported | [ev.stats357.schedule](https://tijana-zrnic.github.io/stats357/) (Syllabus / Logistics); [ev.r2.stats357-reading-cv](https://arxiv.org/pdf/2104.00673) (Sections 2–4; course reading [2]; PDF p.2,3,11,12,13) |
+| coverage.0076 | MS&E 203 2026 autumn | LLM API Integration | L3 / evidence_supported | L3 / evidence_supported | [ev.mse203.onboarding](https://www.msande203.com/syllabus/) (Onboarding Module 2) |
 | coverage.0077 | CS 146S 2026 autumn | Development Context & Repository Readiness | L3 / evidence_supported | L3 / evidence_supported | [ev.r2.cs146s.context](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md) (Week 4 Parts I–III); [ev.cs146s.context](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week1/assignment.md) (Parts I–V) |
+| coverage.0078 | CS 146S 2026 autumn | Agent-Assisted Coding | L3 / evidence_supported | L3 / evidence_supported | [ev.cs146s.context](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week1/assignment.md) (Parts I–V) |
+| coverage.0080 | CS 146S 2026 autumn | Authentication & OAuth Integration | L3 / evidence_supported | L3 / evidence_supported | [ev.cs146s.mcp](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md) (Parts I–IV) |
+| coverage.0081 | CS 146S 2026 autumn | Reusable Agent Skills | L3 / evidence_supported | L3 / evidence_supported | [ev.cs146s.skills](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week3/assignment.md) (Parts I–III) |
+| coverage.0082 | CS 193V 2026 autumn | Agent-Assisted Coding | L3 / evidence_supported | L3 / evidence_supported | [ev.cs193v.iteration](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/) (Steps 2–3) |
 | coverage.0083 | CS 193V 2026 autumn | Requirements Engineering | L3 / evidence_supported | L3 / evidence_supported | [ev.cs193v.iteration](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/) (Steps 2–3); [ev.r2.cs193v.research](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/) (A4 Steps 2–6); [ev.r2.cs193v.design](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/) (A5 Steps 2–6) |
+| coverage.0084 | CS 193V 2026 autumn | Testing & Verification | L3 / evidence_supported | L3 / evidence_supported | [ev.cs193v.testing](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a3/) (Steps 3–7) |
+| coverage.0085 | CME 295 2026 autumn | LLM Fundamentals | L2 / evidence_supported | L2 / evidence_supported | [ev.cme295.adaptation](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Lecture 3: training and adaptation; PDF p.11,12,42,43,53,54,55,70,71,87,88,128,129) |
 
 </details>
 
