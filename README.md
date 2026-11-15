@@ -4,7 +4,9 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 <a id="learning-materials"></a>
 
-[역할별 과정](docs/pathways/README.md)에서 학습 흐름과 프로젝트를, [주제별 설명과 실습](docs/topics/README.md)에서 개념과 학습 자료를 볼 수 있습니다.
+- [역할별 과정](docs/pathways/README.md): 여러 트랙을 조합한 학습 흐름과 프로젝트
+- [주제별 설명과 실습](docs/topics/README.md): 개념과 예제, 실습과 확인 기준
+- [기술별 참고](docs/topics/TECHNOLOGY_CATALOG.md): 기술의 정의와 분류, 구현 선수지식과 참고 강의
 
 <a id="fields"></a>
 
@@ -13,6 +15,16 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 ![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축](docs/assets/learning-roadmap-88d475957df1.svg)
 
 [지도 크게 보기](docs/assets/learning-roadmap-88d475957df1.svg)
+
+<a id="connections"></a>
+
+## 트랙 사이의 연결
+
+![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)
+
+[연결 지도 크게 보기](docs/assets/track-connections.svg)
+
+화살표는 자료와 기능이 전달되는 방향입니다. 수강 순서나 필수 선수관계를 뜻하지 않습니다. 모델 API와 검색 자료를 쓰는 앱은 사전훈련 구현 없이도 만들 수 있습니다.
 
 <a id="parts"></a>
 
@@ -84,7 +96,3 @@ AI가 다루는 데이터의 유형과 표현 방식입니다.
 - [Multimodal](docs/modalities/multimodal.md): 여러 데이터 유형의 결합과 정렬
 - [Graph / Knowledge](docs/modalities/graph.md): 개체와 관계, 그래프 기반 지식 표현
 - [Spatial / Embodied](docs/modalities/spatial.md): 공간과 물리 환경, 관측과 행동
-
-<a id="connections"></a>
-
-[분야 사이의 연결](docs/CURRICULUM.md#framework)과 각 기술의 선수지식은 별도로 확인할 수 있습니다.

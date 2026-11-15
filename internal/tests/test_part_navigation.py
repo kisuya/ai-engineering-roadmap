@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from build_reports import outputs
 from model import load_dataset, validate_links
-from part_views import FILE_MOVES, PARTS, PATHWAY_PAGES, relocate_document, relocated_target
+from part_views import FILE_MOVES, PATHWAY_PAGES, relocate_document, relocated_target
 from learner_reports import TRACK_DOCUMENTS, preview_coverage, preview_source_text
 from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES
 
@@ -32,16 +32,13 @@ class PartNavigationTests(unittest.TestCase):
             self.assertEqual(failures, [])
             self.assertGreater(count, 3000)
         readme = self.rendered['README.md']
-        curriculum = self.rendered['docs/CURRICULUM.md']
-        for _, _, target, _ in PARTS:
-            path, _, fragment = target.partition('#')
-            self.assertIn(path, self.rendered)
-            relative = '../' + target if path == 'README.md' else target.removeprefix('docs/')
-            self.assertIn(f'({relative})', curriculum)
-            if path == 'README.md':
-                self.assertIn(f'id="{fragment}"', readme)
-            else:
-                self.assertIn(f'({path})', readme)
+        self.assertNotIn('docs/CURRICULUM.md', self.rendered)
+        for name, body in self.rendered.items():
+            if name.startswith('docs/') or name == 'README.md':
+                self.assertNotIn('CURRICULUM.md', body, name)
+        self.assertIn('![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)', readme)
+        for fragment in ['foundations', 'tracks', 'quality', 'domains', 'modalities', 'connections']:
+            self.assertIn(f'id="{fragment}"', readme)
         for folder in ['foundations', 'tracks', 'quality', 'domains', 'modalities']:
             self.assertNotIn(f'docs/{folder}/README.md', self.rendered)
         paths = [*TRACK_DOCUMENTS.values(), *QUALITY_PAGES.values(), *FACET_PAGES.values(),
@@ -75,6 +72,9 @@ class PartNavigationTests(unittest.TestCase):
                              ('docs/' + path, ''))
         self.assertEqual(relocated_target('docs/tracks/README.md'), ('README.md', 'tracks'))
         self.assertEqual(relocated_target('docs/CURRICULUM.md', 'tracks'), ('README.md', 'tracks'))
+        self.assertEqual(relocated_target('docs/CURRICULUM.md', 'framework'), ('README.md', 'connections'))
+        self.assertEqual(relocated_target('docs/CURRICULUM.md', 'parts'), ('README.md', 'parts'))
+        self.assertEqual(relocated_target('docs/CURRICULUM.md'), ('README.md', ''))
         for aid, path in TRACK_DOCUMENTS.items():
             self.assertEqual(relocated_target('docs/tracks/README.md', 'track-' + aid.lower()),
                              ('docs/' + path, ''))

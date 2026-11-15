@@ -32,4 +32,4 @@
 
 [Agent Engineer에서 실습과 평가에 적용하기](../pathways/agent-engineer.md)
 
-[이 파트의 전체 구성](../../README.md#quality) / [전체 학습 과정](../CURRICULUM.md) / [전체 지도](../../README.md)
+[이 파트의 전체 구성](../../README.md#quality) / [전체 지도](../../README.md)

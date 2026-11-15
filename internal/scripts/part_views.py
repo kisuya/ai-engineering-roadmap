@@ -23,13 +23,6 @@ FILE_MOVES = {
     **{'docs/curriculum/' + path.split('/')[-1]: 'docs/' + path
        for path in TRACK_DOCUMENTS.values()},
 }
-PARTS = [('F', '공통 역량과 기반', 'README.md#foundations', 'F0 공통 역량과 동등한 두 기반 F1/F2'),
-         ('T', '전문 트랙', 'README.md#tracks', 'T1~T6의 세부 영역과 기술, 학습 흐름'),
-         ('Q', '공통 품질 요건', 'README.md#quality', 'Q1~Q6의 의미와 분야별 확인할 결과물'),
-         ('도메인', '적용 환경', 'README.md#domains', '업무와 산업, 연구 환경 및 추가 선수지식'),
-         ('모달리티', '데이터의 유형과 표현', 'README.md#modalities', '언어와 영상, 음성 등 입력과 표현 방식')]
-
-
 def relocated_target(path, fragment=''):
     """Resolve legacy section destinations without changing entity IDs."""
     if path in {'docs/REQUIREMENT_PROFILES.md', 'docs/quality/requirements.md', 'docs/quality/README.md'}:
@@ -49,8 +42,10 @@ def relocated_target(path, fragment=''):
             return 'docs/' + TRACK_DOCUMENTS[aid], ''
         return 'README.md', 'tracks'
     if path == 'docs/CURRICULUM.md':
-        if fragment == 'tracks':
-            return 'README.md', 'tracks'
+        if fragment == 'framework':
+            return 'README.md', 'connections'
+        if fragment in {'parts', 'tracks', 'quality'}:
+            return 'README.md', fragment
         if fragment in {'composition-f1', 'composition-f2'}:
             aid = fragment[-2:].upper()
             return 'docs/foundations/' + FOUNDATION_PAGES[aid], ''
@@ -58,14 +53,13 @@ def relocated_target(path, fragment=''):
             return 'docs/' + TRACK_DOCUMENTS['T' + fragment[-1]], ''
         if fragment in {'roles', 'composition', 'depth'}:
             return 'docs/pathways/README.md', 'depth' if fragment == 'depth' else ''
-        if fragment == 'quality':
-            return 'README.md', 'quality'
         if fragment == 'agent-engineer':
             return 'docs/pathways/agent-engineer.md', ''
         if fragment.startswith('role-content-'):
             pid = 'pathway.' + fragment[len('role-content-'):]
             if pid in PATHWAY_PAGES:
                 return 'docs/pathways/' + PATHWAY_PAGES[pid], ''
+        return 'README.md', ''
     return FILE_MOVES.get(path, path), fragment
 
 
@@ -126,7 +120,7 @@ def part_outputs(data, table):
         return link(owner, area_page(aid), aid + ' ' + areas[aid]['name'])
 
     def footer(owner, entrance):
-        destinations = [(entrance, '이 파트의 전체 구성'), ('docs/CURRICULUM.md', '전체 학습 과정'), ('README.md', '전체 지도')]
+        destinations = [(entrance, '이 파트의 전체 구성'), ('README.md', '전체 지도')]
         seen = {owner}
         links = []
         for target, label in destinations:
@@ -134,19 +128,6 @@ def part_outputs(data, table):
                 links.append(link(owner, target, label))
                 seen.add(target)
         return '\n' + ' / '.join(links) + '\n'
-
-    owner = 'docs/CURRICULUM.md'
-    text = '# 전체 학습 과정\n\n'
-    text += '두 기반 위에서 전문 트랙을 공부하고, 공통 품질 요건을 적용하며 도메인과 모달리티로 범위를 넓힌다. F0의 문제 해결과 판단은 이 과정 전반에서 함께 사용한다.\n\n'
-    text += '<a id="parts"></a>\n\n## 다섯 파트\n\n'
-    text += table(['파트', '다루는 내용'], [[link(owner, target, code + ' ' + name), description] for code, name, target, description in PARTS])
-    text += '\nF1/F2는 동등한 기반이고 여섯 전문 트랙은 서로 연결된다. 이 구조가 모든 학습자의 일괄 수강 순서나 개별 기술의 필수 선수관계를 뜻하지는 않는다.\n\n'
-    text += '<a id="framework"></a>\n\n## 트랙 사이의 연결\n\n![전문 트랙 사이의 자료와 기능 전달](assets/track-connections.svg)\n\n[연결 지도 크게 보기](assets/track-connections.svg)\n\n'
-    text += '화살표는 자료와 기능이 전달되는 방향이다. 수강 순서를 뜻하지 않는다. 검색 자료와 모델 API를 활용하는 앱은 모델 사전훈련을 직접 구현하지 않고도 만들 수 있다.\n\n'
-    text += '## 역할별 과정과 공통 학습 본문\n\n'
-    text += table(['학습 자료', '내용'], [[link(owner, 'docs/pathways/README.md', '역할별 과정'), '여러 트랙을 조합한 네 역할의 학습 과정과 프로젝트'], [link(owner, 'docs/learning/CONTENTS.md', '주제별 학습'), '공통 개념 설명과 실습, 평가 기준 및 원문 자료'], [link(owner, 'docs/TECHNOLOGY_CATALOG.md', '기술별 참고'), '기술의 정의와 분류, 구현 선수지식 및 참고 강의']])
-    text += footer(owner, 'docs/CURRICULUM.md')
-    result[owner] = text
 
     for aid in ['F1', 'F2']:
         owner = area_page(aid)

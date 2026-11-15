@@ -44,7 +44,7 @@ def education_outputs(data, table):
     learner = '# F0: AI와 함께 문제를 정의하고 검증하기\n\n'
     learner += ('AI를 사용할지 결정하고 문제를 설명하며, 제안을 근거와 대조해 수정하는 연습을 한다. '
                 '코딩 경험은 필요하지 않다. 종이 자료와 계산기로도 진행할 수 있다.\n\n')
-    learner += '[F 공통 역량과 기반](../foundations/README.md) / [전체 학습 과정](../CURRICULUM.md) / [전체 지도](../../README.md)\n\n'
+    learner += '[F 공통 역량과 기반](../foundations/README.md) / [전체 지도](../../README.md)\n\n'
     learner += '## F0에서 기르는 역량\n\n'
     learner += ('진단에서 이미 할 수 있는 행동은 기존 결과물로 확인하고 필요한 부분만 연습한다. '
                 '이 역량은 이후 F1/F2와 전문 트랙의 프로젝트에서도 계속 사용한다.\n\n')

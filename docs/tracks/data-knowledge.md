@@ -2,7 +2,7 @@
 
 AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, 지식 표현을 설계한다.
 
-[전체 학습 과정](../CURRICULUM.md) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t1) / [Stanford 강의와 Syllabus](#courses)
+[전체 지도](../../README.md) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t1) / [Stanford 강의와 Syllabus](#courses)
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 

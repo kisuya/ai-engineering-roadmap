@@ -56,4 +56,4 @@
 
 [Q 공통 품질 요건](../../README.md#quality)
 
-[이 파트의 전체 구성](README.md) / [전체 학습 과정](../CURRICULUM.md) / [전체 지도](../../README.md)
+[이 파트의 전체 구성](README.md) / [전체 지도](../../README.md)

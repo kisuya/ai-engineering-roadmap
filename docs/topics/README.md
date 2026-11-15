@@ -2896,4 +2896,4 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 | [CS 146S 2026 가을](../courses/README.md#offering-stanford-cs146s-2026-autumn)<br>The Modern Software Developer | [Coding Agent의 문맥과 재사용 절차](#content-coding-context), [상태, 보안과 배포 결과 검증](#content-verification-delivery), [Tool Use와 MCP 연동](#content-tools-mcp) |
 | [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>Effective Vibecoding | [요구사항과 AI 개발의 수용 조건](#content-specification), [Coding Agent의 문맥과 재사용 절차](#content-coding-context), [상태, 보안과 배포 결과 검증](#content-verification-delivery), [보안 평가, Prompt Injection과 개인정보](#content-security), [문제 발견과 사용자 조사](#content-discovery) |
 
-[전체 지도](../../README.md) / [분야별 상세](TECHNOLOGY_CATALOG.md) / [학습 과정](../CURRICULUM.md)
+[전체 지도](../../README.md) / [분야별 상세](TECHNOLOGY_CATALOG.md) / [역할별 과정](../pathways/README.md)

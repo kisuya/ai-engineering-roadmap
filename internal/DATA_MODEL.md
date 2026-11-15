@@ -148,7 +148,7 @@ CourseCode는 `course.all_codes`로 내장 저장한다. 다대다 관계는 ID 
 
 **Learner Evidence**: 현재 등록 결과는 없다. 향후 실제 기록에는 가명 learner_id, module_id와 lesson_variant_id, assessment_id, competency_id와 proficiency_id, 평가 시점 및 평가자, 산출물 URI와 SHA256, 루브릭별 관찰, AI 및 사람의 도움, 판정과 다음 행동을 요구한다. 해당 모듈과 평가에 없는 목표를 인증하지 않는다. demonstrated는 독립 또는 전이 평가의 실제 산출물과 관찰, 독립 설명과 해당 기준의 충족을 요구한다. 형성평가와 도움을 받은 실습은 독립 성취로 바꾸지 않는다. 하나의 행동 기록만으로 모듈 전체나 학습자 전체의 P 수준을 확정하지 않는다.
 
-전체 구조는 README에, 파트 간 연결은 `docs/CURRICULUM.md`에 생성한다. 다섯 파트의 공통 입구는 최상위 README다. F0/F1/F2와 여섯 트랙, 여섯 품질 요건, 도메인 10개와 모달리티 7개는 각각 별도 상세 페이지로 바로 연결한다. 파트별 목록 README와 품질 프로필 통합 페이지는 생성하지 않는다. Q의 48개 적용 프로필은 해당 요건별 페이지에 한 번씩 생성한다. 도메인과 모달리티의 기존 태그와 추가 선수지식은 해당 항목의 페이지에 보존한다. 이전 파일과 anchor 링크는 새 페이지로 변환하며 분류 및 기준 데이터의 ID는 바꾸지 않는다. 역할별 과정과 L/P 기준은 `docs/pathways/`, 공통 학습 본문과 기술 카드는 `docs/topics/`에 둔다. F0 학습자 자료와 강사용 진행안은 별도로 출력한다. 조사 요약과 쟁점, 공백은 `internal/reports/RESEARCH_REPORT.md`에 모으고 강의별 검토는 앵커 인벤토리에 포함한다. 모두 `internal/scripts/build_reports.py`로 생성하며 출력 파일은 직접 편집하지 않는다.
+전체 구조와 파트 간 연결은 메인 README에서 함께 보여준다. 중복된 CURRICULUM.md 페이지는 생성하지 않는다. 이전 framework 링크는 README의 connections 절로, 문서 전체 링크는 README로 변환한다. 다섯 파트의 공통 입구는 최상위 README다. F0/F1/F2와 여섯 트랙, 여섯 품질 요건, 도메인 10개와 모달리티 7개는 각각 별도 상세 페이지로 바로 연결한다. 파트별 목록 README와 품질 프로필 통합 페이지는 생성하지 않는다. Q의 48개 적용 프로필은 해당 요건별 페이지에 한 번씩 생성한다. 도메인과 모달리티의 기존 태그와 추가 선수지식은 해당 항목의 페이지에 보존한다. 이전 파일과 anchor 링크는 새 페이지로 변환하며 분류 및 기준 데이터의 ID는 바꾸지 않는다. 역할별 과정과 L/P 기준은 `docs/pathways/`, 공통 학습 본문과 기술 카드는 `docs/topics/`에 둔다. F0 학습자 자료와 강사용 진행안은 별도로 출력한다. 조사 요약과 쟁점, 공백은 `internal/reports/RESEARCH_REPORT.md`에 모으고 강의별 검토는 앵커 인벤토리에 포함한다. 모두 `internal/scripts/build_reports.py`로 생성하며 출력 파일은 직접 편집하지 않는다.
 
 트랙 페이지의 목표와 권장 단계 및 프로젝트는 기존 Area.learning_outline, 세부 영역은 Area.parent_id, 주제는 Content Unit에서 가져온다. 역할별 연결은 Pathway.curriculum_outline, 품질 요건은 기존 Requirement Profile을 사용한다. 단계에 포함된 기술이 뒤 단계의 기술을 requires로 참조할 때에는 필요한 최소 깊이와 해당 단계 링크를 표시한다. 분류나 권장 단계를 새로운 필수 선수관계로 저장하지 않는다. 기술 카탈로그와 주제별 본문에서 트랙 페이지로 연결한다. 기존 composition-t1부터 composition-t6까지의 링크와 삭제한 트랙 목록의 track-t1부터 track-t6까지의 링크는 해당 트랙 상세로 변환한다. 목록 링크는 최상위 README의 tracks 절로 변환한다. 이 분리에서는 기준 데이터와 스키마를 변경하지 않는다.
 
@@ -172,11 +172,11 @@ README의 이미지와 확대 링크는 같은 SVG 내용의 SHA256 앞 12자리
 
 기술 상세의 소속 분류는 Area.parent_id와 Technology.area_id에서, 상위 및 하위 개념은 Dependency의 is_a에서 가져온다. 구현 선수 기술은 requires의 target_id와 minimum_depth를 사용하며 분류를 선수조건으로 전파하지 않는다. requires를 역조회한 후속 구현과 recommended_before의 권장 순서, 관련 분야와 적용 태그는 별도의 펼침 영역에 둔다. L3 목표와 평가 산출물은 교육 설계 영역으로 접어 자료 탐색과 구분한다. 기술 정의와 구현 선수 기술, 확인한 원문 자료는 기본 본문에 표시한다. 자료 표는 두 열에 강의 및 교육 요구와 직접 자료 및 위치를 묶으며 기존 Offering과 Evidence 및 Source 연결을 유지한다. 필수 및 선택, 공개 요구와 예정 주제, 판정 범위를 보존한다. 판정 장부에는 coverage ID의 명시적 anchor를 생성해 제목 anchor의 자동 생성 여부와 무관하게 같은 판정 위치로 연결한다.
 
-`docs/assets/track-connections.svg`는 전체 학습 과정의 트랙 간 자료 및 기능 전달을 보여준다. 선택한 기능 연결을 설명하는 요약도이며 완전한 관계 목록이나 canonical requires가 아니다. 데이터와 모델, 추론 API의 연결, 검색 자료의 직접 활용, 평가 방법과 제품 요구의 전달을 구분한다. 기존 역량 분류 도식 `docs/assets/ai-engineering-map.svg`는 이전 링크의 호환용으로 유지한다. 전체 지도와 분야의 분류는 참고 강의의 조사 목록에 의존하지 않는다.
+`docs/assets/track-connections.svg`는 메인 README에서 트랙 간 자료 및 기능 전달을 보여준다. 선택한 기능 연결을 설명하는 요약도이며 완전한 관계 목록이나 canonical requires가 아니다. 데이터와 모델, 추론 API의 연결, 검색 자료의 직접 활용, 평가 방법과 제품 요구의 전달을 구분한다. 기존 역량 분류 도식 `docs/assets/ai-engineering-map.svg`는 이전 링크의 호환용으로 유지한다. 전체 지도와 분야의 분류는 참고 강의의 조사 목록에 의존하지 않는다.
 
 `docs/assets/technology-map-t1.svg`부터 `technology-map-t6.svg`까지는 Area.parent_id와 Technology.area_id를 따라 세부 영역과 소속 기술을 모두 표시한다. 상자 안의 소속이 분류를 나타내며 위치나 선으로 requires를 암시하지 않는다. 직접 구현의 선수관계는 별도 표에 source_id를 구현할 기술, target_id를 필요한 기술로 표시하고 minimum_depth를 보존한다. is_a와 part_of, recommended_before, enables나 improves에서 선수조건을 만들지 않는다. 기술 이름은 전체를 표시하고 필요한 높이에 맞춰 상자를 늘린다. SVG를 크게 열면 소속 기술의 카탈로그 본문으로 이동할 수 있다.
 
-Area.learning_outline의 목표와 단계별 기술, 수행 및 통합 프로젝트는 전체 학습 과정과 트랙별 커리큘럼에서 Module과 Pathway의 안내로 연결한다. 0.6.1은 T2를 Models & Training으로 정정하고 자체 설명의 훈련 용어를 통일했다. 0.6.2에서는 세부 영역 34개의 범위 설명과 상세 탐색을 정리했다. 기술 ID와 관계, 강의 근거와 커버리지 및 스키마는 유지한다.
+Area.learning_outline의 목표와 단계별 기술, 수행 및 통합 프로젝트는 트랙별 상세에서 Module과 Pathway의 안내로 연결한다. 0.6.1은 T2를 Models & Training으로 정정하고 자체 설명의 훈련 용어를 통일했다. 0.6.2에서는 세부 영역 34개의 범위 설명과 상세 탐색을 정리했다. 기술 ID와 관계, 강의 근거와 커버리지 및 스키마는 유지한다.
 
 ## 스키마와 검사
 

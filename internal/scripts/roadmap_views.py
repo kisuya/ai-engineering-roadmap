@@ -231,11 +231,17 @@ def roadmap_readme(data, table):
     text = '# AI Education Roadmap\n\n'
     text += 'AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요한 기술을 한눈에 보고 공부할 수 있는 로드맵입니다.\n\n'
     text += '<a id="learning-materials"></a>\n\n'
-    text += '[역할별 과정](docs/pathways/README.md)에서 학습 흐름과 프로젝트를, [주제별 설명과 실습](docs/topics/README.md)에서 개념과 학습 자료를 볼 수 있습니다.\n\n'
+    text += '- [역할별 과정](docs/pathways/README.md): 여러 트랙을 조합한 학습 흐름과 프로젝트\n'
+    text += '- [주제별 설명과 실습](docs/topics/README.md): 개념과 예제, 실습과 확인 기준\n'
+    text += '- [기술별 참고](docs/topics/TECHNOLOGY_CATALOG.md): 기술의 정의와 분류, 구현 선수지식과 참고 강의\n\n'
     text += '<a id="fields"></a>\n\n## 전체 지도\n\n'
     asset_path = overview_asset_path(data)
     text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축]({asset_path})\n\n'
     text += f'[지도 크게 보기]({asset_path})\n\n'
+    text += '<a id="connections"></a>\n\n## 트랙 사이의 연결\n\n'
+    text += '![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)\n\n'
+    text += '[연결 지도 크게 보기](docs/assets/track-connections.svg)\n\n'
+    text += '화살표는 자료와 기능이 전달되는 방향입니다. 수강 순서나 필수 선수관계를 뜻하지 않습니다. 모델 API와 검색 자료를 쓰는 앱은 사전훈련 구현 없이도 만들 수 있습니다.\n\n'
     text += '<a id="parts"></a>\n\n## 분야별 학습\n\n'
     text += '<a id="foundations"></a>\n\n### F 공통 역량과 기반\n\n'
     text += 'F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반입니다.\n\n'
@@ -277,10 +283,7 @@ def roadmap_readme(data, table):
             if not facet['prerequisite_technology_ids'] and not any(fid in t[field] for t in data['technology']):
                 scope += ' (학습 자료 미제공)'
             text += f'- [{facet["name"]}](docs/{FACET_PAGES[fid]}): {scope}\n'
-    text += '\n'
-    text += '<a id="connections"></a>\n\n'
-    text += '[분야 사이의 연결](docs/CURRICULUM.md#framework)과 각 기술의 선수지식은 별도로 확인할 수 있습니다.\n'
-    return text
+    return text.rstrip() + '\n'
 
 
 def overview_svg(data):

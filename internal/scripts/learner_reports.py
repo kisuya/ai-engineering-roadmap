@@ -194,7 +194,7 @@ def track_curricula(data, table):
         outline = area['learning_outline']
         children = [a for a in data['area'] if a['parent_id'] == aid]
         text = f'# {aid} {area["name"]}\n\n{area["definition"]}\n\n'
-        text += ('[전체 학습 과정](../CURRICULUM.md) / '
+        text += ('[전체 지도](../../README.md) / '
                  f'[세부 영역과 기술](../TECHNOLOGY_CATALOG.md#{area_anchor(aid)}) / '
                  '[Stanford 강의와 Syllabus](#courses)\n\n')
         text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
@@ -403,7 +403,7 @@ def navigation_outputs(data, table):
     catalog = '# 분야별 기술과 학습 자료\n\n'
     catalog += ('[전체 지도](../README.md#fields)의 분야를 세부 영역과 기술로 나누어 살펴본다. '
                 '분야에서 세부 영역을 고르고 기술 이름을 누르면 정의와 학습 자료가 나온다. '
-                '과정별 순서와 모듈, 프로젝트는 [학습 과정](CURRICULUM.md)에서 볼 수 있다.\n\n')
+                '과정별 순서와 모듈, 프로젝트는 [역할별 과정](pathways/README.md)에서 볼 수 있다.\n\n')
     catalog += '<a id="categories"></a>\n\n## 분야 바로가기\n\n'
     catalog += table(['분야', '세부 영역'], [
         [area_link(a['id']), ', '.join(area_link(child['id']) for child in children[a['id']])]
@@ -859,5 +859,5 @@ def content_library(data, table):
         second = ', '.join(content_link(u, '') for u in selected)
         rows.append([first, second])
     text += table(['참고 강의와 자료 학기', '함께 공부할 주제'], rows) + '\n'
-    text += '[전체 지도](../../README.md) / [분야별 상세](../TECHNOLOGY_CATALOG.md) / [학습 과정](../CURRICULUM.md)\n'
+    text += '[전체 지도](../../README.md) / [분야별 상세](../TECHNOLOGY_CATALOG.md) / [역할별 과정](../pathways/README.md)\n'
     return text
