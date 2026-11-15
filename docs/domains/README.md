@@ -2,40 +2,26 @@
 
 도메인은 AI를 적용하는 업무와 산업, 연구 환경이다. 같은 기술도 적용 환경에 따라 추가 지식과 제약조건이 달라진다.
 
-| 도메인 | 연결된 기술과 자료 |
-| --- | --- |
-| [Software Engineering](#facet-dom-software) | 기술과 학습 자료 보기 |
-| [Enterprise AI / AX](#facet-dom-enterprise) | 기술과 학습 자료 보기 |
-| [Healthcare](#facet-dom-healthcare) | 기술과 학습 자료 보기 |
-| [Scientific Research](#facet-dom-science) | 연결 자료 준비 전 |
-| [Robotics](#facet-dom-robotics) | 기술과 학습 자료 보기 |
-| [Education](#facet-dom-education) | 연결 자료 준비 전 |
-| [Finance](#facet-dom-finance) | 연결 자료 준비 전 |
-| [Legal](#facet-dom-legal) | 연결 자료 준비 전 |
-| [Manufacturing](#facet-dom-manufacturing) | 연결 자료 준비 전 |
-| [Other Industries](#facet-dom-other) | 연결 자료 준비 전 |
+[Software Engineering](#facet-dom-software) / [Enterprise AI / AX](#facet-dom-enterprise) / [Healthcare](#facet-dom-healthcare) / [Scientific Research](#facet-dom-science) / [Robotics](#facet-dom-robotics) / [Education](#facet-dom-education) / [Finance](#facet-dom-finance) / [Legal](#facet-dom-legal) / [Manufacturing](#facet-dom-manufacturing) / [Other Industries](#facet-dom-other)
 
-아래에는 현재 연결된 기술만 표시한다. 목록이 비어 있어도 해당 분야에 AI를 적용할 수 없다는 뜻은 아니다. 기술의 소속 트랙과 실제 선수지식은 기술별 설명에서 확인한다.
+현재 연결된 학습 주제와 기술별 자료를 모았습니다. 기술의 소속 분야와 구현 선수지식은 기술별 설명에서 확인할 수 있습니다.
 
 <a id="facet-dom-software"></a>
 
 ## Software Engineering
 
-| 기술 | 소속 분야와 자료 |
-| --- | --- |
-| [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use) | [F2 Modern Software Engineering](../foundations/software-engineering.md) |
-| [Coding Agent Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agents) | [T4 Applications & Agents](../tracks/applications-agents.md) |
+- [Coding Agent의 문맥과 재사용 절차](../topics/README.md#content-coding-context)
+- [Coding Agent 구현과 자기 개선](../topics/README.md#content-self-improving)
 
-**함께 공부할 주제**: [Coding Agent의 문맥과 재사용 절차](../topics/README.md#content-coding-context), [Coding Agent 구현과 자기 개선](../topics/README.md#content-self-improving)
+- [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use): 기존 Coding Agent를 사용해 구현하고 수정한다.
+- [Coding Agent Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agents): 코드 탐색, 편집, 실행, 검증 도구를 가진 agent를 구현한다.
 
 <a id="facet-dom-enterprise"></a>
 
 ## Enterprise AI / AX
 
-| 기술 | 소속 분야와 자료 |
-| --- | --- |
-| [AI Adoption & Change Management](../topics/TECHNOLOGY_CATALOG.md#tech-adoption-change) | [T6 AI Product & Transformation](../tracks/product-transformation.md) |
-| [AI-Native Organizations](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-org) | [T6 AI Product & Transformation](../tracks/product-transformation.md) |
+- [AI Adoption & Change Management](../topics/TECHNOLOGY_CATALOG.md#tech-adoption-change): 도입, 훈련, 책임, 저항을 다룬다.
+- [AI-Native Organizations](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-org): AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 <a id="facet-dom-healthcare"></a>
 
@@ -43,9 +29,7 @@
 
 **추가 선수지식**: [Clinical Domain Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-clinical-context)
 
-| 기술 | 소속 분야와 자료 |
-| --- | --- |
-| [Clinical Domain Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-clinical-context) | [Healthcare Preparation](../topics/TECHNOLOGY_CATALOG.md#area-d-healthcare) |
+- [Clinical Domain Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-clinical-context): 의료 적용의 임상 맥락과 작업상의 제약을 이해한다.
 
 <a id="facet-dom-science"></a>
 
@@ -59,9 +43,7 @@
 
 **추가 선수지식**: [Control & Dynamics](../topics/TECHNOLOGY_CATALOG.md#tech-control-dynamics), [Numerical Methods & Differential Equations](../topics/TECHNOLOGY_CATALOG.md#tech-numerical-methods)
 
-| 기술 | 소속 분야와 자료 |
-| --- | --- |
-| [Control & Dynamics](../topics/TECHNOLOGY_CATALOG.md#tech-control-dynamics) | [Robotics Preparation](../topics/TECHNOLOGY_CATALOG.md#area-d-robotics) |
+- [Control & Dynamics](../topics/TECHNOLOGY_CATALOG.md#tech-control-dynamics): 로봇 등 물리 시스템의 동역학과 제어를 모델링한다.
 
 <a id="facet-dom-education"></a>
 

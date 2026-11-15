@@ -4,6 +4,63 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 [전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t1)
 
+주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
+
+<a id="study-area-t1-1"></a>
+
+## Data Lifecycle & Quality
+
+데이터를 수집하고 품질을 점검하며, 정제와 중복 제거, 합성 데이터 생성을 다룬다.
+
+<a id="study-content-training-data"></a>
+
+### [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data)
+
+원시 데이터를 모델 훈련에 쓸 자료로 변환하고 선택과 중복 제거의 영향을 확인한다.
+
+- 원문 자료 예: [CS 336 2026 봄: Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) (Data Collection & Processing, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t1-1)
+
+<a id="study-area-t1-2"></a>
+
+## Storage & Pipelines
+
+데이터의 변환과 저장을 연결하고 저장 구조와 원천 및 변환 이력을 관리한다.
+
+- [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data)
+
+- [Data Engineering & Pipelines](../topics/TECHNOLOGY_CATALOG.md#tech-data-pipelines)
+- [Data Storage & Modeling](../topics/TECHNOLOGY_CATALOG.md#tech-data-storage)
+- [Data Lineage & Provenance](../topics/TECHNOLOGY_CATALOG.md#tech-data-lineage)
+
+<a id="study-area-t1-3"></a>
+
+## Retrieval & Knowledge
+
+관련 자료의 검색과 순위화, 벡터 검색과 지식 표현, 지식 그래프를 다룬다.
+
+<a id="study-content-retrieval-ranking"></a>
+
+### [검색 인덱스와 순위화](../topics/README.md#content-retrieval-ranking)
+
+질의에 맞는 자료를 찾고 검색 후보의 점수와 순서를 검증한다.
+
+- 원문 자료 예: [CS 329Z 2026 가을: HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (Information Retrieval, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-knowledge-graphs"></a>
+
+### [구조 지식과 지식 그래프](../topics/README.md#content-knowledge-graphs)
+
+개체와 관계를 명시적으로 표현하고 지식 애플리케이션에서 사용하는 방식을 살펴본다.
+
+- 원문 자료 예: [CS 224V 2026 가을: Lecture 6: Graphs and Tables, PDF 2, 3, 4, 5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) (Knowledge Graphs, 원 강의 L2 원리 설명, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t1-3)
+
+<details>
+<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>
+
 ## 학습 목표
 
 목적에 맞는 데이터를 구축하고 검색 가능한 지식으로 연결한다.
@@ -131,5 +188,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 | [Model Engineer](../pathways/model-engineer.md) | 다른 트랙과 함께 사용하는 분야 |
 | [AI Platform Engineer](../pathways/platform-engineer.md) | 다른 트랙과 함께 사용하는 분야 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md) | 다른 트랙과 함께 사용하는 분야 |
+
+</details>
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t1) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](README.md) / [전체 지도](../../README.md)

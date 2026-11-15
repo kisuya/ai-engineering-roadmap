@@ -2,6 +2,72 @@
 
 AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한다.
 
+주제 제목에서 설명과 실습으로, 원문 링크에서 참고 강의의 자료로 바로 이동할 수 있습니다.
+
+<a id="study-area-f1-1"></a>
+
+## Mathematics & Statistics
+
+벡터와 미분, 확률과 통계, 최적화와 정보이론으로 AI의 계산과 불확실성을 다룬다.
+
+- [역전파와 신경망 실험](../topics/README.md#content-neural-foundations)
+
+- [Linear Algebra](../topics/TECHNOLOGY_CATALOG.md#tech-linear-algebra)
+- [Multivariable Calculus](../topics/TECHNOLOGY_CATALOG.md#tech-calculus)
+- [Probability](../topics/TECHNOLOGY_CATALOG.md#tech-probability)
+- [Statistics & Inference](../topics/TECHNOLOGY_CATALOG.md#tech-statistics)
+- [Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-optimization)
+- [Information Theory](../topics/TECHNOLOGY_CATALOG.md#tech-information-theory)
+
+<a id="study-area-f1-2"></a>
+
+## Algorithms & Artificial Intelligence
+
+자료구조와 알고리즘, 상태 공간 탐색, 논리와 확률적 추론을 다룬다.
+
+- [Algorithms & Data Structures](../topics/TECHNOLOGY_CATALOG.md#tech-algorithms)
+- [Artificial Intelligence & Search](../topics/TECHNOLOGY_CATALOG.md#tech-ai-search)
+- [Logic & Probabilistic Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-logic)
+
+기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+
+<a id="study-area-f1-3"></a>
+
+## Machine Learning & Neural Foundations
+
+Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작을 다룬다.
+
+<a id="study-content-neural-foundations"></a>
+
+### [역전파와 신경망 실험](../topics/README.md#content-neural-foundations)
+
+손실, 미분과 역전파를 작은 신경망 실험으로 연결한다.
+
+- 원문 자료 예: [CS 224N 2026 겨울: A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) (Multivariable Calculus, 원 강의 L2 원리 설명, 필수)
+
+<a id="study-content-llm-foundations"></a>
+
+### [LLM의 동작과 활용의 경계](../topics/README.md#content-llm-foundations)
+
+토큰 예측과 문맥, 샘플링을 이해하고 모델 훈련과 API 활용을 구분한다.
+
+- 원문 자료 예: [CME 295 2026 가을: Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (LLM Fundamentals, 원 강의 L2 원리 설명, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-f1-3)
+
+<a id="study-area-f1-4"></a>
+
+## Numerical Methods
+
+연속 과정과 미분방정식을 수치적으로 계산하고 근사 오차를 다룬다.
+
+- [Numerical Methods & Differential Equations](../topics/TECHNOLOGY_CATALOG.md#tech-numerical-methods)
+
+기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+
+<details>
+<summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>
+
 ## 세부 영역
 
 | 영역 | 다루는 내용 | 기술 |
@@ -33,6 +99,8 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 ## 통합 프로젝트
 
 계산 노트와 작은 모델의 재현 가능한 실험
+
+</details>
 
 [분야별 품질 요건과 결과물](../quality/requirements.md)
 

@@ -1,5 +1,6 @@
 """Keep document moves from losing study routes or changing evidence links."""
 import re
+import copy
 import sys
 import unittest
 from pathlib import Path
@@ -9,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from build_reports import outputs
 from model import load_dataset, validate_links
 from part_views import FILE_MOVES, PARTS, PATHWAY_PAGES, relocate_document, relocated_target
+from learner_reports import TRACK_DOCUMENTS, preview_coverage, preview_source_text
 
 
 class PartNavigationTests(unittest.TestCase):
@@ -85,6 +87,51 @@ class PartNavigationTests(unittest.TestCase):
                 self.assertEqual(linked, {tid.replace('.', '-') for tid in allowed})
                 if not allowed:
                     self.assertIn('아직 제공하지 않는다', section)
+
+    def test_field_lessons_are_visible_before_optional_maps_and_study_plans(self):
+        paths = {'F1': 'foundations/ai-computational.md',
+                 'F2': 'foundations/software-engineering.md', **TRACK_DOCUMENTS}
+        for aid, path in paths.items():
+            page = self.rendered['docs/' + path]
+            visible = page.split('<details>', 1)[0]
+            for child in [a for a in self.data['area'] if a['parent_id'] == aid]:
+                self.assertIn('id="study-area-' + child['id'].replace('.', '-').lower() + '"', visible)
+            for unit in self.data['content_unit']:
+                if unit['primary_area_id'].split('.')[0] == aid:
+                    self.assertIn(unit['name'], visible)
+                    self.assertIn('#' + unit['id'].replace('.', '-'), visible)
+                    row = preview_coverage(self.data, unit)
+                    if row:
+                        self.assertIn(preview_source_text(self.data, row), visible)
+
+    def test_material_preview_never_promotes_pending_or_unrelated_coverage(self):
+        data = copy.deepcopy(self.data)
+        unit = next(u for u in data['content_unit'] if u['id'] == 'content.memory')
+        coverage = {r['id']: r for r in data['coverage']}
+        for cid in unit['coverage_ids']:
+            coverage[cid]['verification_status'] = 'planned'
+            coverage[cid]['temporal_status'] = 'announced'
+        unit['coverage_ids'].extend(unit['pending_coverage_ids'])
+        self.assertIsNone(preview_coverage(data, unit))
+        for cid in unit['coverage_ids']:
+            coverage[cid]['verification_status'] = 'evidence_supported'
+            coverage[cid]['temporal_status'] = 'published'
+            coverage[cid]['technology_id'] = 'tech.pretraining'
+        self.assertIsNone(preview_coverage(data, unit))
+
+    def test_api_lesson_preview_keeps_its_target_and_original_participation(self):
+        unit = next(u for u in self.data['content_unit'] if u['id'] == 'content.api-context')
+        row = preview_coverage(self.data, unit)
+        self.assertEqual(row['technology_id'], 'tech.llm-api')
+        self.assertEqual(row['participation'], 'conditional')
+        self.assertIn('조건부 또는 면제 가능', preview_source_text(self.data, row))
+        for unit in self.data['content_unit']:
+            row = preview_coverage(self.data, unit)
+            if row:
+                self.assertIn(row['id'], unit['coverage_ids'])
+                self.assertIn(row['technology_id'], unit['technology_ids'])
+                self.assertEqual(row['verification_status'], 'evidence_supported')
+                self.assertEqual(row['temporal_status'], 'published')
 
 
 if __name__ == '__main__':

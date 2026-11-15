@@ -4,6 +4,83 @@
 
 [전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t5)
 
+주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
+
+<a id="study-area-t5-1"></a>
+
+## Measurement Science
+
+평가 대상과 기준, 벤치마크와 측정 모델을 설계하고 타당성과 통계적 신뢰도를 검토한다.
+
+<a id="study-content-validity"></a>
+
+### [평가 목적, Benchmark와 측정 타당성](../topics/README.md#content-validity)
+
+무엇을 평가하는지와 어떤 결론을 내릴지 정하고 지표의 타당성을 검토한다.
+
+- 원문 자료 예: [CS 321M 2026 봄: Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) (Evaluation Methodology, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-predictive-measurement"></a>
+
+### [평가 결과의 예측 모델](../topics/README.md#content-predictive-measurement)
+
+모델과 문항의 관측 결과로 다른 평가 결과를 예측하고 일반화 범위를 검토한다.
+
+- 원문 자료 예: [CS 321M 2026 봄: Competition sections 1–3, Grading 3.1, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view) (Predictive Measurement Models, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t5-1)
+
+<a id="study-area-t5-2"></a>
+
+## Evaluation Engineering
+
+모델과 에이전트의 평가를 구현하고 사람 및 모델 기반 판정, 오류 분석과 지속 평가를 다룬다.
+
+<a id="study-content-judging"></a>
+
+### [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
+
+평가 기준과 표본을 정하고 모델 기반 판정을 사람의 기준과 대조한다.
+
+- 원문 자료 예: [CS 224N 2026 겨울: heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/); [CS 224N 2026 겨울: A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf); [CS 224N 2026 겨울: ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) (Model Evaluation, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-agent-evaluation"></a>
+
+### [에이전트 평가와 실패 분석](../topics/README.md#content-agent-evaluation)
+
+최종 답뿐 아니라 행동과 환경 상태를 포함해 과업 성공과 실패를 평가한다.
+
+- 원문 자료 예: [CS 329Z 2026 가을: Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) (Agent Evaluation, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t5-2)
+
+<a id="study-area-t5-3"></a>
+
+## Safety, Security & Trust
+
+분포 변화와 설명 가능성, 안전과 보안, 개인정보와 공정성을 검토한다.
+
+<a id="study-content-reliability"></a>
+
+### [신뢰도, 분포 변화와 지속 평가](../topics/README.md#content-reliability)
+
+평가의 변동과 사용 환경의 변화를 구분하고 변경 이후의 품질을 관찰한다.
+
+- 원문 자료 예: [STATS 357 2026 봄: Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/); [STATS 357 2026 봄: Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) (Statistical Reliability, 원 강의 L2 원리 설명, 필수)
+
+<a id="study-content-security"></a>
+
+### [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
+
+비신뢰 입력과 도구 권한, 개인정보의 흐름을 실패 사례로 검토한다.
+
+- 원문 자료 예: [CS 224N 2026 겨울: heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/); [CS 224N 2026 겨울: A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf); [CS 224N 2026 겨울: ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) (Security Evaluation & Red Teaming, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t5-3)
+
+<details>
+<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>
+
 ## 학습 목표
 
 성능과 신뢰에 관한 주장을 검증할 평가 방법과 실험을 설계한다.
@@ -146,5 +223,7 @@
 | [Model Engineer](../pathways/model-engineer.md) | 다른 트랙과 함께 사용하는 분야 |
 | [AI Platform Engineer](../pathways/platform-engineer.md) | 다른 트랙과 함께 사용하는 분야 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md) | 다른 트랙과 함께 사용하는 분야 |
+
+</details>
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t5) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](README.md) / [전체 지도](../../README.md)

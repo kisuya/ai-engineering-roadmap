@@ -4,6 +4,111 @@
 
 [전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t4)
 
+주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
+
+<a id="study-area-t4-1"></a>
+
+## AI Application Engineering
+
+모델 API 호출과 응답 처리, 프롬프트와 문맥 구성, 구조화 출력을 다룬다.
+
+<a id="study-content-api-context"></a>
+
+### [모델 API, 문맥과 구조화 출력](../topics/README.md#content-api-context)
+
+모델 호출의 입출력 계약과 문맥 구성을 설계하고 실패 응답을 처리한다.
+
+- 원문 자료 예: [MS&E 203 2026 가을: Onboarding Module 2](https://www.msande203.com/syllabus/) (LLM API Integration, 원 강의 L3 구현 요구, 조건부 또는 면제 가능)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t4-1)
+
+<a id="study-area-t4-2"></a>
+
+## Knowledge Applications
+
+검색과 생성을 결합하고 구조 및 비구조 지식을 활용하는 애플리케이션을 만든다.
+
+<a id="study-content-rag"></a>
+
+### [검색 근거와 RAG 응답](../topics/README.md#content-rag)
+
+질의와 검색 근거, 생성과 검증을 연결하고 실패를 단계별로 구분한다.
+
+- 원문 자료 예: [CS 329Z 2026 가을: HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (Retrieval-Augmented Generation, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t4-2)
+
+<a id="study-area-t4-3"></a>
+
+## Agent Systems
+
+도구 연동과 실행 제어, 상태와 메모리, 계획과 협업, 사람의 개입을 설계한다.
+
+<a id="study-content-tools-mcp"></a>
+
+### [Tool Use와 MCP 연동](../topics/README.md#content-tools-mcp)
+
+모델의 도구 선택과 실제 실행을 구분하고 도구의 입력 계약과 권한을 검사한다.
+
+- 원문 자료 예: [CS 329Z 2026 가을: HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (Tool Use & Function Calling, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-harness"></a>
+
+### [Agent Harness와 사람의 승인](../topics/README.md#content-harness)
+
+모델과 도구, 상태와 검사를 묶고 승인 및 종료 조건을 구현한다.
+
+- 원문 자료 예: [CS 329Z 2026 가을: HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (Agent Harness, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-memory"></a>
+
+### [에이전트 상태와 장기 메모리](../topics/README.md#content-memory)
+
+현재 과업의 상태와 과업 간 기억을 나누고 저장, 검색과 갱신을 검사한다.
+
+- 원문 자료 예: [CS 329Z 2026 가을: HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) (Agent State, 원 강의 L3 구현 요구, 필수)
+
+공개 예정인 추가 자료는 학습 본문에 따로 표시합니다.
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t4-3)
+
+<a id="study-area-t4-4"></a>
+
+## Advanced & Self-Improving Agents
+
+장기 과업과 코드 및 컴퓨터 조작을 수행하는 에이전트, 자기 개선과 최적화를 다룬다.
+
+<a id="study-content-planning"></a>
+
+### [Planning과 장기 과업](../topics/README.md#content-planning)
+
+과업의 하위 목표와 실행 상태를 유지하고 계획 변경의 조건을 다룬다.
+
+- 원문 자료 예: [CS 329A 2025 가을: Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/); [CS 329A 2025 가을: LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) (Planning & Reasoning, 원 강의 L2 원리 설명, 필수)
+
+<a id="study-content-self-improving"></a>
+
+### [Coding Agent 구현과 자기 개선](../topics/README.md#content-self-improving)
+
+개발 도구를 쓰는 에이전트와 실행 근거를 이용한 구성 개선을 살펴본다.
+
+- 원문 자료 예: [CME 295 2026 가을: Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) (Coding Agent Engineering, 원 강의 L2 원리 설명, 필수)
+
+<a id="study-content-agent-frontiers"></a>
+
+### [Multi-agent와 Agent Optimization](../topics/README.md#content-agent-frontiers)
+
+여러 에이전트의 협업과 구성 최적화에서 확인해야 할 설계 질문을 정리한다.
+
+주제 개요와 참고 자료를 제공합니다.
+
+- 원문 자료 예: [CS 329Z 2026 가을: Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) (Multi-Agent Systems, 원 강의 L1 소개, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t4-4)
+
+<details>
+<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>
+
 ## 학습 목표
 
 모델과 검색, 도구를 연결해 실제 작업을 수행하는 앱과 agent를 구현한다.
@@ -155,5 +260,7 @@
 | --- | --- |
 | [Agent Engineer](../pathways/agent-engineer.md)<br>[여섯 모듈의 상세 안내](../pathways/agent-engineer.md) | 이 과정의 핵심 분야 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md) | 다른 트랙과 함께 사용하는 분야 |
+
+</details>
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t4) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](README.md) / [전체 지도](../../README.md)

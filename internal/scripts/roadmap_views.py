@@ -188,108 +188,38 @@ def track_prerequisites(data, aid):
 
 
 def roadmap_readme(data, table):
-    areas = indexed(data, 'area')
-
-    def area(aid):
-        pages = {'F0': 'foundations/ai-problem-solving.md', 'F1': 'foundations/ai-computational.md',
-                 'F2': 'foundations/software-engineering.md', 'T1': 'tracks/data-knowledge.md',
-                 'T2': 'tracks/models-training.md', 'T3': 'tracks/systems-inference.md',
-                 'T4': 'tracks/applications-agents.md', 'T5': 'tracks/evaluation-trust.md',
-                 'T6': 'tracks/product-transformation.md'}
-        label = AREA_LABELS.get(aid, 'AI 문제 해결과 판단')
-        return f'[{label} ({aid})](docs/{pages[aid]})'
-
-    def description(record):
-        return record['definition'].replace('한다.', '합니다.').replace('다룬다.', '다룹니다.')
-
+    """A compact atlas entrance; lesson content belongs to field pages."""
     text = '# AI Education Roadmap\n\n'
-    text += ('AI의 원리를 이해하는 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요한 '
-             '기술과 학습 자료를 정리한 로드맵입니다. 전체 지도는 분야의 위치와 연결을, '
-             '상세 페이지는 세부 기술과 학습 자료를 보여줍니다.\n\n')
-    text += table(['학습 자료', '내용'], [
-        ['[역할별 과정](docs/pathways/README.md)',
-         'Agent Engineer, Model Engineer, AI Platform Engineer, Applied AI / AX의 학습 흐름과 프로젝트.'],
-        ['[공통 학습 본문](docs/topics/README.md)',
-         '모델 API, RAG, 모델 훈련, 평가 등 주제별 개념과 예제, 실습 및 참고 자료.'],
-    ]) + '\n'
-
+    text += 'AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요한 기술을 한눈에 보고 공부할 수 있는 로드맵입니다.\n\n'
+    text += '<a id="learning-materials"></a>\n\n'
+    text += '[역할별 과정](docs/pathways/README.md)에서 학습 흐름과 프로젝트를, [주제별 설명과 실습](docs/topics/README.md)에서 개념과 학습 자료를 볼 수 있습니다.\n\n'
     text += '<a id="fields"></a>\n\n## 전체 지도\n\n'
-    text += ('AI의 원리와 소프트웨어 개발을 바탕으로 여섯 전문 분야가 펼쳐집니다. 각 분야에서 구현한 '
-             '모델과 시스템에는 공통 품질 요건을 적용하고, 업무와 데이터 유형에 맞춰 적용 범위를 넓힙니다.\n\n')
     asset_path = overview_asset_path(data)
     text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축]({asset_path})\n\n'
-    text += f'[전체 지도 크게 보기]({asset_path})\n\n'
-    text += ('지도에서 **F는 공통 역량과 기반**, **T는 전문 분야**, **Q는 구현과 운영의 공통 품질 요건**을 '
-             '나타냅니다. 아래 분야 이름은 각각의 상세 페이지로 연결됩니다.\n\n')
-
-    text += '## AI를 이해하고 구현하는 두 기반\n\n'
-    text += ('AI의 수학과 모델 원리를 이해하는 지식과, 요구를 소프트웨어로 구현하고 검증하는 개발 역량을 '
-             '함께 다룹니다. 두 기반은 각 전문 분야의 학습과 구현을 함께 뒷받침합니다.\n\n')
-    text += table(['분야 상세', '배우는 내용'], [
-        [area(aid), description(areas[aid])] for aid in ['F1', 'F2']])
-    text += ('\n' + area('F0') + '에서는 AI의 한계를 이해하고 문제를 정의하며, 결과의 근거를 '
-             '검증하고 판단하는 역량을 기릅니다. 이 역량은 전문 분야의 실습에서도 함께 사용합니다.\n\n')
-    text += '[공통 역량과 기반의 상세 구성](docs/foundations/README.md)\n\n'
-
-    text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n## 여섯 전문 분야\n\n'
-    text += ('데이터를 준비하고 모델을 훈련하는 일, 모델을 실행하는 시스템과 이를 활용하는 앱을 만드는 일은 '
-             '서로 연결됩니다. 평가 방법을 설계하고 제품과 업무에 적용하는 일까지 여섯 분야로 나누어 다룹니다.\n\n')
-    text += table(['분야 상세', '배우는 내용'], [
-        [area(aid), description(areas[aid])] for aid in AREA_LABELS if aid.startswith('T')])
-    text += '\n[여섯 분야의 세부 영역과 기술 지도](docs/tracks/README.md)\n\n'
-
-    text += '<a id="connections"></a>\n\n### 분야 사이의 연결\n\n'
-    text += ('데이터와 지식(T1)은 모델 훈련(T2)에 쓰이고, 검색 자료로서 앱(T4)에 직접 연결되기도 합니다. '
-             '훈련한 모델은 실행 시스템(T3)에서 서빙되며, 앱과 에이전트(T4)는 그 기능을 API로 활용합니다.\n\n')
-    text += ('평가와 신뢰(T5)는 각 분야의 성능과 안전성을 검증하는 방법을 제공합니다. '
-             '제품과 업무 전환(T6)에서 정한 사용자 문제와 성공 기준은 데이터 수집, 모델 선택과 시스템 설계에 반영됩니다.\n\n')
-    text += ('예를 들어 문서를 검색해 답하는 앱은 검색과 모델 API, 응답 구성과 평가를 함께 사용합니다. '
-             '이런 앱은 모델을 직접 훈련하지 않고도 구현할 수 있습니다. 소프트웨어 엔지니어링(F2)에서는 '
-             'AI 도구를 활용한 개발을, 애플리케이션과 에이전트(T4)에서는 AI 기능을 가진 앱 자체의 구현을 배웁니다.\n\n')
-    text += ('이 연결은 시스템 안에서 오가는 데이터와 기능을 설명합니다. 각 기술을 직접 구현하는 데 필요한 '
-             '선수지식과 수준은 기술별 상세에 따로 표시합니다. '
-             '주요 연결은 [분야 사이의 연결도](docs/CURRICULUM.md#framework)에서도 볼 수 있습니다.\n\n')
-
-    text += '## 구현과 운영에 필요한 공통 품질 요건\n\n'
-    text += ('모델과 앱을 구현할 때에는 결과의 정확성과 함께 접근 권한, 장애 복구와 운영 비용도 확인해야 합니다. '
-             '모든 분야에서 함께 적용할 기준을 Q1~Q6으로 구분합니다.\n\n')
-    quality_labels = {'Q1': '평가와 신뢰성', 'Q2': '보안과 신원', 'Q3': '관측과 운영',
-                      'Q4': '데이터 거버넌스', 'Q5': '경제성', 'Q6': '사람과 AI의 운영'}
-    text += table(['요건 상세', '확인할 내용'], [
-        [f'[{quality_labels[r["id"]]} ({r["id"]})](docs/REQUIREMENT_PROFILES.md#requirement-{r["id"].lower()})',
-         description(r)] for r in data['requirement']])
-    text += ('\n평가와 신뢰(T5)에서는 평가 방법 자체를 설계하고 검증하는 기술을 배웁니다. '
-             '공통 요건인 Q1은 각 분야에서 평가를 적용해 품질을 확인하는 기준입니다. '
-             '[분야별 품질 요건](docs/quality/README.md)에서 책임 범위에 따른 학습 수준과 확인할 결과물을 볼 수 있습니다.\n\n')
-
-    text += '## 적용 분야와 데이터 유형\n\n'
-    text += ('같은 기술도 어느 업무에 쓰는지, 어떤 데이터를 다루는지에 따라 필요한 지식과 제약이 달라집니다. '
-             '적용 환경인 도메인과 데이터의 유형인 모달리티를 별도로 살펴봅니다.\n\n')
-    text += table(['상세 보기', '다루는 범위'], [
-        ['[도메인](docs/domains/README.md)',
-         'AI를 적용하는 업무와 산업, 연구 환경. 기업 업무, 소프트웨어 개발, 의료, 과학, 로보틱스 등.'],
-        ['[모달리티](docs/modalities/README.md)',
-         '모델이 다루는 데이터의 유형과 표현 방식. Language, Vision, Video, Audio, Multimodal, Graph, Spatial.'],
-    ])
-    text += ('\n의료 AI가 영상과 언어를 함께 다룰 수 있고, 같은 영상 모델을 제조업에 적용할 수도 있습니다. '
-             '로보틱스의 제어와 동역학, 의료의 임상 맥락처럼 추가로 필요한 선수지식은 도메인 상세에 표시합니다. '
-             '아직 학습 자료가 없는 항목도 해당 위치에서 확인할 수 있습니다.\n\n')
-
-    text += '<a id="learning-materials"></a>\n\n## 상세 내용과 학습 자료\n\n'
-    text += ('기반과 전문 분야의 상세에는 세부 영역과 학습 흐름이 있습니다. 기술 이름은 '
-             '정의와 구현 선수지식, 연결된 학습 본문과 원문 자료로 이어집니다.\n\n')
-    text += table(['자료', '볼 수 있는 내용'], [
-        ['[기술별 설명과 참고 자료](docs/topics/TECHNOLOGY_CATALOG.md)',
-         '기술의 정의와 소속 분야, 구현 선수지식, 참고 강의와 읽을 부분.'],
-        ['[공통 학습 본문](docs/topics/README.md)',
-         '주제별 설명과 사례, 실습 및 확인 기준. 여러 분야와 역할별 과정에서 같은 본문을 함께 읽습니다.'],
-        ['[역할별 과정](docs/pathways/README.md)',
-         '여러 분야를 연결한 역할별 학습 흐름과 프로젝트. Agent Engineer는 여섯 모듈의 상세 실습과 평가를 안내합니다.'],
-        ['[강의별 참고 자료](docs/topics/README.md#stanford-placement)',
-         '현재 정리된 참고 강의별 학습 주제와 원문 자료. 원 강의의 학기와 다루는 수준, 읽을 부분은 각 주제에서 확인합니다.'],
-    ])
-    text += ('\nAgent Engineer 외 세 역할의 과정은 학습 주제와 프로젝트 개요를 제공합니다. '
-             '연결된 주제의 설명과 실습은 공통 학습 본문에서 이어집니다.\n')
+    text += f'[지도 크게 보기]({asset_path})\n\n'
+    text += '## 분야별 학습\n\n'
+    text += '### [공통 역량과 기반](docs/foundations/README.md)\n\n'
+    text += '공통 역량인 [AI 문제 해결과 판단 (F0)](docs/foundations/ai-problem-solving.md)을 바탕으로 두 기반을 함께 다룹니다.\n\n'
+    text += '- [AI와 계산의 기반 (F1)](docs/foundations/ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
+    text += '- [소프트웨어 엔지니어링 (F2)](docs/foundations/software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증\n\n'
+    text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n### [전문 분야](docs/tracks/README.md)\n\n'
+    entries = [
+        ('T1', 'data-knowledge.md', '데이터 준비, 저장과 검색'),
+        ('T2', 'models-training.md', '모델 구조, 사전훈련과 미세조정'),
+        ('T3', 'systems-inference.md', '훈련 시스템, 추론 서빙과 성능 최적화'),
+        ('T4', 'applications-agents.md', '모델 API, RAG, 도구와 에이전트'),
+        ('T5', 'evaluation-trust.md', '평가 방법, 안전성과 보안 검증'),
+        ('T6', 'product-transformation.md', '사용자 문제, 제품 개발과 업무 전환'),
+    ]
+    for aid, filename, scope in entries:
+        text += f'- [{AREA_LABELS[aid]} ({aid})](docs/tracks/{filename}): {scope}\n'
+    text += '\n### [공통 품질 요건](docs/quality/README.md)\n\n'
+    text += '평가와 신뢰성, 보안, 관측과 운영, 데이터 거버넌스, 경제성, 사람과 AI의 운영을 모든 분야에 적용합니다.\n\n'
+    text += '### 적용 분야와 데이터 유형\n\n'
+    text += '- [도메인](docs/domains/README.md): 기업 업무, 소프트웨어, 의료와 로보틱스 등 적용 환경과 추가 선수지식\n'
+    text += '- [모달리티](docs/modalities/README.md): Language, Vision, Video, Audio, Multimodal, Graph, Spatial\n\n'
+    text += '<a id="connections"></a>\n\n'
+    text += '[분야 사이의 연결](docs/CURRICULUM.md#framework)과 각 기술의 선수지식은 별도로 확인할 수 있습니다.\n'
     return text
 
 

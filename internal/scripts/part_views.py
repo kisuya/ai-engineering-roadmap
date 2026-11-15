@@ -5,7 +5,8 @@ from collections import defaultdict
 from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
-from learner_reports import TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor, units_for_technologies
+from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
+                             units_for_technologies, study_topic_sections)
 
 
 FOUNDATION_PAGES = {'F0': 'ai-problem-solving.md', 'F1': 'ai-computational.md',
@@ -137,9 +138,14 @@ def part_outputs(data, table):
     result[owner] = text
 
     owner = 'docs/foundations/README.md'
-    text = '# F 공통 역량과 기반\n\nF0는 AI와 협업하며 문제를 해결하고 판단하는 공통 역량이다. F1은 AI의 원리와 계산, F2는 소프트웨어의 설계와 구현, 검증을 다룬다. F1과 F2는 동등한 기반으로 전문 트랙을 함께 뒷받침한다.\n\n'
-    text += table(['구성', '다루는 범위'], [[area(owner, aid), areas[aid]['definition']] for aid in FOUNDATION_PAGES])
-    text += '\n## 기반에서 전문 트랙으로\n\nF2는 AI 도구를 활용한 소프트웨어 개발을 다룬다. AI 애플리케이션과 에이전트 자체의 구현은 T4에서 공부한다. 각 기술을 직접 구현할 때 필요한 지식과 수준은 기술별 설명에서 확인한다.\n\n'
+    text = '# 공통 역량과 기반\n\nAI의 원리를 이해하고 소프트웨어로 구현하는 데 필요한 기초를 다룹니다. F0는 공통 역량이며, F1과 F2는 동등한 두 기반입니다.\n\n'
+    for aid in FOUNDATION_PAGES:
+        text += '## ' + area(owner, aid) + '\n\n' + areas[aid]['definition'] + '\n\n'
+        units = [u for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid]
+        if aid == 'F0':
+            text += '- ' + link(owner, area_page(aid), 'AI와 함께 문제를 정의하고 검증하는 실습') + '\n\n'
+        else:
+            text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'
     text += link(owner, 'docs/tracks/README.md', 'T 전문 트랙') + ' / ' + link(owner, 'docs/quality/README.md', 'Q 공통 품질 요건') + '\n'
     text += footer(owner, owner)
     result[owner] = text
@@ -147,7 +153,10 @@ def part_outputs(data, table):
     for aid in ['F1', 'F2']:
         owner = area_page(aid)
         outline = areas[aid]['learning_outline']
-        text = f'# {aid} {areas[aid]["name"]}\n\n{areas[aid]["definition"]}\n\n## 세부 영역\n\n'
+        text = f'# {aid} {areas[aid]["name"]}\n\n{areas[aid]["definition"]}\n\n'
+        text += '주제 제목에서 설명과 실습으로, 원문 링크에서 참고 강의의 자료로 바로 이동할 수 있습니다.\n\n'
+        text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
+        text += '<details>\n<summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>\n\n## 세부 영역\n\n'
         text += table(['영역', '다루는 내용', '기술'], [[link(owner, 'docs/TECHNOLOGY_CATALOG.md#' + area_anchor(child['id']), child['id'] + ' ' + child['name']), child['definition'], ', '.join(technology(owner, t['id']) for t in data['technology'] if t['area_id'] == child['id'])] for child in data['area'] if child['parent_id'] == aid])
         text += '\n위 묶음은 분류다. 실제 구현 선수지식은 각 기술의 설명에서 따로 확인한다.\n\n## 학습 흐름\n\n' + outline['goal'] + '\n\n'
         text += '다음은 권장 구성이다. 모든 단계를 모든 기술의 필수 선수조건으로 사용하지 않는다.\n\n'
@@ -155,20 +164,25 @@ def part_outputs(data, table):
         units = [u for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid]
         text += '\n## 개념과 실습\n\n' + (', '.join(topic(owner, u) for u in units) if units else '이 기반의 공통 학습 본문은 아직 제공하지 않는다. 각 기술의 참고 자료를 확인할 수 있다.') + '\n\n'
         text += '## 통합 프로젝트\n\n' + outline['capstone'] + '\n\n'
-        text += link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 품질 요건과 결과물') + '\n' + footer(owner, 'docs/foundations/README.md')
+        text += '</details>\n\n' + link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 품질 요건과 결과물') + '\n' + footer(owner, 'docs/foundations/README.md')
         result[owner] = text
 
     owner = 'docs/tracks/README.md'
-    text = '# T 전문 트랙\n\n데이터와 지식, 모델과 훈련, 실행 시스템과 애플리케이션을 여섯 전문 트랙으로 나누어 살펴본다. 평가와 신뢰, 제품과 업무 전환은 각 분야의 설계와 운영에 연결된다.\n\n'
-    text += table(['트랙', '세부 영역'], [[area(owner, aid), '<br>'.join(a['name'] for a in data['area'] if a['parent_id'] == aid)] for aid in TRACK_DOCUMENTS])
-    text += '\n각 트랙에서 전체 세부 기술 지도와 권장 학습 흐름, 실습 주제 및 프로젝트를 볼 수 있다. 세부 영역의 소속은 분류이고 직접 구현에 필요한 선수관계는 별도 표에 표시한다.\n\n'
+    text = '# 전문 분야\n\n분야별 주제 제목에서 개념 설명과 실습을 바로 읽을 수 있습니다. 각 분야의 전체 기술과 원문 자료는 분야 이름에서 이어집니다.\n\n'
+    for aid in TRACK_DOCUMENTS:
+        text += '## ' + area(owner, aid) + '\n\n' + areas[aid]['definition'] + '\n\n'
+        text += '\n'.join('- ' + topic(owner, u) for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid) + '\n\n'
     text += link(owner, 'docs/CURRICULUM.md#framework', '트랙 사이의 기능 연결') + ' / ' + link(owner, 'docs/pathways/README.md', '여러 트랙을 조합한 역할별 과정') + '\n' + footer(owner, owner)
     result[owner] = text
 
     owner = 'docs/quality/README.md'
-    text = '# Q 공통 품질 요건\n\nQ1~Q6은 모든 트랙의 구현과 운영에서 확인할 조건이다. 각 분야가 책임지는 범위에 맞게 학습 깊이와 결과물을 정한다.\n\n'
-    text += table(['요건', '확인할 내용', '관련 기술'], [[link(owner, 'docs/REQUIREMENT_PROFILES.md#requirement-' + q['id'].lower(), q['id'] + ' ' + q['name']), q['definition'], ', '.join(technology(owner, tid) for tid in q['exemplar_technology_ids'])] for q in data['requirement']])
-    text += '\nT5는 평가 방법과 검증 도구를 개발하는 전문 트랙이다. Q1은 각 구현에서 성능과 회귀, 수용 기준을 확인하는 공통 의무다.\n\n'
+    text = '# 공통 품질 요건\n\n모든 분야의 구현과 운영에서 확인할 여섯 가지 기준입니다. 관련 주제에서 설명과 실습을 읽고, 각 요건에서 분야별 확인할 결과물을 볼 수 있습니다.\n\n'
+    for q in data['requirement']:
+        text += '## ' + link(owner, 'docs/REQUIREMENT_PROFILES.md#requirement-' + q['id'].lower(), q['id'] + ' ' + q['name']) + '\n\n' + q['definition'] + '\n\n'
+        units = units_for_technologies(data, q['exemplar_technology_ids'])
+        text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'
+        text += '기술별 참고: ' + ', '.join(technology(owner, tid) for tid in q['exemplar_technology_ids']) + '\n\n'
+    text += 'T5는 평가 방법을 설계하는 전문 분야이고, Q1은 각 구현에 그 평가를 적용하는 공통 기준입니다.\n\n'
     text += link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 학습 수준과 확인할 결과물') + '에서 F1/F2와 T1~T6의 적용 범위를 비교한다. 이 학습 목표가 실제 서비스의 운영 조건을 모두 충족했다는 뜻은 아니다.\n\n'
     text += link(owner, 'docs/pathways/agent-engineer.md', 'Agent Engineer에서 실습과 평가에 적용하기') + '\n' + footer(owner, owner)
     result[owner] = text
@@ -178,18 +192,18 @@ def part_outputs(data, table):
         facets = [f for f in data['facet'] if f['kind'] == kind]
         text = '# ' + title + '\n\n'
         text += ('도메인은 AI를 적용하는 업무와 산업, 연구 환경이다. 같은 기술도 적용 환경에 따라 추가 지식과 제약조건이 달라진다.\n\n' if kind == 'domain' else '모달리티는 데이터의 유형과 표현 방식이다. 하나의 도메인에서 여러 모달리티를 함께 사용할 수 있다.\n\n')
-        text += table([title, '연결된 기술과 자료'], [[f'[{f["name"]}](#{facet_anchor(f["id"])})', '기술과 학습 자료 보기' if any(f['id'] in t[field] for t in data['technology']) else '연결 자료 준비 전'] for f in facets])
-        text += '\n아래에는 현재 연결된 기술만 표시한다. 목록이 비어 있어도 해당 분야에 AI를 적용할 수 없다는 뜻은 아니다. 기술의 소속 트랙과 실제 선수지식은 기술별 설명에서 확인한다.\n\n'
+        text += ' / '.join(f'[{f["name"]}](#{facet_anchor(f["id"])})' for f in facets) + '\n\n'
+        text += '현재 연결된 학습 주제와 기술별 자료를 모았습니다. 기술의 소속 분야와 구현 선수지식은 기술별 설명에서 확인할 수 있습니다.\n\n'
         for facet in facets:
             text += f'<a id="{facet_anchor(facet["id"])}"></a>\n\n## {facet["name"]}\n\n'
             tids = [t['id'] for t in data['technology'] if facet['id'] in t[field]]
             if facet['prerequisite_technology_ids']:
                 text += '**추가 선수지식**: ' + ', '.join(technology(owner, tid) for tid in facet['prerequisite_technology_ids']) + '\n\n'
             if tids:
-                text += table(['기술', '소속 분야와 자료'], [[technology(owner, tid), area(owner, techs[tid]['area_id'].split('.')[0]) if techs[tid]['area_id'].startswith(('F', 'T')) else link(owner, 'docs/TECHNOLOGY_CATALOG.md#' + area_anchor(techs[tid]['area_id']), areas[techs[tid]['area_id']]['name'])] for tid in tids]) + '\n'
                 units = units_for_technologies(data, tids)
                 if units:
-                    text += '**함께 공부할 주제**: ' + ', '.join(topic(owner, u) for u in units) + '\n\n'
+                    text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'
+                text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in tids) + '\n\n'
             else:
                 text += '이 항목의 기술 연결과 학습 자료는 아직 제공하지 않는다.\n\n'
         other = 'modalities' if kind == 'domain' else 'domains'

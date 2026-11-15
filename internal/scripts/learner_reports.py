@@ -70,6 +70,70 @@ def course_material_url(offering, sources, evidence):
     return None
 
 
+def preview_coverage(data, unit):
+    """Show one scoped, published example; pending material stays in the lesson."""
+    coverage = indexed(data, 'coverage')
+    candidates = [coverage[cid] for cid in unit['coverage_ids']
+                  if coverage[cid]['technology_id'] in unit['technology_ids']
+                  and coverage[cid]['verification_status'] == 'evidence_supported'
+                  and coverage[cid]['temporal_status'] == 'published']
+    targets = {tid: i for i, tid in enumerate(unit['technology_ids'])}
+    return min(candidates, key=lambda c: (targets[c['technology_id']],
+                                         c['participation'] != 'required', -c['depth'])) if candidates else None
+
+
+def preview_source_text(data, row):
+    """Keep every evidence link for the selected claim and its original scope."""
+    evidence, sources = indexed(data, 'evidence'), indexed(data, 'source')
+    offering = indexed(data, 'offering')[row['offering_id']]
+    course = indexed(data, 'course')[offering['course_id']]
+    tech = indexed(data, 'technology')[row['technology_id']]
+    quarter = {'autumn': '가을', 'winter': '겨울', 'spring': '봄', 'summer': '여름'}[offering['quarter']]
+    course_label = f'{course["canonical_code"]} {offering["year"]} {quarter}'
+    links = []
+    for eid in row['evidence_ids']:
+        ev = evidence[eid]
+        locator = ev['locator']['section']
+        if ev['locator']['pages']:
+            locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
+        link = f'[{course_label}: {locator}]({readable_source_url(sources[ev["source_id"]]["url"])})'
+        if link not in links:
+            links.append(link)
+    level = {1: '소개', 2: '원리 설명', 3: '구현 요구', 4: '독립 연구'}[row['depth']]
+    participation = {'required': '필수', 'optional': '선택', 'conditional': '조건부 또는 면제 가능'}[row['participation']]
+    return '; '.join(links) + f' ({tech["name"]}, 원 강의 L{row["depth"]} {level}, {participation})'
+
+
+def study_topic_sections(data, aid, content_path, catalog_path):
+    """Topic titles lead to shared lessons; examples lead directly to original material."""
+    techs = indexed(data, 'technology')
+    text = ''
+    for child in [a for a in data['area'] if a['parent_id'] == aid]:
+        text += f'<a id="study-{area_anchor(child["id"])}"></a>\n\n## {child["name"]}\n\n{child["definition"]}\n\n'
+        units = [u for u in data['content_unit'] if u['primary_area_id'] == child['id']]
+        for unit in units:
+            text += f'<a id="study-{unit["id"].replace(".", "-")}"></a>\n\n'
+            text += f'### {content_link(unit, content_path)}\n\n{unit["summary"]}\n\n'
+            if unit['development_level'] == 'source_outline':
+                text += '주제 개요와 참고 자료를 제공합니다.\n\n'
+            row = preview_coverage(data, unit)
+            if row:
+                text += '- 원문 자료 예: ' + preview_source_text(data, row) + '\n\n'
+            if unit['pending_coverage_ids']:
+                text += '공개 예정인 추가 자료는 학습 본문에 따로 표시합니다.\n\n'
+        if units:
+            text += f'[이 영역의 기술과 선수지식]({catalog_path}#{area_anchor(child["id"])})\n\n'
+        else:
+            owned = [t for t in techs.values() if t['area_id'] == child['id']]
+            related = units_for_technologies(data, [t['id'] for t in owned])
+            if related:
+                text += '\n'.join('- ' + content_link(u, content_path) for u in related) + '\n\n'
+            text += '\n'.join(f'- [{t["name"]}]({catalog_path}#{tech_anchor(t["id"])})' for t in owned) + '\n\n'
+            if not related:
+                text += '기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.\n\n'
+    return text
+
+
 def curriculum_readme(data, table):
     return roadmap_readme(data, table)
 
@@ -91,6 +155,9 @@ def track_curricula(data, table):
         text = f'# {aid} {area["name"]}\n\n{area["definition"]}\n\n'
         text += ('[전체 학습 과정](../CURRICULUM.md#tracks) / '
                  f'[세부 영역과 기술](../TECHNOLOGY_CATALOG.md#{area_anchor(aid)})\n\n')
+        text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
+        text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
+        text += '<details>\n<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>\n\n'
         text += '## 학습 목표\n\n' + outline['goal'] + '\n\n'
         text += '<a id="technology-map"></a>\n\n## 세부 기술 지도\n\n'
         text += f'![{aid}의 세부 영역과 소속 기술](../assets/technology-map-{aid.lower()}.svg)\n\n'
@@ -168,6 +235,7 @@ def track_curricula(data, table):
                 link += '<br>[여섯 모듈의 상세 안내](../learning/AGENT_ENGINEER.md)'
             rows.append([link, use])
         text += table(['과정', '이 트랙과의 연결'], rows) + '\n'
+        text += '</details>\n\n'
         text += (f'[이 분야의 학습 주제](../learning/CONTENTS.md#content-area-{aid.lower()}) / '
                  '[도메인](../domains/README.md) / [모달리티](../modalities/README.md) / '
                  '[다른 트랙 보기](README.md) / [전체 지도](../../README.md)\n')

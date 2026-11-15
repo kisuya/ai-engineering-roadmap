@@ -4,6 +4,56 @@
 
 [전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t6)
 
+주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
+
+<a id="study-area-t6-1"></a>
+
+## Opportunity & Discovery
+
+AI 적용 기회를 찾고 사용자 조사로 문제의 범위와 성공 기준을 구체화한다.
+
+<a id="study-content-discovery"></a>
+
+### [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
+
+사용자의 작업을 조사해 AI 적용의 필요성과 성공 기준을 구체화한다.
+
+- 원문 자료 예: [MS&E 203 2026 가을: Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) (AI Opportunity Discovery, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t6-1)
+
+<a id="study-area-t6-2"></a>
+
+## AI Product Development
+
+AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의 평가를 다룬다.
+
+<a id="study-content-product"></a>
+
+### [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
+
+작동하는 프로토타입을 사용자와 평가 근거로 검토하고 출시 판단의 범위를 정한다.
+
+- 원문 자료 예: [MS&E 203 2026 가을: Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) (AI Product Engineering & Prototyping, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t6-2)
+
+<a id="study-area-t6-3"></a>
+
+## Transformation & Economics
+
+업무 흐름과 조직을 재설계하고 AI 도입과 변화 관리, 비용과 효과를 다룬다.
+
+- [Workflow & Business Process Redesign](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign)
+- [AI Adoption & Change Management](../topics/TECHNOLOGY_CATALOG.md#tech-adoption-change)
+- [AI Economics & ROI](../topics/TECHNOLOGY_CATALOG.md#tech-ai-economics)
+- [AI-Native Organizations](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-org)
+
+기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+
+<details>
+<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>
+
 ## 학습 목표
 
 사용자의 문제를 작동하는 제품과 업무 성과로 연결한다.
@@ -118,5 +168,7 @@
 | 과정 | 이 트랙과의 연결 |
 | --- | --- |
 | [Applied AI / AX](../pathways/applied-ai-ax.md) | 이 과정의 핵심 분야 |
+
+</details>
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t6) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](README.md) / [전체 지도](../../README.md)

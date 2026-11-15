@@ -4,6 +4,123 @@
 
 [전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t2)
 
+주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
+
+<a id="study-area-t2-1"></a>
+
+## Model Architectures
+
+입력의 토큰화와 임베딩, Attention과 Transformer, 신경망 구조를 다룬다.
+
+<a id="study-content-representations"></a>
+
+### [토큰화와 임베딩](../topics/README.md#content-representations)
+
+입력을 모델의 기호와 벡터 표현으로 바꾸고 표현 선택의 영향을 확인한다.
+
+- 원문 자료 예: [CS 336 2026 봄: Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Tokenization, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-transformer"></a>
+
+### [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer)
+
+Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으로 연결한다.
+
+- 원문 자료 예: [CS 224N 2026 겨울: Assignment 3, part 3; PDF heading Winter 2026, PDF 1, 4, 5, 6쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf) (Transformers & Attention, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-1)
+
+<a id="study-area-t2-2"></a>
+
+## Pretraining & Optimization
+
+모델의 사전훈련과 최적화, 데이터와 연산 규모에 따른 성능 변화를 다룬다.
+
+<a id="study-content-pretraining"></a>
+
+### [사전훈련과 최적화 실험](../topics/README.md#content-pretraining)
+
+작은 언어 모델의 훈련을 재현하고 손실과 자원 사용, 안정성을 비교한다.
+
+- 원문 자료 예: [CS 336 2026 봄: Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) (Pretraining, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-scaling"></a>
+
+### [Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling)
+
+작은 실험에서 데이터와 모델, 연산량의 관계를 추정하고 가정을 검토한다.
+
+- 원문 자료 예: [CS 336 2026 봄: A3 v26.0.5, overview / Scaling Laws Review, PDF 1, 2, 3쪽](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) (Scaling Laws, 원 강의 L3 구현 요구, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-2)
+
+<a id="study-area-t2-3"></a>
+
+## Adaptation & Alignment
+
+미세조정과 파라미터 효율화, 강화학습과 선호 최적화, 증류와 모델 정렬을 다룬다.
+
+<a id="study-content-finetuning"></a>
+
+### [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning)
+
+이미 훈련된 모델을 과업에 맞게 조정하고 전체 갱신과 파라미터 효율화 방법을 비교한다.
+
+- 원문 자료 예: [CME 296 2026 봄: Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) (Fine-Tuning & Model Adaptation, 원 강의 L2 원리 설명, 필수)
+
+<a id="study-content-preference-alignment"></a>
+
+### [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment)
+
+선호와 보상, 정책 최적화가 모델 행동을 바꾸는 방식을 비교한다.
+
+- 원문 자료 예: [CME 295 2026 가을: Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (RLHF, 원 강의 L2 원리 설명, 필수)
+
+<a id="study-content-verifiable-rewards"></a>
+
+### [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards)
+
+정답을 검사할 수 있는 과업에서 보상과 정책 갱신을 구현하고 실패를 분석한다.
+
+- 원문 자료 예: [CS 336 2026 봄: Assignment 5 v26.0.0, overview / introduction, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) (Reasoning RL & GRPO, 원 강의 L3 구현 요구, 필수)
+
+<a id="study-content-distillation"></a>
+
+### [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation)
+
+교사 모델에서 만든 신호를 학생 모델에 전달하고 전이의 범위를 검토한다.
+
+- 원문 자료 예: [CME 295 2026 가을: Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) (Knowledge Distillation, 원 강의 L2 원리 설명, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-3)
+
+<a id="study-area-t2-4"></a>
+
+## Modality-Specific Models
+
+이미지와 음성, 그래프와 복합 입력을 다루는 모델 및 생성 모델군을 다룬다.
+
+<a id="study-content-diffusion-flow"></a>
+
+### [Diffusion과 Flow Matching](../topics/README.md#content-diffusion-flow)
+
+생성 과정을 분포와 연속 변화의 관점에서 비교한다.
+
+- 원문 자료 예: [CME 296 2026 봄: Lecture 1: DDPM derivation, PDF 78, 82, 111쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf) (Diffusion & Score-Based Models, 원 강의 L2 원리 설명, 필수)
+
+<a id="study-content-vision-multimodal"></a>
+
+### [Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal)
+
+이미지와 언어 등 서로 다른 입력의 표현과 결합을 다룬다.
+
+- 원문 자료 예: [CME 296 2026 봄: Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf); [CME 296 2026 봄: Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) (Vision Models, 원 강의 L2 원리 설명, 필수)
+
+[이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-4)
+
+<details>
+<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>
+
 ## 학습 목표
 
 모델을 구현하고 훈련과 적응 방법의 효과를 실험으로 비교한다.
@@ -160,5 +277,7 @@ baseline과 비교해 개선 효과와 한계를 설명한다.
 | 과정 | 이 트랙과의 연결 |
 | --- | --- |
 | [Model Engineer](../pathways/model-engineer.md) | 이 과정의 핵심 분야 |
+
+</details>
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t2) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](README.md) / [전체 지도](../../README.md)
