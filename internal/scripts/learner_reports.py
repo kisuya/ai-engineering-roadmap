@@ -194,7 +194,7 @@ def track_curricula(data, table):
         outline = area['learning_outline']
         children = [a for a in data['area'] if a['parent_id'] == aid]
         text = f'# {aid} {area["name"]}\n\n{area["definition"]}\n\n'
-        text += ('[전체 학습 과정](../CURRICULUM.md#tracks) / '
+        text += ('[전체 학습 과정](../CURRICULUM.md) / '
                  f'[세부 영역과 기술](../TECHNOLOGY_CATALOG.md#{area_anchor(aid)}) / '
                  '[Stanford 강의와 Syllabus](#courses)\n\n')
         text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
@@ -281,7 +281,7 @@ def track_curricula(data, table):
         text += '</details>\n\n'
         text += (f'[이 분야의 학습 주제](../learning/CONTENTS.md#content-area-{aid.lower()}) / '
                  '[도메인](../domains/README.md) / [모달리티](../modalities/README.md) / '
-                 '[다른 트랙 보기](README.md) / [전체 지도](../../README.md)\n')
+                 '[다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)\n')
         outputs['docs/' + path] = text
     return outputs
 

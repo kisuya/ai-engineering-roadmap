@@ -92,7 +92,7 @@
 - [에이전트 평가와 실패 분석](../topics/README.md#content-agent-evaluation)
 - [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs336-2026-spring"></a>
 
@@ -166,7 +166,7 @@
 - [모델 API, 문맥과 구조화 출력](../topics/README.md#content-api-context)
 - [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cme295-2026-autumn"></a>
 
@@ -248,7 +248,7 @@
 - [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
 - [에이전트 평가와 실패 분석](../topics/README.md#content-agent-evaluation)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cme296-2026-spring"></a>
 
@@ -298,7 +298,7 @@
 - [Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal)
 - [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs349e-2026-autumn"></a>
 
@@ -339,7 +339,7 @@
 - [Speculative Decoding의 후보와 검증](../topics/README.md#content-speculative-decoding)
 - [양자화와 컴파일러](../topics/README.md#content-quantization-compilers)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs329z-2026-autumn"></a>
 
@@ -402,7 +402,7 @@
 - [에이전트 평가와 실패 분석](../topics/README.md#content-agent-evaluation)
 - [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs224v-2026-autumn"></a>
 
@@ -458,7 +458,7 @@
 - [에이전트 상태와 장기 메모리](../topics/README.md#content-memory)
 - [Planning과 장기 과업](../topics/README.md#content-planning)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs329a-2025-autumn"></a>
 
@@ -506,7 +506,7 @@
 - [Coding Agent 구현과 자기 개선](../topics/README.md#content-self-improving)
 - [에이전트 평가와 실패 분석](../topics/README.md#content-agent-evaluation)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs321m-2026-spring"></a>
 
@@ -548,7 +548,7 @@
 - [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
 - [신뢰도, 분포 변화와 지속 평가](../topics/README.md#content-reliability)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-stats357-2026-spring"></a>
 
@@ -588,7 +588,7 @@
 - [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
 - [신뢰도, 분포 변화와 지속 평가](../topics/README.md#content-reliability)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-mse203-2026-autumn"></a>
 
@@ -647,7 +647,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 - [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
 - [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs146s-2026-autumn"></a>
 
@@ -699,7 +699,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 - [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
 - [Tool Use와 MCP 연동](../topics/README.md#content-tools-mcp)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
 <a id="offering-stanford-cs193v-2026-autumn"></a>
 
@@ -756,4 +756,4 @@ AI 도구로 소프트웨어를 만들고 버그 보고서와 검증 결과를 �
 - [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
 - [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
 
-[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)
+[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)

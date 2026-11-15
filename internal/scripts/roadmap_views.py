@@ -192,12 +192,12 @@ def roadmap_readme(data, table):
     asset_path = overview_asset_path(data)
     text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축]({asset_path})\n\n'
     text += f'[지도 크게 보기]({asset_path})\n\n'
-    text += '## 분야별 학습\n\n'
+    text += '<a id="parts"></a>\n\n## 분야별 학습\n\n'
     text += '### [공통 역량과 기반](docs/foundations/README.md)\n\n'
     text += '공통 역량인 [AI 문제 해결과 판단 (F0)](docs/foundations/ai-problem-solving.md)을 바탕으로 두 기반을 함께 다룹니다.\n\n'
     text += '- [AI와 계산의 기반 (F1)](docs/foundations/ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
     text += '- [소프트웨어 엔지니어링 (F2)](docs/foundations/software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증\n\n'
-    text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n### [전문 분야](docs/tracks/README.md)\n\n'
+    text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n### 전문 트랙\n\n'
     entries = [
         ('T1', 'data-knowledge.md', '데이터 준비, 저장과 검색'),
         ('T2', 'models-training.md', '모델 구조, 사전훈련과 미세조정'),

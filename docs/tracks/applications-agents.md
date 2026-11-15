@@ -2,7 +2,7 @@
 
 모델과 데이터, 도구를 결합해 AI 애플리케이션과 에이전트를 구현한다.
 
-[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t4) / [Stanford 강의와 Syllabus](#courses)
+[전체 학습 과정](../CURRICULUM.md) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t4) / [Stanford 강의와 Syllabus](#courses)
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
@@ -474,4 +474,4 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 </details>
 
-[이 분야의 학습 주제](../topics/README.md#content-area-t4) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](README.md) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t4) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)

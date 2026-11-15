@@ -21,12 +21,12 @@ class StudyStepTests(unittest.TestCase):
         return validate_education(data, {k: indexed(data, k) for k in data if isinstance(data[k], list)})
 
     def test_entrance_lists_tracks_and_detail_keeps_all_study_topics(self):
-        entrance = self.rendered['docs/tracks/README.md']
+        entrance = self.rendered['README.md']
         self.assertNotIn('Step ', entrance)
         self.assertNotIn('#topic-', entrance)
         self.assertNotIn('#study-', entrance)
         for path in TRACK_DOCUMENTS.values():
-            self.assertIn('(' + path.split('/')[-1] + ')', entrance)
+            self.assertIn('(docs/' + path + ')', entrance)
         for step in self.data['study_step']:
             if step['area_id'] not in TRACK_DOCUMENTS:
                 continue

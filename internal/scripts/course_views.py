@@ -240,5 +240,5 @@ def course_guide(data, table, track_documents):
         if units:
             text += '### 설명과 실습으로 이어가기\n\n'
             text += '\n'.join(f'- [{u["name"]}](../learning/CONTENTS.md#{u["id"].replace(".", "-")})' for u in units) + '\n\n'
-        text += '[강의 목록](#stanford-courses) / [전문 분야](../tracks/README.md)\n\n'
+        text += '[강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)\n\n'
     return {'docs/courses/README.md': text.rstrip() + '\n'}

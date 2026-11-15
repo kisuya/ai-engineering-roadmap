@@ -32,11 +32,18 @@ class PartNavigationTests(unittest.TestCase):
             self.assertGreater(count, 3000)
         readme = self.rendered['README.md']
         curriculum = self.rendered['docs/CURRICULUM.md']
-        for _, _, folder, _ in PARTS:
-            path = f'docs/{folder}/README.md'
+        for _, _, target, _ in PARTS:
+            path, _, fragment = target.partition('#')
             self.assertIn(path, self.rendered)
-            self.assertIn(f'({folder}/README.md)', curriculum)
-            self.assertIn(f'({path})', readme)
+            relative = '../' + target if path == 'README.md' else target.removeprefix('docs/')
+            self.assertIn(f'({relative})', curriculum)
+            if path == 'README.md':
+                self.assertIn(f'id="{fragment}"', readme)
+            else:
+                self.assertIn(f'({path})', readme)
+        self.assertNotIn('docs/tracks/README.md', self.rendered)
+        for path in TRACK_DOCUMENTS.values():
+            self.assertIn(f'(docs/{path})', readme)
         self.assertTrue(set(FILE_MOVES).isdisjoint(self.rendered))
 
     def test_relocation_preserves_fragments_and_external_source_locators(self):
@@ -52,6 +59,13 @@ class PartNavigationTests(unittest.TestCase):
                          ('docs/modalities/README.md', 'facet-mod-vision'))
         self.assertEqual(relocated_target('docs/TECHNOLOGY_CATALOG.md', 'facet-dom-robotics'),
                          ('docs/domains/README.md', 'facet-dom-robotics'))
+        self.assertEqual(relocated_target('docs/tracks/README.md'), ('README.md', 'tracks'))
+        self.assertEqual(relocated_target('docs/CURRICULUM.md', 'tracks'), ('README.md', 'tracks'))
+        for aid, path in TRACK_DOCUMENTS.items():
+            self.assertEqual(relocated_target('docs/tracks/README.md', 'track-' + aid.lower()),
+                             ('docs/' + path, ''))
+        self.assertIn('(../../README.md#tracks)',
+                      relocate_document('[트랙 목록](README.md)', 'docs/tracks/applications-agents.md'))
 
     def test_shared_topics_and_technology_cards_are_not_duplicated(self):
         for kind, path in [('content_unit', 'docs/topics/README.md'),

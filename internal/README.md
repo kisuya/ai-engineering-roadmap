@@ -10,7 +10,7 @@ README와 docs의 독자는 실제로 공부할 학습자다. 전체 지도, 분
 | 조사 결과와 판정 위치 | [조사 보고서](reports/RESEARCH_REPORT.md), [강의별 자료](reports/course-inventory/ANCHOR_INVENTORY.md), [판정 장부](reports/coverage-analysis/EVIDENCE_LEDGER.md), [출처 등록부](reports/SOURCES.md) |
 | 강사 진행과 평가 | [강사용 안내](INSTRUCTOR_GUIDE.md) |
 | 교육 내용과 배치 | [주제별 교육 콘텐츠](../docs/topics/README.md), [교육별 편성](../docs/pathways/README.md), [콘텐츠 작성 틀](INSTRUCTOR_GUIDE.md#content-template) |
-| 다섯 파트의 입구 | [F](../docs/foundations/README.md), [T](../docs/tracks/README.md), [Q](../docs/quality/README.md), [도메인](../docs/domains/README.md), [모달리티](../docs/modalities/README.md) |
+| 다섯 파트의 입구 | [F](../docs/foundations/README.md), [T](../README.md#tracks), [Q](../docs/quality/README.md), [도메인](../docs/domains/README.md), [모달리티](../docs/modalities/README.md) |
 | 트랙별 상세와 과정 | `docs/tracks/`의 여섯 페이지, `docs/pathways/`의 네 역할별 과정 |
 | 학습자용 강의 안내와 Syllabus | [강의별 공통 안내](../docs/courses/README.md). 자료 학기, 교수자와 선수지식, 과제 및 평가, 연결된 학습 주제와 원문 위치 |
 | 변경 이유와 보관 이력 | [결정 기록](DECISIONS.md), [변경 이력](CHANGELOG.md), [보관 기준](history/README.md) |

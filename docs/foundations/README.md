@@ -23,6 +23,6 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 - [Coding Agent의 문맥과 재사용 절차](../topics/README.md#content-coding-context)
 - [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
 
-[T 전문 트랙](../tracks/README.md) / [Q 공통 품질 요건](../quality/README.md)
+[T 전문 트랙](../../README.md#tracks) / [Q 공통 품질 요건](../quality/README.md)
 
 [전체 학습 과정](../CURRICULUM.md) / [전체 지도](../../README.md)

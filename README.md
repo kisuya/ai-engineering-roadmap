@@ -14,6 +14,8 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 [지도 크게 보기](docs/assets/learning-roadmap-8255de0a2872.svg)
 
+<a id="parts"></a>
+
 ## 분야별 학습
 
 ### [공통 역량과 기반](docs/foundations/README.md)
@@ -27,7 +29,7 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 <a id="tracks"></a>
 
-### [전문 분야](docs/tracks/README.md)
+### 전문 트랙
 
 - [T1 Data & Knowledge](docs/tracks/data-knowledge.md): 데이터 준비, 저장과 검색
 - [T2 Models & Training](docs/tracks/models-training.md): 모델 구조, 사전훈련과 미세조정

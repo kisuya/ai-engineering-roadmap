@@ -25,16 +25,23 @@ FILE_MOVES = {
     **{'docs/curriculum/' + path.split('/')[-1]: 'docs/' + path
        for path in TRACK_DOCUMENTS.values()},
 }
-PARTS = [('F', '공통 역량과 기반', 'foundations', 'F0 공통 역량과 동등한 두 기반 F1/F2'),
-         ('T', '전문 트랙', 'tracks', 'T1~T6의 세부 영역과 기술, 학습 흐름'),
-         ('Q', '공통 품질 요건', 'quality', 'Q1~Q6의 의미와 분야별 확인할 결과물'),
-         ('도메인', '적용 환경', 'domains', '업무와 산업, 연구 환경 및 추가 선수지식'),
-         ('모달리티', '데이터의 유형과 표현', 'modalities', '언어와 영상, 음성 등 입력과 표현 방식')]
+PARTS = [('F', '공통 역량과 기반', 'docs/foundations/README.md', 'F0 공통 역량과 동등한 두 기반 F1/F2'),
+         ('T', '전문 트랙', 'README.md#tracks', 'T1~T6의 세부 영역과 기술, 학습 흐름'),
+         ('Q', '공통 품질 요건', 'docs/quality/README.md', 'Q1~Q6의 의미와 분야별 확인할 결과물'),
+         ('도메인', '적용 환경', 'docs/domains/README.md', '업무와 산업, 연구 환경 및 추가 선수지식'),
+         ('모달리티', '데이터의 유형과 표현', 'docs/modalities/README.md', '언어와 영상, 음성 등 입력과 표현 방식')]
 
 
 def relocated_target(path, fragment=''):
     """Resolve legacy section destinations without changing entity IDs."""
+    if path == 'docs/tracks/README.md':
+        aid = fragment.removeprefix('track-').upper()
+        if aid in TRACK_DOCUMENTS:
+            return 'docs/' + TRACK_DOCUMENTS[aid], ''
+        return 'README.md', 'tracks'
     if path == 'docs/CURRICULUM.md':
+        if fragment == 'tracks':
+            return 'README.md', 'tracks'
         if fragment in {'composition-f1', 'composition-f2'}:
             aid = fragment[-2:].upper()
             return 'docs/foundations/' + FOUNDATION_PAGES[aid], ''
@@ -128,11 +135,10 @@ def part_outputs(data, table):
     text = '# 전체 학습 과정\n\n'
     text += '두 기반 위에서 전문 트랙을 공부하고, 공통 품질 요건을 적용하며 도메인과 모달리티로 범위를 넓힌다. F0의 문제 해결과 판단은 이 과정 전반에서 함께 사용한다.\n\n'
     text += '<a id="parts"></a>\n\n## 다섯 파트\n\n'
-    text += table(['파트', '다루는 내용'], [[link(owner, 'docs/' + folder + '/README.md', code + ' ' + name), description] for code, name, folder, description in PARTS])
+    text += table(['파트', '다루는 내용'], [[link(owner, target, code + ' ' + name), description] for code, name, target, description in PARTS])
     text += '\nF1/F2는 동등한 기반이고 여섯 전문 트랙은 서로 연결된다. 이 구조가 모든 학습자의 일괄 수강 순서나 개별 기술의 필수 선수관계를 뜻하지는 않는다.\n\n'
     text += '<a id="framework"></a>\n\n## 트랙 사이의 연결\n\n![전문 트랙 사이의 자료와 기능 전달](assets/track-connections.svg)\n\n[연결 지도 크게 보기](assets/track-connections.svg)\n\n'
     text += '화살표는 자료와 기능이 전달되는 방향이다. 수강 순서를 뜻하지 않는다. 검색 자료와 모델 API를 활용하는 앱은 모델 사전훈련을 직접 구현하지 않고도 만들 수 있다.\n\n'
-    text += '<a id="tracks"></a>\n\n' + link(owner, 'docs/tracks/README.md', '여섯 트랙의 세부 영역과 학습 흐름') + '\n\n'
     text += '## 역할별 과정과 공통 학습 본문\n\n'
     text += table(['학습 자료', '내용'], [[link(owner, 'docs/pathways/README.md', '역할별 과정'), '여러 트랙을 조합한 네 역할의 학습 과정과 프로젝트'], [link(owner, 'docs/learning/CONTENTS.md', '주제별 학습'), '공통 개념 설명과 실습, 평가 기준 및 원문 자료'], [link(owner, 'docs/TECHNOLOGY_CATALOG.md', '기술별 참고'), '기술의 정의와 분류, 구현 선수지식 및 참고 강의']])
     text += footer(owner, 'docs/CURRICULUM.md')
@@ -147,7 +153,7 @@ def part_outputs(data, table):
             text += '- ' + link(owner, area_page(aid), 'AI와 함께 문제를 정의하고 검증하는 실습') + '\n\n'
         else:
             text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'
-    text += link(owner, 'docs/tracks/README.md', 'T 전문 트랙') + ' / ' + link(owner, 'docs/quality/README.md', 'Q 공통 품질 요건') + '\n'
+    text += link(owner, 'README.md#tracks', 'T 전문 트랙') + ' / ' + link(owner, 'docs/quality/README.md', 'Q 공통 품질 요건') + '\n'
     text += footer(owner, owner)
     result[owner] = text
 
@@ -167,14 +173,6 @@ def part_outputs(data, table):
         text += '## 통합 프로젝트\n\n' + outline['capstone'] + '\n\n'
         text += '</details>\n\n' + link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 품질 요건과 결과물') + '\n' + footer(owner, 'docs/foundations/README.md')
         result[owner] = text
-
-    owner = 'docs/tracks/README.md'
-    text = '# 전문 분야\n\n각 트랙을 열면 학습 단계와 세부 주제, 설명과 실습, 강의자료를 볼 수 있습니다.\n\n'
-    for aid in TRACK_DOCUMENTS:
-        text += f'<a id="track-{aid.lower()}"></a>\n\n'
-        text += '## ' + area(owner, aid) + '\n\n' + areas[aid]['definition'] + '\n\n'
-    text += footer(owner, owner)
-    result[owner] = text
 
     result.update(course_guide(data, table, TRACK_DOCUMENTS))
 
