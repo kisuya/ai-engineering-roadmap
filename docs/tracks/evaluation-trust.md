@@ -417,12 +417,12 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/requirements.md#requirement-q1) | 측정 타당성, rater 신뢰도 |
-| [Q2 Security & Identity](../quality/requirements.md#requirement-q2) | 공격 실험 격리, 권한 |
-| [Q3 Observability & Operations](../quality/requirements.md#requirement-q3) | 평가 버전, 재현 기록 |
-| [Q4 Data Governance](../quality/requirements.md#requirement-q4) | 평가 집합 권리, 노출, 보존 |
-| [Q5 AI Economics](../quality/requirements.md#requirement-q5) | 측정당 비용, 표본 예산 |
-| [Q6 Human-AI Operations](../quality/requirements.md#requirement-q6) | rater 교육, 이견, 판정 책임 |
+| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 측정 타당성, rater 신뢰도 |
+| [Q2 Security & Identity](../quality/security-identity.md) | 공격 실험 격리, 권한 |
+| [Q3 Observability & Operations](../quality/observability-operations.md) | 평가 버전, 재현 기록 |
+| [Q4 Data Governance](../quality/data-governance.md) | 평가 집합 권리, 노출, 보존 |
+| [Q5 AI Economics](../quality/ai-economics.md) | 측정당 비용, 표본 예산 |
+| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | rater 교육, 이견, 판정 책임 |
 
 ## 관련 학습 과정
 
@@ -435,4 +435,4 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 </details>
 
-[이 분야의 학습 주제](../topics/README.md#content-area-t5) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t5) / [도메인](../../README.md#domains) / [모달리티](../../README.md#modalities) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)

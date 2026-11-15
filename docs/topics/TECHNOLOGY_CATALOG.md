@@ -563,7 +563,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 - 다음에 살펴볼 기술: [LLM API Integration](#tech-llm-api)
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -852,7 +852,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 인증 흐름과 실패 경로 테스트
 
-**공통 품질 요건**: [Q2](../quality/requirements.md#requirement-q2)
+**공통 품질 요건**: [Q2](../quality/security-identity.md)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
@@ -1057,7 +1057,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 - 먼저 살펴볼 기술: [Programming & Python](#tech-programming)
 
-**적용 태그**: [Software Engineering](../domains/README.md#facet-dom-software)
+**적용 태그**: [Software Engineering](../domains/software-engineering.md)
 
 </details>
 
@@ -1154,7 +1154,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 재현 절차와 검사 결과
 
-**공통 품질 요건**: [Q1](../quality/requirements.md#requirement-q1)
+**공통 품질 요건**: [Q1](../quality/evaluation-reliability.md)
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
 
@@ -1322,7 +1322,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **완성할 결과물**: 배포 매뉴얼과 운영 검사
 
-**공통 품질 요건**: [Q3](../quality/requirements.md#requirement-q3)
+**공통 품질 요건**: [Q3](../quality/observability-operations.md)
 
 </details>
 
@@ -1680,7 +1680,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **완성할 결과물**: lineage manifest와 재현 실행
 
-**공통 품질 요건**: [Q4](../quality/requirements.md#requirement-q4)
+**공통 품질 요건**: [Q4](../quality/data-governance.md)
 
 </details>
 
@@ -1813,7 +1813,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **이 지식을 바탕으로 구현할 기술**: [Knowledge Graphs](#tech-knowledge-graphs)
 
-**적용 태그**: [Graph / Knowledge](../modalities/README.md#facet-mod-graph)
+**적용 태그**: [Graph / Knowledge](../modalities/graph.md)
 
 </details>
 
@@ -1849,7 +1849,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Graph / Knowledge](../modalities/README.md#facet-mod-graph)
+**적용 태그**: [Graph / Knowledge](../modalities/graph.md)
 
 </details>
 
@@ -1929,7 +1929,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **이 지식을 바탕으로 구현할 기술**: [Pretraining](#tech-pretraining)
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -1968,7 +1968,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **이 지식을 바탕으로 구현할 기술**: [Vector Search](#tech-vector-search)
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2010,7 +2010,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 **이 지식을 바탕으로 구현할 기술**: [Pretraining](#tech-pretraining), [Reasoning RL & GRPO](#tech-rlvr), [Prefill, Decode & Disaggregation](#tech-prefill-decode), [KV Cache Management](#tech-kv-cache)
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2094,7 +2094,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 - 먼저 살펴볼 기술: [Data Quality](#tech-data-quality)
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2256,7 +2256,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2331,7 +2331,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2405,7 +2405,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2446,7 +2446,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2486,7 +2486,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -2640,7 +2640,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Vision / Image](../modalities/README.md#facet-mod-vision), [Video](../modalities/README.md#facet-mod-video)
+**적용 태그**: [Vision / Image](../modalities/vision.md), [Video](../modalities/video.md)
 
 </details>
 
@@ -2678,7 +2678,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Vision / Image](../modalities/README.md#facet-mod-vision), [Video](../modalities/README.md#facet-mod-video)
+**적용 태그**: [Vision / Image](../modalities/vision.md), [Video](../modalities/video.md)
 
 </details>
 
@@ -2712,7 +2712,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Vision / Image](../modalities/README.md#facet-mod-vision)
+**적용 태그**: [Vision / Image](../modalities/vision.md)
 
 </details>
 
@@ -2742,7 +2742,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Speech / Audio](../modalities/README.md#facet-mod-audio)
+**적용 태그**: [Speech / Audio](../modalities/audio.md)
 
 </details>
 
@@ -2774,7 +2774,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Graph / Knowledge](../modalities/README.md#facet-mod-graph)
+**적용 태그**: [Graph / Knowledge](../modalities/graph.md)
 
 </details>
 
@@ -2810,7 +2810,7 @@ attention 기반 시퀀스 모델을 구성한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Multimodal](../modalities/README.md#facet-mod-multimodal)
+**적용 태그**: [Multimodal](../modalities/multimodal.md)
 
 </details>
 
@@ -3357,7 +3357,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 **완성할 결과물**: 재현 가능한 benchmark
 
-**공통 품질 요건**: [Q3](../quality/requirements.md#requirement-q3)
+**공통 품질 요건**: [Q3](../quality/observability-operations.md)
 
 </details>
 
@@ -3451,7 +3451,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: 비용 모델과 serving 결과
 
-**공통 품질 요건**: [Q5](../quality/requirements.md#requirement-q5)
+**공통 품질 요건**: [Q5](../quality/ai-economics.md)
 
 </details>
 
@@ -3661,7 +3661,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **다른 활용 분야**: [T1 Data & Knowledge](#area-t1), [T5 Evaluation & Trust](#area-t5)
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -3701,7 +3701,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Language / NLP](../modalities/README.md#facet-mod-language)
+**적용 태그**: [Language / NLP](../modalities/language.md)
 
 </details>
 
@@ -3909,7 +3909,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: runtime과 crash/replay 실험
 
-**공통 품질 요건**: [Q3](../quality/requirements.md#requirement-q3)
+**공통 품질 요건**: [Q3](../quality/observability-operations.md)
 
 </details>
 
@@ -4027,7 +4027,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: memory subsystem과 평가
 
-**공통 품질 요건**: [Q4](../quality/requirements.md#requirement-q4)
+**공통 품질 요건**: [Q4](../quality/data-governance.md)
 
 **이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
 
@@ -4118,7 +4118,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **완성할 결과물**: 승인 workflow와 audit trace
 
-**공통 품질 요건**: [Q6](../quality/requirements.md#requirement-q6)
+**공통 품질 요건**: [Q6](../quality/human-ai-operations.md)
 
 **이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
 
@@ -4201,7 +4201,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 - 먼저 살펴볼 기술: [Testing & Verification](#tech-software-testing)
 
-**적용 태그**: [Software Engineering](../domains/README.md#facet-dom-software)
+**적용 태그**: [Software Engineering](../domains/software-engineering.md)
 
 </details>
 
@@ -4233,7 +4233,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Multimodal](../modalities/README.md#facet-mod-multimodal)
+**적용 태그**: [Multimodal](../modalities/multimodal.md)
 
 </details>
 
@@ -4309,7 +4309,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 최적화 실험과 baseline
 
-**공통 품질 요건**: [Q5](../quality/requirements.md#requirement-q5)
+**공통 품질 요건**: [Q5](../quality/ai-economics.md)
 
 </details>
 
@@ -4580,7 +4580,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 모델 평가 harness와 결과
 
-**공통 품질 요건**: [Q1](../quality/requirements.md#requirement-q1)
+**공통 품질 요건**: [Q1](../quality/evaluation-reliability.md)
 
 </details>
 
@@ -4759,7 +4759,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 회귀 평가와 배포 gate
 
-**공통 품질 요건**: [Q1](../quality/requirements.md#requirement-q1)
+**공통 품질 요건**: [Q1](../quality/evaluation-reliability.md)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
@@ -4894,7 +4894,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: red-team 계획과 재현 근거
 
-**공통 품질 요건**: [Q2](../quality/requirements.md#requirement-q2)
+**공통 품질 요건**: [Q2](../quality/security-identity.md)
 
 </details>
 
@@ -4925,7 +4925,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: 공격, 방어 평가와 trace
 
-**공통 품질 요건**: [Q2](../quality/requirements.md#requirement-q2)
+**공통 품질 요건**: [Q2](../quality/security-identity.md)
 
 </details>
 
@@ -4954,7 +4954,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **완성할 결과물**: privacy model과 검사
 
-**공통 품질 요건**: [Q4](../quality/requirements.md#requirement-q4)
+**공통 품질 요건**: [Q4](../quality/data-governance.md)
 
 </details>
 
@@ -5297,7 +5297,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **완성할 결과물**: 프로세스 지도와 전환 계획
 
-**공통 품질 요건**: [Q6](../quality/requirements.md#requirement-q6)
+**공통 품질 요건**: [Q6](../quality/human-ai-operations.md)
 
 </details>
 
@@ -5318,7 +5318,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Enterprise AI / AX](../domains/README.md#facet-dom-enterprise)
+**적용 태그**: [Enterprise AI / AX](../domains/enterprise-ai.md)
 
 </details>
 
@@ -5354,7 +5354,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **완성할 결과물**: 경제성 모델과 가정 근거
 
-**공통 품질 요건**: [Q5](../quality/requirements.md#requirement-q5)
+**공통 품질 요건**: [Q5](../quality/ai-economics.md)
 
 </details>
 
@@ -5377,7 +5377,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
 
-**적용 태그**: [Enterprise AI / AX](../domains/README.md#facet-dom-enterprise)
+**적용 태그**: [Enterprise AI / AX](../domains/enterprise-ai.md)
 
 </details>
 
@@ -5388,7 +5388,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **완성할 결과물**: 운영 모델과 검증 계획
 
-**공통 품질 요건**: [Q6](../quality/requirements.md#requirement-q6)
+**공통 품질 요건**: [Q6](../quality/human-ai-operations.md)
 
 </details>
 
@@ -5408,7 +5408,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 아래 목록은 등록된 태그만 사용한 별도 탐색 경로다. 주 소유 분야를 바꾸거나 기술을 복제하지 않는다. 태그 매핑이 일부 기술에만 있으므로 실제 적용 가능 범위 전체를 나타내지 않는다.
 
-[도메인별 기술과 추가 선수지식](../domains/README.md) / [모달리티별 기술과 자료](../modalities/README.md)
+[도메인별 기술과 추가 선수지식](../../README.md#domains) / [모달리티별 기술과 자료](../../README.md#modalities)
 
 ## 도메인별 추가 준비
 
@@ -5443,7 +5443,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **다른 활용 분야**: [T2 Models & Training](#area-t2), [T4 Applications & Agents](#area-t4)
 
-**적용 태그**: [Spatial / Embodied](../modalities/README.md#facet-mod-spatial), [Robotics](../domains/README.md#facet-dom-robotics)
+**적용 태그**: [Spatial / Embodied](../modalities/spatial.md), [Robotics](../domains/robotics.md)
 
 </details>
 
@@ -5489,7 +5489,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **다른 활용 분야**: [T6 AI Product & Transformation](#area-t6)
 
-**적용 태그**: [Healthcare](../domains/README.md#facet-dom-healthcare)
+**적용 태그**: [Healthcare](../domains/healthcare.md)
 
 </details>
 

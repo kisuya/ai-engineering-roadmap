@@ -304,12 +304,12 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/requirements.md#requirement-q1) | 정확성, 부하, tail latency 검사 |
-| [Q2 Security & Identity](../quality/requirements.md#requirement-q2) | tenant, 장치, serving 격리 |
-| [Q3 Observability & Operations](../quality/requirements.md#requirement-q3) | SLO, profile, 장애 복구 |
-| [Q4 Data Governance](../quality/requirements.md#requirement-q4) | 요청, cache 보존과 삭제 |
-| [Q5 AI Economics](../quality/requirements.md#requirement-q5) | GPU, 요청당 원가 |
-| [Q6 Human-AI Operations](../quality/requirements.md#requirement-q6) | incident 책임, 운영 이관 |
+| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 정확성, 부하, tail latency 검사 |
+| [Q2 Security & Identity](../quality/security-identity.md) | tenant, 장치, serving 격리 |
+| [Q3 Observability & Operations](../quality/observability-operations.md) | SLO, profile, 장애 복구 |
+| [Q4 Data Governance](../quality/data-governance.md) | 요청, cache 보존과 삭제 |
+| [Q5 AI Economics](../quality/ai-economics.md) | GPU, 요청당 원가 |
+| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | incident 책임, 운영 이관 |
 
 ## 관련 학습 과정
 
@@ -320,4 +320,4 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 </details>
 
-[이 분야의 학습 주제](../topics/README.md#content-area-t3) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t3) / [도메인](../../README.md#domains) / [모달리티](../../README.md#modalities) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)

@@ -458,12 +458,12 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/requirements.md#requirement-q1) | 작업 성공, 실패, 회귀 eval |
-| [Q2 Security & Identity](../quality/requirements.md#requirement-q2) | agent identity, 도구 scope, OBO 경계 |
-| [Q3 Observability & Operations](../quality/requirements.md#requirement-q3) | trace, 재시도, 중단, replay |
-| [Q4 Data Governance](../quality/requirements.md#requirement-q4) | memory 수명, 사용자별 접근, 삭제 |
-| [Q5 AI Economics](../quality/requirements.md#requirement-q5) | 작업당 토큰, 도구, 시간 budget |
-| [Q6 Human-AI Operations](../quality/requirements.md#requirement-q6) | 사람 승인, escalation, 취소 |
+| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 작업 성공, 실패, 회귀 eval |
+| [Q2 Security & Identity](../quality/security-identity.md) | agent identity, 도구 scope, OBO 경계 |
+| [Q3 Observability & Operations](../quality/observability-operations.md) | trace, 재시도, 중단, replay |
+| [Q4 Data Governance](../quality/data-governance.md) | memory 수명, 사용자별 접근, 삭제 |
+| [Q5 AI Economics](../quality/ai-economics.md) | 작업당 토큰, 도구, 시간 budget |
+| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | 사람 승인, escalation, 취소 |
 
 ## 관련 학습 과정
 
@@ -474,4 +474,4 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 </details>
 
-[이 분야의 학습 주제](../topics/README.md#content-area-t4) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t4) / [도메인](../../README.md#domains) / [모달리티](../../README.md#modalities) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)

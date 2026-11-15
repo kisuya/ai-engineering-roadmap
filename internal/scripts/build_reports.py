@@ -9,7 +9,7 @@ import json
 from collections import Counter, defaultdict
 
 from model import ROOT, indexed, load_dataset, required_closure, supported_required_coverage, validate
-from learner_reports import learner_outputs, navigation_outputs, curriculum_link
+from learner_reports import learner_outputs, navigation_outputs
 from education_reports import education_outputs
 from part_views import part_outputs, relocate_outputs
 
@@ -147,15 +147,6 @@ def outputs(data):
         ledger += f"판정 범위: {c['outcome_scope']}.\n\n"
         ledger += '근거: ' + '; '.join(evidence_link(e) for e in c['evidence_ids']) + '\n\n'
     result['internal/reports/coverage-analysis/EVIDENCE_LEDGER.md'] = ledger.rstrip() + '\n'
-
-    profiles = '# 분야별로 확인할 품질 요건\n\n'
-    profiles += '[Q 공통 품질 요건](quality/README.md) / [전체 학습 과정](CURRICULUM.md)\n\n'
-    profiles += ('각 분야의 실습에서 확인할 품질과 보안, 운영 조건이다. 아래 수준과 결과물은 학습 목표이며 '
-                 '실제 서비스의 운영 기준은 환경과 책임 범위에 맞게 별도로 확인한다.\n\n')
-    for q in data['requirement']:
-        profiles += f'<a id="requirement-{q["id"].lower()}"></a>\n\n'
-        profiles += f"## {q['id']} {q['name']}\n\n{q['definition']}\n\n" + table(['분야', '학습 수준', '확인할 결과물'], [[f'[{p["area_id"]} {areas[p["area_id"]]["name"]}]({curriculum_link(p["area_id"])})', f"L{p['target_depth']}", p['expected_artifact']] for p in data['requirement_profile'] if p['requirement_id'] == q['id']]) + '\n'
-    result['docs/REQUIREMENT_PROFILES.md'] = profiles.rstrip() + '\n'
 
     dependencies = data['dependency']
     result['internal/reports/dependency-map/dependencies.csv'] = csv_text([['id', 'source_id', 'relation', 'target_id', 'scope', 'minimum_depth', 'status', 'rationale']] + [[r[k] for k in ['id', 'source_id', 'relation', 'target_id', 'scope', 'minimum_depth', 'status', 'rationale']] for r in dependencies])

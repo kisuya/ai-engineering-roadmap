@@ -101,27 +101,27 @@
 <g>
 <text x="78" y="1123" font-size="24" class="" text-anchor="start">Q1 평가와 신뢰성</text>
 </g>
-<a href="../quality/requirements.md#requirement-q1" xlink:href="../quality/requirements.md#requirement-q1" aria-label="Evaluation &amp; Reliability"><rect x="74" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/evaluation-reliability.md" xlink:href="../quality/evaluation-reliability.md" aria-label="Evaluation &amp; Reliability"><rect x="74" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
 <text x="570" y="1123" font-size="24" class="" text-anchor="start">Q2 보안과 신원</text>
 </g>
-<a href="../quality/requirements.md#requirement-q2" xlink:href="../quality/requirements.md#requirement-q2" aria-label="Security &amp; Identity"><rect x="566" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/security-identity.md" xlink:href="../quality/security-identity.md" aria-label="Security &amp; Identity"><rect x="566" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
 <text x="1062" y="1123" font-size="24" class="" text-anchor="start">Q3 관측과 운영</text>
 </g>
-<a href="../quality/requirements.md#requirement-q3" xlink:href="../quality/requirements.md#requirement-q3" aria-label="Observability &amp; Operations"><rect x="1058" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/observability-operations.md" xlink:href="../quality/observability-operations.md" aria-label="Observability &amp; Operations"><rect x="1058" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
 <text x="78" y="1159" font-size="24" class="" text-anchor="start">Q4 데이터 거버넌스</text>
 </g>
-<a href="../quality/requirements.md#requirement-q4" xlink:href="../quality/requirements.md#requirement-q4" aria-label="Data Governance"><rect x="74" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/data-governance.md" xlink:href="../quality/data-governance.md" aria-label="Data Governance"><rect x="74" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
 <text x="570" y="1159" font-size="24" class="" text-anchor="start">Q5 경제성</text>
 </g>
-<a href="../quality/requirements.md#requirement-q5" xlink:href="../quality/requirements.md#requirement-q5" aria-label="AI Economics"><rect x="566" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/ai-economics.md" xlink:href="../quality/ai-economics.md" aria-label="AI Economics"><rect x="566" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
 <text x="1062" y="1159" font-size="24" class="" text-anchor="start">Q6 사람과 AI의 운영</text>
 </g>
-<a href="../quality/requirements.md#requirement-q6" xlink:href="../quality/requirements.md#requirement-q6" aria-label="Human-AI Operations"><rect x="1058" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../quality/human-ai-operations.md" xlink:href="../quality/human-ai-operations.md" aria-label="Human-AI Operations"><rect x="1058" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 <path d="M800 1184 V1210 H422 V1240" class="structure"/>
 <polygon fill="#263f56" points="422,1240 416,1229 428,1229"/>
@@ -134,13 +134,13 @@
 <text x="78" y="1318" font-size="22" class="" text-anchor="start">Enterprise / Software / Healthcare / Science / Robotics</text>
 <text x="78" y="1346" font-size="22" class="" text-anchor="start">도메인별 추가 기반과 제약조건</text>
 </g>
-<a href="../domains/README.md" xlink:href="../domains/README.md" aria-label="도메인: 적용하는 업무와 산업"><rect x="56" y="1246" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../../README.md#domains" xlink:href="../../README.md#domains" aria-label="도메인: 적용하는 업무와 산업"><rect x="56" y="1246" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 <g>
 <rect x="812" y="1246" width="732" height="122" rx="12" fill="#f5f7f8" stroke="none"/>
 <text x="834" y="1282" font-size="26" class="heading" text-anchor="start">모달리티: 데이터의 유형과 표현</text>
 <text x="834" y="1318" font-size="22" class="" text-anchor="start">Language / Vision / Video / Audio</text>
 <text x="834" y="1346" font-size="22" class="" text-anchor="start">Multimodal / Graph / Spatial</text>
 </g>
-<a href="../modalities/README.md" xlink:href="../modalities/README.md" aria-label="모달리티: 데이터의 유형과 표현"><rect x="812" y="1246" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+<a href="../../README.md#modalities" xlink:href="../../README.md#modalities" aria-label="모달리티: 데이터의 유형과 표현"><rect x="812" y="1246" width="732" height="122" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
 </g>
 </svg>

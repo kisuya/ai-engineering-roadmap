@@ -26,6 +26,50 @@ FOUNDATION_LABELS = {
 }
 
 
+FOUNDATION_PAGES = {'F0': 'ai-problem-solving.md', 'F1': 'ai-computational.md',
+                    'F2': 'software-engineering.md'}
+QUALITY_PAGES = {
+    'Q1': 'quality/evaluation-reliability.md', 'Q2': 'quality/security-identity.md',
+    'Q3': 'quality/observability-operations.md', 'Q4': 'quality/data-governance.md',
+    'Q5': 'quality/ai-economics.md', 'Q6': 'quality/human-ai-operations.md',
+}
+FACET_PAGES = {
+    'dom.software': 'domains/software-engineering.md',
+    'dom.enterprise': 'domains/enterprise-ai.md',
+    'dom.healthcare': 'domains/healthcare.md',
+    'dom.science': 'domains/scientific-research.md',
+    'dom.robotics': 'domains/robotics.md',
+    'dom.education': 'domains/education.md',
+    'dom.finance': 'domains/finance.md',
+    'dom.legal': 'domains/legal.md',
+    'dom.manufacturing': 'domains/manufacturing.md',
+    'dom.other': 'domains/other-industries.md',
+    'mod.language': 'modalities/language.md', 'mod.vision': 'modalities/vision.md',
+    'mod.video': 'modalities/video.md', 'mod.audio': 'modalities/audio.md',
+    'mod.multimodal': 'modalities/multimodal.md', 'mod.graph': 'modalities/graph.md',
+    'mod.spatial': 'modalities/spatial.md',
+}
+FACET_SCOPES = {
+    'dom.software': 'AI를 활용한 소프트웨어 개발과 Coding Agent',
+    'dom.enterprise': '기업의 AI 도입과 업무 및 조직 전환',
+    'dom.healthcare': '의료 적용의 임상 맥락과 제약조건',
+    'dom.science': '과학 연구에서의 AI 활용',
+    'dom.robotics': '물리 시스템의 동역학과 제어',
+    'dom.education': '교육과 학습 지원에서의 AI 활용',
+    'dom.finance': '금융 업무에서의 AI 활용',
+    'dom.legal': '법률 업무에서의 AI 활용',
+    'dom.manufacturing': '제조 현장에서의 AI 활용',
+    'dom.other': '그 밖의 산업별 AI 적용',
+    'mod.language': '텍스트와 언어의 표현 및 처리',
+    'mod.vision': '이미지의 표현과 인식, 생성',
+    'mod.video': '영상의 시간적 변화와 생성',
+    'mod.audio': '음성과 오디오의 표현 및 처리',
+    'mod.multimodal': '여러 데이터 유형의 결합과 정렬',
+    'mod.graph': '개체와 관계, 그래프 기반 지식 표현',
+    'mod.spatial': '공간과 물리 환경, 관측과 행동',
+}
+
+
 TRACK_COLORS = {
     'T1': ('#e8f5f1', '#207366'), 'T2': ('#f0ecfa', '#7150a2'),
     'T3': ('#eaf2fc', '#3267a1'), 'T4': ('#fff1e2', '#a45e1d'),
@@ -193,7 +237,7 @@ def roadmap_readme(data, table):
     text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축]({asset_path})\n\n'
     text += f'[지도 크게 보기]({asset_path})\n\n'
     text += '<a id="parts"></a>\n\n## 분야별 학습\n\n'
-    text += '### [F 공통 역량과 기반](docs/foundations/README.md)\n\n'
+    text += '<a id="foundations"></a>\n\n### F 공통 역량과 기반\n\n'
     text += 'F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반입니다.\n\n'
     text += '- [F0 AI 문제 해결과 판단](docs/foundations/ai-problem-solving.md): 문제 정의, 근거 확인과 결과 검증\n'
     text += '- [F1 AI와 계산의 기반](docs/foundations/ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
@@ -209,7 +253,7 @@ def roadmap_readme(data, table):
     ]
     for aid, filename, scope in entries:
         text += f'- [{aid} {areas[aid]["name"]}](docs/tracks/{filename}): {scope}\n'
-    text += '\n### [Q 공통 품질 요건](docs/quality/README.md)\n\n'
+    text += '\n<a id="quality"></a>\n\n### Q 공통 품질 요건\n\n'
     text += '각 분야의 구현과 운영에 적용하는 공통 기준입니다.\n\n'
     requirement_scopes = {
         'Q1': '성능과 품질 측정, 회귀 검사와 수용 기준',
@@ -221,37 +265,18 @@ def roadmap_readme(data, table):
     }
     for requirement in data['requirement']:
         qid = requirement['id']
-        text += f'- [{qid} {requirement["name"]}](docs/quality/README.md#requirement-{qid.lower()}): {requirement_scopes[qid]}\n'
-    facet_scopes = {
-        'dom.software': 'AI를 활용한 소프트웨어 개발과 Coding Agent',
-        'dom.enterprise': '기업의 AI 도입과 업무 및 조직 전환',
-        'dom.healthcare': '의료 적용의 임상 맥락과 제약조건',
-        'dom.science': '과학 연구에서의 AI 활용',
-        'dom.robotics': '물리 시스템의 동역학과 제어',
-        'dom.education': '교육과 학습 지원에서의 AI 활용',
-        'dom.finance': '금융 업무에서의 AI 활용',
-        'dom.legal': '법률 업무에서의 AI 활용',
-        'dom.manufacturing': '제조 현장에서의 AI 활용',
-        'dom.other': '그 밖의 산업별 AI 적용',
-        'mod.language': '텍스트와 언어의 표현 및 처리',
-        'mod.vision': '이미지의 표현과 인식, 생성',
-        'mod.video': '영상의 시간적 변화와 생성',
-        'mod.audio': '음성과 오디오의 표현 및 처리',
-        'mod.multimodal': '여러 데이터 유형의 결합과 정렬',
-        'mod.graph': '개체와 관계, 그래프 기반 지식 표현',
-        'mod.spatial': '공간과 물리 환경, 관측과 행동',
-    }
+        text += f'- [{qid} {requirement["name"]}](docs/{QUALITY_PAGES[qid]}): {requirement_scopes[qid]}\n'
     for kind, folder, title, description, field in [
         ('domain', 'domains', '도메인', 'AI를 적용하는 업무와 산업, 연구 환경입니다.', 'domain_ids'),
         ('modality', 'modalities', '모달리티', 'AI가 다루는 데이터의 유형과 표현 방식입니다.', 'modality_ids'),
     ]:
-        text += f'\n### [{title}](docs/{folder}/README.md)\n\n{description}\n\n'
+        text += f'\n<a id="{folder}"></a>\n\n### {title}\n\n{description}\n\n'
         for facet in [f for f in data['facet'] if f['kind'] == kind]:
             fid = facet['id']
-            scope = facet_scopes[fid]
+            scope = FACET_SCOPES[fid]
             if not facet['prerequisite_technology_ids'] and not any(fid in t[field] for t in data['technology']):
                 scope += ' (학습 자료 미제공)'
-            text += f'- [{facet["name"]}](docs/{folder}/README.md#facet-{fid.replace(".", "-")}): {scope}\n'
+            text += f'- [{facet["name"]}](docs/{FACET_PAGES[fid]}): {scope}\n'
     text += '\n'
     text += '<a id="connections"></a>\n\n'
     text += '[분야 사이의 연결](docs/CURRICULUM.md#framework)과 각 기술의 선수지식은 별도로 확인할 수 있습니다.\n'
@@ -357,7 +382,7 @@ def overview_svg(data):
     labels = ['평가와 신뢰성', '보안과 신원', '관측과 운영', '데이터 거버넌스', '경제성', '사람과 AI의 운영']
     for i, requirement in enumerate(data['requirement']):
         x, y = 78+(i % 3)*492, 1123+(i // 3)*36
-        link('../quality/requirements.md#requirement-'+requirement['id'].lower())
+        link('../' + QUALITY_PAGES[requirement['id']])
         text(x, y, requirement['id']+' '+labels[i], 24)
         end_link(x-4, y-26, 476, 34, requirement['name'])
     pieces.append('</g>')
@@ -368,7 +393,7 @@ def overview_svg(data):
         (56, '도메인: 적용하는 업무와 산업', ['Enterprise / Software / Healthcare / Science / Robotics', '도메인별 추가 기반과 제약조건']),
         (812, '모달리티: 데이터의 유형과 표현', ['Language / Vision / Video / Audio', 'Multimodal / Graph / Spatial']),
     ]:
-        link('../domains/README.md' if x == 56 else '../modalities/README.md')
+        link('../../README.md#domains' if x == 56 else '../../README.md#modalities')
         rect(x, 1246, 732, 122, '#f5f7f8')
         text(x+22, 1282, title, 26, 'heading')
         for i, value in enumerate(rows):

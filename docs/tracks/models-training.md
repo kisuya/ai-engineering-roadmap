@@ -445,12 +445,12 @@ baseline과 비교해 개선 효과와 한계를 설명한다.
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/requirements.md#requirement-q1) | 분할, 훈련, 회귀 검증 |
-| [Q2 Security & Identity](../quality/requirements.md#requirement-q2) | 훈련 데이터, 가중치 보호 |
-| [Q3 Observability & Operations](../quality/requirements.md#requirement-q3) | 훈련 로그, checkpoint 복구 |
-| [Q4 Data Governance](../quality/requirements.md#requirement-q4) | 데이터 권리, 혼합 이력 |
-| [Q5 AI Economics](../quality/requirements.md#requirement-q5) | 훈련 FLOPs, GPU 예산 |
-| [Q6 Human-AI Operations](../quality/requirements.md#requirement-q6) | 훈련, 모델 공개 승인 |
+| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 분할, 훈련, 회귀 검증 |
+| [Q2 Security & Identity](../quality/security-identity.md) | 훈련 데이터, 가중치 보호 |
+| [Q3 Observability & Operations](../quality/observability-operations.md) | 훈련 로그, checkpoint 복구 |
+| [Q4 Data Governance](../quality/data-governance.md) | 데이터 권리, 혼합 이력 |
+| [Q5 AI Economics](../quality/ai-economics.md) | 훈련 FLOPs, GPU 예산 |
+| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | 훈련, 모델 공개 승인 |
 
 ## 관련 학습 과정
 
@@ -460,4 +460,4 @@ baseline과 비교해 개선 효과와 한계를 설명한다.
 
 </details>
 
-[이 분야의 학습 주제](../topics/README.md#content-area-t2) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t2) / [도메인](../../README.md#domains) / [모달리티](../../README.md#modalities) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)

@@ -271,12 +271,12 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/requirements.md#requirement-q1) | 품질, 검색 relevance 검사 |
-| [Q2 Security & Identity](../quality/requirements.md#requirement-q2) | 저장, 검색 접근 정책 |
-| [Q3 Observability & Operations](../quality/requirements.md#requirement-q3) | pipeline freshness, 재처리 |
-| [Q4 Data Governance](../quality/requirements.md#requirement-q4) | lineage, 보존과 삭제, 동의 |
-| [Q5 AI Economics](../quality/requirements.md#requirement-q5) | 저장, 처리, 검색 단가 |
-| [Q6 Human-AI Operations](../quality/requirements.md#requirement-q6) | curation 검토, 에스컬레이션 |
+| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 품질, 검색 relevance 검사 |
+| [Q2 Security & Identity](../quality/security-identity.md) | 저장, 검색 접근 정책 |
+| [Q3 Observability & Operations](../quality/observability-operations.md) | pipeline freshness, 재처리 |
+| [Q4 Data Governance](../quality/data-governance.md) | lineage, 보존과 삭제, 동의 |
+| [Q5 AI Economics](../quality/ai-economics.md) | 저장, 처리, 검색 단가 |
+| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | curation 검토, 에스컬레이션 |
 
 ## 관련 학습 과정
 
@@ -289,4 +289,4 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 </details>
 
-[이 분야의 학습 주제](../topics/README.md#content-area-t1) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t1) / [도메인](../../README.md#domains) / [모달리티](../../README.md#modalities) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)

@@ -1,0 +1,22 @@
+# Video
+
+영상의 시간적 변화와 생성
+
+[모달리티](../../README.md#modalities)
+
+이 데이터 유형과 연결된 기술을 살펴봅니다. 도메인은 별도의 적용 축입니다.
+
+## 설명과 실습
+
+- [Diffusion과 Flow Matching](../topics/README.md#content-diffusion-flow): 생성 과정을 분포와 연속 변화의 관점에서 비교한다.
+
+## 관련 기술과 원문 자료
+
+각 기술에서 정의와 구현 선수지식, 참고 강의와 원문 자료를 볼 수 있습니다. 이 목록은 적용 분류이며 학습 순서를 뜻하지 않습니다.
+
+- [Diffusion & Score-Based Models](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion): 노이즈 과정과 역과정으로 데이터를 생성한다.
+- [Flow Matching](../topics/TECHNOLOGY_CATALOG.md#tech-flow-matching): 분포를 잇는 velocity field를 학습한다.
+
+[도메인](../../README.md#domains)에서 다른 적용 축을 살펴볼 수 있습니다.
+
+[이 파트의 전체 구성](../../README.md#modalities) / [전체 학습 과정](../CURRICULUM.md) / [전체 지도](../../README.md)

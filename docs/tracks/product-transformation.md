@@ -245,12 +245,12 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 | 품질 요건 | 확인할 결과물 |
 | --- | --- |
-| [Q1 Evaluation & Reliability](../quality/requirements.md#requirement-q1) | 제품 성공, 실패, 출시 기준 |
-| [Q2 Security & Identity](../quality/requirements.md#requirement-q2) | 제품 동의, 역할별 접근 |
-| [Q3 Observability & Operations](../quality/requirements.md#requirement-q3) | 제품 지표, 장애 대응 |
-| [Q4 Data Governance](../quality/requirements.md#requirement-q4) | 고객 연구, 제품 데이터 정책 |
-| [Q5 AI Economics](../quality/requirements.md#requirement-q5) | unit economics, ROI 가정 |
-| [Q6 Human-AI Operations](../quality/requirements.md#requirement-q6) | 프로세스 변경, 책임, adoption |
+| [Q1 Evaluation & Reliability](../quality/evaluation-reliability.md) | 제품 성공, 실패, 출시 기준 |
+| [Q2 Security & Identity](../quality/security-identity.md) | 제품 동의, 역할별 접근 |
+| [Q3 Observability & Operations](../quality/observability-operations.md) | 제품 지표, 장애 대응 |
+| [Q4 Data Governance](../quality/data-governance.md) | 고객 연구, 제품 데이터 정책 |
+| [Q5 AI Economics](../quality/ai-economics.md) | unit economics, ROI 가정 |
+| [Q6 Human-AI Operations](../quality/human-ai-operations.md) | 프로세스 변경, 책임, adoption |
 
 ## 관련 학습 과정
 
@@ -260,4 +260,4 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 </details>
 
-[이 분야의 학습 주제](../topics/README.md#content-area-t6) / [도메인](../domains/README.md) / [모달리티](../modalities/README.md) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t6) / [도메인](../../README.md#domains) / [모달리티](../../README.md#modalities) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)

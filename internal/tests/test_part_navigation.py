@@ -11,6 +11,7 @@ from build_reports import outputs
 from model import load_dataset, validate_links
 from part_views import FILE_MOVES, PARTS, PATHWAY_PAGES, relocate_document, relocated_target
 from learner_reports import TRACK_DOCUMENTS, preview_coverage, preview_source_text
+from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES
 
 
 class PartNavigationTests(unittest.TestCase):
@@ -41,9 +42,13 @@ class PartNavigationTests(unittest.TestCase):
                 self.assertIn(f'id="{fragment}"', readme)
             else:
                 self.assertIn(f'({path})', readme)
-        self.assertNotIn('docs/tracks/README.md', self.rendered)
-        for path in TRACK_DOCUMENTS.values():
+        for folder in ['foundations', 'tracks', 'quality', 'domains', 'modalities']:
+            self.assertNotIn(f'docs/{folder}/README.md', self.rendered)
+        paths = [*TRACK_DOCUMENTS.values(), *QUALITY_PAGES.values(), *FACET_PAGES.values(),
+                 *('foundations/' + name for name in FOUNDATION_PAGES.values())]
+        for path in paths:
             self.assertIn(f'(docs/{path})', readme)
+            self.assertIn('docs/' + path, self.rendered)
         self.assertTrue(set(FILE_MOVES).isdisjoint(self.rendered))
 
     def test_relocation_preserves_fragments_and_external_source_locators(self):
@@ -56,9 +61,18 @@ class PartNavigationTests(unittest.TestCase):
         self.assertEqual(relocated_target('docs/CURRICULUM.md', 'role-content-model-engineer'),
                          ('docs/pathways/model-engineer.md', ''))
         self.assertEqual(relocated_target('docs/TECHNOLOGY_CATALOG.md', 'facet-mod-vision'),
-                         ('docs/modalities/README.md', 'facet-mod-vision'))
+                         ('docs/modalities/vision.md', ''))
         self.assertEqual(relocated_target('docs/TECHNOLOGY_CATALOG.md', 'facet-dom-robotics'),
-                         ('docs/domains/README.md', 'facet-dom-robotics'))
+                         ('docs/domains/robotics.md', ''))
+        for folder in ['foundations', 'quality', 'domains', 'modalities']:
+            self.assertEqual(relocated_target(f'docs/{folder}/README.md'), ('README.md', folder))
+        for qid, path in QUALITY_PAGES.items():
+            for legacy in ['docs/quality/README.md', 'docs/quality/requirements.md', 'docs/REQUIREMENT_PROFILES.md']:
+                self.assertEqual(relocated_target(legacy, 'requirement-' + qid.lower()), ('docs/' + path, ''))
+        for fid, path in FACET_PAGES.items():
+            folder = path.split('/')[0]
+            self.assertEqual(relocated_target(f'docs/{folder}/README.md', 'facet-' + fid.replace('.', '-')),
+                             ('docs/' + path, ''))
         self.assertEqual(relocated_target('docs/tracks/README.md'), ('README.md', 'tracks'))
         self.assertEqual(relocated_target('docs/CURRICULUM.md', 'tracks'), ('README.md', 'tracks'))
         for aid, path in TRACK_DOCUMENTS.items():
@@ -91,16 +105,25 @@ class PartNavigationTests(unittest.TestCase):
     def test_facet_lists_keep_only_existing_tags_and_extra_prerequisites(self):
         for kind, folder, field in [('domain', 'domains', 'domain_ids'),
                                     ('modality', 'modalities', 'modality_ids')]:
-            page = self.rendered[f'docs/{folder}/README.md']
             for facet in [f for f in self.data['facet'] if f['kind'] == kind]:
-                anchor = 'facet-' + facet['id'].replace('.', '-')
-                section = page.split(f'<a id="{anchor}"></a>', 1)[1].split('<a id=', 1)[0]
+                section = self.rendered['docs/' + FACET_PAGES[facet['id']]]
                 linked = set(re.findall(r'TECHNOLOGY_CATALOG.md#(tech-[\w-]+)', section))
                 allowed = {t['id'] for t in self.data['technology'] if facet['id'] in t[field]}
                 allowed.update(facet['prerequisite_technology_ids'])
                 self.assertEqual(linked, {tid.replace('.', '-') for tid in allowed})
                 if not allowed:
                     self.assertIn('아직 제공하지 않는다', section)
+
+    def test_quality_pages_preserve_every_profile_once_with_its_own_requirement(self):
+        self.assertNotIn('docs/quality/requirements.md', self.rendered)
+        for q in self.data['requirement']:
+            page = self.rendered['docs/' + QUALITY_PAGES[q['id']]]
+            self.assertIn(q['definition'], page)
+            for tid in q['exemplar_technology_ids']:
+                self.assertIn('#' + tid.replace('.', '-'), page)
+            for profile in self.data['requirement_profile']:
+                row = f'| L{profile["target_depth"]} | {profile["expected_artifact"]} |'
+                self.assertEqual(page.count(row), int(profile['requirement_id'] == q['id']))
 
     def test_field_lessons_are_visible_before_optional_maps_and_study_plans(self):
         paths = {'F1': 'foundations/ai-computational.md',

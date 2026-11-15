@@ -5,35 +5,44 @@ from collections import defaultdict
 from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
+from roadmap_views import FOUNDATION_PAGES, QUALITY_PAGES, FACET_PAGES, FACET_SCOPES
 from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
                              units_for_technologies, study_topic_sections)
 from course_views import course_guide
 
 
-FOUNDATION_PAGES = {'F0': 'ai-problem-solving.md', 'F1': 'ai-computational.md',
-                    'F2': 'software-engineering.md'}
 PATHWAY_PAGES = {'pathway.agent-engineer': 'agent-engineer.md',
                 'pathway.model-engineer': 'model-engineer.md',
                 'pathway.ai-platform-engineer': 'platform-engineer.md',
                 'pathway.applied-ai-ax': 'applied-ai-ax.md'}
 FILE_MOVES = {
     'docs/TECHNOLOGY_CATALOG.md': 'docs/topics/TECHNOLOGY_CATALOG.md',
-    'docs/REQUIREMENT_PROFILES.md': 'docs/quality/requirements.md',
     'docs/learning/CONTENTS.md': 'docs/topics/README.md',
     'docs/learning/AGENT_ENGINEER.md': 'docs/pathways/agent-engineer.md',
     'docs/learning/F0_PROBLEM_SOLVING.md': 'docs/foundations/ai-problem-solving.md',
     **{'docs/curriculum/' + path.split('/')[-1]: 'docs/' + path
        for path in TRACK_DOCUMENTS.values()},
 }
-PARTS = [('F', '공통 역량과 기반', 'docs/foundations/README.md', 'F0 공통 역량과 동등한 두 기반 F1/F2'),
+PARTS = [('F', '공통 역량과 기반', 'README.md#foundations', 'F0 공통 역량과 동등한 두 기반 F1/F2'),
          ('T', '전문 트랙', 'README.md#tracks', 'T1~T6의 세부 영역과 기술, 학습 흐름'),
-         ('Q', '공통 품질 요건', 'docs/quality/README.md', 'Q1~Q6의 의미와 분야별 확인할 결과물'),
-         ('도메인', '적용 환경', 'docs/domains/README.md', '업무와 산업, 연구 환경 및 추가 선수지식'),
-         ('모달리티', '데이터의 유형과 표현', 'docs/modalities/README.md', '언어와 영상, 음성 등 입력과 표현 방식')]
+         ('Q', '공통 품질 요건', 'README.md#quality', 'Q1~Q6의 의미와 분야별 확인할 결과물'),
+         ('도메인', '적용 환경', 'README.md#domains', '업무와 산업, 연구 환경 및 추가 선수지식'),
+         ('모달리티', '데이터의 유형과 표현', 'README.md#modalities', '언어와 영상, 음성 등 입력과 표현 방식')]
 
 
 def relocated_target(path, fragment=''):
     """Resolve legacy section destinations without changing entity IDs."""
+    if path in {'docs/REQUIREMENT_PROFILES.md', 'docs/quality/requirements.md', 'docs/quality/README.md'}:
+        qid = fragment.removeprefix('requirement-').upper()
+        return ('docs/' + QUALITY_PAGES[qid], '') if qid in QUALITY_PAGES else ('README.md', 'quality')
+    if path in {'docs/TECHNOLOGY_CATALOG.md', 'docs/topics/TECHNOLOGY_CATALOG.md',
+                'docs/domains/README.md', 'docs/modalities/README.md'}:
+        fid = fragment.removeprefix('facet-').replace('-', '.', 1)
+        if fid in FACET_PAGES:
+            return 'docs/' + FACET_PAGES[fid], ''
+    for folder, anchor in [('foundations', 'foundations'), ('domains', 'domains'), ('modalities', 'modalities')]:
+        if path == 'docs/' + folder + '/README.md':
+            return 'README.md', anchor
     if path == 'docs/tracks/README.md':
         aid = fragment.removeprefix('track-').upper()
         if aid in TRACK_DOCUMENTS:
@@ -50,18 +59,13 @@ def relocated_target(path, fragment=''):
         if fragment in {'roles', 'composition', 'depth'}:
             return 'docs/pathways/README.md', 'depth' if fragment == 'depth' else ''
         if fragment == 'quality':
-            return 'docs/quality/README.md', ''
+            return 'README.md', 'quality'
         if fragment == 'agent-engineer':
             return 'docs/pathways/agent-engineer.md', ''
         if fragment.startswith('role-content-'):
             pid = 'pathway.' + fragment[len('role-content-'):]
             if pid in PATHWAY_PAGES:
                 return 'docs/pathways/' + PATHWAY_PAGES[pid], ''
-    if path == 'docs/TECHNOLOGY_CATALOG.md':
-        if fragment.startswith('facet-dom-'):
-            return 'docs/domains/README.md', fragment
-        if fragment.startswith('facet-mod-'):
-            return 'docs/modalities/README.md', fragment
     return FILE_MOVES.get(path, path), fragment
 
 
@@ -144,19 +148,6 @@ def part_outputs(data, table):
     text += footer(owner, 'docs/CURRICULUM.md')
     result[owner] = text
 
-    owner = 'docs/foundations/README.md'
-    text = '# 공통 역량과 기반\n\nAI의 원리를 이해하고 소프트웨어로 구현하는 데 필요한 기초를 다룹니다. F0는 공통 역량이며, F1과 F2는 동등한 두 기반입니다.\n\n'
-    for aid in FOUNDATION_PAGES:
-        text += '## ' + area(owner, aid) + '\n\n' + areas[aid]['definition'] + '\n\n'
-        units = [u for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid]
-        if aid == 'F0':
-            text += '- ' + link(owner, area_page(aid), 'AI와 함께 문제를 정의하고 검증하는 실습') + '\n\n'
-        else:
-            text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'
-    text += link(owner, 'README.md#tracks', 'T 전문 트랙') + ' / ' + link(owner, 'docs/quality/README.md', 'Q 공통 품질 요건') + '\n'
-    text += footer(owner, owner)
-    result[owner] = text
-
     for aid in ['F1', 'F2']:
         owner = area_page(aid)
         outline = areas[aid]['learning_outline']
@@ -176,41 +167,53 @@ def part_outputs(data, table):
 
     result.update(course_guide(data, table, TRACK_DOCUMENTS))
 
-    owner = 'docs/quality/README.md'
-    text = '# 공통 품질 요건\n\n모든 분야의 구현과 운영에서 확인할 여섯 가지 기준입니다. 관련 주제에서 설명과 실습을 읽고, 각 요건에서 분야별 확인할 결과물을 볼 수 있습니다.\n\n'
     for q in data['requirement']:
-        text += f'<a id="requirement-{q["id"].lower()}"></a>\n\n'
-        text += '## ' + link(owner, 'docs/REQUIREMENT_PROFILES.md#requirement-' + q['id'].lower(), q['id'] + ' ' + q['name']) + '\n\n' + q['definition'] + '\n\n'
+        qid = q['id']
+        owner = 'docs/' + QUALITY_PAGES[qid]
+        text = f'# {qid} {q["name"]}\n\n{q["definition"]}\n\n'
+        text += link(owner, 'README.md#quality', 'Q 공통 품질 요건') + '\n\n'
+        text += '## 설명과 실습\n\n'
         units = units_for_technologies(data, q['exemplar_technology_ids'])
-        text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'
-        text += '기술별 참고: ' + ', '.join(technology(owner, tid) for tid in q['exemplar_technology_ids']) + '\n\n'
-    text += 'T5는 평가 방법을 설계하는 전문 분야이고, Q1은 각 구현에 그 평가를 적용하는 공통 기준입니다.\n\n'
-    text += link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 학습 수준과 확인할 결과물') + '에서 F1/F2와 T1~T6의 적용 범위를 비교한다. 이 학습 목표가 실제 서비스의 운영 조건을 모두 충족했다는 뜻은 아니다.\n\n'
-    text += link(owner, 'docs/pathways/agent-engineer.md', 'Agent Engineer에서 실습과 평가에 적용하기') + '\n' + footer(owner, owner)
-    result[owner] = text
+        text += '\n'.join('- ' + topic(owner, u) + ': ' + u['summary'] for u in units) + '\n\n'
+        text += '## 관련 기술과 원문 자료\n\n'
+        text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in q['exemplar_technology_ids']) + '\n\n'
+        text += '## 분야별로 확인할 결과물\n\n'
+        text += '아래 수준과 결과물은 각 분야의 학습 목표입니다. 실제 서비스의 운영 기준은 환경과 책임 범위에 맞게 별도로 확인합니다.\n\n'
+        text += table(['분야', '학습 수준', '확인할 결과물'], [
+            [area(owner, profile['area_id']), f'L{profile["target_depth"]}', profile['expected_artifact']]
+            for profile in data['requirement_profile'] if profile['requirement_id'] == qid]) + '\n'
+        if qid == 'Q1':
+            text += 'T5는 평가 방법을 설계하는 전문 분야이고, Q1은 각 구현에 그 평가를 적용하는 공통 기준입니다.\n\n'
+        text += link(owner, 'docs/pathways/agent-engineer.md', 'Agent Engineer에서 실습과 평가에 적용하기') + '\n'
+        text += footer(owner, 'README.md#quality')
+        result[owner] = text
 
-    for kind, folder, title, field in [('domain', 'domains', '도메인', 'domain_ids'), ('modality', 'modalities', '모달리티', 'modality_ids')]:
-        owner = 'docs/' + folder + '/README.md'
-        facets = [f for f in data['facet'] if f['kind'] == kind]
-        text = '# ' + title + '\n\n'
-        text += ('도메인은 AI를 적용하는 업무와 산업, 연구 환경이다. 같은 기술도 적용 환경에 따라 추가 지식과 제약조건이 달라진다.\n\n' if kind == 'domain' else '모달리티는 데이터의 유형과 표현 방식이다. 하나의 도메인에서 여러 모달리티를 함께 사용할 수 있다.\n\n')
-        text += ' / '.join(f'[{f["name"]}](#{facet_anchor(f["id"])})' for f in facets) + '\n\n'
-        text += '현재 연결된 학습 주제와 기술별 자료를 모았습니다. 기술의 소속 분야와 구현 선수지식은 기술별 설명에서 확인할 수 있습니다.\n\n'
-        for facet in facets:
-            text += f'<a id="{facet_anchor(facet["id"])}"></a>\n\n## {facet["name"]}\n\n'
-            tids = [t['id'] for t in data['technology'] if facet['id'] in t[field]]
-            if facet['prerequisite_technology_ids']:
-                text += '**추가 선수지식**: ' + ', '.join(technology(owner, tid) for tid in facet['prerequisite_technology_ids']) + '\n\n'
-            if tids:
-                units = units_for_technologies(data, tids)
-                if units:
-                    text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'
-                text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in tids) + '\n\n'
-            else:
-                text += '이 항목의 기술 연결과 학습 자료는 아직 제공하지 않는다.\n\n'
-        other = 'modalities' if kind == 'domain' else 'domains'
-        text += link(owner, 'docs/' + other + '/README.md', '모달리티' if kind == 'domain' else '도메인') + '는 별도의 적용 축이다.\n'
-        text += footer(owner, owner)
+    for facet in data['facet']:
+        fid = facet['id']
+        domain = facet['kind'] == 'domain'
+        folder, title, field = ('domains', '도메인', 'domain_ids') if domain else ('modalities', '모달리티', 'modality_ids')
+        owner = 'docs/' + FACET_PAGES[fid]
+        text = f'# {facet["name"]}\n\n{FACET_SCOPES[fid]}\n\n'
+        text += link(owner, 'README.md#' + folder, title) + '\n\n'
+        tids = [t['id'] for t in data['technology'] if fid in t[field]]
+        if tids or facet['prerequisite_technology_ids']:
+            text += ('적용 환경에 필요한 지식과 관련 기술을 함께 살펴봅니다.\n\n' if domain else '이 데이터 유형과 연결된 기술을 살펴봅니다. 도메인은 별도의 적용 축입니다.\n\n')
+        if facet['prerequisite_technology_ids']:
+            text += '## 추가 선수지식\n\n'
+            text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in facet['prerequisite_technology_ids']) + '\n\n'
+        if tids:
+            units = units_for_technologies(data, tids)
+            if units:
+                text += '## 설명과 실습\n\n'
+                text += '\n'.join('- ' + topic(owner, u) + ': ' + u['summary'] for u in units) + '\n\n'
+            text += '## 관련 기술과 원문 자료\n\n'
+            text += '각 기술에서 정의와 구현 선수지식, 참고 강의와 원문 자료를 볼 수 있습니다. 이 목록은 적용 분류이며 학습 순서를 뜻하지 않습니다.\n\n'
+            text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in tids) + '\n\n'
+        else:
+            text += '이 항목의 기술 연결과 학습 자료는 아직 제공하지 않는다.\n\n'
+        other = 'modalities' if domain else 'domains'
+        text += link(owner, 'README.md#' + other, '모달리티' if domain else '도메인') + '에서 다른 적용 축을 살펴볼 수 있습니다.\n'
+        text += footer(owner, 'README.md#' + folder)
         result[owner] = text
 
     owner = 'docs/pathways/README.md'
