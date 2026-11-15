@@ -2,7 +2,7 @@
 
 사용자 문제를 AI 제품으로 구체화하고, 업무 재설계와 조직 도입, 비용과 효과를 다룬다.
 
-[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t6)
+[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t6) / [Stanford 강의와 Syllabus](#courses)
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
@@ -50,6 +50,28 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 - [AI-Native Organizations](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-org)
 
 기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+
+<a id="courses"></a>
+
+## Stanford 강의와 Syllabus
+
+이 분야에 연결된 강의와 읽을 부분입니다. 강의 이름에서 선수지식과 과제, 평가 및 자료 목록을 볼 수 있습니다. 아래 연결은 강의 전체를 필수로 수강해야 한다는 뜻은 아닙니다.
+
+### [MS&E 203: Building and Evaluating AI Products](../courses/README.md#offering-stanford-mse203-2026-autumn)
+
+2026 가을 / [Syllabus와 강의계획](https://www.msande203.com/syllabus/)
+
+**함께 읽을 주제**: [문제 발견과 사용자 조사](../topics/README.md#content-discovery), [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
+
+**이 분야에서 볼 내용**: [AI Opportunity Discovery](../topics/TECHNOLOGY_CATALOG.md#tech-opportunity-discovery), [Problem Definition](../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition), [User Research](../topics/TECHNOLOGY_CATALOG.md#tech-user-research), [AI Product Engineering & Prototyping](../topics/TECHNOLOGY_CATALOG.md#tech-product-engineering), [Product Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation)
+
+### [CS 193V: Effective Vibecoding](../courses/README.md#offering-stanford-cs193v-2026-autumn)
+
+2026 가을 / [Syllabus와 강의계획](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus)
+
+**함께 읽을 주제**: [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
+
+**이 분야에서 볼 내용**: [Problem Definition](../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition), [User Research](../topics/TECHNOLOGY_CATALOG.md#tech-user-research)
 
 <details>
 <summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>

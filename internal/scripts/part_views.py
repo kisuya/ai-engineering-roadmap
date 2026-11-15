@@ -7,6 +7,7 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 from model import indexed
 from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
                              units_for_technologies, study_topic_sections)
+from course_views import track_course_list, course_guide
 
 
 FOUNDATION_PAGES = {'F0': 'ai-problem-solving.md', 'F1': 'ai-computational.md',
@@ -168,12 +169,17 @@ def part_outputs(data, table):
         result[owner] = text
 
     owner = 'docs/tracks/README.md'
-    text = '# 전문 분야\n\n분야별 주제 제목에서 개념 설명과 실습을 바로 읽을 수 있습니다. 각 분야의 전체 기술과 원문 자료는 분야 이름에서 이어집니다.\n\n'
+    text = '# 전문 분야\n\n분야별 주제에서 개념 설명과 실습을, 참고 강의에서 교수자와 선수지식, 과제 및 평가를 볼 수 있습니다. Syllabus 링크는 해당 학기의 강의계획으로 이어집니다.\n\n'
+    text += '강의는 여러 분야에 걸쳐 연결됩니다. 각 분야에 해당하는 읽을 부분은 트랙 상세와 [강의별 안내](../courses/README.md)에서 확인할 수 있습니다.\n\n'
     for aid in TRACK_DOCUMENTS:
         text += '## ' + area(owner, aid) + '\n\n' + areas[aid]['definition'] + '\n\n'
         text += '\n'.join('- ' + topic(owner, u) for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid) + '\n\n'
+        text += '**Stanford 강의와 Syllabus**\n\n' + track_course_list(data, aid)
+        text += link(owner, area_page(aid) + '#courses', '이 분야의 강의별 학습 내용') + '\n\n'
     text += link(owner, 'docs/CURRICULUM.md#framework', '트랙 사이의 기능 연결') + ' / ' + link(owner, 'docs/pathways/README.md', '여러 트랙을 조합한 역할별 과정') + '\n' + footer(owner, owner)
     result[owner] = text
+
+    result.update(course_guide(data, table, TRACK_DOCUMENTS))
 
     owner = 'docs/quality/README.md'
     text = '# 공통 품질 요건\n\n모든 분야의 구현과 운영에서 확인할 여섯 가지 기준입니다. 관련 주제에서 설명과 실습을 읽고, 각 요건에서 분야별 확인할 결과물을 볼 수 있습니다.\n\n'

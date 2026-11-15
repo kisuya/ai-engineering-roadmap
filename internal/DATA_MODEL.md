@@ -149,6 +149,10 @@ CourseCode는 `course.all_codes`로 내장 저장한다. 다대다 관계는 ID 
 
 트랙 페이지의 목표와 권장 단계 및 프로젝트는 기존 Area.learning_outline, 세부 영역은 Area.parent_id, 주제는 Content Unit에서 가져온다. 역할별 연결은 Pathway.curriculum_outline, 품질 요건은 기존 Requirement Profile을 사용한다. 단계에 포함된 기술이 뒤 단계의 기술을 requires로 참조할 때에는 필요한 최소 깊이와 해당 단계 링크를 표시한다. 분류나 권장 단계를 새로운 필수 선수관계로 저장하지 않는다. 기술 카탈로그와 주제별 본문에서 트랙 페이지로 연결하며, 기존 composition-t1부터 composition-t6까지의 anchor는 전체 학습 과정의 트랙 목록에 보존한다. 이 분리에서는 기준 데이터와 스키마를 변경하지 않는다.
 
+`docs/courses/README.md`는 학습자가 읽는 강의별 공통 안내다. Course.latest_reviewed_offering_id에 해당하는 Offering의 학기와 교수자, 공식 선수조건 및 평가 요약을 제공한다. 과제와 평가의 한국어 표시는 기록된 assessment_summary 문장 전체와 대응하는 번역으로만 처리하고, 새 문장은 원래 값을 유지한다. Syllabus와 주차표, 수강 및 프로젝트 안내는 같은 Offering.material_source_ids의 출처에서 연결한다. 고정 아카이브가 있는 CS224N은 해당 학기의 아카이브를 우선한다. 강의별 읽을 부분은 같은 offering_id의 Coverage에서 기술과 Evidence 및 Source로 이어지며, 깊이와 필수 및 선택 또는 조건부 범위, 공개 상태를 보존한다.
+
+트랙의 참고 강의 목록은 주 소속 기술이 해당 트랙에 속하고 evidence_supported이며 published인 Coverage에서 생성한다. 강의의 다른 트랙 커버리지나 단순 관련 태그, 예정 주제로 연결을 추가하지 않는다. 트랙별로는 연결된 교육 단위와 해당 분야의 기술만 안내하고 강의의 공통 선수조건 및 과제 설명은 복제하지 않는다. 다른 학기의 미검토 Offering은 안내에 복사하지 않으며, 강의 전체의 수강을 개별 기술의 requires로 만들지 않는다. 주제별 본문 끝의 강의 목록도 같은 공통 안내로 연결한다. 내부 조사 인벤토리와 근거 장부는 기존 위치에 유지한다.
+
 README와 `docs/topics/TECHNOLOGY_CATALOG.md`의 탐색 계층은 기존 Area의 parent_id와 Technology의 area_id를 따른다. 관련 분야는 related_area_ids, 별도 태그 탐색은 modality_ids와 domain_ids를 사용한다. 기술의 자료 연결은 같은 technology_id의 Coverage에서 Offering과 Evidence, Source로 이어진다. HTML anchor는 안정 ID에서 생성하고 같은 기술 카드는 한 번만 만든다.
 
 README는 전체 지도와 공통 역량 및 두 기반, 여섯 전문 분야, 품질 요건과 두 적용 축의 입구로 구성한다. 지도에서 보이는 범위를 설명 표와 긴 문장으로 반복하지 않는다. 출발점 진단과 목표 선택, 공부 방법과 실습 진행 지침을 사용하지 않는다. 역할별 편성과 모듈, 교육 깊이와 성취 수준의 상세 안내는 pathways에 둔다. 관리 정보와 조사 현황은 README에 넣지 않는다.

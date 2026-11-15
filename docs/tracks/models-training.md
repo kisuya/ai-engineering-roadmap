@@ -2,7 +2,7 @@
 
 모델 구조와 훈련 방법을 설계하고, 사전훈련과 미세조정, 정렬로 성능과 행동을 개선한다.
 
-[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t2)
+[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t2) / [Stanford 강의와 Syllabus](#courses)
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
@@ -117,6 +117,44 @@ Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으�
 - 원문 자료 예: [CME 296 2026 봄: Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf); [CME 296 2026 봄: Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) (Vision Models, 원 강의 L2 원리 설명, 필수)
 
 [이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t2-4)
+
+<a id="courses"></a>
+
+## Stanford 강의와 Syllabus
+
+이 분야에 연결된 강의와 읽을 부분입니다. 강의 이름에서 선수지식과 과제, 평가 및 자료 목록을 볼 수 있습니다. 아래 연결은 강의 전체를 필수로 수강해야 한다는 뜻은 아닙니다.
+
+### [CS 224N: Natural Language Processing with Deep Learning](../courses/README.md#offering-stanford-cs224n-2026-winter)
+
+2026 겨울 / [Syllabus와 강의계획](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+
+**함께 읽을 주제**: [토큰화와 임베딩](../topics/README.md#content-representations), [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer), [사전훈련과 최적화 실험](../topics/README.md#content-pretraining), [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning)
+
+**이 분야에서 볼 내용**: [Embeddings](../topics/TECHNOLOGY_CATALOG.md#tech-embeddings), [Transformers & Attention](../topics/TECHNOLOGY_CATALOG.md#tech-transformers), [Training Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-training-optimization), [Parameter-Efficient Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-peft), [LoRA](../topics/TECHNOLOGY_CATALOG.md#tech-lora)
+
+### [CS 336: Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring)
+
+2026 봄 / [Syllabus와 강의계획](https://cs336.stanford.edu/)
+
+**함께 읽을 주제**: [토큰화와 임베딩](../topics/README.md#content-representations), [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer), [사전훈련과 최적화 실험](../topics/README.md#content-pretraining), [Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling), [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning), [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment), [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards)
+
+**이 분야에서 볼 내용**: [Tokenization](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization), [Transformers & Attention](../topics/TECHNOLOGY_CATALOG.md#tech-transformers), [Pretraining](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining), [Training Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-training-optimization), [Scaling Laws](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws), [Fine-Tuning & Model Adaptation](../topics/TECHNOLOGY_CATALOG.md#tech-finetuning), [Supervised Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-sft), [Direct Preference Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-dpo), [Reasoning RL & GRPO](../topics/TECHNOLOGY_CATALOG.md#tech-rlvr), [Model Alignment](../topics/TECHNOLOGY_CATALOG.md#tech-model-alignment)
+
+### [CME 295: Transformers and Large Language Models](../courses/README.md#offering-stanford-cme295-2026-autumn)
+
+2026 가을 / [Syllabus와 강의계획](https://cme295.stanford.edu/syllabus/)
+
+**함께 읽을 주제**: [토큰화와 임베딩](../topics/README.md#content-representations), [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer), [사전훈련과 최적화 실험](../topics/README.md#content-pretraining), [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning), [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment), [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation)
+
+**이 분야에서 볼 내용**: [Tokenization](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization), [Embeddings](../topics/TECHNOLOGY_CATALOG.md#tech-embeddings), [Transformers & Attention](../topics/TECHNOLOGY_CATALOG.md#tech-transformers), [Neural Architectures & Mixture of Experts](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures), [Pretraining](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining), [Supervised Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-sft), [LoRA](../topics/TECHNOLOGY_CATALOG.md#tech-lora), [RLHF](../topics/TECHNOLOGY_CATALOG.md#tech-rlhf), [Direct Preference Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-dpo), [Knowledge Distillation](../topics/TECHNOLOGY_CATALOG.md#tech-distillation)
+
+### [CME 296: Diffusion and Large Vision Models](../courses/README.md#offering-stanford-cme296-2026-spring)
+
+2026 봄 / [Syllabus와 강의계획](https://cme296.stanford.edu/syllabus/)
+
+**함께 읽을 주제**: [사전훈련과 최적화 실험](../topics/README.md#content-pretraining), [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning), [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation), [Diffusion과 Flow Matching](../topics/README.md#content-diffusion-flow), [Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal)
+
+**이 분야에서 볼 내용**: [Training Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-training-optimization), [Fine-Tuning & Model Adaptation](../topics/TECHNOLOGY_CATALOG.md#tech-finetuning), [Supervised Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-sft), [LoRA](../topics/TECHNOLOGY_CATALOG.md#tech-lora), [Knowledge Distillation](../topics/TECHNOLOGY_CATALOG.md#tech-distillation), [Diffusion & Score-Based Models](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion), [Flow Matching](../topics/TECHNOLOGY_CATALOG.md#tech-flow-matching), [Vision Models](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models), [Multimodal Models](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models)
 
 <details>
 <summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>

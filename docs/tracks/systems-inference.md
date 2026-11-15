@@ -2,7 +2,7 @@
 
 모델의 훈련과 추론을 실행하는 시스템을 구축하고, 성능과 자원 사용, 운영 안정성을 개선한다.
 
-[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t3)
+[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t3) / [Stanford 강의와 Syllabus](#courses)
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
@@ -83,6 +83,36 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 - [Inference Cost Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-inference-economics)
 
 기술별 설명에서 정의와 연결된 자료를 확인할 수 있습니다.
+
+<a id="courses"></a>
+
+## Stanford 강의와 Syllabus
+
+이 분야에 연결된 강의와 읽을 부분입니다. 강의 이름에서 선수지식과 과제, 평가 및 자료 목록을 볼 수 있습니다. 아래 연결은 강의 전체를 필수로 수강해야 한다는 뜻은 아닙니다.
+
+### [CS 336: Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring)
+
+2026 봄 / [Syllabus와 강의계획](https://cs336.stanford.edu/)
+
+**함께 읽을 주제**: [GPU 계산, 커널과 성능 측정](../topics/README.md#content-gpu-kernels), [분산 훈련과 체크포인트](../topics/README.md#content-distributed-training)
+
+**이 분야에서 볼 내용**: [Distributed Training Systems](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-training), [Training Checkpointing & Recovery](../topics/TECHNOLOGY_CATALOG.md#tech-training-checkpointing), [GPU Kernels](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels), [Triton Programming](../topics/TECHNOLOGY_CATALOG.md#tech-triton), [Performance Profiling & Benchmarking](../topics/TECHNOLOGY_CATALOG.md#tech-profiling)
+
+### [CME 295: Transformers and Large Language Models](../courses/README.md#offering-stanford-cme295-2026-autumn)
+
+2026 가을 / [Syllabus와 강의계획](https://cme295.stanford.edu/syllabus/)
+
+**함께 읽을 주제**: [GPU 계산, 커널과 성능 측정](../topics/README.md#content-gpu-kernels), [분산 훈련과 체크포인트](../topics/README.md#content-distributed-training), [모델 서빙, Prefill/Decode와 KV Cache](../topics/README.md#content-serving-cache), [Speculative Decoding의 후보와 검증](../topics/README.md#content-speculative-decoding)
+
+**이 분야에서 볼 내용**: [Distributed Training Systems](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-training), [Training Checkpointing & Recovery](../topics/TECHNOLOGY_CATALOG.md#tech-training-checkpointing), [KV Cache Management](../topics/TECHNOLOGY_CATALOG.md#tech-kv-cache), [Speculative Decoding](../topics/TECHNOLOGY_CATALOG.md#tech-speculative-decoding), [GPU Kernels](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels)
+
+### [CS 349E: Efficient ML Inference at Scale](../courses/README.md#offering-stanford-cs349e-2026-autumn)
+
+2026 가을 / [Syllabus와 강의계획](https://cs349e.github.io/)
+
+**함께 읽을 주제**: [GPU 계산, 커널과 성능 측정](../topics/README.md#content-gpu-kernels), [모델 서빙, Prefill/Decode와 KV Cache](../topics/README.md#content-serving-cache), [Speculative Decoding의 후보와 검증](../topics/README.md#content-speculative-decoding), [양자화와 컴파일러](../topics/README.md#content-quantization-compilers)
+
+**이 분야에서 볼 내용**: [GPU & Parallel Computing](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-computing), [Model Serving](../topics/TECHNOLOGY_CATALOG.md#tech-model-serving), [Distributed Inference](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-inference), [Prefill, Decode & Disaggregation](../topics/TECHNOLOGY_CATALOG.md#tech-prefill-decode), [KV Cache Management](../topics/TECHNOLOGY_CATALOG.md#tech-kv-cache), [Speculative Decoding](../topics/TECHNOLOGY_CATALOG.md#tech-speculative-decoding), [Quantization](../topics/TECHNOLOGY_CATALOG.md#tech-quantization), [GPU Kernels](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels), [AI Compilers](../topics/TECHNOLOGY_CATALOG.md#tech-ai-compilers)
 
 <details>
 <summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>

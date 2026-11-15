@@ -2,7 +2,7 @@
 
 AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, 지식 표현을 설계한다.
 
-[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t1)
+[전체 학습 과정](../CURRICULUM.md#tracks) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t1) / [Stanford 강의와 Syllabus](#courses)
 
 주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
 
@@ -57,6 +57,36 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 - 원문 자료 예: [CS 224V 2026 가을: Lecture 6: Graphs and Tables, PDF 2, 3, 4, 5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) (Knowledge Graphs, 원 강의 L2 원리 설명, 필수)
 
 [이 영역의 기술과 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-t1-3)
+
+<a id="courses"></a>
+
+## Stanford 강의와 Syllabus
+
+이 분야에 연결된 강의와 읽을 부분입니다. 강의 이름에서 선수지식과 과제, 평가 및 자료 목록을 볼 수 있습니다. 아래 연결은 강의 전체를 필수로 수강해야 한다는 뜻은 아닙니다.
+
+### [CS 336: Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring)
+
+2026 봄 / [Syllabus와 강의계획](https://cs336.stanford.edu/)
+
+**함께 읽을 주제**: [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data)
+
+**이 분야에서 볼 내용**: [Data Collection & Processing](../topics/TECHNOLOGY_CATALOG.md#tech-data-collection), [Data Curation & Filtering](../topics/TECHNOLOGY_CATALOG.md#tech-data-curation), [Deduplication](../topics/TECHNOLOGY_CATALOG.md#tech-deduplication), [Data Engineering & Pipelines](../topics/TECHNOLOGY_CATALOG.md#tech-data-pipelines)
+
+### [CS 329Z: Engineering AI Agents](../courses/README.md#offering-stanford-cs329z-2026-autumn)
+
+2026 가을 / [Syllabus와 강의계획](https://cs329z.stanford.edu/)
+
+**함께 읽을 주제**: [검색 인덱스와 순위화](../topics/README.md#content-retrieval-ranking)
+
+**이 분야에서 볼 내용**: [Information Retrieval](../topics/TECHNOLOGY_CATALOG.md#tech-information-retrieval), [Search Ranking & Reranking](../topics/TECHNOLOGY_CATALOG.md#tech-ranking)
+
+### [CS 224V: Agentic AI](../courses/README.md#offering-stanford-cs224v-2026-autumn)
+
+2026 가을 / [Syllabus와 강의계획](https://web.stanford.edu/class/cs224v/schedule.html)
+
+**함께 읽을 주제**: [구조 지식과 지식 그래프](../topics/README.md#content-knowledge-graphs)
+
+**이 분야에서 볼 내용**: [Knowledge Graphs](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-graphs)
 
 <details>
 <summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>

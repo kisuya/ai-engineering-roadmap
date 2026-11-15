@@ -2,11 +2,11 @@
 from collections import defaultdict
 from html import escape
 import unicodedata
-from urllib.parse import urlsplit, urlunsplit
 
 from model import indexed
 from roadmap_views import (overview_asset_path, overview_svg, roadmap_readme,
                            track_connections_svg, track_technology_svg, track_prerequisites)
+from course_views import readable_source_url, course_material_url, track_course_section, offering_anchor
 
 
 def area_anchor(area_id):
@@ -46,28 +46,6 @@ def content_link(unit, prefix='learning/CONTENTS.md'):
 def units_for_technologies(data, technology_ids):
     targets = set(technology_ids)
     return [unit for unit in data.get('content_unit', []) if targets.intersection(unit['technology_ids'])]
-
-
-def readable_source_url(url):
-    """Show the same pinned GitHub PDF through its repository reader."""
-    parsed = urlsplit(url)
-    parts = parsed.path.split('/', 4)
-    if parsed.hostname == 'raw.githubusercontent.com' and parsed.path.endswith('.pdf') and len(parts) == 5:
-        _, owner, repository, revision, filename = parts
-        return urlunsplit(('https', 'github.com', f'/{owner}/{repository}/blob/{revision}/{filename}',
-                           parsed.query, parsed.fragment))
-    return url
-
-
-def course_material_url(offering, sources, evidence):
-    source_ids = list(dict.fromkeys(offering['material_source_ids'] +
-                                   [evidence[eid]['source_id'] for eid in offering['evidence_ids']]))
-    materials = [sources[sid] for sid in source_ids]
-    pages = [s for s in materials if s['kind'] in {'institutional_course', 'course_staff_site', 'faculty_site'}]
-    archives = [s for s in pages if '/archive/' in s['url'] and not s['url'].endswith('.pdf')]
-    if pages or materials:
-        return readable_source_url((archives or pages or materials)[0]['url'])
-    return None
 
 
 def preview_coverage(data, unit):
@@ -154,9 +132,11 @@ def track_curricula(data, table):
         children = [a for a in data['area'] if a['parent_id'] == aid]
         text = f'# {aid} {area["name"]}\n\n{area["definition"]}\n\n'
         text += ('[전체 학습 과정](../CURRICULUM.md#tracks) / '
-                 f'[세부 영역과 기술](../TECHNOLOGY_CATALOG.md#{area_anchor(aid)})\n\n')
+                 f'[세부 영역과 기술](../TECHNOLOGY_CATALOG.md#{area_anchor(aid)}) / '
+                 '[Stanford 강의와 Syllabus](#courses)\n\n')
         text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
         text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
+        text += track_course_section(data, aid)
         text += '<details>\n<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>\n\n'
         text += '## 학습 목표\n\n' + outline['goal'] + '\n\n'
         text += '<a id="technology-map"></a>\n\n## 세부 기술 지도\n\n'
@@ -812,7 +792,7 @@ def content_library(data, table):
         selected = [u for u in units if any(coverage[cid]['offering_id'] == oid for cid in u['coverage_ids'])]
         if not selected:
             continue
-        first = course_link(oid) + '<br>' + course['catalog_title']
+        first = f'[{source_label(oid)}](../courses/README.md#{offering_anchor(oid)})' + '<br>' + course['catalog_title']
         second = ', '.join(content_link(u, '') for u in selected)
         rows.append([first, second])
     text += table(['참고 강의와 자료 학기', '함께 공부할 주제'], rows) + '\n'
