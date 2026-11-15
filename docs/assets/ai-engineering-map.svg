@@ -39,7 +39,8 @@
 <text x="760" y="936" font-size="32" class="main" text-anchor="start">T6 AI Product &amp; Transformation</text>
 <text x="760" y="990" font-size="22" class="muted" text-anchor="start">AI Product Builder / AX Leader</text>
 <rect x="64" y="1036" width="1312" height="188" rx="20" fill="#f7f9fa" stroke="#dfe5e8"/>
-<text x="90" y="1077" font-size="27" class="main" text-anchor="start">목표 과업과 책임에 맞춰 적용하는 공통 품질 요건</text>
+<text x="90" y="1077" font-size="27" class="main" text-anchor="start">Q 공통 엔지니어링 요건</text>
+<text x="1350" y="1077" font-size="22" class="muted" text-anchor="end">각 전문 트랙의 과업과 책임에 맞춰 적용</text>
 <text x="90" y="1127" font-size="22" class="" text-anchor="start">Q1 Evaluation &amp; Reliability</text>
 <text x="517" y="1127" font-size="22" class="" text-anchor="start">Q2 Security &amp; Identity</text>
 <text x="944" y="1127" font-size="22" class="" text-anchor="start">Q3 Observability &amp; Operations</text>

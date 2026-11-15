@@ -228,7 +228,7 @@ def education_outputs(data, table):
                    '한 번의 P2 과업 수행을 다른 역량의 P2나 P3~P5로 확대하지 않는다.\n\n')
     instructor += '**완료 조건**\n\n' + '\n'.join('- ' + s for s in design['completion_criteria']) + '\n\n'
     instructor += '**보충과 재평가**\n\n' + '\n'.join('- ' + s for s in design['feedback_and_remediation']) + '\n\n'
-    instructor += '## 과업에 맞춘 공통 품질 책임\n\n'
+    instructor += '## 과업에 맞춘 공통 엔지니어링 책임\n\n'
     instructor += table(['요구', '이 모듈의 행동'], [[q['requirement_id'], q['action']] for q in design['q_applications']])
     instructor += ('\nQ1~Q6는 목표 과업에서 책임질 수준까지 적용한다. F0의 검증과 책임 수행, '
                    'F2의 소프트웨어 검증, 전문 트랙의 운영 검증은 각각 과업과 깊이를 정한다.\n\n')

@@ -143,7 +143,7 @@ def part_outputs(data, table):
         units = [u for u in data['content_unit'] if u['primary_area_id'].split('.')[0] == aid]
         text += '\n## 개념과 실습\n\n' + (', '.join(topic(owner, u) for u in units) if units else '이 기반의 공통 학습 본문은 아직 제공하지 않는다. 각 기술의 참고 자료를 확인할 수 있다.') + '\n\n'
         text += '## 통합 프로젝트\n\n' + outline['capstone'] + '\n\n'
-        text += '</details>\n\n' + link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 품질 요건과 결과물') + '\n' + footer(owner, 'docs/foundations/README.md')
+        text += '</details>\n\n' + link(owner, 'docs/REQUIREMENT_PROFILES.md', '분야별 엔지니어링 요건과 결과물') + '\n' + footer(owner, 'docs/foundations/README.md')
         result[owner] = text
 
     result.update(course_guide(data, table, TRACK_DOCUMENTS))
@@ -152,7 +152,7 @@ def part_outputs(data, table):
         qid = q['id']
         owner = 'docs/' + QUALITY_PAGES[qid]
         text = f'# {qid} {q["name"]}\n\n{q["definition"]}\n\n'
-        text += link(owner, 'README.md#quality', 'Q 공통 품질 요건') + '\n\n'
+        text += link(owner, 'README.md#quality', 'Q 공통 엔지니어링 요건') + '\n\n'
         text += '## 설명과 실습\n\n'
         units = units_for_technologies(data, q['exemplar_technology_ids'])
         text += '\n'.join('- ' + topic(owner, u) + ': ' + u['summary'] for u in units) + '\n\n'
@@ -229,6 +229,6 @@ def part_outputs(data, table):
                 if blocks[kind]:
                     text += '**' + label + '**: ' + ', '.join(topic(owner, u) for u in blocks[kind]) + '\n\n'
         text += '## 통합 프로젝트\n\n' + outline['capstone_goal'] + '\n\n**품질과 운영의 책임**: ' + outline['q_responsibility'] + '\n\n'
-        text += link(owner, 'docs/quality/README.md', 'Q 공통 품질 요건') + '\n' + footer(owner, 'docs/pathways/README.md')
+        text += link(owner, 'docs/quality/README.md', 'Q 공통 엔지니어링 요건') + '\n' + footer(owner, 'docs/pathways/README.md')
         result[owner] = text
     return result

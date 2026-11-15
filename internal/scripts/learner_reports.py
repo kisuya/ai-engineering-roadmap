@@ -332,7 +332,8 @@ def curriculum_map_svg(data):
         role=areas[aid].get('learning_outline',{}).get('role','')
         text(x+26,y+106,role,22,'muted')
     rect(64,1036,1312,188,'#f7f9fa','#dfe5e8')
-    text(90,1077,'목표 과업과 책임에 맞춰 적용하는 공통 품질 요건',27,'main')
+    text(90,1077,'Q 공통 엔지니어링 요건',27,'main')
+    text(1350,1077,'각 전문 트랙의 과업과 책임에 맞춰 적용',22,'muted','end')
     for i,q in enumerate(data['requirement']):
         x=90+(i%3)*427;y=1127+(i//3)*51
         text(x,y,f'{q["id"]} {q["name"]}',22)
@@ -532,7 +533,7 @@ def navigation_outputs(data, table):
                 text += '**연습 목표 (L3 구현)**: ' + comp['observable_outcome'] + '\n\n'
                 text += '**완성할 결과물**: ' + comp['assessment_artifact'] + '\n\n'
                 if comp['requirement_ids']:
-                    text += '**공통 품질 요건**: ' + ', '.join(
+                    text += '**공통 엔지니어링 요건**: ' + ', '.join(
                         f'[{qid}](REQUIREMENT_PROFILES.md#requirement-{qid.lower()})'
                         for qid in comp['requirement_ids']) + '\n\n'
             if modules_by_tech[tid]:

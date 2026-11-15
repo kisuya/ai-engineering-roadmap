@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1392" viewBox="0 0 1600 1392" role="img" aria-labelledby="title desc">
 <title id="title">AI Education Roadmap: 전체 구조</title>
-<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, Q1부터 Q6까지 공통 품질 요건, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>
+<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, Q1부터 Q6까지를 담은 하나의 공통 엔지니어링 영역, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>
 <rect width="1600" height="1392" fill="#ffffff"/>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#202a34}.muted{fill:#596777}.heading{font-weight:650}.structure{fill:none;stroke:#263f56;stroke-width:3.5}a:hover rect{fill:#4d6f94;fill-opacity:.08}</style>
 <text x="56" y="50" font-size="38" class="heading" text-anchor="start">AI Education Roadmap</text>
-<text x="1544" y="50" font-size="24" class="muted" text-anchor="end">기반 → 전문 트랙 → 품질 요건 → 적용 확장</text>
+<text x="1544" y="50" font-size="24" class="muted" text-anchor="end">기반 → 전문 트랙 → 공통 요건 → 적용 확장</text>
 <g>
 <rect x="56" y="76" width="1488" height="56" rx="12" fill="#edf3f5" stroke="none"/>
 <text x="78" y="112" font-size="24" class="heading" text-anchor="start">F0 공통 역량</text>
@@ -94,34 +94,47 @@
 </g>
 <path d="M800 994 V1036" class="structure"/>
 <polygon fill="#263f56" points="800,1036 794,1025 806,1025"/>
-<g id="layer-quality">
-<rect x="56" y="1042" width="1488" height="142" rx="12" fill="#f8f7f2" stroke="none"/>
-<text x="78" y="1080" font-size="28" class="heading" text-anchor="start">Q1~Q6 공통 품질 요건</text>
-<text x="1522" y="1080" font-size="24" class="muted" text-anchor="end">각 트랙의 구현과 운영에 결합</text>
+<g id="layer-quality" data-area-kind="shared-engineering-requirements">
+<rect x="56" y="1042" width="1488" height="142" rx="12" fill="#f8f7f2" stroke="#d8d0b7"/>
+<text x="78" y="1080" font-size="28" class="heading" text-anchor="start">Q 공통 엔지니어링 요건</text>
+<text x="1522" y="1080" font-size="24" class="muted" text-anchor="end">모든 전문 트랙에 함께 적용</text>
+<path d="M78 1095 H1522" fill="none" stroke="#d8d0b7"/>
+<g data-requirement-id="Q1">
 <g>
 <text x="78" y="1123" font-size="24" class="" text-anchor="start">Q1 평가와 신뢰성</text>
 </g>
 <a href="../quality/evaluation-reliability.md" xlink:href="../quality/evaluation-reliability.md" aria-label="Evaluation &amp; Reliability"><rect x="74" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+</g>
+<g data-requirement-id="Q2">
 <g>
 <text x="570" y="1123" font-size="24" class="" text-anchor="start">Q2 보안과 신원</text>
 </g>
 <a href="../quality/security-identity.md" xlink:href="../quality/security-identity.md" aria-label="Security &amp; Identity"><rect x="566" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+</g>
+<g data-requirement-id="Q3">
 <g>
 <text x="1062" y="1123" font-size="24" class="" text-anchor="start">Q3 관측과 운영</text>
 </g>
 <a href="../quality/observability-operations.md" xlink:href="../quality/observability-operations.md" aria-label="Observability &amp; Operations"><rect x="1058" y="1097" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+</g>
+<g data-requirement-id="Q4">
 <g>
 <text x="78" y="1159" font-size="24" class="" text-anchor="start">Q4 데이터 거버넌스</text>
 </g>
 <a href="../quality/data-governance.md" xlink:href="../quality/data-governance.md" aria-label="Data Governance"><rect x="74" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+</g>
+<g data-requirement-id="Q5">
 <g>
 <text x="570" y="1159" font-size="24" class="" text-anchor="start">Q5 경제성</text>
 </g>
 <a href="../quality/ai-economics.md" xlink:href="../quality/ai-economics.md" aria-label="AI Economics"><rect x="566" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+</g>
+<g data-requirement-id="Q6">
 <g>
 <text x="1062" y="1159" font-size="24" class="" text-anchor="start">Q6 사람과 AI의 운영</text>
 </g>
 <a href="../quality/human-ai-operations.md" xlink:href="../quality/human-ai-operations.md" aria-label="Human-AI Operations"><rect x="1058" y="1133" width="476" height="34" fill="#ffffff" fill-opacity="0" pointer-events="all"/></a>
+</g>
 </g>
 <path d="M800 1184 V1210 H422 V1240" class="structure"/>
 <polygon fill="#263f56" points="422,1240 416,1229 428,1229"/>

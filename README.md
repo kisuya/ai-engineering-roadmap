@@ -12,7 +12,7 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 ## 전체 지도
 
-![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축](docs/assets/learning-roadmap-88d475957df1.svg)
+![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 엔지니어링 요건과 두 적용 축](docs/assets/learning-roadmap-9ee2005376fa.svg)
 
 <a id="connections"></a>
 
@@ -51,16 +51,16 @@ F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반�
 
 <a id="quality"></a>
 
-### Q 공통 품질 요건
+### Q 공통 엔지니어링 요건
 
-각 분야의 구현과 운영에 적용하는 공통 기준입니다.
-
-- [Q1 Evaluation & Reliability](docs/quality/evaluation-reliability.md): 성능과 품질 측정, 회귀 검사와 수용 기준
-- [Q2 Security & Identity](docs/quality/security-identity.md): 신원과 권한, 비신뢰 입력과 도구 실행 경계
-- [Q3 Observability & Operations](docs/quality/observability-operations.md): 실행 추적, 장애 대응과 재시도, 복구
-- [Q4 Data Governance](docs/quality/data-governance.md): 데이터 원천과 접근, 보존과 삭제, 감사
-- [Q5 AI Economics](docs/quality/ai-economics.md): 토큰과 GPU, 요청 비용 및 사업 가치
-- [Q6 Human-AI Operations](docs/quality/human-ai-operations.md): 사람의 승인과 이관, 책임과 업무 변경
+> 각 트랙의 설계와 구현, 운영에 함께 적용합니다.
+>
+> - [Q1 Evaluation & Reliability](docs/quality/evaluation-reliability.md): 성능과 품질 측정, 회귀 검사와 수용 기준
+> - [Q2 Security & Identity](docs/quality/security-identity.md): 신원과 권한, 비신뢰 입력과 도구 실행 경계
+> - [Q3 Observability & Operations](docs/quality/observability-operations.md): 실행 추적, 장애 대응과 재시도, 복구
+> - [Q4 Data Governance](docs/quality/data-governance.md): 데이터 원천과 접근, 보존과 삭제, 감사
+> - [Q5 AI Economics](docs/quality/ai-economics.md): 토큰과 GPU, 요청 비용 및 사업 가치
+> - [Q6 Human-AI Operations](docs/quality/human-ai-operations.md): 사람의 승인과 이관, 책임과 업무 변경
 
 <a id="domains"></a>
 

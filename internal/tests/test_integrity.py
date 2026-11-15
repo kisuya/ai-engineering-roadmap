@@ -74,6 +74,18 @@ class IntegrityTests(unittest.TestCase):
             self.assertEqual(len(nodes), len(expected))
             self.assertFalse(any('data-relation' in el.attrib for el in svg.iter()))
 
+    def test_shared_engineering_requirements_stay_in_one_container_after_tracks(self):
+        root = ElementTree.fromstring(learning_roadmap_svg(self.data))
+        layers = [el for el in root if el.attrib.get('id', '').startswith('layer-')]
+        self.assertEqual([el.attrib['id'] for el in layers],
+                         ['layer-foundations', 'layer-tracks', 'layer-quality', 'layer-application-axes'])
+        common = [el for el in layers if el.attrib.get('data-area-kind') == 'shared-engineering-requirements']
+        self.assertEqual(len(common), 1)
+        children = [el.attrib['data-requirement-id'] for el in common[0]
+                    if 'data-requirement-id' in el.attrib]
+        self.assertEqual(children, [q['id'] for q in self.data['requirement']])
+        self.assertEqual(sum(el.tag.endswith('}rect') for el in common[0]), 1)
+
     def test_prerequisite_view_does_not_infer_from_taxonomy_or_recommendations(self):
         rows = track_prerequisites(self.data, 'T4')
         pairs = {(d['source_id'], d['target_id'], d['minimum_depth']) for d in rows}

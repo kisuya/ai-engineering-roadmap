@@ -236,7 +236,7 @@ def roadmap_readme(data, table):
     text += '- [기술별 참고](docs/topics/TECHNOLOGY_CATALOG.md): 기술의 정의와 분류, 구현 선수지식과 참고 강의\n\n'
     text += '<a id="fields"></a>\n\n## 전체 지도\n\n'
     asset_path = overview_asset_path(data)
-    text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축]({asset_path})\n\n'
+    text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 엔지니어링 요건과 두 적용 축]({asset_path})\n\n'
     text += '<a id="connections"></a>\n\n## 트랙 사이의 연결\n\n'
     text += '![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)\n\n'
     text += '화살표는 자료와 기능이 전달되는 방향입니다. 수강 순서나 필수 선수관계를 뜻하지 않습니다. 모델 API와 검색 자료를 쓰는 앱은 사전훈련 구현 없이도 만들 수 있습니다.\n\n'
@@ -257,8 +257,8 @@ def roadmap_readme(data, table):
     ]
     for aid, filename, scope in entries:
         text += f'- [{aid} {areas[aid]["name"]}](docs/tracks/{filename}): {scope}\n'
-    text += '\n<a id="quality"></a>\n\n### Q 공통 품질 요건\n\n'
-    text += '각 분야의 구현과 운영에 적용하는 공통 기준입니다.\n\n'
+    text += '\n<a id="quality"></a>\n\n### Q 공통 엔지니어링 요건\n\n'
+    text += '> 각 트랙의 설계와 구현, 운영에 함께 적용합니다.\n>\n'
     requirement_scopes = {
         'Q1': '성능과 품질 측정, 회귀 검사와 수용 기준',
         'Q2': '신원과 권한, 비신뢰 입력과 도구 실행 경계',
@@ -269,7 +269,7 @@ def roadmap_readme(data, table):
     }
     for requirement in data['requirement']:
         qid = requirement['id']
-        text += f'- [{qid} {requirement["name"]}](docs/{QUALITY_PAGES[qid]}): {requirement_scopes[qid]}\n'
+        text += f'> - [{qid} {requirement["name"]}](docs/{QUALITY_PAGES[qid]}): {requirement_scopes[qid]}\n'
     for kind, folder, title, description, field in [
         ('domain', 'domains', '도메인', 'AI를 적용하는 업무와 산업, 연구 환경입니다.', 'domain_ids'),
         ('modality', 'modalities', '모달리티', 'AI가 다루는 데이터의 유형과 표현 방식입니다.', 'modality_ids'),
@@ -290,7 +290,7 @@ def overview_svg(data):
     pieces = [
         '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1392" viewBox="0 0 1600 1392" role="img" aria-labelledby="title desc">',
         '<title id="title">AI Education Roadmap: 전체 구조</title>',
-        '<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, Q1부터 Q6까지 공통 품질 요건, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>',
+        '<desc id="desc">F1과 F2의 동등한 기반, T1부터 T6까지 나란한 여섯 전문 트랙, Q1부터 Q6까지를 담은 하나의 공통 엔지니어링 영역, 도메인과 모달리티의 두 독립 적용 축을 순서대로 배치한다. 트랙 블록은 분야의 범위를 설명하며 세부 기술의 선수관계나 트랙 간 수강 순서를 표시하지 않는다.</desc>',
         '<rect width="1600" height="1392" fill="#ffffff"/>',
         '<style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#202a34}.muted{fill:#596777}.heading{font-weight:650}.structure{fill:none;stroke:#263f56;stroke-width:3.5}a:hover rect{fill:#4d6f94;fill-opacity:.08}</style>',
     ]
@@ -339,7 +339,7 @@ def overview_svg(data):
         pieces.append(f'<polygon fill="#263f56" points="{x},{y} {x-6},{y-11} {x+6},{y-11}"/>')
 
     text(56, 50, 'AI Education Roadmap', 38, 'heading')
-    text(1544, 50, '기반 → 전문 트랙 → 품질 요건 → 적용 확장', 24, 'muted', 'end')
+    text(1544, 50, '기반 → 전문 트랙 → 공통 요건 → 적용 확장', 24, 'muted', 'end')
     link('../foundations/ai-problem-solving.md')
     rect(56, 76, 1488, 56, '#edf3f5')
     text(78, 112, 'F0 공통 역량', 24, 'heading')
@@ -376,16 +376,19 @@ def overview_svg(data):
     pieces.append('</g>')
     arrow('M800 994 V1036', 800, 1036)
 
-    pieces.append('<g id="layer-quality">')
-    rect(56, 1042, 1488, 142, '#f8f7f2')
-    text(78, 1080, 'Q1~Q6 공통 품질 요건', 28, 'heading')
-    text(1522, 1080, '각 트랙의 구현과 운영에 결합', 24, 'muted', 'end')
+    pieces.append('<g id="layer-quality" data-area-kind="shared-engineering-requirements">')
+    rect(56, 1042, 1488, 142, '#f8f7f2', '#d8d0b7')
+    text(78, 1080, 'Q 공통 엔지니어링 요건', 28, 'heading')
+    text(1522, 1080, '모든 전문 트랙에 함께 적용', 24, 'muted', 'end')
+    pieces.append('<path d="M78 1095 H1522" fill="none" stroke="#d8d0b7"/>')
     labels = ['평가와 신뢰성', '보안과 신원', '관측과 운영', '데이터 거버넌스', '경제성', '사람과 AI의 운영']
     for i, requirement in enumerate(data['requirement']):
         x, y = 78+(i % 3)*492, 1123+(i // 3)*36
+        pieces.append(f'<g data-requirement-id="{requirement["id"]}">')
         link('../' + QUALITY_PAGES[requirement['id']])
         text(x, y, requirement['id']+' '+labels[i], 24)
         end_link(x-4, y-26, 476, 34, requirement['name'])
+        pieces.append('</g>')
     pieces.append('</g>')
     arrow('M800 1184 V1210 H422 V1240', 422, 1240)
     arrow('M800 1210 H1178 V1240', 1178, 1240)
