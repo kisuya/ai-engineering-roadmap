@@ -14,15 +14,11 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 ![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축](docs/assets/learning-roadmap-88d475957df1.svg)
 
-[지도 크게 보기](docs/assets/learning-roadmap-88d475957df1.svg)
-
 <a id="connections"></a>
 
 ## 트랙 사이의 연결
 
 ![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)
-
-[연결 지도 크게 보기](docs/assets/track-connections.svg)
 
 화살표는 자료와 기능이 전달되는 방향입니다. 수강 순서나 필수 선수관계를 뜻하지 않습니다. 모델 API와 검색 자료를 쓰는 앱은 사전훈련 구현 없이도 만들 수 있습니다.
 

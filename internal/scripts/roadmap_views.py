@@ -237,10 +237,8 @@ def roadmap_readme(data, table):
     text += '<a id="fields"></a>\n\n## 전체 지도\n\n'
     asset_path = overview_asset_path(data)
     text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축]({asset_path})\n\n'
-    text += f'[지도 크게 보기]({asset_path})\n\n'
     text += '<a id="connections"></a>\n\n## 트랙 사이의 연결\n\n'
     text += '![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)\n\n'
-    text += '[연결 지도 크게 보기](docs/assets/track-connections.svg)\n\n'
     text += '화살표는 자료와 기능이 전달되는 방향입니다. 수강 순서나 필수 선수관계를 뜻하지 않습니다. 모델 API와 검색 자료를 쓰는 앱은 사전훈련 구현 없이도 만들 수 있습니다.\n\n'
     text += '<a id="parts"></a>\n\n## 분야별 학습\n\n'
     text += '<a id="foundations"></a>\n\n### F 공통 역량과 기반\n\n'
