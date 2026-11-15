@@ -179,6 +179,7 @@ def part_outputs(data, table):
     owner = 'docs/quality/README.md'
     text = '# 공통 품질 요건\n\n모든 분야의 구현과 운영에서 확인할 여섯 가지 기준입니다. 관련 주제에서 설명과 실습을 읽고, 각 요건에서 분야별 확인할 결과물을 볼 수 있습니다.\n\n'
     for q in data['requirement']:
+        text += f'<a id="requirement-{q["id"].lower()}"></a>\n\n'
         text += '## ' + link(owner, 'docs/REQUIREMENT_PROFILES.md#requirement-' + q['id'].lower(), q['id'] + ' ' + q['name']) + '\n\n' + q['definition'] + '\n\n'
         units = units_for_technologies(data, q['exemplar_technology_ids'])
         text += '\n'.join('- ' + topic(owner, u) for u in units) + '\n\n'

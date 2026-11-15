@@ -193,11 +193,12 @@ def roadmap_readme(data, table):
     text += f'![AI 교육의 전체 구조: 두 기반, 여섯 전문 분야, 공통 품질 요건과 두 적용 축]({asset_path})\n\n'
     text += f'[지도 크게 보기]({asset_path})\n\n'
     text += '<a id="parts"></a>\n\n## 분야별 학습\n\n'
-    text += '### [공통 역량과 기반](docs/foundations/README.md)\n\n'
-    text += '공통 역량인 [AI 문제 해결과 판단 (F0)](docs/foundations/ai-problem-solving.md)을 바탕으로 두 기반을 함께 다룹니다.\n\n'
-    text += '- [AI와 계산의 기반 (F1)](docs/foundations/ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
-    text += '- [소프트웨어 엔지니어링 (F2)](docs/foundations/software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증\n\n'
-    text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n### 전문 트랙\n\n'
+    text += '### [F 공통 역량과 기반](docs/foundations/README.md)\n\n'
+    text += 'F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반입니다.\n\n'
+    text += '- [F0 AI 문제 해결과 판단](docs/foundations/ai-problem-solving.md): 문제 정의, 근거 확인과 결과 검증\n'
+    text += '- [F1 AI와 계산의 기반](docs/foundations/ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
+    text += '- [F2 소프트웨어 엔지니어링](docs/foundations/software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증\n\n'
+    text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n### T 전문 트랙\n\n'
     entries = [
         ('T1', 'data-knowledge.md', '데이터 준비, 저장과 검색'),
         ('T2', 'models-training.md', '모델 구조, 사전훈련과 미세조정'),
@@ -208,11 +209,50 @@ def roadmap_readme(data, table):
     ]
     for aid, filename, scope in entries:
         text += f'- [{aid} {areas[aid]["name"]}](docs/tracks/{filename}): {scope}\n'
-    text += '\n### [공통 품질 요건](docs/quality/README.md)\n\n'
-    text += '평가와 신뢰성, 보안, 관측과 운영, 데이터 거버넌스, 경제성, 사람과 AI의 운영을 모든 분야에 적용합니다.\n\n'
-    text += '### 적용 분야와 데이터 유형\n\n'
-    text += '- [도메인](docs/domains/README.md): 기업 업무, 소프트웨어, 의료와 로보틱스 등 적용 환경과 추가 선수지식\n'
-    text += '- [모달리티](docs/modalities/README.md): Language, Vision, Video, Audio, Multimodal, Graph, Spatial\n\n'
+    text += '\n### [Q 공통 품질 요건](docs/quality/README.md)\n\n'
+    text += '각 분야의 구현과 운영에 적용하는 공통 기준입니다.\n\n'
+    requirement_scopes = {
+        'Q1': '성능과 품질 측정, 회귀 검사와 수용 기준',
+        'Q2': '신원과 권한, 비신뢰 입력과 도구 실행 경계',
+        'Q3': '실행 추적, 장애 대응과 재시도, 복구',
+        'Q4': '데이터 원천과 접근, 보존과 삭제, 감사',
+        'Q5': '토큰과 GPU, 요청 비용 및 사업 가치',
+        'Q6': '사람의 승인과 이관, 책임과 업무 변경',
+    }
+    for requirement in data['requirement']:
+        qid = requirement['id']
+        text += f'- [{qid} {requirement["name"]}](docs/quality/README.md#requirement-{qid.lower()}): {requirement_scopes[qid]}\n'
+    facet_scopes = {
+        'dom.software': 'AI를 활용한 소프트웨어 개발과 Coding Agent',
+        'dom.enterprise': '기업의 AI 도입과 업무 및 조직 전환',
+        'dom.healthcare': '의료 적용의 임상 맥락과 제약조건',
+        'dom.science': '과학 연구에서의 AI 활용',
+        'dom.robotics': '물리 시스템의 동역학과 제어',
+        'dom.education': '교육과 학습 지원에서의 AI 활용',
+        'dom.finance': '금융 업무에서의 AI 활용',
+        'dom.legal': '법률 업무에서의 AI 활용',
+        'dom.manufacturing': '제조 현장에서의 AI 활용',
+        'dom.other': '그 밖의 산업별 AI 적용',
+        'mod.language': '텍스트와 언어의 표현 및 처리',
+        'mod.vision': '이미지의 표현과 인식, 생성',
+        'mod.video': '영상의 시간적 변화와 생성',
+        'mod.audio': '음성과 오디오의 표현 및 처리',
+        'mod.multimodal': '여러 데이터 유형의 결합과 정렬',
+        'mod.graph': '개체와 관계, 그래프 기반 지식 표현',
+        'mod.spatial': '공간과 물리 환경, 관측과 행동',
+    }
+    for kind, folder, title, description, field in [
+        ('domain', 'domains', '도메인', 'AI를 적용하는 업무와 산업, 연구 환경입니다.', 'domain_ids'),
+        ('modality', 'modalities', '모달리티', 'AI가 다루는 데이터의 유형과 표현 방식입니다.', 'modality_ids'),
+    ]:
+        text += f'\n### [{title}](docs/{folder}/README.md)\n\n{description}\n\n'
+        for facet in [f for f in data['facet'] if f['kind'] == kind]:
+            fid = facet['id']
+            scope = facet_scopes[fid]
+            if not facet['prerequisite_technology_ids'] and not any(fid in t[field] for t in data['technology']):
+                scope += ' (학습 자료 미제공)'
+            text += f'- [{facet["name"]}](docs/{folder}/README.md#facet-{fid.replace(".", "-")}): {scope}\n'
+    text += '\n'
     text += '<a id="connections"></a>\n\n'
     text += '[분야 사이의 연결](docs/CURRICULUM.md#framework)과 각 기술의 선수지식은 별도로 확인할 수 있습니다.\n'
     return text
