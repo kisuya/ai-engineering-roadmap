@@ -108,20 +108,6 @@ def published_track_courses(data, aid):
         grouped, key=lambda oid: (order[offerings[oid]['course_id']], offerings[oid]['year'], oid))]
 
 
-def track_course_list(data, aid, guide_path='../courses/README.md'):
-    courses = indexed(data, 'course')
-    lines = []
-    for offering, _ in published_track_courses(data, aid):
-        course = courses[offering['course_id']]
-        label = course['canonical_code'] + ': ' + course['catalog_title']
-        line = f'- [{label}]({guide_path}#{offering_anchor(offering["id"])}), {offering_term(offering)}'
-        url = syllabus_url(data, offering)
-        if url:
-            line += f'. [Syllabus와 강의계획]({url})'
-        lines.append(line)
-    return '\n'.join(lines) + '\n\n'
-
-
 def track_course_section(data, aid, guide_path='../courses/README.md', topic_path='../learning/CONTENTS.md',
                          catalog_path='../TECHNOLOGY_CATALOG.md'):
     courses, technologies = indexed(data, 'course'), indexed(data, 'technology')

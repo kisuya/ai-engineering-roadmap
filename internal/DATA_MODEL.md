@@ -244,4 +244,4 @@ Study Step은 area_id, order, name, summary, content_unit_ids와 topics를 갖�
 
 각 topic에는 안정 ID와 이름, technology_ids 및 source_refs를 둔다. source_ref는 같은 Offering의 verified Evidence를 참조하며 명시된 강의 날짜 scheduled_for와 목차 등재 또는 예정 상태 availability를 보존한다. 강의 식별용 카탈로그나 논문 목록만으로 세부 항목을 만들지 않는다. 목차의 명시 여부를 확인한 새 Evidence의 지원 깊이는 L1이며 기존 Coverage에 L2/L3 판정을 추가하거나 필수 과제를 추론하지 않는다.
 
-분야별 입구에서는 Step과 세부 항목을 먼저 보여주고 상세의 안정 anchor로 연결한다. 상세는 전체 분류를 별도로 안내한 뒤 각 Step의 기술, 기존 설명과 실습, 해당 학기의 원문 위치를 보여준다. Step의 순서는 requires나 recommended_before에 복사하지 않는다. 같은 학기의 교수자와 선수조건 및 과제 설명은 기존 강의 안내에 유지한다.
+전문 분야 README는 여섯 트랙의 이름과 짧은 소개, 상세 문서 링크만 보여준다. 개별 트랙 문서에서 Step과 세부 항목, 전체 분류와 기존 설명 및 실습, 해당 학기의 원문 위치를 제공한다. Step의 순서는 requires나 recommended_before에 복사하지 않는다. 같은 학기의 교수자와 선수조건 및 과제 설명은 기존 강의 안내에 유지한다.

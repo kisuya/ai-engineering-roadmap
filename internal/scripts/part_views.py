@@ -6,8 +6,8 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
 from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
-                             units_for_technologies, study_topic_sections, study_steps_index)
-from course_views import track_course_list, course_guide
+                             units_for_technologies, study_topic_sections)
+from course_views import course_guide
 
 
 FOUNDATION_PAGES = {'F0': 'ai-problem-solving.md', 'F1': 'ai-computational.md',
@@ -169,15 +169,11 @@ def part_outputs(data, table):
         result[owner] = text
 
     owner = 'docs/tracks/README.md'
-    text = '# 전문 분야\n\n여섯 분야에서 공부할 내용을 Step별로 정리했습니다. 각 항목을 열면 관련 기술과 설명, 실습 및 강의자료를 볼 수 있습니다.\n\n'
-    text += ' / '.join(f'[{aid} {areas[aid]["name"]}](#track-{aid.lower()})' for aid in TRACK_DOCUMENTS) + '\n\n'
+    text = '# 전문 분야\n\n각 트랙을 열면 학습 단계와 세부 주제, 설명과 실습, 강의자료를 볼 수 있습니다.\n\n'
     for aid in TRACK_DOCUMENTS:
         text += f'<a id="track-{aid.lower()}"></a>\n\n'
         text += '## ' + area(owner, aid) + '\n\n' + areas[aid]['definition'] + '\n\n'
-        text += study_steps_index(data, aid, TRACK_DOCUMENTS[aid].split('/')[-1])
-        text += link(owner, area_page(aid) + '#courses', '이 분야의 참고 강의와 Syllabus') + '\n\n'
-        text += '<details>\n<summary>Stanford 강의 목록</summary>\n\n' + track_course_list(data, aid) + '</details>\n\n'
-    text += link(owner, 'docs/CURRICULUM.md#framework', '트랙 사이의 기능 연결') + ' / ' + link(owner, 'docs/pathways/README.md', '여러 트랙을 조합한 역할별 과정') + '\n' + footer(owner, owner)
+    text += footer(owner, owner)
     result[owner] = text
 
     result.update(course_guide(data, table, TRACK_DOCUMENTS))

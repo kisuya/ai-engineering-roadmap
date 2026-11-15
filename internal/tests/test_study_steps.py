@@ -20,16 +20,20 @@ class StudyStepTests(unittest.TestCase):
     def errors(self, data):
         return validate_education(data, {k: indexed(data, k) for k in data if isinstance(data[k], list)})
 
-    def test_all_track_topics_are_visible_and_link_to_their_specific_detail(self):
+    def test_entrance_lists_tracks_and_detail_keeps_all_study_topics(self):
         entrance = self.rendered['docs/tracks/README.md']
+        self.assertNotIn('Step ', entrance)
+        self.assertNotIn('#topic-', entrance)
+        self.assertNotIn('#study-', entrance)
+        for path in TRACK_DOCUMENTS.values():
+            self.assertIn('(' + path.split('/')[-1] + ')', entrance)
         for step in self.data['study_step']:
             if step['area_id'] not in TRACK_DOCUMENTS:
                 continue
             visible = self.rendered['docs/' + TRACK_DOCUMENTS[step['area_id']]].split('<details>', 1)[0]
             for topic in step['topics']:
                 anchor = topic['id'].replace('.', '-')
-                self.assertIn(topic['name'], entrance)
-                self.assertIn('#' + anchor, entrance)
+                self.assertIn(topic['name'], visible)
                 self.assertIn(f'id="{anchor}"', visible)
             self.assertIn('Step ' + str(step['order']) + '. ' + step['name'], visible)
 

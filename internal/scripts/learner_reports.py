@@ -123,18 +123,6 @@ def scheduled_topic(topic):
     return all(source['availability'] == 'scheduled' for source in topic['source_refs'])
 
 
-def study_steps_index(data, aid, path):
-    text = ''
-    for step in study_steps_for(data, aid):
-        anchor = step['id'].replace('.', '-')
-        text += f'### [Step {step["order"]}. {step["name"]}]({path}#{anchor})\n\n'
-        for topic in step['topics']:
-            pending = ' (예정 강의 주제)' if scheduled_topic(topic) else ''
-            text += f'- [{topic["name"]}]({path}#{topic["id"].replace(".", "-")}){pending}\n'
-        text += '\n'
-    return text
-
-
 def study_steps_detail(data, aid, content_path, catalog_path):
     areas, technologies = indexed(data, 'area'), indexed(data, 'technology')
     units, evidence = indexed(data, 'content_unit'), indexed(data, 'evidence')

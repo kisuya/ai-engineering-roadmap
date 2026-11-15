@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from build_reports import outputs
 from course_views import offering_anchor, published_track_courses, syllabus_url, prerequisite_text
 from model import indexed, load_dataset
+from learner_reports import TRACK_DOCUMENTS
 
 
 class CourseNavigationTests(unittest.TestCase):
@@ -18,10 +19,11 @@ class CourseNavigationTests(unittest.TestCase):
 
     def test_every_reviewed_offering_has_one_shared_guide_and_keeps_its_term(self):
         guide = self.rendered['docs/courses/README.md']
+        track_details = '\n'.join(self.rendered['docs/' + path] for path in TRACK_DOCUMENTS.values())
         for course in self.data['course']:
             oid = course['latest_reviewed_offering_id']
             self.assertEqual(guide.count(f'id="{offering_anchor(oid)}"'), 1)
-            self.assertIn('../courses/README.md#' + offering_anchor(oid), self.rendered['docs/tracks/README.md'])
+            self.assertIn('../courses/README.md#' + offering_anchor(oid), track_details)
         for offering in self.data['offering']:
             if offering['materials_status'] == 'not_reviewed':
                 self.assertNotIn(offering_anchor(offering['id']), guide)
