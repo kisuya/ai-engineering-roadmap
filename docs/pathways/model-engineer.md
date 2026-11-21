@@ -1,8 +1,6 @@
 # Model Engineer
 
-모델 훈련 코드, baseline 비교와 오류 분석을 갖춘 실험
-
-이 페이지는 학습 주제와 프로젝트 개요를 제공한다. 단계별 세부 실습과 평가 안내는 아직 포함하지 않는다.
+P4에서는 모델 훈련 실험을 재현하고, P5에서는 독립적으로 세운 개선 가설을 검증한다.
 
 | 구성 | 연결되는 분야 |
 | --- | --- |
@@ -10,7 +8,49 @@
 | 핵심 트랙 | [T2 Models & Training](../tracks/T2-models-training.md) |
 | 함께 쓰는 분야 | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T3 AI Systems & Inference](../tracks/T3-systems-inference.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) |
 
-## 학습 흐름과 주제
+<a id="completion"></a>
+
+## 수준별 필수 실습과 수료 기준
+
+데이터와 설정, 모델 또는 사람에게 받은 도움을 기록한다. P5는 P4의 재현 조건도 충족해야 한다. 같은 기록을 다시 제출할 필요는 없다.
+
+<a id="finish-p4"></a>
+
+### P4 비교 가능한 모델 훈련 실험 재현하기
+
+**필수 실습**
+
+1. 소형 모델 하나와 작은 데이터셋을 고른다. 훈련 및 평가 분할을 저장하고 중복을 점검한다.
+2. 지표를 먼저 정해 baseline을 훈련한다. 같은 분할과 예산에서 설정 하나를 바꿔 다시 훈련하고 실패 표본을 분류한다.
+
+**혼자 수행할 과제**  빈 작업 폴더에서 저장한 설정으로 실험을 재실행한다. 새 평가 표본에서 오차가 커진 조건을 찾아 어떤 결론까지 유지되는지 설명한다.
+
+**제출물**  훈련 코드와 실행 명령, 데이터 분할 및 버전, seed와 예산, 비교표, 오류 분석
+
+**수료 기준**
+
+- 다른 사람이 두 실험을 재실행하고 사전에 정한 허용 범위 안에서 결과를 확인할 수 있다.
+- 평가 데이터가 훈련에 섞이지 않았음을 보이고, 비교 조건과 결과 변동을 설명한다.
+
+<a id="finish-p5"></a>
+
+### P5 독립적인 개선 가설 검증하기
+
+**필수 실습**
+
+1. P4에서 재현한 실험의 실패 유형 하나를 고른다. 개선 가설과 비교군, 기각 조건을 결과를 보기 전에 기록한다.
+2. 비교 예산을 맞추고 가설에 해당하는 요소를 바꾼다. 다른 seed 또는 표본에서도 효과가 남는지 검사한다.
+
+**혼자 수행할 과제**  새 평가 집합에서 결과를 확인하고 개선이 관찰되지 않은 경우까지 포함해 가설의 지지 여부와 다음 검증을 혼자 판단한다.
+
+**제출물**  사전 가설과 기각 조건, baseline 및 변경 실험, 반복 결과, 반례와 한계
+
+**수료 기준**
+
+- 가설이 어떤 비교로 반증될 수 있는지 설명한다. 성능 향상 자체는 통과 조건이 아니다.
+- 반복 결과의 변동과 실패 사례를 근거로 주장 범위를 정하고 다른 설명 하나를 검토한다.
+
+## 실습에 쓰는 학습 주제
 
 ### 1. 계산과 모델의 기반
 
@@ -28,13 +68,15 @@
 
 ### 4. 사전훈련과 규모 실험
 
-**핵심 학습**: [사전훈련과 최적화 실험](../topics/README.md#content-pretraining), [Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling)
+**핵심 학습**: [사전훈련과 최적화 실험](../topics/README.md#content-pretraining)
+
+**선택 심화**: [Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling)
 
 ### 5. 적응과 정렬
 
-**핵심 학습**: [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning), [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment), [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards)
+**핵심 학습**: [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning)
 
-**선택 심화**: [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation)
+**선택 심화**: [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment), [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards), [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation)
 
 ### 6. 실행과 확장
 
@@ -42,7 +84,9 @@
 
 ### 7. 평가와 개선
 
-**핵심 학습**: [평가 목적, Benchmark와 측정 타당성](../topics/README.md#content-validity), [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging), [신뢰도, 분포 변화와 지속 평가](../topics/README.md#content-reliability)
+**핵심 학습**: [평가 목적, Benchmark와 측정 타당성](../topics/README.md#content-validity), [신뢰도, 분포 변화와 지속 평가](../topics/README.md#content-reliability)
+
+**선택 심화**: [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
 
 ### 8. 선택 심화
 
@@ -50,7 +94,7 @@
 
 ## 통합 프로젝트
 
-모델 훈련 코드, baseline 비교와 오류 분석을 갖춘 실험
+재현 가능한 훈련 실험과 독립 연구 가설 검증
 
 **품질과 운영의 책임**: 훈련 데이터와 실험, 평가의 재현성과 한계를 검증한다.
 

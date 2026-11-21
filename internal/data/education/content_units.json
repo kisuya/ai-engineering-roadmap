@@ -176,8 +176,8 @@
   },
   {
     "id": "content.specification",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-22",
     "name": "요구사항과 AI 개발의 수용 조건",
     "primary_area_id": "F2.3",
     "technology_ids": [
@@ -250,8 +250,8 @@
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 2,
-        "stage": "작은 구현과 가설 검토",
+        "stage_order": 4,
+        "stage": "P3 프로토타입과 요구 변경",
         "use": "supplement",
         "selection": "도구 활용과 수용 조건, 결과 확인 부분",
         "module_ids": []
@@ -364,8 +364,8 @@
   },
   {
     "id": "content.verification-delivery",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "상태, 보안과 배포 결과 검증",
     "primary_area_id": "F2.6",
     "technology_ids": [
@@ -450,8 +450,8 @@
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 2,
-        "stage": "작은 구현과 가설 검토",
+        "stage_order": 4,
+        "stage": "P3 프로토타입과 요구 변경",
         "use": "supplement",
         "selection": "도구 활용과 수용 조건, 결과 확인 부분",
         "module_ids": []
@@ -618,8 +618,8 @@
   },
   {
     "id": "content.knowledge-graphs",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-22",
     "name": "구조 지식과 지식 그래프",
     "primary_area_id": "T1.3",
     "technology_ids": [
@@ -677,8 +677,8 @@
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 2,
-        "stage": "작은 구현과 가설 검토",
+        "stage_order": 4,
+        "stage": "P3 프로토타입과 요구 변경",
         "use": "supplement",
         "selection": "업무 지식의 구조와 출처",
         "module_ids": []
@@ -927,8 +927,8 @@
   },
   {
     "id": "content.scaling",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "Scaling Laws와 자원 배분 실험",
     "primary_area_id": "T2.2",
     "technology_ids": [
@@ -979,7 +979,7 @@
         "pathway_id": "pathway.model-engineer",
         "stage_order": 4,
         "stage": "사전훈련과 규모 실험",
-        "use": "core",
+        "use": "elective",
         "selection": "연결한 원문 범위의 원리와 실험 선택",
         "module_ids": []
       }
@@ -1080,8 +1080,8 @@
   },
   {
     "id": "content.preference-alignment",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-22",
     "name": "선호 데이터와 모델 정렬",
     "primary_area_id": "T2.3",
     "technology_ids": [
@@ -1139,7 +1139,7 @@
         "pathway_id": "pathway.model-engineer",
         "stage_order": 5,
         "stage": "적응과 정렬",
-        "use": "core",
+        "use": "elective",
         "selection": "연결한 원문 범위의 원리와 실험 선택",
         "module_ids": []
       }
@@ -1153,8 +1153,8 @@
   },
   {
     "id": "content.verifiable-rewards",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "검증 가능한 보상과 GRPO",
     "primary_area_id": "T2.3",
     "technology_ids": [
@@ -1206,7 +1206,7 @@
         "pathway_id": "pathway.model-engineer",
         "stage_order": 5,
         "stage": "적응과 정렬",
-        "use": "core",
+        "use": "elective",
         "selection": "연결한 원문 범위의 원리와 실험 선택",
         "module_ids": []
       }
@@ -1423,8 +1423,8 @@
   },
   {
     "id": "content.gpu-kernels",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "GPU 계산, 커널과 성능 측정",
     "primary_area_id": "T3.3",
     "technology_ids": [
@@ -1481,10 +1481,10 @@
     "placements": [
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 2,
-        "stage": "계산과 훈련 시스템",
-        "use": "core",
-        "selection": "원리와 측정, 구현 근거가 있는 부분의 실습",
+        "stage_order": 4,
+        "stage": "병목에 따른 선택 심화",
+        "use": "elective",
+        "selection": "실측한 병목 또는 훈련 인프라 과업에 맞춰 선택",
         "module_ids": []
       },
       {
@@ -1505,8 +1505,8 @@
   },
   {
     "id": "content.distributed-training",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "분산 훈련과 체크포인트",
     "primary_area_id": "T3.1",
     "technology_ids": [
@@ -1562,10 +1562,10 @@
     "placements": [
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 2,
-        "stage": "계산과 훈련 시스템",
-        "use": "core",
-        "selection": "원리와 측정, 구현 근거가 있는 부분의 실습",
+        "stage_order": 4,
+        "stage": "병목에 따른 선택 심화",
+        "use": "elective",
+        "selection": "실측한 병목 또는 훈련 인프라 과업에 맞춰 선택",
         "module_ids": []
       },
       {
@@ -1586,8 +1586,8 @@
   },
   {
     "id": "content.serving-cache",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "모델 서빙, Prefill/Decode와 KV Cache",
     "primary_area_id": "T3.2",
     "technology_ids": [
@@ -1647,10 +1647,10 @@
     "placements": [
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 3,
-        "stage": "추론 서빙과 최적화",
+        "stage_order": 2,
+        "stage": "기본 서비스와 부하 측정",
         "use": "core",
-        "selection": "원리와 측정, 구현 근거가 있는 부분의 실습",
+        "selection": "고정 요청으로 측정할 지연, 처리량과 캐시 조건",
         "module_ids": []
       }
     ],
@@ -1663,8 +1663,8 @@
   },
   {
     "id": "content.speculative-decoding",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-22",
     "name": "Speculative Decoding의 후보와 검증",
     "primary_area_id": "T3.2",
     "technology_ids": [
@@ -1715,10 +1715,10 @@
     "placements": [
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 3,
-        "stage": "추론 서빙과 최적화",
-        "use": "core",
-        "selection": "원리와 측정, 구현 근거가 있는 부분의 실습",
+        "stage_order": 4,
+        "stage": "병목에 따른 선택 심화",
+        "use": "elective",
+        "selection": "실측한 병목 또는 훈련 인프라 과업에 맞춰 선택",
         "module_ids": []
       }
     ],
@@ -1731,8 +1731,8 @@
   },
   {
     "id": "content.quantization-compilers",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-22",
     "name": "양자화와 컴파일러",
     "primary_area_id": "T3.3",
     "technology_ids": [
@@ -1783,10 +1783,10 @@
     "placements": [
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 3,
-        "stage": "추론 서빙과 최적화",
-        "use": "core",
-        "selection": "원리와 측정, 구현 근거가 있는 부분의 실습",
+        "stage_order": 4,
+        "stage": "병목에 따른 선택 심화",
+        "use": "elective",
+        "selection": "실측한 병목 또는 훈련 인프라 과업에 맞춰 선택",
         "module_ids": []
       }
     ],
@@ -1799,8 +1799,8 @@
   },
   {
     "id": "content.api-context",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "모델 API, 문맥과 구조화 출력",
     "primary_area_id": "T4.1",
     "technology_ids": [
@@ -1870,8 +1870,8 @@
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 2,
-        "stage": "작은 구현과 가설 검토",
+        "stage_order": 4,
+        "stage": "P3 프로토타입과 요구 변경",
         "use": "supplement",
         "selection": "개념과 입출력 계약, 사용자 결과 확인 부분",
         "module_ids": []
@@ -1886,8 +1886,8 @@
   },
   {
     "id": "content.rag",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "검색 근거와 RAG 응답",
     "primary_area_id": "T4.2",
     "technology_ids": [
@@ -1971,8 +1971,8 @@
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 2,
-        "stage": "작은 구현과 가설 검토",
+        "stage_order": 4,
+        "stage": "P3 프로토타입과 요구 변경",
         "use": "supplement",
         "selection": "개념과 입출력 계약, 사용자 결과 확인 부분",
         "module_ids": []
@@ -2461,7 +2461,7 @@
   },
   {
     "id": "content.validity",
-    "version": 2,
+    "version": 3,
     "updated_at": "2026-11-22",
     "name": "평가 목적, Benchmark와 측정 타당성",
     "primary_area_id": "T5.1",
@@ -2536,16 +2536,16 @@
       },
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 4,
-        "stage": "품질과 운영 조건 검토",
+        "stage_order": 3,
+        "stage": "장애 복구와 운영 판단",
         "use": "core",
         "selection": "실행 품질과 변화, 보안 경계의 평가",
         "module_ids": []
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 3,
-        "stage": "사용자 결과와 효과 평가",
+        "stage_order": 2,
+        "stage": "P2 업무 결과 비교",
         "use": "core",
         "selection": "평가 기준과 실제 작업 결과의 검증",
         "module_ids": []
@@ -2627,8 +2627,8 @@
   },
   {
     "id": "content.judging",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "모델 평가, LLM Judge와 사람의 판정",
     "primary_area_id": "T5.2",
     "technology_ids": [
@@ -2721,16 +2721,16 @@
         "pathway_id": "pathway.model-engineer",
         "stage_order": 7,
         "stage": "평가와 개선",
-        "use": "core",
+        "use": "elective",
         "selection": "모델 비교와 측정의 해석",
         "module_ids": []
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 3,
-        "stage": "사용자 결과와 효과 평가",
-        "use": "core",
-        "selection": "평가 기준과 실제 작업 결과의 검증",
+        "stage_order": 2,
+        "stage": "P2 업무 결과 비교",
+        "use": "elective",
+        "selection": "반복적인 응답 채점이 필요한 과업에서 사람과 Judge의 판정을 비교",
         "module_ids": []
       }
     ],
@@ -2819,8 +2819,8 @@
   },
   {
     "id": "content.reliability",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "신뢰도, 분포 변화와 지속 평가",
     "primary_area_id": "T5.3",
     "technology_ids": [
@@ -2884,16 +2884,16 @@
       },
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 4,
-        "stage": "품질과 운영 조건 검토",
+        "stage_order": 3,
+        "stage": "장애 복구와 운영 판단",
         "use": "core",
         "selection": "실행 품질과 변화, 보안 경계의 평가",
         "module_ids": []
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 4,
-        "stage": "도입 조건과 책임 검토",
+        "stage_order": 3,
+        "stage": "P2 사용 범위와 책임 판단",
         "use": "supplement",
         "selection": "관측 범위와 정보 제공 및 판단 책임",
         "module_ids": []
@@ -2908,8 +2908,8 @@
   },
   {
     "id": "content.security",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-22",
     "name": "보안 평가, Prompt Injection과 개인정보",
     "primary_area_id": "T5.3",
     "technology_ids": [
@@ -2974,16 +2974,16 @@
       },
       {
         "pathway_id": "pathway.ai-platform-engineer",
-        "stage_order": 4,
-        "stage": "품질과 운영 조건 검토",
+        "stage_order": 3,
+        "stage": "장애 복구와 운영 판단",
         "use": "core",
         "selection": "실행 품질과 변화, 보안 경계의 평가",
         "module_ids": []
       },
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 4,
-        "stage": "도입 조건과 책임 검토",
+        "stage_order": 3,
+        "stage": "P2 사용 범위와 책임 판단",
         "use": "supplement",
         "selection": "관측 범위와 정보 제공 및 판단 책임",
         "module_ids": []
@@ -2998,8 +2998,8 @@
   },
   {
     "id": "content.discovery",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "name": "문제 발견과 사용자 조사",
     "primary_area_id": "T6.1",
     "technology_ids": [
@@ -3053,7 +3053,7 @@
       {
         "pathway_id": "pathway.applied-ai-ax",
         "stage_order": 1,
-        "stage": "문제와 사용자",
+        "stage": "P2 업무와 수작업 기준",
         "use": "core",
         "selection": "관측과 가설, 구현 및 효과 검증",
         "module_ids": []
@@ -3068,8 +3068,8 @@
   },
   {
     "id": "content.product",
-    "version": 2,
-    "updated_at": "2026-11-15",
+    "version": 3,
+    "updated_at": "2026-11-22",
     "name": "프로토타입, 제품 효과와 출시 판단",
     "primary_area_id": "T6.2",
     "technology_ids": [
@@ -3123,8 +3123,8 @@
     "placements": [
       {
         "pathway_id": "pathway.applied-ai-ax",
-        "stage_order": 2,
-        "stage": "작은 구현과 가설 검토",
+        "stage_order": 4,
+        "stage": "P3 프로토타입과 요구 변경",
         "use": "core",
         "selection": "관측과 가설, 구현 및 효과 검증",
         "module_ids": []

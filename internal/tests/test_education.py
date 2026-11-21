@@ -43,6 +43,11 @@ class EducationTests(unittest.TestCase):
     def test_no_real_attainment_is_invented(self):
         self.assertEqual(self.data['learner_evidence'], [])
 
+    def test_one_completion_task_for_each_target_level(self):
+        role = next(p for p in self.data['pathway'] if p['id'] == 'pathway.applied-ai-ax')
+        role['completion_by_level'][1]['proficiency_id'] = 'P2'
+        self.assertRejected('completion criteria must cover each target level once')
+
     def test_planned_topic_cannot_become_confirmed_content(self):
         unit = next(u for u in self.data['content_unit'] if u['pending_coverage_ids'])
         unit['coverage_ids'].append(unit['pending_coverage_ids'].pop())

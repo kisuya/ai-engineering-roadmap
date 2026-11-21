@@ -2,7 +2,7 @@
 
 각 주제의 원리와 예제를 읽고, 실습과 확인 질문으로 이해한 내용을 점검한다. 기술의 분류와 선수관계는 [분야별 상세](TECHNOLOGY_CATALOG.md), 과정별 학습 흐름은 [학습 과정](../pathways/README.md)에서 볼 수 있다.
 
-실습은 참고 자료를 바탕으로 만든 연습문제다. 원 강의의 공식 과제와는 구분하며 실행용 코드와 환경 설정은 아직 제공하지 않는다. 예제의 결과는 실제 실행 기록이 아닌 확인할 기준이다.
+실습은 참고 자료를 바탕으로 만든 연습문제다. 원 강의의 공식 과제와는 구분하며 각 주제의 예제에는 직접 확인할 기준을 적었다. 코드로 연습할 때는 [문서 도우미 파일럿](../pathways/f2-t4-pilot.md)의 합성 문서와 모의 API를 사용할 수 있다.
 
 <a id="contents"></a>
 
@@ -257,7 +257,7 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 | [Agent Engineer](../pathways/agent-engineer.md)<br>개발과 모델의 기반 / 기초 보충<br>[개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry) | 기존 개발 도구 활용과 결과 검증 |
 | [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>작은 구현과 가설 검토 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -453,7 +453,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 | [Agent Engineer](../pathways/agent-engineer.md)<br>개발과 모델의 기반 / 기초 보충<br>[개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry) | 기존 개발 도구 활용과 결과 검증 |
 | [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>작은 구현과 가설 검토 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -698,7 +698,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer](../pathways/agent-engineer.md)<br>선택 심화 | 구조 지식을 사용하는 지식 앱 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>작은 구현과 가설 검토 / 함께 살펴보기 | 업무 지식의 구조와 출처 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 업무 지식의 구조와 출처 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1038,7 +1038,7 @@ Scaling Law는 정해진 조건에서 관측한 경향을 모델링한다. 작�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>사전훈련과 규모 실험 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer](../pathways/model-engineer.md)<br>사전훈련과 규모 실험 / 선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1213,7 +1213,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1292,7 +1292,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1619,7 +1619,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>계산과 훈련 시스템 / 핵심 학습 | 원리와 측정, 구현 근거가 있는 부분의 실습 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
 | [Model Engineer](../pathways/model-engineer.md)<br>실행과 확장 / 함께 살펴보기 | 훈련 병목과 분산 실행 |
 
 <details>
@@ -1708,7 +1708,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>계산과 훈련 시스템 / 핵심 학습 | 원리와 측정, 구현 근거가 있는 부분의 실습 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
 | [Model Engineer](../pathways/model-engineer.md)<br>실행과 확장 / 함께 살펴보기 | 훈련 병목과 분산 실행 |
 
 <details>
@@ -1805,7 +1805,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>추론 서빙과 최적화 / 핵심 학습 | 원리와 측정, 구현 근거가 있는 부분의 실습 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기본 서비스와 부하 측정 / 핵심 학습 | 고정 요청으로 측정할 지연, 처리량과 캐시 조건 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1899,7 +1899,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>추론 서빙과 최적화 / 핵심 학습 | 원리와 측정, 구현 근거가 있는 부분의 실습 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1978,7 +1978,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>추론 서빙과 최적화 / 핵심 학습 | 원리와 측정, 구현 근거가 있는 부분의 실습 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2071,7 +2071,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer](../pathways/agent-engineer.md)<br>모델 API와 문맥 / 핵심 학습<br>[모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 원리와 해당 기능의 구현 및 실패 검사 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>작은 구현과 가설 검토 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2184,7 +2184,7 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer](../pathways/agent-engineer.md)<br>검색과 지식, 상태 / 핵심 학습<br>[검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 원리와 해당 기능의 구현 및 실패 검사 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>작은 구현과 가설 검토 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2857,8 +2857,8 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 | --- | --- |
 | [Agent Engineer](../pathways/agent-engineer.md)<br>평가와 품질 확인 / 함께 살펴보기<br>[평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance) | 평가 목적과 과업의 대표성 |
 | [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 핵심 학습 | 모델 비교와 측정의 해석 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>품질과 운영 조건 검토 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>사용자 결과와 효과 평가 / 핵심 학습 | 평가 기준과 실제 작업 결과의 검증 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 핵심 학습 | 평가 기준과 실제 작업 결과의 검증 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3047,8 +3047,8 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer](../pathways/agent-engineer.md)<br>평가와 품질 확인 / 핵심 학습<br>[평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 에이전트의 성공 조건과 실패, 판정 검증 |
-| [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 핵심 학습 | 모델 비교와 측정의 해석 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>사용자 결과와 효과 평가 / 핵심 학습 | 평가 기준과 실제 작업 결과의 검증 |
+| [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 선택 심화 | 모델 비교와 측정의 해석 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 선택 심화 | 반복적인 응답 채점이 필요한 과업에서 사람과 Judge의 판정을 비교 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3240,8 +3240,8 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 핵심 학습 | 모델 비교와 측정의 해석 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>품질과 운영 조건 검토 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>도입 조건과 책임 검토 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 사용 범위와 책임 판단 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3332,8 +3332,8 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer](../pathways/agent-engineer.md)<br>평가와 품질 확인 / 핵심 학습<br>[평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 에이전트의 성공 조건과 실패, 판정 검증 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>품질과 운영 조건 검토 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>도입 조건과 책임 검토 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
+| [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 사용 범위와 책임 판단 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3415,7 +3415,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>문제와 사용자 / 핵심 학습 | 관측과 가설, 구현 및 효과 검증 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무와 수작업 기준 / 핵심 학습 | 관측과 가설, 구현 및 효과 검증 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3500,7 +3500,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>작은 구현과 가설 검토 / 핵심 학습 | 관측과 가설, 구현 및 효과 검증 |
+| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 핵심 학습 | 관측과 가설, 구현 및 효과 검증 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>

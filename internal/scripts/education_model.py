@@ -124,6 +124,10 @@ def validate_education(data, by_kind):
                 errors.append(f"{pathway['id']}: primary curriculum areas must be tracks")
         if outline['detail_status'] == 'module_guide_available' and not pathway['module_ids']:
             errors.append(f"{pathway['id']}: module guide availability needs concrete modules")
+        if outline['detail_status'] != 'outline_only' or pathway.get('completion_by_level'):
+            levels = [task['proficiency_id'] for task in pathway.get('completion_by_level', [])]
+            if sorted(levels) != sorted(outline['target_proficiency_ids']):
+                errors.append(f"{pathway['id']}: completion criteria must cover each target level once")
 
     designs = {}
     for module in data['module']:

@@ -35,6 +35,20 @@ def content_link(unit, prefix='learning/CONTENTS.md'):
     return f'[{unit["name"]}]({prefix}#{unit["id"].replace(".", "-")})'
 
 
+def pathway_assessments(pathway):
+    text = '<a id="completion"></a>\n\n## 수준별 필수 실습과 수료 기준\n\n'
+    text += ' '.join(pathway['completion_criteria']) + '\n\n'
+    for task in pathway['completion_by_level']:
+        level = task['proficiency_id']
+        text += f'<a id="finish-{level.lower()}"></a>\n\n### {level} {task["title"]}\n\n'
+        text += '**필수 실습**\n\n'
+        text += '\n'.join(f'{i}. {step}' for i, step in enumerate(task['practice_steps'], 1))
+        text += '\n\n**혼자 수행할 과제**  ' + task['independent_task'] + '\n\n'
+        text += '**제출물**  ' + task['artifact'] + '\n\n**수료 기준**\n\n'
+        text += '\n'.join('- ' + criterion for criterion in task['criteria']) + '\n\n'
+    return text
+
+
 def units_for_technologies(data, technology_ids):
     targets = set(technology_ids)
     return [unit for unit in data.get('content_unit', []) if targets.intersection(unit['technology_ids'])]
@@ -326,6 +340,7 @@ def track_curricula(data, table):
                  '[Stanford 강의와 Syllabus](#courses)\n\n')
         if aid == 'T4':
             text += '각 영역에서 기술 개요와 실습, 해당 주제를 다루는 강의자료를 볼 수 있습니다.\n\n'
+            text += '[F2에서 만든 테스트로 문서 검색과 응답 검증 실습하기](../pathways/f2-t4-pilot.md)\n\n'
         else:
             text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
         text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
@@ -697,11 +712,10 @@ def learner_outputs(data, table):
     g = pathway['learner_guidance']
     guide += f'{pathway["expected_outcome"]}\n\n'
     guide += f'**대상**: {pathway["audience"]}. **통합 과제**: {g["project_title"]}.\n\n{g["project_brief"]}\n\n'
+    guide += '[첫 파일럿 실습과 시작 코드](../pathways/f2-t4-pilot.md) / [P4 필수 실습과 수료 기준](#finish-p4)\n\n'
     guide += '## 이 안내를 사용하는 방법\n\n'
     guide += '\n'.join('- ' + rule for rule in g['study_rules']) + '\n\n'
-    guide += ('**기본 실습**은 참고 강의의 과제를 바탕으로 만들었고 **확장 실습**은 실패와 운영 조건을 더 연습하는 과제다. '
-              '아래 목표와 평가 기준은 이 과정의 학습 목표이며 원 강의의 수료 조건과는 다르다. '
-              '실행용 코드와 환경 설정은 아직 제공하지 않는다.\n\n')
+    guide += '모듈의 필수 실습은 이 과정에서 제출할 과제다. 각 과제에 참고 강의를 각색했는지, 이 과정을 위해 설계했는지 표시했다. 시작 코드와 모의 API는 첫 파일럿 실습에 제공한다. 이후 모듈은 실행 환경을 직접 준비한다.\n\n'
     guide += '## 여섯 단계의 흐름\n\n```mermaid\nflowchart LR\n'
     for i, mid in enumerate(pathway['module_ids'], 1):
         guide += f'  M{i}["{i}단계: {modules[mid]["name"]}"]\n'
@@ -752,8 +766,9 @@ def learner_outputs(data, table):
             guide += '자료 위치: ' + '; '.join(locators) + '.\n\n'
         guide += '### 실습\n\n'
         for practice in mg['practices']:
-            label = '기본 실습' if practice['basis'] == 'evidence_adaptation' else '확장 실습'
-            guide += f'**{label}: {practice["title"]}**\n\n'
+            label = {'required': '필수 실습', 'optional': '선택 실습'}[practice['participation']]
+            basis = '참고 강의 과제 각색' if practice['basis'] == 'evidence_adaptation' else '이 과정의 자체 실습'
+            guide += f'**{label} | {practice["title"]}** ({basis})\n\n'
             guide += '\n'.join(f'{j}. {step}' for j, step in enumerate(practice['steps'], 1)) + '\n\n'
         guide += '### 제출물과 완료 기준\n\n'
         guide += table(['실습', '제출할 산출물', '확인할 기준'], [
@@ -772,7 +787,7 @@ def learner_outputs(data, table):
         guide += table(['주제', '공부할 범위'], [
             [content_link(unit, 'CONTENTS.md'), placement['selection']]
             for unit, placement in electives]) + '\n'
-    guide += '\n## 과정 완료 전 확인\n\n' + '\n'.join('- ' + c for c in pathway['completion_criteria']) + '\n\n'
+    guide += '\n' + pathway_assessments(pathway)
     guide += '[전체 지도](../../README.md) / [역할별 과정](../pathways/README.md) / [주제별 학습](CONTENTS.md)\n'
     return {'docs/learning/AGENT_ENGINEER.md': guide}
 
@@ -829,7 +844,7 @@ def content_library(data, table):
              '기술의 분류와 선수관계는 [분야별 상세](../TECHNOLOGY_CATALOG.md), '
              '과정별 학습 흐름은 [학습 과정](../CURRICULUM.md#roles)에서 볼 수 있다.\n\n')
     text += ('실습은 참고 자료를 바탕으로 만든 연습문제다. 원 강의의 공식 과제와는 구분하며 '
-             '실행용 코드와 환경 설정은 아직 제공하지 않는다. 예제의 결과는 실제 실행 기록이 아닌 확인할 기준이다.\n\n')
+             '각 주제의 예제에는 직접 확인할 기준을 적었다. 코드로 연습할 때는 [문서 도우미 파일럿](../pathways/f2-t4-pilot.md)의 합성 문서와 모의 API를 사용할 수 있다.\n\n')
     text += '<a id="contents"></a>\n\n## 분야별 주제\n\n'
     text += table(['분야', '학습 주제'], [
         [f'[{root} {areas[root]["name"]}](#content-area-{root.lower()})',

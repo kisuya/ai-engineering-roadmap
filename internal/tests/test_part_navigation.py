@@ -1,6 +1,7 @@
 """Keep document moves from losing study routes or changing evidence links."""
 import re
 import copy
+import shutil
 import sys
 import unittest
 from pathlib import Path
@@ -24,6 +25,9 @@ class PartNavigationTests(unittest.TestCase):
     def test_every_part_is_reachable_and_all_generated_links_resolve(self):
         with TemporaryDirectory() as directory:
             root = Path(directory)
+            lab = Path('docs/pathways/labs/document_qa')
+            shutil.copytree(Path(__file__).resolve().parents[2] / lab, root / lab,
+                            ignore=shutil.ignore_patterns('__pycache__'))
             for name, text in self.rendered.items():
                 if name == 'README.md' or name.startswith('docs/'):
                     path = root / name

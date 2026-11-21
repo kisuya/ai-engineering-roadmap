@@ -6,7 +6,8 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
 from roadmap_views import FOUNDATION_PAGES, LEGACY_QUALITY_PAGES, FACET_PAGES, FACET_SCOPES, LEGACY_Q_SECTION, requirement_document, facet_materials
-from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, study_topic_sections, engineering_sections)
+from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, study_topic_sections,
+                             engineering_sections, pathway_assessments)
 from course_views import course_guide, offering_anchor, syllabus_url, QUARTERS, material_link
 
 
@@ -151,6 +152,8 @@ def part_outputs(data, table):
         outline = areas[aid]['learning_outline']
         text = f'# {aid} {areas[aid]["name"]}\n\n{areas[aid]["definition"]}\n\n'
         text += '각 영역에서 기술 개요와 연결된 학습 자료를 확인할 수 있습니다.\n\n'
+        if aid == 'F2':
+            text += '[오류를 재현하고 같은 코드로 T4 문서 도우미 만들기](../pathways/f2-t4-pilot.md)\n\n'
         text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
         text += engineering_sections(data, aid, table)
         text += '<details>\n<summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>\n\n## 세부 영역\n\n'
@@ -222,8 +225,17 @@ def part_outputs(data, table):
 
     owner = 'docs/pathways/README.md'
     text = '# 역할별 학습 과정\n\n역할별 과정은 여러 트랙의 지식을 조합한다. 공통 설명과 연습은 주제별 학습 본문에서 읽고, 과정별 프로젝트와 평가 산출물은 각 안내에서 확인한다.\n\n'
-    text += table(['과정', '핵심 트랙', '함께 쓰는 분야', '프로젝트 목표'], [[link(owner, 'docs/pathways/' + PATHWAY_PAGES[p['id']], p['name']), ', '.join(area(owner, aid) for aid in p['curriculum_outline']['primary_track_ids']), ', '.join(area(owner, aid) for aid in p['curriculum_outline']['connected_area_ids']), p['curriculum_outline']['capstone_goal']] for p in data['pathway']])
-    text += '\nAgent Engineer는 여섯 모듈의 실습과 평가 안내를 제공한다. 나머지 세 과정은 학습 주제와 프로젝트 개요까지 제공한다.\n\n'
+    rows = []
+    for pathway in data['pathway']:
+        path = 'docs/pathways/' + PATHWAY_PAGES[pathway['id']]
+        outline = pathway['curriculum_outline']
+        criteria = [link(owner, path + '#finish-' + t['proficiency_id'].lower(), t['proficiency_id'])
+                    for t in pathway.get('completion_by_level', [])]
+        rows.append([link(owner, path, pathway['name']), ', '.join(area(owner, aid) for aid in outline['primary_track_ids']),
+                     ', '.join(area(owner, aid) for aid in outline['connected_area_ids']),
+                     outline['capstone_goal'] + ('<br>' + ', '.join(criteria) if criteria else '')])
+    text += table(['과정', '핵심 트랙', '함께 쓰는 분야', '프로젝트와 수료 기준'], rows)
+    text += '\n[첫 파일럿 수업](f2-t4-pilot.md)에서는 F2에서 수정한 코드를 T4의 문서 검색에 사용한다. 합성 문서, 모의 API와 실행 검사를 함께 제공한다.\n\n'
     text += '<a id="depth"></a>\n\n## 자료의 수준과 학습 목표\n\nL1~L4는 자료에서 확인한 교육 요구의 깊이다. P1~P5는 과업별 성취 목표다. 자료의 깊이와 학습자의 실제 수행은 별도로 확인한다.\n\n'
     text += table(['교육 깊이', '내용과 요구'], [['L1 소개', '목적과 적용 상황, 한계 소개'], ['L2 원리 설명', '구조와 알고리즘, 가정과 tradeoff 설명'], ['L3 구현 요구', '구체적인 구현이나 실습 요구'], ['L4 독립 연구와 개선', '개선 가설과 baseline 비교, 효과와 한계 검증']]) + '\n'
     text += table(['성취 목표', '입증할 수행'], [[p['id'] + ' ' + p['name'], p['definition']] for p in data['proficiency_level']])
@@ -232,14 +244,23 @@ def part_outputs(data, table):
     result[owner] = text
 
     for pathway in data['pathway']:
+        pilot = pathway.get('learner_guidance', {}).get('pilot_lesson')
+        if pilot:
+            lesson = '# ' + pilot['title'] + '\n\n' + pilot['summary'] + '\n\n'
+            for section in pilot['sections']:
+                lesson += '## ' + section['title'] + '\n\n' + section['body'] + '\n\n'
+            result['docs/pathways/f2-t4-pilot.md'] = lesson.rstrip() + '\n'
         if pathway['id'] == 'pathway.agent-engineer':
             continue  # Existing six-module guide is moved, never duplicated.
         owner = 'docs/pathways/' + PATHWAY_PAGES[pathway['id']]
         outline = pathway['curriculum_outline']
         text = '# ' + pathway['name'] + '\n\n' + pathway['expected_outcome'] + '\n\n'
-        text += '이 페이지는 학습 주제와 프로젝트 개요를 제공한다. 단계별 세부 실습과 평가 안내는 아직 포함하지 않는다.\n\n'
         text += table(['구성', '연결되는 분야'], [['필요한 기반', ', '.join(area(owner, aid) for aid in outline['foundation_area_ids'])], ['핵심 트랙', ', '.join(area(owner, aid) for aid in outline['primary_track_ids'])], ['함께 쓰는 분야', ', '.join(area(owner, aid) for aid in outline['connected_area_ids'])]])
-        text += '\n## 학습 흐름과 주제\n\n'
+        if pathway.get('completion_by_level'):
+            text += '\n' + pathway_assessments(pathway)
+        else:
+            text += '\n이 과정은 학습 주제와 프로젝트 개요를 제공한다.\n\n'
+        text += '## 실습에 쓰는 학습 주제\n\n'
         groups = defaultdict(lambda: defaultdict(list))
         for unit in data['content_unit']:
             for placement in unit['placements']:

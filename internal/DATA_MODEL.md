@@ -136,7 +136,11 @@ CourseCode는 `course.all_codes`로 내장 저장한다. 다대다 관계는 ID 
 
 **Pathway.learner_guidance**: 통합 프로젝트의 제목, 범위와 학습 규칙을 둔다. 목표, 선수 진단, 실습, 평가, 순서는 설계 제안이고, 자료에서 확인한 교육 요구, 설명과 그 깊이 판정은 별도다. 자료의 검증 상태를 모듈 전체나 capstone 전체로 전파하지 않는다.
 
-**Pathway.curriculum_outline**: 학습 맥락, 기반과 주력 및 연결 분야, P 목표와 F0 행동, Q 책임과 capstone 목표를 연결하는 선택 필드다. detail_status=outline_only는 구성 예시이며 빈 module_ids를 실제 코스처럼 표시하지 않는다. module_guide_available는 구체적인 모듈이 연결된 경우에만 허용한다. 기존 Agent Engineer에 이 연결을 추가하고 Model Engineer, AI Platform Engineer, Applied AI / AX의 구성 예시를 등록했다.
+**Pathway.curriculum_outline**은 학습 맥락, 연결 분야, P 목표와 통합 프로젝트를 담는다. `outline_only`는 개요, `practice_criteria_available`은 필수 실습과 수준별 수료 기준, `module_guide_available`은 구체적인 모듈 안내까지 제공한다.
+
+0.9.0의 스키마 1.8.0에서 `Pathway.completion_by_level`은 과정의 목표 P 수준마다 필수 연습, 혼자 수행할 과제, 제출물과 판정 기준을 한 번씩 기록한다. 공통 수료 조건은 `completion_criteria`에 둔다. 자체 설계한 수료 기준은 학습자의 실제 성취와 구분한다. `learner_guidance.pilot_lesson`은 학습자 실습지의 원문이다. 실행용 시작 코드와 합성 입력, 검사는 실습지에서 연결하며 강사용 완료 예제는 내부에 둔다.
+
+모듈 실습의 `participation`은 해당 과정에서의 필수 또는 선택 여부다. `basis`는 참고 강의 과제를 각색했는지, 자체 설계했는지 나타낸다. 원 강의에서의 필수 여부와 교육 깊이는 기존 Coverage에 둔다.
 
 **Module.education_design**: 1.4에 추가한 공통 교수학습 구조다. 기존 기술 targets의 depth는 L 목표로 유지한다. 별도의 learner_targets는 기술 competency 또는 F0 행동 ID와 P 목표를 연결한다. objectives는 해당 목표에서 activities와 assessments로 이어지고, 평가는 rubric과 산출물을 요구한다. 각 목표가 활동과 평가로 연결되고 루브릭이 같은 역량을 관찰하는지 검사한다.
 

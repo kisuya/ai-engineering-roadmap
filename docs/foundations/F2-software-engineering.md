@@ -4,6 +4,8 @@
 
 각 영역에서 기술 개요와 연결된 학습 자료를 확인할 수 있습니다.
 
+[오류를 재현하고 같은 코드로 T4 문서 도우미 만들기](../pathways/f2-t4-pilot.md)
+
 ## 세부 영역
 
 - <a id="study-area-f2-1"></a>[Programming & Software Fundamentals](../topics/TECHNOLOGY_CATALOG.md#area-f2-1): 프로그래밍 언어와 실행 환경, 버전 관리와 협업의 기본을 다룬다.
