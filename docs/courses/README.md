@@ -61,7 +61,7 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [LLM-as-a-Judge](../topics/TECHNOLOGY_CATALOG.md#tech-llm-judge), [Security Evaluation & Red Teaming](../topics/TECHNOLOGY_CATALOG.md#tech-security-evaluation) | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) | L3 구현 요구, 필수 |
+| [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [LLM-as-a-Judge](../topics/TECHNOLOGY_CATALOG.md#tech-llm-judge), [Security Evaluation & Red Teaming](../topics/TECHNOLOGY_CATALOG.md#tech-security-evaluation) | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) | L3 구현 요구, 필수 |
 | [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis) | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) | L3 구현 요구, 필수 |
 
 **[F1 AI & Computational Foundations](../foundations/F1-ai-computational.md)**
@@ -329,8 +329,8 @@
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Quantization](../topics/TECHNOLOGY_CATALOG.md#tech-quantization), [GPU Kernels](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-kernels), [AI Compilers](../topics/TECHNOLOGY_CATALOG.md#tech-ai-compilers) | [Lectures 3–15](https://cs349e.github.io/) | L1 소개, 필수 |
-| [Distributed Inference](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-inference), [Prefill, Decode & Disaggregation](../topics/TECHNOLOGY_CATALOG.md#tech-prefill-decode), [Speculative Decoding](../topics/TECHNOLOGY_CATALOG.md#tech-speculative-decoding), [KV Cache Management](../topics/TECHNOLOGY_CATALOG.md#tech-kv-cache), [Model Serving](../topics/TECHNOLOGY_CATALOG.md#tech-model-serving) | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) | L2 원리 설명, 필수 |
-| [GPU & Parallel Computing](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-computing) | [Lectures 3–15](https://cs349e.github.io/)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) | L2 원리 설명, 필수 |
+| [Distributed Inference](../topics/TECHNOLOGY_CATALOG.md#tech-distributed-inference), [Prefill, Decode & Disaggregation](../topics/TECHNOLOGY_CATALOG.md#tech-prefill-decode), [Speculative Decoding](../topics/TECHNOLOGY_CATALOG.md#tech-speculative-decoding), [KV Cache Management](../topics/TECHNOLOGY_CATALOG.md#tech-kv-cache), [Model Serving](../topics/TECHNOLOGY_CATALOG.md#tech-model-serving) | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) | L2 원리 설명, 필수 |
+| [GPU & Parallel Computing](../topics/TECHNOLOGY_CATALOG.md#tech-gpu-computing) | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) | L2 원리 설명, 필수 |
 
 ### 설명과 실습으로 이어가기
 
@@ -488,10 +488,10 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Self-Improving Agents](../topics/TECHNOLOGY_CATALOG.md#tech-self-improving-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) | L2 원리 설명, 필수 |
-| [Planning & Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-planning) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) | L2 원리 설명, 필수 |
+| [Self-Improving Agents](../topics/TECHNOLOGY_CATALOG.md#tech-self-improving-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) | L2 원리 설명, 필수 |
+| [Planning & Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-planning) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) | L2 원리 설명, 필수 |
 | [Coding Agent Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) | L1 소개, 필수 |
-| [Agent Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) | L2 원리 설명, 필수 |
+| [Agent Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) | L2 원리 설명, 필수 |
 
 **[T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md)**
 
@@ -578,9 +578,9 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Statistical Reliability](../topics/TECHNOLOGY_CATALOG.md#tech-statistical-reliability) | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) | L2 원리 설명, 필수 |
-| [Measurement Validity](../topics/TECHNOLOGY_CATALOG.md#tech-measurement-validity) | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) | L2 원리 설명, 필수 |
-| [Distribution Shift & Robustness](../topics/TECHNOLOGY_CATALOG.md#tech-distribution-shift) | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Adaptive Conformal Inference; course reading [12], PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2106.00170) | L2 원리 설명, 필수 |
+| [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Statistical Reliability](../topics/TECHNOLOGY_CATALOG.md#tech-statistical-reliability) | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) | L2 원리 설명, 필수 |
+| [Measurement Validity](../topics/TECHNOLOGY_CATALOG.md#tech-measurement-validity) | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) | L2 원리 설명, 필수 |
+| [Distribution Shift & Robustness](../topics/TECHNOLOGY_CATALOG.md#tech-distribution-shift) | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Adaptive Conformal Inference; course reading [12], PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2106.00170) | L2 원리 설명, 필수 |
 
 ### 설명과 실습으로 이어가기
 

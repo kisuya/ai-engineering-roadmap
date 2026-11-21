@@ -251,3 +251,8 @@ Stanford 학습 내용 예시는 Content Unit에 연결된 Coverage와 Evidence�
 도메인과 모달리티의 참고 강의는 Course의 기존 domain_ids 및 modality_ids와 latest_reviewed_offering_id를 사용한다. CS329A의 응용 사례는 같은 2025 autumn 소개의 L1 근거를 추가해 연구자가 태그로 분류했다. 분야 전체의 커버리지나 도메인 필수 과제, L3 구현으로 해석하지 않는다.
 
 근거 요약에 해시 대조나 archive 연결 확인 등 관리용 설명이 포함된 경우 course_views의 정확한 기존 문장 대응표에서 학습자 문장으로 표시한다. 순수 자료 연결용 근거는 학습 내용 예시에서 제외하고 원 기록과 전체 참고 자료에는 보존한다. 이 표시는 기존 사실과 범위를 줄이거나 과제 요구를 확대하지 않는다.
+
+
+F1과 T4에서는 StudyStep의 각 주제를 해당 분야에 속하는 첫 번째 기술의 세부 영역에 표시한다. 여러 영역에 걸친 Step에서는 표시하는 주제의 source_refs만 해당 영역에 둔다. 자료 수준은 Coverage.depth와 개별 Evidence.maximum_supported_depth 중 낮은 값이다. 원 강의 종합 수준과 참여 조건은 Coverage의 값이다.
+
+도메인과 모달리티에서 기술 태그와 추가 선수지식은 기술 개요를 제공한다. 연결된 Content Unit이 있으면 설명과 실습을, 확인된 원문이나 검토한 학기의 참고 강의가 있으면 원문 자료를 표시한다. 빈 분야와 기술 개요만 있는 분야는 입구와 상세에 다르게 표시한다.

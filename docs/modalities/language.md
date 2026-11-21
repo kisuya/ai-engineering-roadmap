@@ -4,22 +4,7 @@
 
 [모달리티](../../README.md#modalities)
 
-이 데이터 유형과 연결된 기술을 살펴봅니다. 도메인은 별도의 적용 축입니다.
-
-## 설명과 실습
-
-- [LLM의 동작과 활용의 경계](../topics/README.md#content-llm-foundations): 토큰 예측과 문맥, 샘플링을 이해하고 모델 훈련과 API 활용을 구분한다.
-- [토큰화와 임베딩](../topics/README.md#content-representations): 입력을 모델의 기호와 벡터 표현으로 바꾸고 표현 선택의 영향을 확인한다.
-- [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer): Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으로 연결한다.
-- [사전훈련과 최적화 실험](../topics/README.md#content-pretraining): 작은 언어 모델의 훈련을 재현하고 손실과 자원 사용, 안정성을 비교한다.
-- [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning): 이미 훈련된 모델을 과업에 맞게 조정하고 전체 갱신과 파라미터 효율화 방법을 비교한다.
-- [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment): 선호와 보상, 정책 최적화가 모델 행동을 바꾸는 방식을 비교한다.
-- [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards): 정답을 검사할 수 있는 과업에서 보상과 정책 갱신을 구현하고 실패를 분석한다.
-- [검색 근거와 RAG 응답](../topics/README.md#content-rag): 질의와 검색 근거, 생성과 검증을 연결하고 실패를 단계별로 구분한다.
-
-## 관련 기술과 원문 자료
-
-각 기술에서 정의와 구현 선수지식, 참고 강의와 원문 자료를 볼 수 있습니다. 이 목록은 적용 분류이며 학습 순서를 뜻하지 않습니다.
+## 기술 개요
 
 - [LLM Fundamentals](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals): 토큰 예측, 문맥, 샘플링, 훈련과 활용의 차이를 이해한다.
 - [Tokenization](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization): 원시 입력을 모델의 기호 시퀀스로 변환한다.
@@ -34,25 +19,47 @@
 - [Retrieval-Augmented Generation](../topics/TECHNOLOGY_CATALOG.md#tech-rag): 검색 근거와 생성을 결합한다.
 - [Agentic RAG](../topics/TECHNOLOGY_CATALOG.md#tech-agentic-rag): 질의, 검색, 검증을 반복하는 검색 작업을 설계한다.
 
+## 설명과 실습
+
+- [LLM의 동작과 활용의 경계](../topics/README.md#content-llm-foundations): 토큰 예측과 문맥, 샘플링을 이해하고 모델 훈련과 API 활용을 구분한다.
+- [토큰화와 임베딩](../topics/README.md#content-representations): 입력을 모델의 기호와 벡터 표현으로 바꾸고 표현 선택의 영향을 확인한다.
+- [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer): Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으로 연결한다.
+- [사전훈련과 최적화 실험](../topics/README.md#content-pretraining): 작은 언어 모델의 훈련을 재현하고 손실과 자원 사용, 안정성을 비교한다.
+- [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning): 이미 훈련된 모델을 과업에 맞게 조정하고 전체 갱신과 파라미터 효율화 방법을 비교한다.
+- [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment): 선호와 보상, 정책 최적화가 모델 행동을 바꾸는 방식을 비교한다.
+- [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards): 정답을 검사할 수 있는 과업에서 보상과 정책 갱신을 구현하고 실패를 분석한다.
+- [검색 근거와 RAG 응답](../topics/README.md#content-rag): 질의와 검색 근거, 생성과 검증을 연결하고 실패를 단계별로 구분한다.
+
+## 기술별 원문 자료
+
+- Transformers & Attention / CS 224N 2026 겨울 / [Assignment 3, part 3; PDF heading Winter 2026, PDF 1, 4, 5, 6쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf)
+- Tokenization / CS 336 2026 봄 / [Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
+- Pretraining / CS 336 2026 봄 / [Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
+- Reasoning RL & GRPO / CS 336 2026 봄 / [Assignment 5 v26.0.0, overview / introduction, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf)
+- Supervised Fine-Tuning / CS 336 2026 봄 / [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)
+- LoRA / CME 295 2026 가을 / [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf)
+- RLHF / CME 295 2026 가을 / [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf)
+- Direct Preference Optimization / CS 336 2026 봄 / [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)
+- Retrieval-Augmented Generation / CS 329Z 2026 가을 / [HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)
+- LLM Fundamentals / CME 295 2026 가을 / [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf)
+- Embeddings / CS 224N 2026 겨울 / [ZIP student/exploring_word_vectors.ipynb, Parts 1–2](https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip)
+- Agentic RAG / CS 329Z 2026 가을 / [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)
+
 ## Stanford 참고 강의
 
-- [CS 224N Natural Language Processing with Deep Learning](../courses/README.md#offering-stanford-cs224n-2026-winter) / 2026 겨울
+- [CS 224N Natural Language Processing with Deep Learning](../courses/README.md#offering-stanford-cs224n-2026-winter) / 2026 겨울 / [강의계획](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
 
-- [CS 336 Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring) / 2026 봄
+- [CS 336 Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring) / 2026 봄 / [강의계획](https://cs336.stanford.edu/)
 
-- [CME 295 Transformers and Large Language Models](../courses/README.md#offering-stanford-cme295-2026-autumn) / 2026 가을
+- [CME 295 Transformers and Large Language Models](../courses/README.md#offering-stanford-cme295-2026-autumn) / 2026 가을 / [강의계획](https://cme295.stanford.edu/syllabus/)
 
-- [CS 349E Efficient ML Inference at Scale](../courses/README.md#offering-stanford-cs349e-2026-autumn) / 2026 가을
+- [CS 349E Efficient ML Inference at Scale](../courses/README.md#offering-stanford-cs349e-2026-autumn) / 2026 가을 / [강의계획](https://cs349e.github.io/)
 
-- [CS 329Z Engineering AI Agents](../courses/README.md#offering-stanford-cs329z-2026-autumn) / 2026 가을
+- [CS 329Z Engineering AI Agents](../courses/README.md#offering-stanford-cs329z-2026-autumn) / 2026 가을 / [강의계획](https://cs329z.stanford.edu/)
 
-- [CS 224V Agentic AI](../courses/README.md#offering-stanford-cs224v-2026-autumn) / 2026 가을
+- [CS 224V Agentic AI](../courses/README.md#offering-stanford-cs224v-2026-autumn) / 2026 가을 / [강의계획](https://web.stanford.edu/class/cs224v/schedule.html)
 
-- [CS 329A Self Improving AI Agents](../courses/README.md#offering-stanford-cs329a-2025-autumn) / 2025 가을
-
-  Autumn 2025 강의 소개는 Coding Agent, STEM 연구 보조 에이전트와 로보틱스의 자율 시스템을 응용 사례로 명시한다. 도구와 코드, 메모리 및 다단계 추론을 다루고 독립 연구 프로젝트를 수행하지만 특정 도메인의 프로젝트를 모든 수강생에게 요구한다고 명시하지는 않는다. [Course Overview, paragraphs 2–3](https://cs329a.stanford.edu/)
-
-관련 주제와 응용 사례를 읽는 자료입니다. 이 연결이 도메인 전체의 교육이나 모든 수강생의 필수 구현 과제를 뜻하지는 않습니다.
+- [CS 329A Self Improving AI Agents](../courses/README.md#offering-stanford-cs329a-2025-autumn) / 2025 가을 / [강의계획](https://cs329a.stanford.edu/)
 
 [도메인](../../README.md#domains)에서 다른 적용 축을 살펴볼 수 있습니다.
 

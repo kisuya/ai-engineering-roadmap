@@ -35,7 +35,10 @@ class StudyStepTests(unittest.TestCase):
                 anchor = topic['id'].replace('.', '-')
                 self.assertIn(topic['name'], visible)
                 self.assertIn(f'id="{anchor}"', visible)
-            self.assertIn('Step ' + str(step['order']) + '. ' + step['name'], visible)
+            if step['area_id'] == 'T4':
+                self.assertNotIn('### Step ', visible)
+            else:
+                self.assertIn('Step ' + str(step['order']) + '. ' + step['name'], visible)
 
     def test_future_syllabus_topics_cannot_be_relabelled_as_available(self):
         data = copy.deepcopy(self.data)

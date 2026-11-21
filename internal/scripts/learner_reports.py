@@ -3,11 +3,11 @@ from collections import defaultdict
 from html import escape
 import unicodedata
 
-from model import indexed
+from model import indexed, material_depth
 from roadmap_views import (overview_asset_path, overview_svg, roadmap_readme,
                            track_connections_svg, track_technology_svg, track_prerequisites, TRACK_DOCUMENTS,
                            ASSESSMENT_LABELS, area_document, requirement_document)
-from course_views import readable_source_url, course_material_url, track_course_section, offering_anchor, study_evidence_summary
+from course_views import readable_source_url, course_material_url, track_course_section, offering_anchor, study_evidence_summary, material_link
 
 
 def area_anchor(area_id):
@@ -152,11 +152,102 @@ def scheduled_topic(topic):
     return all(source['availability'] == 'scheduled' for source in topic['source_refs'])
 
 
-def study_steps_detail(data, aid, content_path, catalog_path):
-    areas, technologies = indexed(data, 'area'), indexed(data, 'technology')
+def study_topic_materials(data, topics, unit_ids, content_path, catalog_path):
+    technologies = indexed(data, 'technology')
     units, evidence = indexed(data, 'content_unit'), indexed(data, 'evidence')
     sources, offerings = indexed(data, 'source'), indexed(data, 'offering')
     courses = indexed(data, 'course')
+    text = ''
+    refs = []
+    for topic in topics:
+        first, *others = topic['technology_ids']
+        pending = ' (예정 강의 주제)' if scheduled_topic(topic) else ''
+        text += f'- <a id="{topic["id"].replace(".", "-")}"></a>[{topic["name"]}]({catalog_path}#{tech_anchor(first)}){pending}'
+        if others:
+            text += ' / ' + ', '.join(f'[{technologies[tid]["name"]}]({catalog_path}#{tech_anchor(tid)})' for tid in others)
+        text += '\n'
+        for ref in topic['source_refs']:
+            if ref not in refs:
+                refs.append(ref)
+    text += '\n'
+    if unit_ids:
+        text += '**설명과 실습**: ' + ', '.join(content_link(units[uid], content_path) for uid in unit_ids) + '\n\n'
+    text += '**강의에서 볼 부분**\n\n'
+    for ref in refs:
+        ev = evidence[ref['evidence_id']]
+        offering = offerings[ref['offering_id']]
+        course = courses[offering['course_id']]
+        term = {'autumn': '가을', 'winter': '겨울', 'spring': '봄', 'summer': '여름'}[offering['quarter']]
+        locator = ev['locator']['section']
+        if ev['locator']['pages']:
+            locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
+        pending = ' (예정)' if ref['availability'] == 'scheduled' else ''
+        label = f'{course["canonical_code"]} {offering["year"]} {term}: {locator}'
+        text += f'- [{label}]({readable_source_url(sources[ev["source_id"]]["url"])}){pending}\n'
+    text += '\n'
+    return text
+
+
+def study_anchors(step, unit_ids, seen):
+    anchors = [step['id'].replace('.', '-')]
+    anchors.extend('study-' + uid.replace('.', '-') for uid in unit_ids)
+    text = ''
+    for anchor in anchors:
+        if anchor not in seen:
+            text += f'<a id="{anchor}"></a>\n\n'
+            seen.add(anchor)
+    return text
+
+
+def subarea_study_sections(data, aid, content_path, catalog_path):
+    children = [a for a in data['area'] if a['parent_id'] == aid]
+    technologies = indexed(data, 'technology')
+    units = indexed(data, 'content_unit')
+    groups = defaultdict(list)
+    for step in study_steps_for(data, aid):
+        by_child = defaultdict(list)
+        for topic in step['topics']:
+            child = next(technologies[tid]['area_id'] for tid in topic['technology_ids']
+                         if technologies[tid]['area_id'].split('.')[0] == aid)
+            by_child[child].append(topic)
+        lesson_areas = [units[uid]['primary_area_id'] for uid in step['content_unit_ids']]
+        main_area = next((area for area in lesson_areas if area in by_child), next(iter(by_child)))
+        for child, topics in by_child.items():
+            groups[child].append((step, topics, child == main_area))
+
+    text = '<a id="학습할-내용"></a>\n\n## 세부 영역\n\n'
+    for child in children:
+        text += f'- [{child["name"]}](#study-{area_anchor(child["id"])})\n'
+    seen = set()
+    for child in children:
+        cid = child['id']
+        text += f'\n<a id="study-{area_anchor(cid)}"></a>\n\n### {child["name"]}\n\n{child["definition"]}\n\n'
+        covered = set()
+        for step, topics, main_section in groups[cid]:
+            covered.update(tid for topic in topics for tid in topic['technology_ids'])
+            if main_section:
+                text += study_anchors(step, step['content_unit_ids'], seen)
+                text += f'#### {step["name"]}\n\n'
+            elif len(topics) > 1:
+                text += f'#### {technologies[topics[0]["technology_ids"][0]]["name"]}\n\n'
+            if len(topics) == len(step['topics']):
+                text += step['summary'] + '\n\n'
+            text += study_topic_materials(data, topics, step['content_unit_ids'], content_path, catalog_path)
+        others = [t for t in technologies.values() if t['area_id'] == cid and t['id'] not in covered]
+        if others:
+            text += '**기술 개요**\n\n'
+            for t in others:
+                text += f'- [{t["name"]}]({catalog_path}#{tech_anchor(t["id"])}): {t["definition"]}\n'
+            text += '\n'
+        if not groups[cid]:
+            text += '이 영역에 연결된 강의 주제는 아직 없습니다.\n\n'
+    return text
+
+
+def study_steps_detail(data, aid, content_path, catalog_path):
+    if aid in {'F1', 'T4'}:
+        return subarea_study_sections(data, aid, content_path, catalog_path)
+    areas = indexed(data, 'area')
     text = '## 세부 영역\n\n'
     for child in [a for a in areas.values() if a['parent_id'] == aid]:
         text += f'- <a id="study-{area_anchor(child["id"])}"></a>[{child["name"]}]({catalog_path}#{area_anchor(child["id"])}): {child["definition"]}\n'
@@ -165,41 +256,11 @@ def study_steps_detail(data, aid, content_path, catalog_path):
     for step in study_steps_for(data, aid):
         text += f'{step["order"]}. [{step["name"]}](#{step["id"].replace(".", "-")})\n'
     text += '\n'
-    seen_units = set()
+    seen = set()
     for step in study_steps_for(data, aid):
-        text += f'<a id="{step["id"].replace(".", "-")}"></a>\n\n'
-        for uid in step['content_unit_ids']:
-            if uid not in seen_units:
-                text += f'<a id="study-{uid.replace(".", "-")}"></a>\n\n'
-                seen_units.add(uid)
+        text += study_anchors(step, step['content_unit_ids'], seen)
         text += f'### Step {step["order"]}. {step["name"]}\n\n{step["summary"]}\n\n'
-        refs = []
-        for topic in step['topics']:
-            first, *others = topic['technology_ids']
-            pending = ' (예정 강의 주제)' if scheduled_topic(topic) else ''
-            text += f'- <a id="{topic["id"].replace(".", "-")}"></a>[{topic["name"]}]({catalog_path}#{tech_anchor(first)}){pending}'
-            if others:
-                text += ' / ' + ', '.join(f'[{technologies[tid]["name"]}]({catalog_path}#{tech_anchor(tid)})' for tid in others)
-            text += '\n'
-            for ref in topic['source_refs']:
-                if ref not in refs:
-                    refs.append(ref)
-        text += '\n'
-        if step['content_unit_ids']:
-            text += '**설명과 실습**: ' + ', '.join(content_link(units[uid], content_path) for uid in step['content_unit_ids']) + '\n\n'
-        text += '**강의에서 볼 부분**\n\n'
-        for ref in refs:
-            ev = evidence[ref['evidence_id']]
-            offering = offerings[ref['offering_id']]
-            course = courses[offering['course_id']]
-            term = {'autumn': '가을', 'winter': '겨울', 'spring': '봄', 'summer': '여름'}[offering['quarter']]
-            locator = ev['locator']['section']
-            if ev['locator']['pages']:
-                locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
-            pending = ' (예정)' if ref['availability'] == 'scheduled' else ''
-            label = f'{course["canonical_code"]} {offering["year"]} {term}: {locator}'
-            text += f'- [{label}]({readable_source_url(sources[ev["source_id"]]["url"])}){pending}\n'
-        text += '\n'
+        text += study_topic_materials(data, step['topics'], step['content_unit_ids'], content_path, catalog_path)
     text += 'Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.\n\n'
     return text
 
@@ -263,7 +324,10 @@ def track_curricula(data, table):
         text += ('[전체 지도](../../README.md) / '
                  f'[세부 영역과 기술](../TECHNOLOGY_CATALOG.md#{area_anchor(aid)}) / '
                  '[Stanford 강의와 Syllabus](#courses)\n\n')
-        text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
+        if aid == 'T4':
+            text += '각 영역에서 기술 개요와 실습, 해당 주제를 다루는 강의자료를 볼 수 있습니다.\n\n'
+        else:
+            text += '주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.\n\n'
         text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
         text += engineering_sections(data, aid, table)
         text += track_course_section(data, aid)
@@ -454,10 +518,7 @@ def navigation_outputs(data, table):
             for eid in row['evidence_ids']:
                 ev = evidence[eid]
                 source = sources[ev['source_id']]
-                locator = ev['locator']['section']
-                if ev['locator']['pages']:
-                    locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
-                link = f'[{locator}]({readable_source_url(source["url"])})'
+                link = material_link(ev, source, row['depth'])
                 if link not in links:
                     links.append(link)
             items.append([
@@ -757,10 +818,7 @@ def content_library(data, table):
             links = []
             for eid in item['evidence_ids']:
                 ev = evidence[eid]
-                locator = ev['locator']['section']
-                if ev['locator']['pages']:
-                    locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
-                link = f'[{locator}]({readable_source_url(sources[ev["source_id"]]["url"])})'
+                link = material_link(ev, sources[ev['source_id']], item['depth'])
                 if link not in links:
                     links.append(link)
             rows.append([first, '<br>'.join(links)])
@@ -837,7 +895,11 @@ def content_library(data, table):
                         row = coverage[fact['coverage_id']]
                         source = sources[ev['source_id']]
                         text += '- **' + kinds[ev['kind']] + '**: ' + study_evidence_summary(ev) + '\n\n'
-                        text += '  대상: ' + tech_link(row['technology_id']) + f' / L{row["depth"]} {depth[row["depth"]]}, {participation[row["participation"]]} / '
+                        level = material_depth(ev, row['depth'])
+                        text += f'  자료 수준 L{level} {depth[level]} / 원 강의 주제 ' + tech_link(row['technology_id'])
+                        if level < row['depth']:
+                            text += f' (종합 L{row["depth"]} {depth[row["depth"]]})'
+                        text += f' / 원 강의 참여 조건: {participation[row["participation"]]} / '
                         text += '[원문 자료](' + readable_source_url(source['url']) + ')'
                         if ev['locator']['pages']:
                             text += ' / PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'

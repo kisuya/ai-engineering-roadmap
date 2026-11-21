@@ -2,32 +2,68 @@
 
 AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한다.
 
-주제 제목에서 설명과 실습으로, 원문 링크에서 참고 강의의 자료로 바로 이동할 수 있습니다.
+각 영역에서 기술 개요와 연결된 학습 자료를 확인할 수 있습니다.
+
+<a id="학습할-내용"></a>
 
 ## 세부 영역
 
-- <a id="study-area-f1-1"></a>[Mathematics & Statistics](../topics/TECHNOLOGY_CATALOG.md#area-f1-1): 벡터와 미분, 확률과 통계, 최적화와 정보이론으로 AI의 계산과 불확실성을 다룬다.
-- <a id="study-area-f1-2"></a>[Algorithms & Artificial Intelligence](../topics/TECHNOLOGY_CATALOG.md#area-f1-2): 자료구조와 알고리즘, 상태 공간 탐색, 논리와 확률적 추론을 다룬다.
-- <a id="study-area-f1-3"></a>[Machine Learning & Neural Foundations](../topics/TECHNOLOGY_CATALOG.md#area-f1-3): Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작을 다룬다.
-- <a id="study-area-f1-4"></a>[Numerical Methods](../topics/TECHNOLOGY_CATALOG.md#area-f1-4): 연속 과정과 미분방정식을 수치적으로 계산하고 근사 오차를 다룬다.
+- [Mathematics & Statistics](#study-area-f1-1)
+- [Algorithms & Artificial Intelligence](#study-area-f1-2)
+- [Machine Learning & Neural Foundations](#study-area-f1-3)
+- [Numerical Methods](#study-area-f1-4)
 
-## 학습할 내용
+<a id="study-area-f1-1"></a>
 
-Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.
+### Mathematics & Statistics
 
-1. [신경망과 역전파](#study-f1-neural)
-2. [Language Model의 동작](#study-f1-language-models)
+벡터와 미분, 확률과 통계, 최적화와 정보이론으로 AI의 계산과 불확실성을 다룬다.
+
+- <a id="topic-f1-neural-vectors"></a>[벡터와 행렬 연산, 벡터화](../topics/TECHNOLOGY_CATALOG.md#tech-linear-algebra) / [Neural Networks & Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks)
+
+**설명과 실습**: [역전파와 신경망 실험](../topics/README.md#content-neural-foundations)
+
+**강의에서 볼 부분**
+
+- [CS 224N 2026 겨울: Jan 13: Backpropagation and Neural Network Basics; Jan 16: PyTorch Tutorial Session](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
+
+**기술 개요**
+
+- [Multivariable Calculus](../topics/TECHNOLOGY_CATALOG.md#tech-calculus): 미분과 연쇄법칙으로 변화율을 계산한다.
+- [Probability](../topics/TECHNOLOGY_CATALOG.md#tech-probability): 불확실성을 분포, 조건부 확률, 기댓값으로 표현한다.
+- [Statistics & Inference](../topics/TECHNOLOGY_CATALOG.md#tech-statistics): 표본으로부터 모집단에 대한 불확실성을 추론한다.
+- [Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-optimization): 목적함수와 제약 아래 해를 탐색한다.
+- [Information Theory](../topics/TECHNOLOGY_CATALOG.md#tech-information-theory): 엔트로피, 교차엔트로피, KL로 정보와 분포 차이를 표현한다.
+
+
+<a id="study-area-f1-2"></a>
+
+### Algorithms & Artificial Intelligence
+
+자료구조와 알고리즘, 상태 공간 탐색, 논리와 확률적 추론을 다룬다.
+
+**기술 개요**
+
+- [Algorithms & Data Structures](../topics/TECHNOLOGY_CATALOG.md#tech-algorithms): 효율적인 자료구조와 절차를 선택한다.
+- [Artificial Intelligence & Search](../topics/TECHNOLOGY_CATALOG.md#tech-ai-search): 상태, 목표, 탐색, 의사결정으로 AI 문제를 정식화한다.
+- [Logic & Probabilistic Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-logic): 논리 제약과 확률적 추론의 기본을 이해한다.
+
+이 영역에 연결된 강의 주제는 아직 없습니다.
+
+
+<a id="study-area-f1-3"></a>
+
+### Machine Learning & Neural Foundations
+
+Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작을 다룬다.
 
 <a id="study-f1-neural"></a>
 
 <a id="study-content-neural-foundations"></a>
 
-### Step 1. 신경망과 역전파
+#### 신경망과 역전파
 
-행렬 연산과 미분을 신경망의 계산 및 파라미터 갱신으로 연결한다.
-
-- <a id="topic-f1-neural-vectors"></a>[벡터와 행렬 연산, 벡터화](../topics/TECHNOLOGY_CATALOG.md#tech-calculus) / [Neural Networks & Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks)
-- <a id="topic-f1-neural-backprop"></a>[계산 그래프와 Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-calculus) / [Neural Networks & Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks)
+- <a id="topic-f1-neural-backprop"></a>[계산 그래프와 Backpropagation](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks) / [Multivariable Calculus](../topics/TECHNOLOGY_CATALOG.md#tech-calculus)
 - <a id="topic-f1-neural-gradients"></a>[RNN과 기울기 소실 문제](../topics/TECHNOLOGY_CATALOG.md#tech-deep-learning)
 - <a id="topic-f1-neural-torch"></a>[PyTorch로 신경망 계산하기](../topics/TECHNOLOGY_CATALOG.md#tech-neural-networks)
 
@@ -43,7 +79,7 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 <a id="study-content-llm-foundations"></a>
 
-### Step 2. Language Model의 동작
+#### Language Model의 동작
 
 문장 생성의 원리와 모델 활용의 범위를 살펴본다.
 
@@ -63,7 +99,22 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 - [CS 224V 2026 가을: Oct 19: How to RAG without hallucination (WikiChat)](https://web.stanford.edu/class/cs224v/schedule.html)
 - [MS&E 203 2026 가을: Week 1: Why AI Products Are Different](https://www.msande203.com/syllabus/)
 
-Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
+**기술 개요**
+
+- [Machine Learning Fundamentals](../topics/TECHNOLOGY_CATALOG.md#tech-machine-learning): 데이터로부터 예측 규칙을 학습하고 일반화를 평가한다.
+
+
+<a id="study-area-f1-4"></a>
+
+### Numerical Methods
+
+연속 과정과 미분방정식을 수치적으로 계산하고 근사 오차를 다룬다.
+
+**기술 개요**
+
+- [Numerical Methods & Differential Equations](../topics/TECHNOLOGY_CATALOG.md#tech-numerical-methods): 연속 과정과 수치 오차를 계산한다.
+
+이 영역에 연결된 강의 주제는 아직 없습니다.
 
 <a id="project-assessment"></a>
 

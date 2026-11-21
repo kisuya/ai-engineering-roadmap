@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from build_reports import outputs
+from course_views import readable_source_url
 from model import load_dataset, validate_links
 from part_views import FILE_MOVES, PATHWAY_PAGES, NUMBERED_DOCUMENTS, requirement_target, relocate_document, relocated_target
 from learner_reports import TRACK_DOCUMENTS, preview_coverage, preview_source_text, course_fact_examples
@@ -95,6 +96,44 @@ class PartNavigationTests(unittest.TestCase):
         for i in ['entry', 'app', 'knowledge', 'harness', 'assurance', 'capstone']:
             self.assertIn(f'id="module-agent-{i}"', agent)
 
+    def test_subarea_topics_keep_their_technology_and_offering_links(self):
+        techs = {t['id']: t for t in self.data['technology']}
+        evs = {e['id']: e for e in self.data['evidence']}
+        for aid in ['F1', 'T4']:
+            page = self.rendered['docs/' + area_document(aid)].split('## 프로젝트 평가 기준')[0]
+            for step in (s for s in self.data['study_step'] if s['area_id'] == aid):
+                for topic in step['topics']:
+                    primary = topic['technology_ids'][0]
+                    area = techs[primary]['area_id'].lower().replace('.', '-')
+                    section = page.split(f'id="study-area-{area}"', 1)[1].split('id="study-area-', 1)[0]
+                    anchor = f'id="{topic["id"].replace(".", "-")}"'
+                    self.assertEqual(page.count(anchor), 1)
+                    self.assertIn(anchor, section)
+                    self.assertIn(f'[{topic["name"]}](../topics/TECHNOLOGY_CATALOG.md#{primary.replace(".", "-")})', section)
+                    for ref in topic['source_refs']:
+                        self.assertIn(evs[ref['evidence_id']]['locator']['section'], section)
+        f1 = self.rendered['docs/' + area_document('F1')]
+        self.assertIn('[벡터와 행렬 연산, 벡터화](../topics/TECHNOLOGY_CATALOG.md#tech-linear-algebra)', f1)
+        for cid in ['2', '4']:
+            section = f1.split(f'id="study-area-f1-{cid}"')[1].split('id="study-area-', 1)[0]
+            self.assertIn('이 영역에 연결된 강의 주제는 아직 없습니다.', section)
+
+    def test_facet_badges_match_available_destinations(self):
+        entrance = self.rendered['README.md']
+        for path in FACET_PAGES.values():
+            body = self.rendered['docs/' + path]
+            line = next(line for line in entrance.splitlines() if f'(docs/{path})' in line)
+            label = line.rsplit('(', 1)[1].rstrip(')')
+            self.assertEqual('원문 자료' in label, bool(re.search(r'\]\(https?://', body)), path)
+            self.assertEqual('설명과 실습' in label, '../topics/README.md#content-' in body, path)
+            self.assertEqual(label == '기술 개요만 제공', '현재는 기술 개요만 제공합니다.' in body, path)
+            self.assertEqual(label == '학습 자료 미제공', '아직 제공하지 않는다' in body, path)
+
+    def test_public_prose_uses_project_criteria_instead_of_internal_codes(self):
+        for name, page in self.rendered.items():
+            if name == 'README.md' or (name.startswith('docs/') and name.endswith('.md')):
+                self.assertNotRegex(page, r'Q[1-6](?![a-zA-Z0-9])', name)
+
     def test_numbered_pages_and_retired_quality_routes_keep_their_destinations(self):
         self.assertEqual(len(NUMBERED_DOCUMENTS), 9)
         for aid, path in NUMBERED_DOCUMENTS.items():
@@ -140,9 +179,17 @@ class PartNavigationTests(unittest.TestCase):
         for unit in self.data['content_unit']:
             examples = course_fact_examples(self.data, unit)
             self.assertTrue(examples, unit['id'])
+            lesson = self.rendered['docs/topics/README.md'].split(f'id="{unit["id"].replace(".", "-")}"', 1)[1]
+            facts = lesson.split('#### Stanford 강의에서 배우는 내용', 1)[1].split('#### 실습', 1)[0]
             for group in examples:
                 for fact in group['facts']:
                     row, ev = coverage[fact['coverage_id']], evidence[fact['evidence_id']]
+                    level = min(ev['maximum_supported_depth'], row['depth'])
+                    tid = row['technology_id'].replace('.', '-')
+                    original = sources[ev['source_id']]['url']
+                    original = readable_source_url(original)
+                    self.assertTrue(any(f'자료 수준 L{level} ' in line and f'#{tid})' in line
+                                        and f'({original})' in line for line in facts.splitlines()), (unit['id'], ev['id']))
                     self.assertIn(row['id'], unit['coverage_ids'])
                     self.assertIn(row['technology_id'], unit['technology_ids'])
                     self.assertEqual(row['offering_id'], group['offering_id'])

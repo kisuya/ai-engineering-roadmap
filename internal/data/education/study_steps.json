@@ -1,8 +1,8 @@
 [
   {
     "id": "study.f1-neural",
-    "version": 1,
-    "updated_at": "2026-11-15",
+    "version": 2,
+    "updated_at": "2026-11-22",
     "area_id": "F1",
     "order": 1,
     "name": "신경망과 역전파",
@@ -16,7 +16,7 @@
         "id": "topic.f1-neural-vectors",
         "name": "벡터와 행렬 연산, 벡터화",
         "technology_ids": [
-          "tech.calculus",
+          "tech.linear-algebra",
           "tech.neural-networks"
         ],
         "source_refs": [
@@ -32,8 +32,8 @@
         "id": "topic.f1-neural-backprop",
         "name": "계산 그래프와 Backpropagation",
         "technology_ids": [
-          "tech.calculus",
-          "tech.neural-networks"
+          "tech.neural-networks",
+          "tech.calculus"
         ],
         "source_refs": [
           {

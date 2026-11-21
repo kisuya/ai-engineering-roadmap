@@ -5,10 +5,9 @@ from collections import defaultdict
 from urllib.parse import unquote, urlsplit, urlunsplit
 
 from model import indexed
-from roadmap_views import FOUNDATION_PAGES, LEGACY_QUALITY_PAGES, FACET_PAGES, FACET_SCOPES, LEGACY_Q_SECTION, requirement_document
-from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, facet_anchor,
-                             units_for_technologies, study_topic_sections, engineering_sections)
-from course_views import course_guide, offering_anchor, QUARTERS
+from roadmap_views import FOUNDATION_PAGES, LEGACY_QUALITY_PAGES, FACET_PAGES, FACET_SCOPES, LEGACY_Q_SECTION, requirement_document, facet_materials
+from learner_reports import (TRACK_DOCUMENTS, area_anchor, tech_anchor, study_topic_sections, engineering_sections)
+from course_views import course_guide, offering_anchor, syllabus_url, QUARTERS, material_link
 
 
 PATHWAY_PAGES = {'pathway.agent-engineer': 'agent-engineer.md',
@@ -151,7 +150,7 @@ def part_outputs(data, table):
         owner = area_page(aid)
         outline = areas[aid]['learning_outline']
         text = f'# {aid} {areas[aid]["name"]}\n\n{areas[aid]["definition"]}\n\n'
-        text += '주제 제목에서 설명과 실습으로, 원문 링크에서 참고 강의의 자료로 바로 이동할 수 있습니다.\n\n'
+        text += '각 영역에서 기술 개요와 연결된 학습 자료를 확인할 수 있습니다.\n\n'
         text += study_topic_sections(data, aid, '../learning/CONTENTS.md', '../TECHNOLOGY_CATALOG.md')
         text += engineering_sections(data, aid, table)
         text += '<details>\n<summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>\n\n## 세부 영역\n\n'
@@ -167,46 +166,55 @@ def part_outputs(data, table):
 
     result.update(course_guide(data, table, TRACK_DOCUMENTS))
 
+    evidence = indexed(data, 'evidence')
+    sources = indexed(data, 'source')
+    offerings = indexed(data, 'offering')
+    course_by_id = indexed(data, 'course')
     for facet in data['facet']:
         fid = facet['id']
         domain = facet['kind'] == 'domain'
-        folder, title, field = ('domains', '도메인', 'domain_ids') if domain else ('modalities', '모달리티', 'modality_ids')
+        folder, title = ('domains', '도메인') if domain else ('modalities', '모달리티')
         owner = 'docs/' + FACET_PAGES[fid]
         text = f'# {facet["name"]}\n\n{FACET_SCOPES[fid]}\n\n'
         text += link(owner, 'README.md#' + folder, title) + '\n\n'
-        tids = [t['id'] for t in data['technology'] if fid in t[field]]
-        courses = [c for c in data['course'] if fid in c[field] and c['latest_reviewed_offering_id']]
-        if tids or facet['prerequisite_technology_ids']:
-            text += ('적용 환경에 필요한 지식과 관련 기술을 함께 살펴봅니다.\n\n' if domain else '이 데이터 유형과 연결된 기술을 살펴봅니다. 도메인은 별도의 적용 축입니다.\n\n')
-        if facet['prerequisite_technology_ids']:
+        material = facet_materials(data, facet)
+        if material.prerequisites:
             text += '## 추가 선수지식\n\n'
-            text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in facet['prerequisite_technology_ids']) + '\n\n'
-        if tids:
-            units = units_for_technologies(data, tids)
-            if units:
-                text += '## 설명과 실습\n\n'
-                text += '\n'.join('- ' + topic(owner, u) + ': ' + u['summary'] for u in units) + '\n\n'
-            text += '## 관련 기술과 원문 자료\n\n'
-            text += '각 기술에서 정의와 구현 선수지식, 참고 강의와 원문 자료를 볼 수 있습니다. 이 목록은 적용 분류이며 학습 순서를 뜻하지 않습니다.\n\n'
-            text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in tids) + '\n\n'
-        elif not courses:
+            text += '\n'.join('- ' + technology(owner, tid) + ': ' + techs[tid]['definition'] for tid in material.prerequisites) + '\n\n'
+        other_technologies = [t for t in material.technologies if t['id'] not in material.prerequisites]
+        if other_technologies:
+            text += '## 기술 개요\n\n'
+            text += '\n'.join('- ' + technology(owner, t['id']) + ': ' + t['definition'] for t in other_technologies) + '\n\n'
+        if material.units:
+            text += '## 설명과 실습\n\n'
+            text += '\n'.join('- ' + topic(owner, u) + ': ' + u['summary'] for u in material.units) + '\n\n'
+        if material.label == '기술 개요만 제공':
+            text += '현재는 기술 개요만 제공합니다. 실습과 원문 자료는 아직 없습니다.\n\n'
+        elif material.label == '학습 자료 미제공':
             text += '이 항목의 기술 연결과 학습 자료는 아직 제공하지 않는다.\n\n'
-        if courses:
-            evidence = indexed(data, 'evidence')
-            sources = indexed(data, 'source')
-            offerings = indexed(data, 'offering')
+        if material.originals:
+            text += '## 기술별 원문 자료\n\n'
+            for tid, (_, row, ev) in material.originals.items():
+                offering = offerings[row['offering_id']]
+                course = course_by_id[offering['course_id']]
+                term = f'{course["canonical_code"]} {offering["year"]} {QUARTERS[offering["quarter"]]}'
+                original = material_link(ev, sources[ev['source_id']], row['depth'])
+                text += f'- {techs[tid]["name"]} / {term} / {original}\n'
+            text += '\n'
+        if material.courses:
             text += '## Stanford 참고 강의\n\n'
-            for course in courses:
+            for course in material.courses:
                 oid = course['latest_reviewed_offering_id']
                 offering = offerings[oid]
                 text += '- ' + link(owner, 'docs/courses/README.md#' + offering_anchor(oid), course['canonical_code'] + ' ' + course['catalog_title'])
-                text += f' / {offering["year"]} {QUARTERS[offering["quarter"]]}\n\n'
+                text += f' / {offering["year"]} {QUARTERS[offering["quarter"]]}'
+                url = syllabus_url(data, offering)
+                text += (f' / [강의계획]({url})' if url else '') + '\n\n'
                 for eid in course['evidence_ids']:
                     ev = evidence[eid]
-                    if ev['kind'] == 'syllabus' and ev['status'] == 'verified' and oid in ev['offering_ids']:
+                    if domain and ev['kind'] == 'syllabus' and ev['status'] == 'verified' and oid in ev['offering_ids']:
                         source = sources[ev['source_id']]
                         text += '  ' + ev['summary'] + ' [' + ev['locator']['section'] + '](' + source['url'] + ')\n\n'
-            text += '관련 주제와 응용 사례를 읽는 자료입니다. 이 연결이 도메인 전체의 교육이나 모든 수강생의 필수 구현 과제를 뜻하지는 않습니다.\n\n'
         other = 'modalities' if domain else 'domains'
         text += link(owner, 'README.md#' + other, '모달리티' if domain else '도메인') + '에서 다른 적용 축을 살펴볼 수 있습니다.\n'
         text += footer(owner, 'README.md#' + folder)

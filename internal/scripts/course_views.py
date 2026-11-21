@@ -2,7 +2,7 @@
 from collections import defaultdict
 from urllib.parse import urlsplit, urlunsplit
 
-from model import indexed
+from model import indexed, material_depth
 from roadmap_views import FOUNDATION_PAGES
 
 
@@ -454,18 +454,22 @@ def prerequisite_text(offering):
     return '\n\n'.join(parts)
 
 
-def evidence_links(data, evidence_ids):
+def material_link(ev, source, coverage_depth):
+    locator = ev['locator']['section']
+    if ev['locator']['pages']:
+        locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
+    link = f'[{locator}]({readable_source_url(source["url"])})'
+    level = material_depth(ev, coverage_depth)
+    if level < coverage_depth:
+        link += f' (이 자료는 L{level} {DEPTHS[level]})'
+    return link
+
+
+def evidence_links(data, evidence_ids, coverage_depth):
     evidence, sources = indexed(data, 'evidence'), indexed(data, 'source')
-    links = []
-    for eid in evidence_ids:
-        ev = evidence[eid]
-        locator = ev['locator']['section']
-        if ev['locator']['pages']:
-            locator += ', PDF ' + ', '.join(map(str, ev['locator']['pages'])) + '쪽'
-        link = f'[{locator}]({readable_source_url(sources[ev["source_id"]]["url"])})'
-        if link not in links:
-            links.append(link)
-    return '<br>'.join(links)
+    links = [material_link(evidence[eid], sources[evidence[eid]['source_id']], coverage_depth)
+             for eid in evidence_ids]
+    return '<br>'.join(dict.fromkeys(links))
 
 
 def course_guide(data, table, track_documents):
@@ -490,7 +494,7 @@ def course_guide(data, table, track_documents):
             names = ', '.join(f'[{technologies[r["technology_id"]]["name"]}]'
                              f'(../TECHNOLOGY_CATALOG.md#{r["technology_id"].replace(".", "-")})' for r in group)
             state = ' (공개 예정)' if status == 'planned' or temporal_status != 'published' else ' (내용 확인 필요)' if status != 'evidence_supported' else ''
-            entries.append([names, evidence_links(data, eids),
+            entries.append([names, evidence_links(data, eids, depth),
                             f'L{depth} {DEPTHS[depth]}, {PARTICIPATION[participation]}' + state])
         return table(['공부할 내용', '강의자료와 읽을 부분', '원 강의의 수준과 참여'], entries)
 

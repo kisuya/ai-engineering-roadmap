@@ -19,6 +19,10 @@ def load_dataset(root: Path = ROOT) -> dict:
     return {kind: json.loads((root / filename).read_text()) for filename, kind in manifest.items()}
 
 
+def material_depth(evidence: dict, coverage_depth: int) -> int:
+    return min(evidence['maximum_supported_depth'], coverage_depth)
+
+
 def indexed(data: dict, kind: str) -> dict:
     return {row['id']: row for row in data[kind]}
 

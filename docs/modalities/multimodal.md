@@ -4,18 +4,18 @@
 
 [모달리티](../../README.md#modalities)
 
-이 데이터 유형과 연결된 기술을 살펴봅니다. 도메인은 별도의 적용 축입니다.
+## 기술 개요
+
+- [Multimodal Models](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models): 서로 다른 입력 유형을 표현하고 정렬해 결합한다.
+- [Computer-Use Agents](../topics/TECHNOLOGY_CATALOG.md#tech-computer-use): 시각 정보와 UI 관측을 행동으로 연결한다.
 
 ## 설명과 실습
 
 - [Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal): 이미지와 언어 등 서로 다른 입력의 표현과 결합을 다룬다.
 
-## 관련 기술과 원문 자료
+## 기술별 원문 자료
 
-각 기술에서 정의와 구현 선수지식, 참고 강의와 원문 자료를 볼 수 있습니다. 이 목록은 적용 분류이며 학습 순서를 뜻하지 않습니다.
-
-- [Multimodal Models](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models): 서로 다른 입력 유형을 표현하고 정렬해 결합한다.
-- [Computer-Use Agents](../topics/TECHNOLOGY_CATALOG.md#tech-computer-use): 시각 정보와 UI 관측을 행동으로 연결한다.
+- Multimodal Models / CME 296 2026 봄 / [Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf)
 
 [도메인](../../README.md#domains)에서 다른 적용 축을 살펴볼 수 있습니다.
 

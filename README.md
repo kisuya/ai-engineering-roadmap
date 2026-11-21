@@ -4,6 +4,8 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 <a id="learning-materials"></a>
 
+<a id="pathways"></a>
+
 - [역할별 과정](docs/pathways/README.md): 여러 트랙을 조합한 학습 흐름과 프로젝트
 - [주제별 설명과 실습](docs/topics/README.md): 개념과 예제, 실습과 확인 기준
 - [기술별 참고](docs/topics/TECHNOLOGY_CATALOG.md): 기술의 정의와 분류, 구현 선수지식과 참고 강의
@@ -36,8 +38,6 @@ F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반�
 - [F1 AI와 계산의 기반](docs/foundations/F1-ai-computational.md): 수학과 통계, 알고리즘과 모델 원리
 - [F2 소프트웨어 엔지니어링](docs/foundations/F2-software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증
 
-<a id="pathways"></a>
-
 <a id="tracks"></a>
 
 ### T 전문 트랙
@@ -55,11 +55,11 @@ F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반�
 
 AI를 적용하는 업무와 산업, 연구 환경입니다.
 
-- [Software Engineering](docs/domains/software-engineering.md): AI를 활용한 소프트웨어 개발과 Coding Agent
-- [Enterprise AI / AX](docs/domains/enterprise-ai.md): 기업의 AI 도입과 업무 및 조직 전환
-- [Healthcare](docs/domains/healthcare.md): 의료 적용의 임상 맥락과 제약조건
-- [Scientific Research](docs/domains/scientific-research.md): 과학 연구에서의 AI 활용
-- [Robotics](docs/domains/robotics.md): 물리 시스템의 동역학과 제어
+- [Software Engineering](docs/domains/software-engineering.md): AI를 활용한 소프트웨어 개발과 Coding Agent (설명과 실습, 원문 자료)
+- [Enterprise AI / AX](docs/domains/enterprise-ai.md): 기업의 AI 도입과 업무 및 조직 전환 (원문 자료)
+- [Healthcare](docs/domains/healthcare.md): 의료 적용의 임상 맥락과 제약조건 (기술 개요만 제공)
+- [Scientific Research](docs/domains/scientific-research.md): 과학 연구에서의 AI 활용 (원문 자료)
+- [Robotics](docs/domains/robotics.md): 물리 시스템의 동역학과 제어 (원문 자료)
 - [Education](docs/domains/education.md): 교육과 학습 지원에서의 AI 활용 (학습 자료 미제공)
 - [Finance](docs/domains/finance.md): 금융 업무에서의 AI 활용 (학습 자료 미제공)
 - [Legal](docs/domains/legal.md): 법률 업무에서의 AI 활용 (학습 자료 미제공)
@@ -72,10 +72,10 @@ AI를 적용하는 업무와 산업, 연구 환경입니다.
 
 AI가 다루는 데이터의 유형과 표현 방식입니다.
 
-- [Language / NLP](docs/modalities/language.md): 텍스트와 언어의 표현 및 처리
-- [Vision / Image](docs/modalities/vision.md): 이미지의 표현과 인식, 생성
-- [Video](docs/modalities/video.md): 영상의 시간적 변화와 생성
-- [Speech / Audio](docs/modalities/audio.md): 음성과 오디오의 표현 및 처리
-- [Multimodal](docs/modalities/multimodal.md): 여러 데이터 유형의 결합과 정렬
-- [Graph / Knowledge](docs/modalities/graph.md): 개체와 관계, 그래프 기반 지식 표현
-- [Spatial / Embodied](docs/modalities/spatial.md): 공간과 물리 환경, 관측과 행동
+- [Language / NLP](docs/modalities/language.md): 텍스트와 언어의 표현 및 처리 (설명과 실습, 원문 자료)
+- [Vision / Image](docs/modalities/vision.md): 이미지의 표현과 인식, 생성 (설명과 실습, 원문 자료)
+- [Video](docs/modalities/video.md): 영상의 시간적 변화와 생성 (설명과 실습, 원문 자료)
+- [Speech / Audio](docs/modalities/audio.md): 음성과 오디오의 표현 및 처리 (기술 개요만 제공)
+- [Multimodal](docs/modalities/multimodal.md): 여러 데이터 유형의 결합과 정렬 (설명과 실습, 원문 자료)
+- [Graph / Knowledge](docs/modalities/graph.md): 개체와 관계, 그래프 기반 지식 표현 (설명과 실습, 원문 자료)
+- [Spatial / Embodied](docs/modalities/spatial.md): 공간과 물리 환경, 관측과 행동 (기술 개요만 제공)

@@ -2881,7 +2881,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) |
+| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) |
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -3027,7 +3027,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -3063,7 +3063,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -3094,7 +3094,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -3123,7 +3123,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
 <details>
@@ -3153,7 +3153,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
 <details>
@@ -4004,7 +4004,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | --- | --- |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 11–12, PDF 19, 20쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
-| [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) |
+| [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) |
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) |
 
 **공개 예정이거나 내용을 더 확인해야 하는 자료**
@@ -4078,7 +4078,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) |
+| [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) |
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
 
@@ -4264,7 +4264,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) |
+| [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) |
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -4442,7 +4442,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
 | [CS 321M 2026 봄](https://aims.stanford.edu/cs321m)<br>원 강의: L3 구현 요구, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
-| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) |
+| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) |
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -4472,7 +4472,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
 | [CS 321M 2026 봄](https://aims.stanford.edu/cs321m)<br>원 강의: L1 소개, 필수 | [Course structure / Lecture materials](https://aims.stanford.edu/cs321m) |
-| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
+| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -4556,9 +4556,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
+| [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
 | [CME 296 2026 봄](https://cme296.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
-| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
+| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
 
@@ -4646,7 +4646,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
+| [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L3 구현 요구, 필수 | [Exercises 1–3](https://www.msande203.com/evals/) |
@@ -4803,7 +4803,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Adaptive Conformal Inference; course reading [12], PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2106.00170) |
+| [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Adaptive Conformal Inference; course reading [12], PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2106.00170) |
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -4878,7 +4878,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
+| [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>

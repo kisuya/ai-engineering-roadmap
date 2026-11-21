@@ -4,35 +4,28 @@
 
 [전체 지도](../../README.md) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t4) / [Stanford 강의와 Syllabus](#courses)
 
-주제 제목을 누르면 설명과 실습을 읽을 수 있습니다. 원문 자료의 수준과 필수 여부는 해당 강의를 기준으로 표시합니다.
+각 영역에서 기술 개요와 실습, 해당 주제를 다루는 강의자료를 볼 수 있습니다.
+
+<a id="학습할-내용"></a>
 
 ## 세부 영역
 
-- <a id="study-area-t4-1"></a>[AI Application Engineering](../topics/TECHNOLOGY_CATALOG.md#area-t4-1): 모델 API 호출과 응답 처리, 프롬프트와 문맥 구성, 구조화 출력을 다룬다.
-- <a id="study-area-t4-2"></a>[Knowledge Applications](../topics/TECHNOLOGY_CATALOG.md#area-t4-2): 검색과 생성을 결합하고 구조 및 비구조 지식을 활용하는 애플리케이션을 만든다.
-- <a id="study-area-t4-3"></a>[Agent Systems](../topics/TECHNOLOGY_CATALOG.md#area-t4-3): 도구 연동과 실행 제어, 상태와 메모리, 계획과 협업, 사람의 개입을 설계한다.
-- <a id="study-area-t4-4"></a>[Advanced & Self-Improving Agents](../topics/TECHNOLOGY_CATALOG.md#area-t4-4): 장기 과업과 코드 및 컴퓨터 조작을 수행하는 에이전트, 자기 개선과 최적화를 다룬다.
+- [AI Application Engineering](#study-area-t4-1)
+- [Knowledge Applications](#study-area-t4-2)
+- [Agent Systems](#study-area-t4-3)
+- [Advanced & Self-Improving Agents](#study-area-t4-4)
 
-## 학습할 내용
+<a id="study-area-t4-1"></a>
 
-Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.
+### AI Application Engineering
 
-1. [모델 API와 입출력](#study-t4-api)
-2. [Prompt와 Context Engineering](#study-t4-context)
-3. [RAG와 지식 응용](#study-t4-rag)
-4. [Tool Use와 MCP](#study-t4-tools)
-5. [Agent Harness와 실행 제어](#study-t4-harness)
-6. [상태와 Agent Memory](#study-t4-memory)
-7. [Planning과 장기 과업](#study-t4-planning)
-8. [Coding Agent와 자기 개선](#study-t4-coding)
-9. [Multi-agent와 협업](#study-t4-multi-agent)
-10. [Agent Optimization과 Personal Agent](#study-t4-optimization)
+모델 API 호출과 응답 처리, 프롬프트와 문맥 구성, 구조화 출력을 다룬다.
 
 <a id="study-t4-api"></a>
 
 <a id="study-content-api-context"></a>
 
-### Step 1. 모델 API와 입출력
+#### 모델 API와 입출력
 
 앱이 모델을 호출하고 결과를 받는 방식을 공부한다.
 
@@ -51,7 +44,7 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 <a id="study-t4-context"></a>
 
-### Step 2. Prompt와 Context Engineering
+#### Prompt와 Context Engineering
 
 모델에 전달할 지시와 자료, 실행 문맥을 설계한다.
 
@@ -70,11 +63,18 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 - [CS 329Z 2026 가을: Oct 12: Agent Design Patterns & Scaffolds](https://cs329z.stanford.edu/)
 - [CME 295 2026 가을: Lecture 6: AI Agents](https://cme295.stanford.edu/syllabus/)
 
+
+<a id="study-area-t4-2"></a>
+
+### Knowledge Applications
+
+검색과 생성을 결합하고 구조 및 비구조 지식을 활용하는 애플리케이션을 만든다.
+
 <a id="study-t4-rag"></a>
 
 <a id="study-content-rag"></a>
 
-### Step 3. RAG와 지식 응용
+#### RAG와 지식 응용
 
 검색한 근거를 답변과 검증 과정으로 연결한다.
 
@@ -91,11 +91,18 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 - [CS 224V 2026 가을: Oct 19: How to RAG without hallucination (WikiChat)](https://web.stanford.edu/class/cs224v/schedule.html)
 - [CS 224V 2026 가을: Nov 2: Querying Hybrid Data (SUQL)](https://web.stanford.edu/class/cs224v/schedule.html)
 
+
+<a id="study-area-t4-3"></a>
+
+### Agent Systems
+
+도구 연동과 실행 제어, 상태와 메모리, 계획과 협업, 사람의 개입을 설계한다.
+
 <a id="study-t4-tools"></a>
 
 <a id="study-content-tools-mcp"></a>
 
-### Step 4. Tool Use와 MCP
+#### Tool Use와 MCP
 
 모델의 도구 선택과 실제 실행을 연결한다.
 
@@ -115,7 +122,7 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 <a id="study-content-harness"></a>
 
-### Step 5. Agent Harness와 실행 제어
+#### Agent Harness와 실행 제어
 
 호출과 도구, 상태를 묶고 실행 경계를 정한다.
 
@@ -138,7 +145,7 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 <a id="study-content-memory"></a>
 
-### Step 6. 상태와 Agent Memory
+#### 상태와 Agent Memory
 
 현재 작업의 상태와 장기적으로 남길 기억을 나눈다.
 
@@ -158,16 +165,54 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 - [CS 329A 2025 가을: Nov 7: Augmenting Agents with Memory](https://cs329a.stanford.edu/)
 - [CS 224V 2026 가을: Nov 16: Agent Context Management](https://web.stanford.edu/class/cs224v/schedule.html) (예정)
 
+#### Planning & Reasoning
+
+- <a id="topic-t4-planning-planning"></a>[Multi-step Reasoning과 작업 분해](../topics/TECHNOLOGY_CATALOG.md#tech-planning)
+- <a id="topic-t4-planning-search"></a>[Tree Search와 계획 및 실행의 결합](../topics/TECHNOLOGY_CATALOG.md#tech-planning)
+
+**설명과 실습**: [Planning과 장기 과업](../topics/README.md#content-planning)
+
+**강의에서 볼 부분**
+
+- [CS 329A 2025 가을: Oct 6: Multi-step Reasoning/Planning](https://cs329a.stanford.edu/)
+
+<a id="study-t4-multi-agent"></a>
+
+<a id="study-content-agent-frontiers"></a>
+
+#### Multi-agent와 협업
+
+여러 Agent의 역할과 통신, 작업 공간을 구성한다.
+
+- <a id="topic-t4-multi-agent-selection"></a>[Single-agent와 Multi-agent의 선택](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
+- <a id="topic-t4-multi-agent-patterns"></a>[Orchestrator, Swarm과 Hybrid 구조](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
+- <a id="topic-t4-multi-agent-communication"></a>[Handoff, Message Board와 A2A](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
+- <a id="topic-t4-multi-agent-coordination"></a>[Task Ledger, Shared Memory와 Worktree 격리](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
+- <a id="topic-t4-multi-agent-failures"></a>[Multi-agent 시스템의 실패 유형](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
+
+**설명과 실습**: [Multi-agent와 Agent Optimization](../topics/README.md#content-agent-frontiers)
+
+**강의에서 볼 부분**
+
+- [CS 329Z 2026 가을: Oct 19: Multi-Agent Systems](https://cs329z.stanford.edu/)
+
+**기술 개요**
+
+- [Agent Runtime](../topics/TECHNOLOGY_CATALOG.md#tech-agent-runtime): 에이전트의 실행, 복구, 격리, 수명주기를 관리한다.
+
+
+<a id="study-area-t4-4"></a>
+
+### Advanced & Self-Improving Agents
+
+장기 과업과 코드 및 컴퓨터 조작을 수행하는 에이전트, 자기 개선과 최적화를 다룬다.
+
 <a id="study-t4-planning"></a>
 
 <a id="study-content-planning"></a>
 
-### Step 7. Planning과 장기 과업
+#### Planning과 장기 과업
 
-큰 작업을 나누고 실행 중의 관측으로 계획을 갱신한다.
-
-- <a id="topic-t4-planning-planning"></a>[Multi-step Reasoning과 작업 분해](../topics/TECHNOLOGY_CATALOG.md#tech-planning)
-- <a id="topic-t4-planning-search"></a>[Tree Search와 계획 및 실행의 결합](../topics/TECHNOLOGY_CATALOG.md#tech-planning)
 - <a id="topic-t4-planning-research"></a>[Agentic Data-driven Research](../topics/TECHNOLOGY_CATALOG.md#tech-long-horizon)
 - <a id="topic-t4-planning-long-horizon"></a>[긴 문서의 Schema 구성과 정보 정합](../topics/TECHNOLOGY_CATALOG.md#tech-long-horizon)
 - <a id="topic-t4-planning-completion"></a>[장기 과업의 완료 조건과 평가](../topics/TECHNOLOGY_CATALOG.md#tech-long-horizon)
@@ -176,7 +221,6 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 **강의에서 볼 부분**
 
-- [CS 329A 2025 가을: Oct 6: Multi-step Reasoning/Planning](https://cs329a.stanford.edu/)
 - [CS 224V 2026 가을: Oct 28: Agentic Data-Driven Research (DataSTORM)](https://web.stanford.edu/class/cs224v/schedule.html)
 - [CS 224V 2026 가을: Nov 11: Long-Context Long-Horizon Deep Researcher (SLIDERS)](https://web.stanford.edu/class/cs224v/schedule.html)
 - [CS 329A 2025 가을: Nov 17: Agentic Evaluations & Long-Horizon Tasks](https://cs329a.stanford.edu/)
@@ -185,7 +229,7 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 <a id="study-content-self-improving"></a>
 
-### Step 8. Coding Agent와 자기 개선
+#### Coding Agent와 자기 개선
 
 코드를 다루는 Agent의 구조와 개선 방법을 공부한다.
 
@@ -207,29 +251,9 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 - [CS 329A 2025 가을: Oct 13: Open-Ended Evolution of Self-Improving Agents](https://cs329a.stanford.edu/)
 - [CS 329A 2025 가을: Dec 1: Multimodal AI Agents in Robotics](https://cs329a.stanford.edu/)
 
-<a id="study-t4-multi-agent"></a>
-
-<a id="study-content-agent-frontiers"></a>
-
-### Step 9. Multi-agent와 협업
-
-여러 Agent의 역할과 통신, 작업 공간을 구성한다.
-
-- <a id="topic-t4-multi-agent-selection"></a>[Single-agent와 Multi-agent의 선택](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
-- <a id="topic-t4-multi-agent-patterns"></a>[Orchestrator, Swarm과 Hybrid 구조](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
-- <a id="topic-t4-multi-agent-communication"></a>[Handoff, Message Board와 A2A](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
-- <a id="topic-t4-multi-agent-coordination"></a>[Task Ledger, Shared Memory와 Worktree 격리](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
-- <a id="topic-t4-multi-agent-failures"></a>[Multi-agent 시스템의 실패 유형](../topics/TECHNOLOGY_CATALOG.md#tech-multi-agent)
-
-**설명과 실습**: [Multi-agent와 Agent Optimization](../topics/README.md#content-agent-frontiers)
-
-**강의에서 볼 부분**
-
-- [CS 329Z 2026 가을: Oct 19: Multi-Agent Systems](https://cs329z.stanford.edu/)
-
 <a id="study-t4-optimization"></a>
 
-### Step 10. Agent Optimization과 Personal Agent
+#### Agent Optimization과 Personal Agent
 
 문맥과 파라미터의 최적화를 나누고 Agent의 역할을 확장한다.
 
@@ -245,7 +269,9 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 - [CS 329Z 2026 가을: Oct 21: Optimization](https://cs329z.stanford.edu/)
 - [CS 329Z 2026 가을: Dec 2: Personal Agents](https://cs329z.stanford.edu/) (예정)
 
-Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
+**기술 개요**
+
+- [Computer-Use Agents](../topics/TECHNOLOGY_CATALOG.md#tech-computer-use): 시각 정보와 UI 관측을 행동으로 연결한다.
 
 ## 구현과 운영에서 함께 볼 내용
 

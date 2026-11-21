@@ -1,10 +1,11 @@
 """Overview blocks and their scope descriptions, derived from canonical areas."""
+from dataclasses import dataclass
 from html import escape
 from hashlib import sha256
 from math import ceil
 import unicodedata
 
-from model import indexed
+from model import indexed, material_depth
 
 
 def technology_anchor(tid):
@@ -254,12 +255,60 @@ def track_prerequisites(data, aid):
             and d['status'] != 'deprecated' and d['source_id'] in targets]
 
 
+@dataclass
+class FacetMaterials:
+    technologies: list
+    prerequisites: list
+    units: list
+    courses: list
+    originals: dict
+
+    @property
+    def label(self):
+        labels = []
+        if self.units:
+            labels.append('설명과 실습')
+        if self.courses or self.originals:
+            labels.append('원문 자료')
+        if labels:
+            return ', '.join(labels)
+        if self.technologies or self.prerequisites:
+            return '기술 개요만 제공'
+        return '학습 자료 미제공'
+
+
+def facet_materials(data, facet):
+    field = 'domain_ids' if facet['kind'] == 'domain' else 'modality_ids'
+    technologies = [t for t in data['technology'] if facet['id'] in t[field]]
+    prerequisites = facet['prerequisite_technology_ids']
+    ids = {t['id'] for t in technologies}.union(prerequisites)
+    units = [u for u in data['content_unit'] if ids.intersection(u['technology_ids'])]
+    courses = [c for c in data['course'] if facet['id'] in c[field] and c['latest_reviewed_offering_id']]
+    evidence, sources = indexed(data, 'evidence'), indexed(data, 'source')
+    originals = {}
+    # Pick one inspected teaching source per technology, within its reviewed offering.
+    for row in data['coverage']:
+        tid = row['technology_id']
+        if tid not in ids or row['verification_status'] != 'evidence_supported' or row['temporal_status'] != 'published':
+            continue
+        for eid in row['evidence_ids']:
+            ev = evidence[eid]
+            if (ev['kind'] not in {'assignment', 'project', 'reading', 'lecture', 'syllabus'}
+                    or ev['status'] != 'verified' or row['offering_id'] not in ev['offering_ids']
+                    or sources[ev['source_id']]['status'] != 'retrieved'):
+                continue
+            level = material_depth(ev, row['depth'])
+            if tid not in originals or level > originals[tid][0]:
+                originals[tid] = (level, row, ev)
+    return FacetMaterials(technologies, prerequisites, units, courses, originals)
+
+
 def roadmap_readme(data, table):
     """A compact atlas entrance; lesson content belongs to field pages."""
     areas = indexed(data, 'area')
     text = '# AI Education Roadmap\n\n'
     text += 'AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요한 기술을 한눈에 보고 공부할 수 있는 로드맵입니다.\n\n'
-    text += '<a id="learning-materials"></a>\n\n'
+    text += '<a id="learning-materials"></a>\n\n<a id="pathways"></a>\n\n'
     text += '- [역할별 과정](docs/pathways/README.md): 여러 트랙을 조합한 학습 흐름과 프로젝트\n'
     text += '- [주제별 설명과 실습](docs/topics/README.md): 개념과 예제, 실습과 확인 기준\n'
     text += '- [기술별 참고](docs/topics/TECHNOLOGY_CATALOG.md): 기술의 정의와 분류, 구현 선수지식과 참고 강의\n\n'
@@ -275,7 +324,7 @@ def roadmap_readme(data, table):
     text += '- [F0 AI 문제 해결과 판단](docs/foundations/F0-ai-problem-solving.md): 문제 정의, 근거 확인과 결과 검증\n'
     text += '- [F1 AI와 계산의 기반](docs/foundations/F1-ai-computational.md): 수학과 통계, 알고리즘과 모델 원리\n'
     text += '- [F2 소프트웨어 엔지니어링](docs/foundations/F2-software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증\n\n'
-    text += '<a id="pathways"></a>\n\n<a id="tracks"></a>\n\n### T 전문 트랙\n\n'
+    text += '<a id="tracks"></a>\n\n### T 전문 트랙\n\n'
     entries = [
         ('T1', '데이터 준비, 저장과 검색'),
         ('T2', '모델 구조, 사전훈련과 미세조정'),
@@ -286,17 +335,15 @@ def roadmap_readme(data, table):
     ]
     for aid, scope in entries:
         text += f'- [{aid} {areas[aid]["name"]}](docs/{TRACK_DOCUMENTS[aid]}): {scope}\n'
-    for kind, folder, title, description, field in [
-        ('domain', 'domains', '도메인', 'AI를 적용하는 업무와 산업, 연구 환경입니다.', 'domain_ids'),
-        ('modality', 'modalities', '모달리티', 'AI가 다루는 데이터의 유형과 표현 방식입니다.', 'modality_ids'),
+    for kind, folder, title, description in [
+        ('domain', 'domains', '도메인', 'AI를 적용하는 업무와 산업, 연구 환경입니다.'),
+        ('modality', 'modalities', '모달리티', 'AI가 다루는 데이터의 유형과 표현 방식입니다.'),
     ]:
         text += f'\n<a id="{folder}"></a>\n\n### {title}\n\n{description}\n\n'
         for facet in [f for f in data['facet'] if f['kind'] == kind]:
             fid = facet['id']
             scope = FACET_SCOPES[fid]
-            if (not facet['prerequisite_technology_ids'] and not any(fid in t[field] for t in data['technology'])
-                    and not any(fid in c[field] and c['latest_reviewed_offering_id'] for c in data['course'])):
-                scope += ' (학습 자료 미제공)'
+            scope += f' ({facet_materials(data, facet).label})'
             text += f'- [{facet["name"]}](docs/{FACET_PAGES[fid]}): {scope}\n'
     return text.rstrip() + '\n'
 

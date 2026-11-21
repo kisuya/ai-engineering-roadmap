@@ -67,7 +67,7 @@
 
 - **공식 과제**: Word2Vec gradient 유도, Adam/dropout 설명, neural dependency parser 구현과 학습과 오류 분석을 요구한다.
 
-  대상: [Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) / PDF 1, 2, 4, 5, 7, 8쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) / PDF 1, 2, 4, 5, 7, 8쪽
 
 #### 실습과 확인 기준
 
@@ -148,7 +148,7 @@
 
 - **강의자료**: 사전학습 목표, SFT, LoRA의 행렬 갱신, RLHF/DPO 비교와 증류 방법을 수식, 구조로 설명한다.
 
-  대상: [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
 
 #### 실습과 확인 기준
 
@@ -224,15 +224,15 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 - **공식 과제**: 요구를 구체화해 웹앱을 만들고 결과를 반복 개선하며 직접 git 제출을 수행한다.
 
-  대상: [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/)
 
 - **공식 과제**: 일반 소프트웨어의 wireflow와 style, prototype을 만들고 실제 사용자 관찰을 바탕으로 수정한다.
 
-  대상: [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/)
 
 - **공식 과제**: 범위가 좁은 research question을 정하고 공개 자료 분석과 실제 인터뷰를 통해 문제 정의와 아이디어를 제출한다.
 
-  대상: [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/)
 
 #### 실습과 확인 기준
 
@@ -314,21 +314,21 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 - **공식 과제**: 실제 coding session을 추적하고 system/tool/context, 복구 행동을 관측, 추론 구분과 함께 분석한다.
 
-  대상: [Development Context & Repository Readiness](TECHNOLOGY_CATALOG.md#tech-agent-context-dev) / L3 구현 요구, 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week1/assignment.md)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Development Context & Repository Readiness](TECHNOLOGY_CATALOG.md#tech-agent-context-dev) / 원 강의 참여 조건: 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week1/assignment.md)
 
 - **공식 과제**: 재사용 skill 작성, 발동, 비발동 prompt와 실제 end-to-end 검증을 요구한다.
 
-  대상: [Reusable Agent Skills](TECHNOLOGY_CATALOG.md#tech-agent-skills) / L3 구현 요구, 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week3/assignment.md)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Reusable Agent Skills](TECHNOLOGY_CATALOG.md#tech-agent-skills) / 원 강의 참여 조건: 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week3/assignment.md)
 
 - **공식 과제**: 낯선 repo의 구조, 명령, 규약, guardrail을 AGENTS/CLAUDE 문서로 작성하고 두 실제 작업에서 확인해 개선한다.
 
-  대상: [Development Context & Repository Readiness](TECHNOLOGY_CATALOG.md#tech-agent-context-dev) / L3 구현 요구, 필수 / [원문 자료](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Development Context & Repository Readiness](TECHNOLOGY_CATALOG.md#tech-agent-context-dev) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md)
 
 **[CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)**
 
 - **공식 과제**: 요구를 구체화해 웹앱을 만들고 결과를 반복 개선하며 직접 git 제출을 수행한다.
 
-  대상: [Agent-Assisted Coding](TECHNOLOGY_CATALOG.md#tech-coding-agent-use) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Agent-Assisted Coding](TECHNOLOGY_CATALOG.md#tech-coding-agent-use) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/)
 
 #### 실습과 확인 기준
 
@@ -414,21 +414,21 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 - **공식 과제**: 세 개 이상 조합 도구, protocol test, 오류 처리와 OAuth 교환, 갱신, 최소 scope가 있는 MCP 서버 구현을 요구한다.
 
-  대상: [Authentication & OAuth Integration](TECHNOLOGY_CATALOG.md#tech-oauth-identity) / L3 구현 요구, 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Authentication & OAuth Integration](TECHNOLOGY_CATALOG.md#tech-oauth-identity) / 원 강의 참여 조건: 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md)
 
 **[CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)**
 
 - **공식 과제**: 최소 세 결함을 재현하고 issue를 작성한 뒤 agent로 수정한다. 기존 검사 실행과 수동 재검증으로 수정 결과를 확인한다.
 
-  대상: [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a3/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a3/)
 
 - **공식 과제**: 웹 배포, 환경변수와 git secret 검사 hook을 설정하고 key가 유출되지 않는지 확인한다.
 
-  대상: [Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)
 
 - **공식 과제**: 개발/운영 데이터베이스와 credential을 분리해 앱을 연결하고 synthetic secret으로 검사 hook을 시험한다.
 
-  대상: [Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/)
 
 #### 실습과 확인 기준
 
@@ -518,7 +518,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 - **공식 과제**: HTML 변환, 민감/저품질 필터, 중복 제거와 처리 결정에 따른 모델 성능 비교를 요구한다.
 
-  대상: [Data Collection & Processing](TECHNOLOGY_CATALOG.md#tech-data-collection) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) / PDF 1, 2쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Data Collection & Processing](TECHNOLOGY_CATALOG.md#tech-data-collection) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) / PDF 1, 2쪽
 
 #### 실습과 확인 기준
 
@@ -597,7 +597,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 - **공식 과제**: BM25 inverted index와 ranking, multi-hop email QA를 직접 구현하고 테스트한다.
 
-  대상: [Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 8, 9, 10쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 8, 9, 10쪽
 
 #### 실습과 확인 기준
 
@@ -675,7 +675,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 - **강의자료**: SQL/SPARQL과 knowledge graph의 의미 파싱, ReAct 기반 graph/table 질의 agent를 설명한다.
 
-  대상: [Knowledge Graphs](TECHNOLOGY_CATALOG.md#tech-knowledge-graphs) / L2 원리 설명, 필수 / [원문 자료](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) / PDF 2, 3, 4, 5쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Knowledge Graphs](TECHNOLOGY_CATALOG.md#tech-knowledge-graphs) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) / PDF 2, 3, 4, 5쪽
 
 #### 실습과 확인 기준
 
@@ -757,13 +757,13 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 - **공식 과제**: co-occurrence 행렬, SVD word vector를 구현하고 GloVe의 유사도, 편향을 분석한다.
 
-  대상: [Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip)
 
 **[CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)**
 
 - **공식 과제**: BPE tokenizer, Transformer, AdamW, 손실, 학습 loop 구현과 소형 언어 모델 학습을 요구한다.
 
-  대상: [Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) / PDF 1쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) / PDF 1쪽
 
 #### 실습과 확인 기준
 
@@ -843,13 +843,13 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 - **공식 과제**: attention 분석, 위치 표현 유도와 Transformer 구현과 학습을 요구한다.
 
-  대상: [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf) / PDF 1, 4, 5, 6쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf) / PDF 1, 4, 5, 6쪽
 
 **[CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)**
 
 - **공식 과제**: BPE tokenizer, Transformer, AdamW, 손실, 학습 loop 구현과 소형 언어 모델 학습을 요구한다.
 
-  대상: [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) / PDF 1쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) / PDF 1쪽
 
 #### 실습과 확인 기준
 
@@ -930,13 +930,13 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 - **공식 과제**: BPE tokenizer, Transformer, AdamW, 손실, 학습 loop 구현과 소형 언어 모델 학습을 요구한다.
 
-  대상: [Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) / PDF 1쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) / PDF 1쪽
 
 **[CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)**
 
 - **공식 과제**: Word2Vec gradient 유도, Adam/dropout 설명, neural dependency parser 구현과 학습과 오류 분석을 요구한다.
 
-  대상: [Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization) / L2 원리 설명, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) / PDF 1, 2, 4, 5, 7, 8쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) / PDF 1, 2, 4, 5, 7, 8쪽
 
 #### 실습과 확인 기준
 
@@ -1016,7 +1016,7 @@ Scaling Law는 정해진 조건에서 관측한 경향을 모델링한다. 작�
 
 - **공식 과제**: 고정 계산 예산 아래 학습 API 실험을 설계하고 scaling law를 적합해 최적 모델 크기, 토큰, hyperparameter를 추정하고 코드, 보고서를 제출한다.
 
-  대상: [Scaling Laws](TECHNOLOGY_CATALOG.md#tech-scaling-laws) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) / PDF 1, 2, 3쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Scaling Laws](TECHNOLOGY_CATALOG.md#tech-scaling-laws) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) / PDF 1, 2, 3쪽
 
 #### 실습과 확인 기준
 
@@ -1093,13 +1093,13 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 - **공식 과제**: 선택 supplement에서 SFT와 DPO를 직접 구현하고 평가한다. 구현 범위에는 PPO나 보상 모델을 사용하는 RLHF가 포함되지 않는다.
 
-  대상: [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft) / L3 구현 요구, 선택 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) / PDF 1, 2, 4, 5, 6쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft) / 원 강의 참여 조건: 선택 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) / PDF 1, 2, 4, 5, 6쪽
 
 **[CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)**
 
 - **강의자료**: 사전학습 목표, SFT, LoRA의 행렬 갱신, RLHF/DPO 비교와 증류 방법을 수식, 구조로 설명한다.
 
-  대상: [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
 
 #### 실습과 확인 기준
 
@@ -1185,13 +1185,13 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 - **공식 과제**: 선택 supplement에서 SFT와 DPO를 직접 구현하고 평가한다. 구현 범위에는 PPO나 보상 모델을 사용하는 RLHF가 포함되지 않는다.
 
-  대상: [Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo) / L3 구현 요구, 선택 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) / PDF 1, 2, 4, 5, 6쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo) / 원 강의 참여 조건: 선택 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) / PDF 1, 2, 4, 5, 6쪽
 
 **[CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)**
 
 - **강의자료**: 사전학습 목표, SFT, LoRA의 행렬 갱신, RLHF/DPO 비교와 증류 방법을 수식, 구조로 설명한다.
 
-  대상: [RLHF](TECHNOLOGY_CATALOG.md#tech-rlhf) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [RLHF](TECHNOLOGY_CATALOG.md#tech-rlhf) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
 
 #### 실습과 확인 기준
 
@@ -1270,7 +1270,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 - **공식 과제**: Prompting baseline과 GRPO, 정책 gradient 변형을 구현하고 GSM8K에서 비교한다.
 
-  대상: [Reasoning RL & GRPO](TECHNOLOGY_CATALOG.md#tech-rlvr) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) / PDF 1, 2쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Reasoning RL & GRPO](TECHNOLOGY_CATALOG.md#tech-rlvr) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) / PDF 1, 2쪽
 
 #### 실습과 확인 기준
 
@@ -1340,13 +1340,13 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 - **강의자료**: 사전학습 목표, SFT, LoRA의 행렬 갱신, RLHF/DPO 비교와 증류 방법을 수식, 구조로 설명한다.
 
-  대상: [Knowledge Distillation](TECHNOLOGY_CATALOG.md#tech-distillation) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Knowledge Distillation](TECHNOLOGY_CATALOG.md#tech-distillation) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) / PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽
 
 **[CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)**
 
 - **강의자료**: 모델 훈련과 SFT, preference tuning, LoRA 및 progressive/consistency distillation의 방법을 설명한다.
 
-  대상: [Knowledge Distillation](TECHNOLOGY_CATALOG.md#tech-distillation) / L2 원리 설명, 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) / PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Knowledge Distillation](TECHNOLOGY_CATALOG.md#tech-distillation) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) / PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽
 
 #### 실습과 확인 기준
 
@@ -1424,11 +1424,11 @@ Diffusion은 노이즈를 더하는 과정과 이를 되돌리는 생성 과정�
 
 - **강의자료**: DDPM의 학습 목적과 ELBO 유도, denoising과 sampling의 원리를 설명한다.
 
-  대상: [Diffusion & Score-Based Models](TECHNOLOGY_CATALOG.md#tech-diffusion) / L2 원리 설명, 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf) / PDF 78, 82, 111쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Diffusion & Score-Based Models](TECHNOLOGY_CATALOG.md#tech-diffusion) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf) / PDF 78, 82, 111쪽
 
 - **강의자료**: velocity field, 확률 경로, 연속 방정식과 conditional flow matching의 학습, ODE sampling을 설명한다.
 
-  대상: [Flow Matching](TECHNOLOGY_CATALOG.md#tech-flow-matching) / L2 원리 설명, 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf) / PDF 19, 20, 32, 44쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Flow Matching](TECHNOLOGY_CATALOG.md#tech-flow-matching) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf) / PDF 19, 20, 32, 44쪽
 
 #### 실습과 확인 기준
 
@@ -1505,11 +1505,11 @@ Vision은 모달리티이며 의료나 제조 같은 적용 도메인과는 별�
 
 - **강의자료**: Latent representation과 VAE, ViT, CLIP을 바탕으로 조건부 생성의 구조를 설명한다.
 
-  대상: [Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models) / L2 원리 설명, 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf) / PDF 55, 66, 72, 79, 104, 116쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf) / PDF 55, 66, 72, 79, 104, 116쪽
 
 - **강의자료**: U-Net과 DiT, joint attention 및 condition 주입을 사용하는 이미지 생성 구조를 설명한다.
 
-  대상: [Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models) / L2 원리 설명, 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) / PDF 25, 43, 51, 80, 85, 115쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) / PDF 25, 43, 51, 80, 85, 115쪽
 
 #### 실습과 확인 기준
 
@@ -1591,13 +1591,13 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 - **공식 과제**: profiling harness, activation checkpointing, Triton attention, DDP와 optimizer/full sharding 구현을 요구한다.
 
-  대상: [Performance Profiling & Benchmarking](TECHNOLOGY_CATALOG.md#tech-profiling) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) / PDF 1, 2쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Performance Profiling & Benchmarking](TECHNOLOGY_CATALOG.md#tech-profiling) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) / PDF 1, 2쪽
 
 **[CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)**
 
 - **강의자료**: FlashAttention의 IO와 tiling, ZeRO와 모델 병렬화, KV cache 및 speculative decoding의 원리와 구조를 설명한다.
 
-  대상: [GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
 
 #### 실습과 확인 기준
 
@@ -1632,7 +1632,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 | [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
 | [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels)<br>원 강의: L1 소개, 필수 | [Lectures 3–15](https://cs349e.github.io/) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[GPU & Parallel Computing](TECHNOLOGY_CATALOG.md#tech-gpu-computing)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[GPU & Parallel Computing](TECHNOLOGY_CATALOG.md#tech-gpu-computing)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) |
 
 </details>
 
@@ -1680,13 +1680,13 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 - **공식 과제**: profiling harness, activation checkpointing, Triton attention, DDP와 optimizer/full sharding 구현을 요구한다.
 
-  대상: [Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) / PDF 1, 2쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) / PDF 1, 2쪽
 
 **[CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)**
 
 - **강의자료**: FlashAttention의 IO와 tiling, ZeRO와 모델 병렬화, KV cache 및 speculative decoding의 원리와 구조를 설명한다.
 
-  대상: [Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
 
 #### 실습과 확인 기준
 
@@ -1769,21 +1769,21 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 - **강의자료**: FlashAttention의 IO와 tiling, ZeRO와 모델 병렬화, KV cache 및 speculative decoding의 원리와 구조를 설명한다.
 
-  대상: [KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
 
 **[CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)**
 
 - **지정 읽기**: 지정 읽기에서 prefill/decode, 분산 추론과 KV sharding, batch/prefix cache 및 speculative sampling의 원리와 계산을 살펴본다.
 
-  대상: [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference) / L2 원리 설명, 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/inference/)
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference) / 원 강의 참여 조건: 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/inference/)
 
 - **지정 읽기**: 지정 읽기에서 sharded matrix와 collective 통신, tensor parallelism의 비용을 살펴본다.
 
-  대상: [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference) / L2 원리 설명, 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/sharding/)
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference) / 원 강의 참여 조건: 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/sharding/)
 
 - **강의계획**: 분산 serving과 양자화, prefill/decode, KV cache, kernel 및 compiler가 주차별 주제로 배정돼 있다. 공개된 주제 목록과 실제 구현 과제는 구분해서 읽는다.
 
-  대상: [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference) / L2 원리 설명, 필수 / [원문 자료](https://cs349e.github.io/)
+  자료 수준 L1 소개 / 원 강의 주제 [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference) (종합 L2 원리 설명) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs349e.github.io/)
 
 #### 실습과 확인 기준
 
@@ -1812,11 +1812,11 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Prefill, Decode & Disaggregation](TECHNOLOGY_CATALOG.md#tech-prefill-decode)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Prefill, Decode & Disaggregation](TECHNOLOGY_CATALOG.md#tech-prefill-decode)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Model Serving](TECHNOLOGY_CATALOG.md#tech-model-serving)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Model Serving](TECHNOLOGY_CATALOG.md#tech-model-serving)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 
 </details>
 
@@ -1863,21 +1863,21 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 - **강의자료**: FlashAttention의 IO와 tiling, ZeRO와 모델 병렬화, KV cache 및 speculative decoding의 원리와 구조를 설명한다.
 
-  대상: [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) / PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽
 
 **[CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)**
 
 - **지정 읽기**: 지정 읽기에서 prefill/decode, 분산 추론과 KV sharding, batch/prefix cache 및 speculative sampling의 원리와 계산을 살펴본다.
 
-  대상: [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) / L2 원리 설명, 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/inference/)
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) / 원 강의 참여 조건: 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/inference/)
 
 - **지정 읽기**: 지정 읽기에서 sharded matrix와 collective 통신, tensor parallelism의 비용을 살펴본다.
 
-  대상: [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) / L2 원리 설명, 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/sharding/)
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) / 원 강의 참여 조건: 필수 / [원문 자료](https://jax-ml.github.io/scaling-book/sharding/)
 
 - **강의계획**: 분산 serving과 양자화, prefill/decode, KV cache, kernel 및 compiler가 주차별 주제로 배정돼 있다. 공개된 주제 목록과 실제 구현 과제는 구분해서 읽는다.
 
-  대상: [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) / L2 원리 설명, 필수 / [원문 자료](https://cs349e.github.io/)
+  자료 수준 L1 소개 / 원 강의 주제 [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) (종합 L2 원리 설명) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs349e.github.io/)
 
 #### 실습과 확인 기준
 
@@ -1906,7 +1906,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
 </details>
@@ -1956,7 +1956,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 - **강의계획**: 분산 serving과 양자화, prefill/decode, KV cache, kernel 및 compiler가 주차별 주제로 배정돼 있다. 공개된 주제 목록과 실제 구현 과제는 구분해서 읽는다.
 
-  대상: [Quantization](TECHNOLOGY_CATALOG.md#tech-quantization) / L1 소개, 필수 / [원문 자료](https://cs349e.github.io/)
+  자료 수준 L1 소개 / 원 강의 주제 [Quantization](TECHNOLOGY_CATALOG.md#tech-quantization) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs349e.github.io/)
 
 #### 실습과 확인 기준
 
@@ -2038,17 +2038,17 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 - **공식 과제**: 문맥 budget과 compaction, 디스크 기반 remember/recall을 구현하고 세션 간 지속과 분리를 검사한다. 구현 실습의 범위는 기업의 보존과 삭제, 감사 체계 전체와 구분한다.
 
-  대상: [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 19, 20쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 19, 20쪽
 
 - **공식 과제**: tool registry, 텍스트 호출 protocol, 검증, 예외 처리와 agent loop, transcript를 직접 구현한다.
 
-  대상: [Structured Output](TECHNOLOGY_CATALOG.md#tech-structured-output) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Structured Output](TECHNOLOGY_CATALOG.md#tech-structured-output) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
 
 **[CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)**
 
 - **공식 과제**: Prompting baseline과 GRPO, 정책 gradient 변형을 구현하고 GSM8K에서 비교한다.
 
-  대상: [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context) / L3 구현 요구, 필수 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) / PDF 1, 2쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) / PDF 1, 2쪽
 
 #### 실습과 확인 기준
 
@@ -2151,17 +2151,17 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 
 - **공식 과제**: tool registry, 텍스트 호출 protocol, 검증, 예외 처리와 agent loop, transcript를 직접 구현한다.
 
-  대상: [Agentic RAG](TECHNOLOGY_CATALOG.md#tech-agentic-rag) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Agentic RAG](TECHNOLOGY_CATALOG.md#tech-agentic-rag) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
 
 - **공식 과제**: BM25 inverted index와 ranking, multi-hop email QA를 직접 구현하고 테스트한다.
 
-  대상: [Retrieval-Augmented Generation](TECHNOLOGY_CATALOG.md#tech-rag) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 8, 9, 10쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Retrieval-Augmented Generation](TECHNOLOGY_CATALOG.md#tech-rag) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 8, 9, 10쪽
 
 **[CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)**
 
 - **강의자료**: RAG와 tool calling, MCP, harness와 문맥 budget, memory 및 coding agent의 원리와 구조를 설명한다.
 
-  대상: [Retrieval-Augmented Generation](TECHNOLOGY_CATALOG.md#tech-rag) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Retrieval-Augmented Generation](TECHNOLOGY_CATALOG.md#tech-rag) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
 
 #### 실습과 확인 기준
 
@@ -2244,17 +2244,17 @@ MCP는 도구와 자료를 연결하는 프로토콜이다. 도구 호출을 텍
 
 - **공식 과제**: 세 개 이상 조합 도구, protocol test, 오류 처리와 OAuth 교환, 갱신, 최소 scope가 있는 MCP 서버 구현을 요구한다.
 
-  대상: [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp) / L3 구현 요구, 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp) / 원 강의 참여 조건: 필수 / [원문 자료](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md)
 
 **[CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)**
 
 - **공식 과제**: tool registry, 텍스트 호출 protocol, 검증, 예외 처리와 agent loop, transcript를 직접 구현한다.
 
-  대상: [Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
 
 - **강의계획**: Memory와 multi-agent, framework와 MCP 및 최적화 방법이 강의 주제로 배정돼 있다. 이 목록 자체가 모든 고급 기술의 필수 구현 과제를 뜻하지는 않는다.
 
-  대상: [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp) / L1 소개, 필수 / [원문 자료](https://cs329z.stanford.edu/)
+  자료 수준 L1 소개 / 원 강의 주제 [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs329z.stanford.edu/)
 
 #### 실습과 확인 기준
 
@@ -2356,17 +2356,17 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 - **공식 과제**: 승인, 거절, steering을 구현하고 auto-mode deny rule과 planted prompt injection에 대한 guardrail을 검사한다.
 
-  대상: [Human-in-the-Loop Systems](TECHNOLOGY_CATALOG.md#tech-human-in-loop) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 20, 21, 22쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Human-in-the-Loop Systems](TECHNOLOGY_CATALOG.md#tech-human-in-loop) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 20, 21, 22쪽
 
 - **공식 과제**: tool registry, 텍스트 호출 protocol, 검증, 예외 처리와 agent loop, transcript를 직접 구현한다.
 
-  대상: [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
 
 **[CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)**
 
 - **강의자료**: RAG와 tool calling, MCP, harness와 문맥 budget, memory 및 coding agent의 원리와 구조를 설명한다.
 
-  대상: [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
 
 #### 실습과 확인 기준
 
@@ -2464,17 +2464,17 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 - **공식 과제**: 문맥 budget과 compaction, 디스크 기반 remember/recall을 구현하고 세션 간 지속과 분리를 검사한다. 구현 실습의 범위는 기업의 보존과 삭제, 감사 체계 전체와 구분한다.
 
-  대상: [Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 19, 20쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 19, 20쪽
 
 - **공식 과제**: tool registry, 텍스트 호출 protocol, 검증, 예외 처리와 agent loop, transcript를 직접 구현한다.
 
-  대상: [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 11, 12, 13, 14쪽
 
 **[CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)**
 
 - **강의자료**: RAG와 tool calling, MCP, harness와 문맥 budget, memory 및 coding agent의 원리와 구조를 설명한다.
 
-  대상: [Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
 
 #### 실습과 확인 기준
 
@@ -2505,7 +2505,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 | --- | --- |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
 | [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 11–12, PDF 19, 20쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
-| [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) |
+| [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) |
 | [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) |
 | [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 | [CS 224V 2026 가을](../courses/README.md#offering-stanford-cs224v-2026-autumn)<br>[Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state)<br>원 강의: L2 원리 설명, 필수 | [Lecture 9: Task-Oriented Agents, PDF 4, 23, 40쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf) |
@@ -2561,13 +2561,13 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 - **강의자료**: RAG와 tool calling, MCP, harness와 문맥 budget, memory 및 coding agent의 원리와 구조를 설명한다.
 
-  대상: [Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
 
 **[CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)**
 
 - **강의자료**: RAG, agent의 planning, memory, tool 역할과 데이터, 평가 원리를 설명한다.
 
-  대상: [Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning) / L2 원리 설명, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) / PDF 1, 2, 30, 32, 44, 53쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) / PDF 1, 2, 30, 32, 44, 53쪽
 
 #### 실습과 확인 기준
 
@@ -2597,7 +2597,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
 | [CS 224V 2026 가을](../courses/README.md#offering-stanford-cs224v-2026-autumn)<br>[Long-Horizon Agents](TECHNOLOGY_CATALOG.md#tech-long-horizon)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10: SLIDERS, PDF 1, 2, 4, 40, 45, 47, 48쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf) |
-| [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) |
+| [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) |
 | [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
 
@@ -2647,17 +2647,17 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 - **강의자료**: RAG와 tool calling, MCP, harness와 문맥 budget, memory 및 coding agent의 원리와 구조를 설명한다.
 
-  대상: [Coding Agent Engineering](TECHNOLOGY_CATALOG.md#tech-coding-agents) / L2 원리 설명, 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Coding Agent Engineering](TECHNOLOGY_CATALOG.md#tech-coding-agents) / 원 강의 참여 조건: 필수 / [원문 자료](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) / PDF 16, 55, 69, 88, 89, 100, 115, 133쪽
 
 **[CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)**
 
 - **지정 읽기**: 지정 논문 AI Scientist에서 아이디어와 실험, 검토 및 다음 iteration을 연결하는 개선 loop를 살펴본다. 수업에서 배정한 정확한 논문 판본은 확인되지 않았다.
 
-  대상: [Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents) / L2 원리 설명, 필수 / [원문 자료](https://arxiv.org/pdf/2408.06292v1) / PDF 1, 2, 3, 4쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents) / 원 강의 참여 조건: 필수 / [원문 자료](https://arxiv.org/pdf/2408.06292v1) / PDF 1, 2, 3, 4쪽
 
 - **강의계획**: 2025 가을 강의계획에 test-time scaling, verifier, planning과 memory, 자기개선 읽기 및 연구 프로젝트가 포함된다. 개별 기술의 필수 구현 과제는 공개 자료에서 확인되지 않았다.
 
-  대상: [Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents) / L2 원리 설명, 필수 / [원문 자료](https://cs329a.stanford.edu/)
+  자료 수준 L1 소개 / 원 강의 주제 [Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents) (종합 L2 원리 설명) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs329a.stanford.edu/)
 
 #### 실습과 확인 기준
 
@@ -2686,7 +2686,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) |
+| [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) |
 | [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Coding Agent Engineering](TECHNOLOGY_CATALOG.md#tech-coding-agents)<br>원 강의: L1 소개, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Coding Agent Engineering](TECHNOLOGY_CATALOG.md#tech-coding-agents)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
 
@@ -2738,7 +2738,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 - **강의계획**: Memory와 multi-agent, framework와 MCP 및 최적화 방법이 강의 주제로 배정돼 있다. 이 목록 자체가 모든 고급 기술의 필수 구현 과제를 뜻하지는 않는다.
 
-  대상: [Multi-Agent Systems](TECHNOLOGY_CATALOG.md#tech-multi-agent) / L1 소개, 필수 / [원문 자료](https://cs329z.stanford.edu/)
+  자료 수준 L1 소개 / 원 강의 주제 [Multi-Agent Systems](TECHNOLOGY_CATALOG.md#tech-multi-agent) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs329z.stanford.edu/)
 
 #### 실습과 확인 기준
 
@@ -2809,7 +2809,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 **주장의 범위**
 
-측정 결과가 지지하는 주장과 남은 불확실성을 함께 쓴다. 평가 방법을 개발하는 T5와 각 시스템에 적용하는 Q1을 구분한다.
+측정 결과로 뒷받침할 수 있는 주장과 남은 불확실성을 쓴다. 프로젝트 보고서에 품질 기준과 그 기준을 확인한 결과를 함께 기록한다.
 
 #### Stanford 강의에서 배우는 내용
 
@@ -2819,21 +2819,21 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 - **공식 과제**: 6개 주장을 5차원으로 평정하고 근거, confidence, 전체 판단, peer prediction을 제출한 뒤 구조화 토론과 재평가를 한다.
 
-  대상: [Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity) / L3 구현 요구, 필수 / [원문 자료](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) / PDF 1, 2, 3, 4, 5쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity) / 원 강의 참여 조건: 필수 / [원문 자료](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) / PDF 1, 2, 3, 4, 5쪽
 
 - **강의계획**: 잡음, 일반화 신뢰도, benchmark와 측정 governance를 주제로 명시한다.
 
-  대상: [Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design) / L1 소개, 필수 / [원문 자료](https://aims.stanford.edu/cs321m)
+  자료 수준 L1 소개 / 원 강의 주제 [Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design) / 원 강의 참여 조건: 필수 / [원문 자료](https://aims.stanford.edu/cs321m)
 
 **[MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)**
 
 - **공식 과제**: 서로 다른 개발 생산성 연구의 대상, 작업, 시간 지표를 대조해 각 주장이 지지하는 범위를 작성한다.
 
-  대상: [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology) / L3 구현 요구, 필수 / [원문 자료](https://www.msande203.com/evals/coding-productivity/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology) / 원 강의 참여 조건: 필수 / [원문 자료](https://www.msande203.com/evals/coding-productivity/)
 
 - **공식 과제**: 소비자와 실패 비용, baseline과 평가 차원, 대표 및 도전 사례, gold/dev/test, judge 보정과 expert review 및 개선 검사를 workflow card로 설계한다.
 
-  대상: [Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design) / L3 구현 요구, 필수 / [원문 자료](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) / PDF 1, 2쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design) / 원 강의 참여 조건: 필수 / [원문 자료](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) / PDF 1, 2쪽
 
 #### 실습과 확인 기준
 
@@ -2867,7 +2867,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 | --- | --- |
 | [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity)<br>원 강의: L3 구현 요구, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
 | [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design)<br>원 강의: L1 소개, 필수 | [Course structure / Lecture materials](https://aims.stanford.edu/cs321m) |
-| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) |
+| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) |
 | [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology)<br>원 강의: L3 구현 요구, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design)<br>원 강의: L3 구현 요구, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology)<br>원 강의: L3 구현 요구, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf)<br>[Exercise 1: evidence comparison](https://www.msande203.com/evals/coding-productivity/) |
@@ -2917,7 +2917,7 @@ CS321M의 공개 competition은 예측 평가 모델을 구체적인 산출물�
 
 - **공식 과제**: Cold-start predictor를 구현하고 hidden test의 log-loss로 비교한다. 선택 활동인 adaptive labeling과 방법 설명, validation ablation 및 failure analysis 보고서를 포함한다.
 
-  대상: [Predictive Measurement Models](TECHNOLOGY_CATALOG.md#tech-predictive-evaluation) / L3 구현 요구, 필수 / [원문 자료](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view) / PDF 1, 2, 3, 4, 5쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Predictive Measurement Models](TECHNOLOGY_CATALOG.md#tech-predictive-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view) / PDF 1, 2, 3, 4, 5쪽
 
 #### 실습과 확인 기준
 
@@ -3014,17 +3014,17 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 - **공식 과제**: A4에서 benchmark와 LLM Judge, Red Teaming 절차를 구현한다. PDF 표지와 본문의 연도 차이는 강의 안내에서 확인할 수 있다.
 
-  대상: [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) / PDF 1, 3, 4, 5, 6쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) / PDF 1, 3, 4, 5, 6쪽
 
 - **공식 과제**: A4는 GSM8K 평가와 LLM Judge, Red Teaming을 위한 starter code를 제공한다. README와 gsm8k.py, llm_judge.py, redteam.py에서 작업 범위를 확인한다.
 
-  대상: [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip)
 
 **[CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)**
 
 - **공식 과제**: HW1은 RAG에서 도구, terminal, memory, 사람 개입을 가진 harness를 직접 구축한다. HW2는 code grader, LLM judge, 과업 tuple, 오류 분석을 요구한다.
 
-  대상: [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge) / L3 구현 요구, 필수 / [원문 자료](https://cs329z.stanford.edu/logistics.html)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs329z.stanford.edu/logistics.html)
 
 #### 실습과 확인 기준
 
@@ -3055,12 +3055,12 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
+| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
+| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
 | [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
 | [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
-| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
+| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [Exercises 1–3](https://www.msande203.com/evals/) |
 | [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
@@ -3114,13 +3114,13 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 - **공식 과제**: Word2Vec gradient 유도, Adam/dropout 설명, neural dependency parser 구현과 학습과 오류 분석을 요구한다.
 
-  대상: [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) / PDF 1, 2, 4, 5, 7, 8쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) / PDF 1, 2, 4, 5, 7, 8쪽
 
 **[CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)**
 
 - **공식 과제**: HW1은 RAG에서 도구, terminal, memory, 사람 개입을 가진 harness를 직접 구축한다. HW2는 code grader, LLM judge, 과업 tuple, 오류 분석을 요구한다.
 
-  대상: [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation) / L3 구현 요구, 필수 / [원문 자료](https://cs329z.stanford.edu/logistics.html)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs329z.stanford.edu/logistics.html)
 
 #### 실습과 확인 기준
 
@@ -3203,21 +3203,21 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 - **공식 과제**: 소비자와 실패 비용, baseline과 평가 차원, 대표 및 도전 사례, gold/dev/test, judge 보정과 expert review 및 개선 검사를 workflow card로 설계한다.
 
-  대상: [Continuous Evaluation](TECHNOLOGY_CATALOG.md#tech-continuous-evaluation) / L2 원리 설명, 필수 / [원문 자료](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) / PDF 1, 2쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Continuous Evaluation](TECHNOLOGY_CATALOG.md#tech-continuous-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) / PDF 1, 2쪽
 
 **[STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)**
 
 - **지정 읽기**: 지정 읽기에서 cross-validation의 추정 대상과 분산, nested-CV 신뢰구간을 구하는 방법을 살펴본다.
 
-  대상: [Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability) / L2 원리 설명, 필수 / [원문 자료](https://arxiv.org/pdf/2104.00673) / PDF 2, 3, 11, 12, 13쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability) / 원 강의 참여 조건: 필수 / [원문 자료](https://arxiv.org/pdf/2104.00673) / PDF 2, 3, 11, 12, 13쪽
 
 - **지정 읽기**: 지정 읽기에서 분포 이동에 대응하는 adaptive conformal calibration과 오차 통제를 살펴본다.
 
-  대상: [Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift) / L2 원리 설명, 필수 / [원문 자료](https://arxiv.org/pdf/2106.00170) / PDF 1, 2, 3, 4쪽
+  자료 수준 L2 원리 설명 / 원 강의 주제 [Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift) / 원 강의 참여 조건: 필수 / [원문 자료](https://arxiv.org/pdf/2106.00170) / PDF 1, 2, 3, 4쪽
 
 - **강의계획**: 2026 봄 강의계획에는 benchmark와 bootstrap, 타당성 및 분포 변화, conformal prediction이 포함된다. 과제 명세는 Canvas에서 배포되어 공개 원문이 제공되지 않는다.
 
-  대상: [Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift) / L2 원리 설명, 필수 / [원문 자료](https://tijana-zrnic.github.io/stats357/)
+  자료 수준 L1 소개 / 원 강의 주제 [Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift) (종합 L2 원리 설명) / 원 강의 참여 조건: 필수 / [원문 자료](https://tijana-zrnic.github.io/stats357/)
 
 #### 실습과 확인 기준
 
@@ -3249,8 +3249,8 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
 | [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability)<br>원 강의: L1 소개, 필수 | [Course structure / Lecture materials](https://aims.stanford.edu/cs321m) |
-| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Adaptive Conformal Inference; course reading [12], PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2106.00170) |
-| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
+| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Adaptive Conformal Inference; course reading [12], PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2106.00170) |
+| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[Continuous Evaluation](TECHNOLOGY_CATALOG.md#tech-continuous-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) |
 
 </details>
@@ -3299,17 +3299,17 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 - **공식 과제**: A4에서 benchmark와 LLM Judge, Red Teaming 절차를 구현한다. PDF 표지와 본문의 연도 차이는 강의 안내에서 확인할 수 있다.
 
-  대상: [Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) / PDF 1, 3, 4, 5, 6쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf) / PDF 1, 3, 4, 5, 6쪽
 
 - **공식 과제**: A4는 GSM8K 평가와 LLM Judge, Red Teaming을 위한 starter code를 제공한다. README와 gsm8k.py, llm_judge.py, redteam.py에서 작업 범위를 확인한다.
 
-  대상: [Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip)
 
 **[CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)**
 
 - **공식 과제**: 승인, 거절, steering을 구현하고 auto-mode deny rule과 planted prompt injection에 대한 guardrail을 검사한다.
 
-  대상: [Prompt Injection Defense](TECHNOLOGY_CATALOG.md#tech-prompt-injection) / L3 구현 요구, 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 20, 21, 22쪽
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Prompt Injection Defense](TECHNOLOGY_CATALOG.md#tech-prompt-injection) / 원 강의 참여 조건: 필수 / [원문 자료](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) / PDF 20, 21, 22쪽
 
 #### 실습과 확인 기준
 
@@ -3340,7 +3340,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
+| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
 | [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Prompt Injection Defense](TECHNOLOGY_CATALOG.md#tech-prompt-injection)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 13–14, PDF 20, 21, 22쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 | [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[Privacy Engineering](TECHNOLOGY_CATALOG.md#tech-privacy)<br>원 강의: L2 원리 설명, 필수 | [A10 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/) |
 
@@ -3387,13 +3387,13 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 - **공식 과제**: 범위가 좁은 research question을 정하고 공개 자료 분석과 실제 인터뷰를 통해 문제 정의와 아이디어를 제출한다.
 
-  대상: [User Research](TECHNOLOGY_CATALOG.md#tech-user-research) / L3 구현 요구, 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [User Research](TECHNOLOGY_CATALOG.md#tech-user-research) / 원 강의 참여 조건: 필수 / [원문 자료](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/)
 
 **[MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)**
 
 - **공식 과제**: Week 2에 사용자 조사와 AI-fit 근거가 있는 discovery brief, Week 4에 작동 prototype을 제출한다.
 
-  대상: [AI Opportunity Discovery](TECHNOLOGY_CATALOG.md#tech-opportunity-discovery) / L3 구현 요구, 필수 / [원문 자료](https://www.msande203.com/syllabus/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [AI Opportunity Discovery](TECHNOLOGY_CATALOG.md#tech-opportunity-discovery) / 원 강의 참여 조건: 필수 / [원문 자료](https://www.msande203.com/syllabus/)
 
 #### 실습과 확인 기준
 
@@ -3474,11 +3474,11 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 - **공식 과제**: Week 2에 사용자 조사와 AI-fit 근거가 있는 discovery brief, Week 4에 작동 prototype을 제출한다.
 
-  대상: [AI Product Engineering & Prototyping](TECHNOLOGY_CATALOG.md#tech-product-engineering) / L3 구현 요구, 필수 / [원문 자료](https://www.msande203.com/syllabus/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [AI Product Engineering & Prototyping](TECHNOLOGY_CATALOG.md#tech-product-engineering) / 원 강의 참여 조건: 필수 / [원문 자료](https://www.msande203.com/syllabus/)
 
 - **프로젝트 요구**: 제안, 중간, 최종 gate에서 사용자 필요, 성공 기준, 작동 제품, 평가, 실패 근거와 출시 판단을 요구한다.
 
-  대상: [Product Evaluation](TECHNOLOGY_CATALOG.md#tech-product-evaluation) / L3 구현 요구, 필수 / [원문 자료](https://www.msande203.com/project/)
+  자료 수준 L3 구현 요구 / 원 강의 주제 [Product Evaluation](TECHNOLOGY_CATALOG.md#tech-product-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://www.msande203.com/project/)
 
 #### 실습과 확인 기준
 

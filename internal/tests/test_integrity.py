@@ -1,6 +1,7 @@
 """Regression checks for high-impact research and curriculum interpretation errors."""
 import copy
 import sys
+import re
 import unittest
 from xml.etree import ElementTree
 from tempfile import TemporaryDirectory
@@ -60,8 +61,11 @@ class IntegrityTests(unittest.TestCase):
         roadmap = learning_roadmap_svg(self.data)
         for kind in ['course', 'offering', 'source', 'evidence', 'coverage', 'research_review', 'research_issue']:
             self.data[kind] = []
-        self.assertEqual(curriculum_readme(self.data, table).replace(' (학습 자료 미제공)', ''),
-                         readme.replace(' (학습 자료 미제공)', ''))
+        # Only the facet availability badges may change when the sources are removed.
+        badges = r' \((?:설명과 실습(?:, 원문 자료)?|원문 자료|기술 개요만 제공|학습 자료 미제공)\)$'
+        without_courses = curriculum_readme(self.data, table)
+        self.assertEqual(re.sub(badges, '', without_courses, flags=re.MULTILINE),
+                         re.sub(badges, '', readme, flags=re.MULTILINE))
         self.assertEqual(learning_roadmap_svg(self.data), roadmap)
 
     def test_track_maps_keep_all_technologies_without_prerequisite_arrows(self):
