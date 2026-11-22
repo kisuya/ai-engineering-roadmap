@@ -1,10 +1,8 @@
 # T4 Applications & Agents
 
-모델과 데이터, 도구를 결합해 AI 애플리케이션과 에이전트를 구현한다.
+모델에 지시와 자료를 전달하는 앱을 만들고, 검색 결과로 답의 근거를 확인한다. 도구를 실행하는 에이전트에서는 어떤 작업을 허용할지, 진행 상태를 어디에 저장할지, 언제 멈출지도 설계한다.
 
 [전체 지도](../../README.md) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t4) / [Stanford 강의와 Syllabus](#courses)
-
-각 영역에서 기술 개요와 실습, 해당 주제를 다루는 강의자료를 볼 수 있습니다.
 
 [F2에서 만든 테스트로 문서 검색과 응답 검증 실습하기](../pathways/f2-t4-pilot.md)
 
@@ -29,7 +27,7 @@
 
 #### 모델 API와 입출력
 
-앱이 모델을 호출하고 결과를 받는 방식을 공부한다.
+요청에 넣을 문맥과 응답에 필요한 필드를 정한다. 호출이 성공해도 답변이나 인용 ID가 빠질 수 있으므로, 응답을 사용하기 전에 앱에서 무엇을 검사할지 정한다.
 
 - <a id="topic-t4-api-api"></a>[LLM API 호출과 모델 응답](../topics/TECHNOLOGY_CATALOG.md#tech-llm-api)
 - <a id="topic-t4-api-sampling"></a>[Decoding Strategy와 생성 파라미터](../topics/TECHNOLOGY_CATALOG.md#tech-llm-api)
@@ -78,14 +76,14 @@
 
 #### RAG와 지식 응용
 
-검색한 근거를 답변과 검증 과정으로 연결한다.
+질문에 맞는 문서를 고르고, 답변에 적힌 인용이 실제로 모델에 보낸 문서에 있는지 확인한다. 검색에서 문서를 놓친 경우와 모델이 문서를 잘못 인용한 경우를 실행 기록으로 구별한다.
 
 - <a id="topic-t4-rag-pipeline"></a>[검색, 생성과 검증을 연결하는 RAG Pipeline](../topics/TECHNOLOGY_CATALOG.md#tech-rag)
 - <a id="topic-t4-rag-grounding"></a>[출처에 근거한 응답과 Hallucination 점검](../topics/TECHNOLOGY_CATALOG.md#tech-rag)
 - <a id="topic-t4-rag-agentic"></a>[Self-RAG와 검색을 수행하는 Agent](../topics/TECHNOLOGY_CATALOG.md#tech-agentic-rag)
 - <a id="topic-t4-rag-hybrid"></a>[구조 및 비구조 지식을 사용하는 앱](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-apps)
 
-**설명과 실습**: [검색 근거와 RAG 응답](../topics/README.md#content-rag)
+[검색 근거와 RAG 응답](../topics/README.md#content-rag)에서 날짜가 다른 규정을 비교한다. [문서 도우미 실습](../pathways/f2-t4-pilot.md#compare-context)에서는 검색 결과와 실제 인용을 코드로 확인한다.
 
 **강의에서 볼 부분**
 
@@ -140,7 +138,7 @@
 - [CS 329Z 2026 가을: Oct 12: Agent Design Patterns & Scaffolds](https://cs329z.stanford.edu/)
 - [CS 146S 2026 가을: Syllabus tab / Week 1: The Internals of Coding Agents](https://themodernsoftware.dev/)
 - [CS 329Z 2026 가을: Oct 7: Frameworks & Orchestration](https://cs329z.stanford.edu/)
-- [CS 329Z 2026 가을: Nov 18: Agent Safety & Guardrails](https://cs329z.stanford.edu/) (예정)
+- [CS329Z 2026 가을 17강, Agent Safety & Guardrails 슬라이드 55쪽](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=55). 도구의 실행 권한을 분리하는 예를 본다.
 - [CS 329Z 2026 가을: HW1 problems 13–14, PDF 20, 21, 22쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)
 
 <a id="study-t4-memory"></a>
@@ -155,7 +153,7 @@
 - <a id="topic-t4-memory-types"></a>[Working, Episodic, Semantic과 Procedural Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory)
 - <a id="topic-t4-memory-hierarchy"></a>[MemGPT와 계층형 Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory)
 - <a id="topic-t4-memory-maintenance"></a>[Skill Library, 기억 통합과 Memory Maintenance](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory)
-- <a id="topic-t4-memory-long-context"></a>[장기 Context Management와 외부 저장](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory) (예정 강의 주제)
+- <a id="topic-t4-memory-long-context"></a>[장기 과업의 문맥 관리와 외부 저장](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory)
 
 **설명과 실습**: [에이전트 상태와 장기 메모리](../topics/README.md#content-memory)
 
@@ -165,9 +163,11 @@
 - [CS 329Z 2026 가을: Oct 12: Agent Design Patterns & Scaffolds](https://cs329z.stanford.edu/)
 - [CS 329Z 2026 가을: Oct 14: Agent Memory Architectures](https://cs329z.stanford.edu/)
 - [CS 329A 2025 가을: Nov 7: Augmenting Agents with Memory](https://cs329a.stanford.edu/)
-- [CS 224V 2026 가을: Nov 16: Agent Context Management](https://web.stanford.edu/class/cs224v/schedule.html) (예정)
+- [CS224V 2026 가을 11월 16일, Agent Context Management 슬라이드 50~54쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-context.pdf#page=50). 실행 기록, 에이전트가 쓴 메모, 추출한 사실을 비교한다. 62~66쪽에서는 저장한 내용을 다시 읽을 때 생기는 오류를 살펴본다.
 
 #### Planning & Reasoning
+
+하나의 목표를 하위 작업으로 나누고 다음에 실행할 행동을 고른다. 여러 후보 계획이 있을 때 어떤 기준으로 탐색을 계속하거나 멈출지 살펴본다.
 
 - <a id="topic-t4-planning-planning"></a>[Multi-step Reasoning과 작업 분해](../topics/TECHNOLOGY_CATALOG.md#tech-planning)
 - <a id="topic-t4-planning-search"></a>[Tree Search와 계획 및 실행의 결합](../topics/TECHNOLOGY_CATALOG.md#tech-planning)
@@ -214,6 +214,8 @@
 <a id="study-content-planning"></a>
 
 #### Planning과 장기 과업
+
+여러 문서와 단계에 걸친 작업에서는 중간 결과와 남은 일을 기록한다. 근거가 바뀌었을 때 다시 수행할 단계와 최종 결과의 완료 조건을 정한다.
 
 - <a id="topic-t4-planning-research"></a>[Agentic Data-driven Research](../topics/TECHNOLOGY_CATALOG.md#tech-long-horizon)
 - <a id="topic-t4-planning-long-horizon"></a>[긴 문서의 Schema 구성과 정보 정합](../topics/TECHNOLOGY_CATALOG.md#tech-long-horizon)

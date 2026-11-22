@@ -148,7 +148,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [벡터의 내적, 손실과 가중치 갱신](../foundations/F1-ai-computational.md#벡터-손실과-최적화)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -212,7 +212,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [조건부확률과 표본별 정확도 비교](../foundations/F1-ai-computational.md#확률과-표본-통계)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -244,7 +244,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [조건부확률과 표본별 정확도 비교](../foundations/F1-ai-computational.md#확률과-표본-통계)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -276,7 +276,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [벡터의 내적, 손실과 가중치 갱신](../foundations/F1-ai-computational.md#벡터-손실과-최적화)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -349,7 +349,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [방향 그래프에서 최단 경로 찾기](../foundations/F1-ai-computational.md#너비-우선-탐색bfs)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -379,7 +379,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [방향 그래프에서 최단 경로 찾기](../foundations/F1-ai-computational.md#너비-우선-탐색bfs)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -402,7 +402,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [주머니 예제로 조건부확률 갱신하기](../foundations/F1-ai-computational.md#관측에-따른-추론)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -444,7 +444,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [훈련 손실과 검증 정확도로 모델 선택하기](../foundations/F1-ai-computational.md#훈련-결과와-일반화)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -604,7 +604,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [오일러 방법으로 적분 간격과 오차 비교하기](../foundations/F1-ai-computational.md#미분방정식의-수치-근사)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -671,7 +671,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [CLI와 Git을 쓰는 개발 환경](../foundations/F2-software-engineering.md#study-f2-coding-agent)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -707,7 +707,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [CLI와 Git을 쓰는 개발 환경](../foundations/F2-software-engineering.md#study-f2-coding-agent)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -925,7 +925,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [사용자 요구를 수용 조건과 테스트로 바꾸기](../foundations/F2-software-engineering.md#study-f2-spec)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -1172,7 +1172,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 허용된 전이를 읽는다. S0에서 시작해 “두 변수가 동시에 참이 될 수 없다”는 주장을 깨는 가장 짧은 경로를 그려 본다. S1 또는 S2를 거쳐 두 번 만에 S3에 도달하면 반례가 된다. [CS357 2019 가을 보충 읽기, Model Checking 6~9쪽](https://web.stanford.edu/class/cs357/lecture12.pdf#page=6)
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -1212,7 +1212,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [저장소의 변경 검토와 코드 리뷰](../foundations/F2-software-engineering.md#study-f2-readiness)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -1279,7 +1279,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [테스트와 배포 결과 검증](../foundations/F2-software-engineering.md#study-f2-testing-delivery)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -1456,7 +1456,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [빈 문서와 중복 문서를 판별하는 실습과 CS336 과제](../tracks/T1-data-knowledge.md#study-t1-quality)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -1555,7 +1555,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 회차를 찾을 수 있다. 같은 페이지의 로드맵 실습에서는 표본의 품질과 중복을 확인한다. [T1 데이터 품질과 구성](../tracks/T1-data-knowledge.md#study-t1-quality)
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -1632,7 +1632,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [구조화된 속성과 문서 본문을 함께 조회하기](../tracks/T1-data-knowledge.md#study-t1-structured)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -1664,7 +1664,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [문서 수집과 변환 전후의 출처 기록](../tracks/T1-data-knowledge.md#study-t1-sources)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -1783,7 +1783,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [검색 인덱스와 순위화](../tracks/T1-data-knowledge.md#study-t1-search)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -1806,7 +1806,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [구조화된 속성과 문서 본문을 함께 조회하기](../tracks/T1-data-knowledge.md#study-t1-structured)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -2360,7 +2360,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [추론 응답의 보상 비교와 GRPO](../tracks/T2-models-training.md#study-t2-reasoning-distillation)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -2604,7 +2604,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [잡음과 속도장으로 살펴보는 생성 모델](../tracks/T2-models-training.md#study-t2-diffusion)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -2737,7 +2737,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [음성 인식 결과 평가와 Stanford CS224S 강의자료](../modalities/audio.md#원문에서-읽을-부분)에서 볼 수 있다. 이 실습은 전사를 이용한다. 음성 모델 훈련용 데이터는 제공하지 않는다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -2769,7 +2769,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [그래프 입력의 노드와 간선 표현](../modalities/graph.md#원문에서-읽을-부분)에서 볼 수 있다. GNN의 메시지 전달과 훈련 실습은 별도로 제공하지 않는다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -2973,7 +2973,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [분산 훈련의 모델 상태와 통신](../tracks/T3-systems-inference.md#study-t3-distributed)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -3225,7 +3225,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [양자화 전후의 크기와 오차](../tracks/T3-systems-inference.md#study-t3-compilers)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -3389,7 +3389,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [여러 장치에서 모델 상태를 나눌 때의 메모리](../tracks/T3-systems-inference.md#study-t3-distributed)에서 볼 수 있다. 클러스터를 직접 구성하는 실습 환경은 별도로 제공하지 않는다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -3412,7 +3412,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [요청 처리량, 지연 목표와 서버 비용](../tracks/T3-systems-inference.md#engineering-q5)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -3435,7 +3435,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [요청 처리량, 지연 목표와 서버 비용](../tracks/T3-systems-inference.md#engineering-q5)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -3900,7 +3900,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [에이전트 실행과 중단 조건](../tracks/T4-applications-agents.md#study-t4-harness)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -3927,7 +3927,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [에이전트 실행과 중단 조건](../tracks/T4-applications-agents.md#study-t4-harness)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -4006,12 +4006,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 11–12, PDF 19, 20쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 | [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) |
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) |
-
-**공개 예정이거나 내용을 더 확인해야 하는 자료**
-
-| 참고 강의와 수준 | 읽을 부분 |
-| --- | --- |
-| [CS 224V 2026 가을](https://web.stanford.edu/class/cs224v/)<br>원 강의: L1 소개, 필수 (공개 예정) | [2026-09-28; 2026-11-11; 2026-11-16](https://web.stanford.edu/class/cs224v/schedule.html) |
+| [CS 224V 2026 가을](https://web.stanford.edu/class/cs224v/)<br>강의 슬라이드, L2 원리 설명 | [11월 16일 Agent Context Management, PDF 50~54쪽과 62~66쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-context.pdf#page=50) |
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -4228,7 +4223,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+CME295는 컴퓨터 조작을 에이전트의 응용 사례로 소개한다. 로드맵 실습으로 가상의 설정 화면에 ‘알림 꺼짐’과 ‘알림 켜짐’을 그린다. 알림을 켜 달라는 요청에 대해 처음 본 상태, 누를 버튼, 성공을 확인할 화면 변화를 한 줄씩 적는다. 이미 켜져 있는 경우도 비교한다. [CME295 2026 가을 6강, 응용 사례 146쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf#page=146)
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -4826,7 +4821,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [모델 행동을 설명하고 사용자에게 미치는 영향 검토하기](../tracks/T5-evaluation-trust.md#study-t5-interpretability)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -4849,7 +4844,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [에이전트의 권한 경계와 개인정보 보호](../tracks/T5-evaluation-trust.md#study-t5-safety)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -4970,7 +4965,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [모델 행동을 설명하고 사용자에게 미치는 영향 검토하기](../tracks/T5-evaluation-trust.md#study-t5-interpretability)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -5147,7 +5142,7 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [화면 흐름, 프로토타입과 사용자 테스트](../tracks/T6-product-transformation.md#study-t6-prototype)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -5217,7 +5212,7 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [화면 흐름, 프로토타입과 사용자 테스트](../tracks/T6-product-transformation.md#study-t6-prototype)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -5288,7 +5283,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [업무 인계 비용을 계산하고 도입 범위 판단하기](../tracks/T6-product-transformation.md#study-t6-adoption)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -5313,7 +5308,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [업무 인계 비용을 계산하고 도입 범위 판단하기](../tracks/T6-product-transformation.md#study-t6-adoption)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -5345,7 +5340,7 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [업무 인계 비용을 계산하고 도입 범위 판단하기](../tracks/T6-product-transformation.md#study-t6-adoption)에서 볼 수 있다.
 
 <details>
 <summary>구현 연습과 확인할 결과</summary>
@@ -5372,7 +5367,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [업무 인계 비용을 계산하고 도입 범위 판단하기](../tracks/T6-product-transformation.md#study-t6-adoption)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -5436,7 +5431,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [Stanford CS223A의 모델링과 제어 학습 목표](../domains/robotics.md#원문에서-읽을-부분)에서 볼 수 있다. 이 강의의 상세 자료는 수강생용 Canvas에서 제공한다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>
@@ -5482,7 +5477,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 **학습 자료**
 
-현재 이 기술의 참고 자료는 제공하지 않는다.
+관련 학습 자료는 [환자와 시점별 임상 기록을 읽는 방법](../domains/healthcare.md#원문에서-읽을-부분)에서 볼 수 있다.
 
 <details>
 <summary>연결되는 구현과 권장 학습 순서</summary>

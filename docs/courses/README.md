@@ -436,18 +436,13 @@
 | [Long-Horizon Agents](../topics/TECHNOLOGY_CATALOG.md#tech-long-horizon) | [Lecture 10: SLIDERS, PDF 1, 2, 4, 40, 45, 47, 48쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf) | L2 원리 설명, 필수 |
 | [Retrieval-Augmented Generation](../topics/TECHNOLOGY_CATALOG.md#tech-rag) | [Lecture 5: WikiChat, PDF 4, 20, 21, 33쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf) | L2 원리 설명, 필수 |
 | [Agent State](../topics/TECHNOLOGY_CATALOG.md#tech-agent-state), [Structured Output](../topics/TECHNOLOGY_CATALOG.md#tech-structured-output) | [Lecture 9: Task-Oriented Agents, PDF 4, 23, 40쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf) | L2 원리 설명, 필수 |
+| [Agent Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory) | [11월 16일 Agent Context Management, PDF 50~54쪽과 62~66쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-context.pdf#page=50) | L2 원리 설명 (강의 슬라이드) |
 
 **[T1 Data & Knowledge](../tracks/T1-data-knowledge.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Knowledge Graphs](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-graphs) | [Lecture 6: Graphs and Tables, PDF 2, 3, 4, 5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) | L2 원리 설명, 필수 |
-
-### 공개 예정이거나 내용을 더 확인해야 하는 자료
-
-| 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
-| --- | --- | --- |
-| [Agent Memory](../topics/TECHNOLOGY_CATALOG.md#tech-agent-memory) | [2026-09-28; 2026-11-11; 2026-11-16](https://web.stanford.edu/class/cs224v/schedule.html) | L1 소개, 필수 (공개 예정) |
 
 ### 설명과 실습으로 이어가기
 

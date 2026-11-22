@@ -1,8 +1,31 @@
 # Language / NLP
 
-텍스트와 언어의 표현 및 처리
+같은 문자열도 어휘와 분할 규칙에 따라 서로 다른 토큰열이 된다. 글자 수, UTF-8 바이트 수, 모델이 처리하는 토큰 수가 언제 달라지는지 확인한다.
 
-[모달리티](../../README.md#modalities)
+[전체 지도](../../README.md) / [모달리티 목록](../../README.md#modalities) / [도메인 목록](../../README.md#domains)
+
+## 연결 트랙
+
+| 트랙 | 이 분야에서 쓰는 기술 |
+| --- | --- |
+| [T2 Models & Training](../tracks/T2-models-training.md#study-t2-representations) | 바이트와 병합 규칙으로 토큰이 만들어지는 과정을 살펴본다. |
+| [T4 Applications & Agents](../tracks/T4-applications-agents.md#study-t4-context) | 입력 토큰 예산에 맞춰 모델에 넣을 문맥의 길이를 정한다. |
+
+## 원문에서 읽을 부분
+
+Stanford CS336 2026 봄 A1에서 Unicode와 UTF-8을 다룬 뒤, 자주 이웃하는 바이트 쌍을 병합해 BPE 어휘를 만드는 예를 본다. [Assignment 1 v26.0.3, PDF 4~7쪽 2.2~2.4절](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=4)
+
+## 로드맵 실습 | 같은 문자열을 두 어휘로 나누기
+
+1. UTF-8에서 `A`는 1바이트, `가`는 3바이트다. 어휘가 개별 바이트뿐일 때 `A가A`를 쓰는 데 필요한 토큰 수를 구한다. 특수 토큰은 붙이지 않는다.
+2. 이제 `가`의 세 바이트를 합친 토큰 하나가 있고 이 토큰을 우선 쓴다고 가정한다. 두 어휘에서 입력 예산 4토큰 안에 문자열 전체가 들어가는지 비교한다.
+
+**확인할 결과** 어휘별 토큰열과 길이. 바이트 어휘에서는 5토큰, 병합 뒤에는 3토큰이다. 실제 모델의 값을 구하려면 그 모델의 토크나이저가 필요하다.
+
+텍스트 처리를 실제 문서 도우미와 테스트로 연결하려면 [Software Engineering](../domains/software-engineering.md)에서 이어서 연습할 수 있다.
+
+<details>
+<summary>관련 기술과 더 읽을 자료</summary>
 
 ## 기술 개요
 
@@ -61,6 +84,4 @@
 
 - [CS 329A Self Improving AI Agents](../courses/README.md#offering-stanford-cs329a-2025-autumn) / 2025 가을 / [강의계획](https://cs329a.stanford.edu/)
 
-[도메인](../../README.md#domains)에서 다른 적용 축을 살펴볼 수 있습니다.
-
-[이 파트의 전체 구성](../../README.md#modalities) / [전체 지도](../../README.md)
+</details>

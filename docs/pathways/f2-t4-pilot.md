@@ -14,6 +14,8 @@ python3 check.py practice --case G02
 
 시작 코드에서 G01은 통과하고 G02는 실패한다. G02의 기대 상태와 실제 상태를 적고 어느 함수가 두 값을 갈라놓았는지 찾는다. 찾기 어렵다면 [결함 재현과 수정 검증](../topics/README.md#content-verification-delivery)을 읽고 같은 입력을 다시 실행한다. 안내 실습에서는 동료나 AI의 도움을 받아도 된다. 도움받은 내용과 직접 확인한 결과를 구분해 적는다. 제출할 수정은 [document_qa.py](labs/document_qa/document_qa.py)에 한다. [검사 도구](labs/document_qa/check.py)와 [연습 사례](labs/document_qa/practice.json)는 비교 기준으로 보관한다.
 
+<a id="reproduce-response"></a>
+
 ## 안내 실습 1. F2에서 호출 실패를 재현하고 고치기
 
 1. G02의 모의 응답은 객체 대신 목록이다. 시작 코드가 이를 성공으로 기록하는 줄을 찾는다. 수정 전에 실패한 출력을 보관한다.
@@ -21,6 +23,8 @@ python3 check.py practice --case G02
 3. 누락된 필드 사례를 직접 추가한다. 별도 테스트 파일에서 `answer`에 `lambda question, context: {}`를 전달하면 모의 응답을 바꿀 수 있다. 수정 전에는 이 테스트가 실패하고 수정 뒤에는 G01, G02와 함께 통과하는지 확인한다.
 
 **남길 것** 실패를 재현한 입력, 수정 전후 출력, 추가한 테스트와 코드 차이. 호출부와 검증부 중 어디를 수정했는지 설명한다. 이 코드를 그대로 다음 실습에 사용한다.
+
+<a id="compare-context"></a>
 
 ## 안내 실습 2. T4에서 문서를 골라 같은 질문으로 비교하기
 
@@ -33,6 +37,8 @@ python3 check.py practice --compare
 ```
 
 표시되는 `calls`는 모의 모델에 실제로 보낸 문서 ID다. 기대값은 질문에 맞는 도우미의 동작이므로 고정 문서 전략에서는 일부 질문이 실패한다. 검색 전략의 다섯 사례가 모두 통과하면 독립 과제로 넘어간다. 이 비교는 모의 응답을 고정한 소규모 실험이다. [모델 API와 출력 계약](../topics/README.md#content-api-context), [검색 근거와 RAG 응답](../topics/README.md#content-rag)
+
+<a id="independent-task"></a>
 
 ## 독립 과제. 바뀐 문서로 근거를 검증하기
 
@@ -48,6 +54,8 @@ python3 check.py practice --compare
 ```
 
 **제출물** 수정한 코드와 테스트, 재실행 명령, 두 전략의 질문별 비교표, 독립 과제의 수정 전후 기록, 받은 도움과 본인이 내린 판단. 문서 ID나 질문별 답을 코드에 고정하지 않았는지 확인한다.
+
+<a id="completion"></a>
 
 ## 무엇을 혼자 해내면 통과하는가
 

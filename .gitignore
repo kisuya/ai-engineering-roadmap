@@ -8,7 +8,7 @@ tmp/
 
 .playwright-cli/
 .playwright-mcp/
-internal/history/research-materials.zip
+evidence/originals/
 
 # Local environment values; keep shareable examples.
 .env

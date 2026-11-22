@@ -1,6 +1,6 @@
-# 커버리지 판정과 직접 근거
+# 학기별 기술 판정
 
-> JSON에서 생성. 데이터 0.9.0; 기준일 2026-11-22 (Asia/Seoul). 직접 편집하지 않는다.
+2026년 11월 22일 조사 기록. 각 항목에서 원 강의가 요구한 활동과 수준, 판단 이유, 원문 위치를 확인할 수 있다. [조사 범위와 판정 기준](../README.md)
 
 <a id="coverage-0001"></a>
 
@@ -781,6 +781,8 @@ Graph/table의 질의와 ReAct agent 구조를 설명한다.
 상태: planned; 참여: required; 신뢰도: medium; 시점: planned; 역할: primary.
 
 11월 16일 예정 context 관리 강의에 memory가 명시되었다. 조회일 현재 예정 주제다.
+
+11월 14일 판정 이후 강의자료가 공개됐다. 11월 22일에 확인한 슬라이드의 원문 위치와 수준은 [후속 확인 기록](../README.md#cs224v-agent-memory-recheck)에서 볼 수 있다.
 
 판정 범위: specified teaching task; learner attainment not observed.
 

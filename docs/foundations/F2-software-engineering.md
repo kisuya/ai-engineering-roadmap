@@ -1,8 +1,6 @@
 # F2 Modern Software Engineering
 
-요구를 명세하고 AI 도구와 함께 소프트웨어를 설계하고 개발한 뒤 검증하고 운영한다.
-
-각 영역에서 기술 개요와 연결된 학습 자료를 확인할 수 있습니다.
+요구사항을 테스트할 수 있는 조건으로 바꾸고 AI 도구와 함께 코드를 수정한다. 변경을 검토할 때는 같은 입력으로 결함을 다시 일으키고, 수정 후의 동작을 테스트와 배포 기록으로 확인한다.
 
 [오류를 재현하고 같은 코드로 T4 문서 도우미 만들기](../pathways/f2-t4-pilot.md)
 
@@ -20,7 +18,7 @@
 
 ## 학습할 내용
 
-Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부할 개념을 보고 설명과 실습, 강의자료로 이어갈 수 있습니다.
+요구사항을 명세하는 일부터 테스트와 배포까지, 개발 과정에서 함께 쓰는 기술을 묶었다.
 
 1. [요구사항과 실행 가능한 명세](#study-f2-spec)
 2. [Coding Agent와 개발 환경](#study-f2-coding-agent)
@@ -143,6 +141,8 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 **설명과 실습**: [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
 
+[G02 결함 재현 실습](../pathways/f2-t4-pilot.md#reproduce-response)에서는 모의 API가 잘못된 형식으로 응답해도 앱이 성공을 기록하는 오류를 고친다. 같은 입력의 수정 전후 결과와 직접 작성한 회귀 테스트를 남긴다.
+
 **강의에서 볼 부분**
 
 - [CS 193V 2026 가을: What Will We Cover? Weeks 1–2: Technical Foundations; lecture links Sep 24–Oct 1](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus)
@@ -158,7 +158,7 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 
 - <a id="topic-f2-background-async"></a>[비동기 실행과 Cloud-delegated Agent](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops)
 - <a id="topic-f2-background-fleets"></a>[병렬 Agent와 Issue-to-PR Pipeline](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops)
-- <a id="topic-f2-background-factory"></a>[Software Factory와 자기 개선 개발 시스템](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops) (예정 강의 주제)
+- <a id="topic-f2-background-factory"></a>[Software Factory의 작업 명세와 사람의 역할](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops)
 - <a id="topic-f2-background-team"></a>[MCP Portal, LLM Gateway와 AI-native Team](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-workflow) (예정 강의 주제)
 
 **설명과 실습**: [Coding Agent의 문맥과 재사용 절차](../topics/README.md#content-coding-context)
@@ -166,7 +166,7 @@ Syllabus의 주제를 학습 항목으로 묶었습니다. 각 Step에서 공부
 **강의에서 볼 부분**
 
 - [CS 146S 2026 가을: Syllabus tab / Week 8: Background Agents](https://themodernsoftware.dev/)
-- [CS 146S 2026 가을: Syllabus tab / Week 9: The Software Factory](https://themodernsoftware.dev/) (예정)
+- [CS146S 2026 가을 9주차, Software Factory 슬라이드 10~14쪽](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/export/pdf#page=10). 사람이 작업을 명세하고 결과를 평가하는 지점을 본다.
 - [CS 146S 2026 가을: Syllabus tab / Week 10: The AI-Native Team + The Future](https://themodernsoftware.dev/) (예정)
 
 Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서 따로 확인할 수 있습니다.
@@ -221,19 +221,21 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 <details>
 <summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>
 
-## 세부 영역
+<a id="세부-영역-1"></a>
 
-| 영역 | 다루는 내용 | 기술 |
-| --- | --- | --- |
-| [F2.1 Programming & Software Fundamentals](../topics/TECHNOLOGY_CATALOG.md#area-f2-1) | 프로그래밍 언어와 실행 환경, 버전 관리와 협업의 기본을 다룬다. | [Programming & Python](../topics/TECHNOLOGY_CATALOG.md#tech-programming), [Version Control & Collaboration](../topics/TECHNOLOGY_CATALOG.md#tech-version-control) |
-| [F2.2 Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#area-f2-2) | 소프트웨어의 책임과 인터페이스, 상태와 저장, 인증과 권한 연동을 설계한다. | [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture), [State, Storage & Transactions](../topics/TECHNOLOGY_CATALOG.md#tech-state-storage), [Authentication & OAuth Integration](../topics/TECHNOLOGY_CATALOG.md#tech-oauth-identity) |
-| [F2.3 Requirements Engineering & Specification](../topics/TECHNOLOGY_CATALOG.md#area-f2-3) | 사용자 요구와 제약을 명세하고 수용 조건을 실행 가능한 검사로 연결한다. | [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements), [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec) |
-| [F2.4 AI-Native Development](../topics/TECHNOLOGY_CATALOG.md#area-f2-4) | 사람과 AI의 역할을 나눠 개발 절차를 구성하고 반복 절차를 재사용 가능한 형태로 만든다. | [AI-Native Development](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-workflow), [Reusable Agent Skills](../topics/TECHNOLOGY_CATALOG.md#tech-agent-skills) |
-| [F2.5 Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#area-f2-5) | 기존 Coding Agent를 활용해 코드를 구현하고 프로젝트의 규약과 문맥을 제공한다. | [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use), [Development Context & Repository Readiness](../topics/TECHNOLOGY_CATALOG.md#tech-agent-context-dev) |
-| [F2.6 Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#area-f2-6) | 테스트와 형식적 방법으로 결함, 회귀와 요구 충족 여부를 검증한다. | [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing), [Formal Methods & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-formal-verification) |
-| [F2.7 Code Review & Quality Engineering](../topics/TECHNOLOGY_CATALOG.md#area-f2-7) | 코드 리뷰와 정적 분석으로 변경의 정확성, 유지보수성과 보안을 검토한다. | [Code Review & Quality Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-code-review), [Static Analysis & Secure Coding](../topics/TECHNOLOGY_CATALOG.md#tech-static-analysis) |
-| [F2.8 DevOps, CI/CD & Delivery](../topics/TECHNOLOGY_CATALOG.md#area-f2-8) | 빌드와 검사, 배포를 자동화하고 릴리스와 서비스 환경을 관리한다. | [DevOps & CI/CD](../topics/TECHNOLOGY_CATALOG.md#tech-cicd), [Release & Delivery Operations](../topics/TECHNOLOGY_CATALOG.md#tech-delivery-operations) |
-| [F2.9 Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#area-f2-9) | 명세와 구현, 검사와 피드백이 반복되는 개발 체계를 구성한다. | [Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops) |
+## 세부 영역별 기술 목록
+
+| 영역 | 기술 |
+| --- | --- |
+| [F2.1 Programming & Software Fundamentals](../topics/TECHNOLOGY_CATALOG.md#area-f2-1) | [Programming & Python](../topics/TECHNOLOGY_CATALOG.md#tech-programming), [Version Control & Collaboration](../topics/TECHNOLOGY_CATALOG.md#tech-version-control) |
+| [F2.2 Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#area-f2-2) | [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture), [State, Storage & Transactions](../topics/TECHNOLOGY_CATALOG.md#tech-state-storage), [Authentication & OAuth Integration](../topics/TECHNOLOGY_CATALOG.md#tech-oauth-identity) |
+| [F2.3 Requirements Engineering & Specification](../topics/TECHNOLOGY_CATALOG.md#area-f2-3) | [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements), [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec) |
+| [F2.4 AI-Native Development](../topics/TECHNOLOGY_CATALOG.md#area-f2-4) | [AI-Native Development](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-workflow), [Reusable Agent Skills](../topics/TECHNOLOGY_CATALOG.md#tech-agent-skills) |
+| [F2.5 Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#area-f2-5) | [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use), [Development Context & Repository Readiness](../topics/TECHNOLOGY_CATALOG.md#tech-agent-context-dev) |
+| [F2.6 Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#area-f2-6) | [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing), [Formal Methods & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-formal-verification) |
+| [F2.7 Code Review & Quality Engineering](../topics/TECHNOLOGY_CATALOG.md#area-f2-7) | [Code Review & Quality Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-code-review), [Static Analysis & Secure Coding](../topics/TECHNOLOGY_CATALOG.md#tech-static-analysis) |
+| [F2.8 DevOps, CI/CD & Delivery](../topics/TECHNOLOGY_CATALOG.md#area-f2-8) | [DevOps & CI/CD](../topics/TECHNOLOGY_CATALOG.md#tech-cicd), [Release & Delivery Operations](../topics/TECHNOLOGY_CATALOG.md#tech-delivery-operations) |
+| [F2.9 Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#area-f2-9) | [Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops) |
 
 위 묶음은 분류다. 실제 구현 선수지식은 각 기술의 설명에서 따로 확인한다.
 
