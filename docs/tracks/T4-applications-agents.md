@@ -4,7 +4,7 @@
 
 [전체 지도](../../README.md) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t4) / [Stanford 강의와 Syllabus](#courses)
 
-[F2에서 만든 테스트로 문서 검색과 응답 검증 실습하기](../pathways/f2-t4-pilot.md)
+[문서 도우미 실습](../pathways/f2-t4-pilot.md)
 
 <a id="학습할-내용"></a>
 
@@ -87,7 +87,7 @@
 
 **강의에서 볼 부분**
 
-- [CS 329Z 2026 가을: Sep 30: Retrieval-Augmented Generation (RAG)](https://cs329z.stanford.edu/)
+- CS329Z 2026 가을 9월 30일 [RAG + Agents 슬라이드 (PDF)](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) / [전체 강의 일정](https://cs329z.stanford.edu/#schedule)
 - [CS 224V 2026 가을: Oct 19: How to RAG without hallucination (WikiChat)](https://web.stanford.edu/class/cs224v/schedule.html)
 - [CS 224V 2026 가을: Nov 2: Querying Hybrid Data (SUQL)](https://web.stanford.edu/class/cs224v/schedule.html)
 
