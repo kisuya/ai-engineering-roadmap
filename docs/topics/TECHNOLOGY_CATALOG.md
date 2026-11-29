@@ -1,6 +1,6 @@
 # 분야별 기술과 학습 자료
 
-[전체 지도](../../README.md#fields)의 분야를 세부 영역과 기술로 나누어 살펴본다. 분야에서 세부 영역을 고르고 기술 이름을 누르면 정의와 학습 자료가 나온다. 과정별 순서와 모듈, 프로젝트는 [역할별 과정](../pathways/README.md)에서 볼 수 있다.
+[전체 지도](../../README.md#fields)의 분야를 세부 영역과 기술로 나누어 살펴본다. 분야에서 세부 영역을 고르고 기술 이름을 누르면 정의와 학습 자료가 나온다. 강의와 프로젝트는 [각 트랙](../../README.md#tracks)에서 찾을 수 있다.
 
 <a id="categories"></a>
 
@@ -399,7 +399,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **결과물** 생성 실험과 구성 요소 설명
 
-**관련 강의와 과제** [CS329Z 2주 강의](../pathways/agent-engineer.md#week-2)
+**관련 강의와 과제** [CS329Z 2주 강의](../courses/CS329Z-2026-autumn.md#week-2)
 
 <a id="area-f1-4"></a>
 
@@ -1284,7 +1284,7 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 **결과물** 검색 시스템과 relevance 집합
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-ranking"></a>
 
@@ -2679,7 +2679,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** 호출 코드와 실패 경로 검사
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-prompt-context"></a>
 
@@ -2716,7 +2716,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** prompt 버전과 평가 결과
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-structured-output"></a>
 
@@ -2742,7 +2742,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** schema와 검증 실험
 
-**관련 강의와 과제** [CS329Z 2주 강의](../pathways/agent-engineer.md#week-2)
+**관련 강의와 과제** [CS329Z 2주 강의](../courses/CS329Z-2026-autumn.md#week-2)
 
 <a id="area-t4-2"></a>
 
@@ -2792,7 +2792,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** RAG pipeline과 근거 평가
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-agentic-rag"></a>
 
@@ -2887,7 +2887,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** 도구 호출 코드와 trace
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-mcp"></a>
 
@@ -2922,7 +2922,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** MCP server와 통합 검사
 
-**관련 강의와 과제** [CS329Z 3주 강의](../pathways/agent-engineer.md#week-3)
+**관련 강의와 과제** [CS329Z 3주 강의](../courses/CS329Z-2026-autumn.md#week-3)
 
 <a id="tech-agent-harness"></a>
 
@@ -2954,7 +2954,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** harness 구현과 시나리오 검사
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-agent-runtime"></a>
 
@@ -3031,7 +3031,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** state model과 전이 검사
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-agent-memory"></a>
 
@@ -3068,7 +3068,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="tech-multi-agent"></a>
 
@@ -3138,7 +3138,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
 
-**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
+**관련 강의와 과제** [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1)
 
 <a id="area-t4-4"></a>
 
@@ -3533,7 +3533,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **결과물** agent eval suite와 trace
 
-**관련 강의와 과제** [CS329Z HW2](../pathways/agent-engineer.md#hw2)
+**관련 강의와 과제** [CS329Z HW2](../courses/CS329Z-2026-autumn.md#hw2)
 
 <a id="tech-llm-judge"></a>
 
@@ -3568,7 +3568,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **결과물** judge 검증과 오류 분석
 
-**관련 강의와 과제** [CS329Z 8주 강의](../pathways/agent-engineer.md#week-8)
+**관련 강의와 과제** [CS329Z 8주 강의](../courses/CS329Z-2026-autumn.md#week-8)
 
 <a id="tech-human-evaluation"></a>
 
@@ -3616,7 +3616,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **결과물** 오류 분류와 개선 실험
 
-**관련 강의와 과제** [CS329Z HW2](../pathways/agent-engineer.md#hw2)
+**관련 강의와 과제** [CS329Z HW2](../courses/CS329Z-2026-autumn.md#hw2)
 
 <a id="tech-continuous-evaluation"></a>
 

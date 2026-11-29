@@ -1,20 +1,6 @@
 # AI Education Roadmap
 
-<a id="learning-materials"></a>
-<a id="pathways"></a>
-
-## 역할별 과정
-
-두 과정 모두 선수지식부터 주차별 강의와 과제까지 수업 순서대로 볼 수 있습니다.
-
-- **[Agent Engineer](docs/pathways/agent-engineer.md)** (Stanford CS329Z). 이메일을 검색하고 도구를 쓰는 에이전트를 만듭니다. 과제에서 평가 방법을 익히고, 학기 프로젝트에서 직접 정한 문제로 검증합니다.
-- **[Model Engineer](docs/pathways/model-engineer.md)** (Stanford CS336). 토크나이저와 Transformer를 구현하고 작은 언어 모델을 훈련합니다. GPU 병목과 데이터가 성능에 미치는 영향을 실험합니다.
-
-[모든 역할별 과정 보기](docs/pathways/README.md)
-
-## [T1~T6 분야별 자료](#tracks)
-
-궁금한 기술부터 골라 개념, 실습, 강의 원문을 찾아볼 수 있습니다. 예를 들어 GPU 커널은 [T3 AI Systems & Inference](docs/tracks/T3-systems-inference.md)에서, RAG와 도구 호출은 [T4 Applications & Agents](docs/tracks/T4-applications-agents.md)에서 다룹니다. [주제별 설명과 실습](docs/topics/README.md)
+이 로드맵은 데이터 준비와 모델 훈련부터 서비스 운영과 업무 적용까지 AI 엔지니어링을 여섯 분야로 나누어 다룹니다. [T2 Models & Training](docs/tracks/T2-models-training.md)에서는 작은 언어 모델을 직접 훈련하고, [T4 Applications & Agents](docs/tracks/T4-applications-agents.md)에서는 문서를 검색하고 도구를 호출하는 에이전트를 만듭니다.
 
 <a id="fields"></a>
 
@@ -47,15 +33,21 @@ F0는 모든 분야에서 쓰는 공통 역량입니다. F1과 F2는 각각 모�
 - [F2 소프트웨어 엔지니어링](docs/foundations/F2-software-engineering.md): 설계와 명세, AI 도구를 활용한 개발과 검증
 
 <a id="tracks"></a>
+<a id="learning-materials"></a>
+<a id="pathways"></a>
+<a id="역할별-과정"></a>
+<a id="t1t6-분야별-자료"></a>
 
 ### T 전문 트랙
 
-- [T1 Data & Knowledge](docs/tracks/T1-data-knowledge.md): 데이터 준비, 저장과 검색
-- [T2 Models & Training](docs/tracks/T2-models-training.md): 모델 구조, 사전훈련과 미세조정
-- [T3 AI Systems & Inference](docs/tracks/T3-systems-inference.md): 훈련 시스템, 추론 서빙과 성능 최적화
-- [T4 Applications & Agents](docs/tracks/T4-applications-agents.md): 모델 API, RAG, 도구와 에이전트
-- [T5 Evaluation & Trust](docs/tracks/T5-evaluation-trust.md): 평가 설계, 테스트와 품질보증, 안전성과 보안 검증
-- [T6 AI Product & Transformation](docs/tracks/T6-product-transformation.md): 사용자 문제, 제품 개발과 업무 전환
+| 트랙 | 배우는 내용 | 강의와 실습 |
+| --- | --- | --- |
+| [T1 Data & Knowledge](docs/tracks/T1-data-knowledge.md) | 데이터 정제, 문서 색인과 검색 | [검색 인덱스와 순위화](docs/topics/README.md#content-retrieval-ranking) |
+| [T2 Models & Training](docs/tracks/T2-models-training.md) | 모델 구조, 사전훈련과 미세조정 | CS336 [주차별 강의](docs/courses/CS336-2026-spring.md#schedule), [다섯 과제](docs/courses/CS336-2026-spring.md#assignments) |
+| [T3 AI Systems & Inference](docs/tracks/T3-systems-inference.md) | 분산 훈련, 추론 서빙과 성능 최적화 | [추론 서비스 부하 측정과 장애 복구](docs/tracks/T3-systems-inference.md#serving-lab) |
+| [T4 Applications & Agents](docs/tracks/T4-applications-agents.md) | 모델 API, RAG, 도구 호출과 에이전트 | CS329Z [주차별 강의](docs/courses/CS329Z-2026-autumn.md#schedule), [HW1](docs/courses/CS329Z-2026-autumn.md#hw1), [HW2](docs/courses/CS329Z-2026-autumn.md#hw2), [학기 프로젝트](docs/courses/CS329Z-2026-autumn.md#project) |
+| [T5 Evaluation & Trust](docs/tracks/T5-evaluation-trust.md) | 평가 설계, 품질보증, 안전성과 보안 검증 | [에이전트 평가와 실패 분석](docs/topics/README.md#content-agent-evaluation) |
+| [T6 AI Product & Transformation](docs/tracks/T6-product-transformation.md) | 사용자 문제, 제품 개발과 업무 전환 | [AI 도구의 업무 효과 비교와 프로토타입 검증](docs/tracks/T6-product-transformation.md#applied-ai-lab) |
 
 <a id="domains"></a>
 
@@ -90,4 +82,4 @@ AI가 다루는 데이터의 유형과 표현 방식입니다. 같은 제조 검
 
 ## 참고 자료
 
-[기술별 정의와 구현 선수지식](docs/topics/TECHNOLOGY_CATALOG.md) / [강의별 실러버스와 과제 원문](docs/courses/README.md)
+[주제별 설명과 실습](docs/topics/README.md) / [기술별 정의와 구현 선수지식](docs/topics/TECHNOLOGY_CATALOG.md) / [강의별 실러버스와 과제 원문](docs/courses/README.md)

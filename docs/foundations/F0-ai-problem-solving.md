@@ -287,4 +287,4 @@ B는 120,000원이며 일정과 재고 조건을 만족하므로 승인하면 �
 
 직접 제작하고 싶다면 F2의 명세와 테스트를, 데이터와 근거를 다루고 싶다면 T1을 선택한다. 평가 방법은 T5, 제품과 업무의 변화는 T6로 이어진다. 모델 원리를 더 깊게 공부하려면 F1을 보충한다.
 
-Agent Engineer에서 다루는 CS329Z는 자연어 처리 기초를 갖춘 학습자를 대상으로 한다. [Agent Engineer 선수지식](../pathways/agent-engineer.md#prerequisites), [분야별 기술](../topics/TECHNOLOGY_CATALOG.md)
+CS329Z는 자연어 처리 기초를 갖춘 학습자를 대상으로 한다. [CS329Z 선수지식](../courses/CS329Z-2026-autumn.md#prerequisites), [분야별 기술](../topics/TECHNOLOGY_CATALOG.md)

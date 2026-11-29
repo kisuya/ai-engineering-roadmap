@@ -2,7 +2,9 @@
 
 문장이 토큰과 벡터로 바뀌고 Transformer가 다음 토큰의 확률을 계산하는 과정을 다룬다. 사전훈련과 미세조정에서는 무엇을 바꿔 모델을 훈련하는지, 정렬에서는 어떤 피드백으로 모델의 응답을 바꾸는지 살펴본다. 이미지 생성과 멀티모달 모델은 별도의 갈래다.
 
-[전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses) / [Model Engineer 주차별 강의와 과제](../pathways/model-engineer.md#schedule)
+[전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses)
+
+**Stanford CS336 (2026년 봄)** [선수지식](../courses/CS336-2026-spring.md#prerequisites) / [주차별 강의](../courses/CS336-2026-spring.md#schedule) / [A1~A5 과제 원문과 시작 코드](../courses/CS336-2026-spring.md#assignments)
 
 <a id="학습-목표"></a>
 
@@ -412,6 +414,6 @@ CLIP은 이미지와 텍스트를 같은 표현 공간에 놓고 서로 맞는 �
 
 **통합 프로젝트** 훈련 코드와 baseline 비교, 오류 분석을 갖춘 모델 실험
 
-**핵심 과정** [Model Engineer](../pathways/model-engineer.md)
+**선택 실습** [CS336 과제 결과로 모델 실험 재현과 연구 가설 검증하기](../courses/CS336-2026-spring.md#completion)
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t2) / [같은 문자열을 두 어휘로 토큰화하기](../modalities/language.md) / [다른 트랙 보기](../../README.md#tracks)

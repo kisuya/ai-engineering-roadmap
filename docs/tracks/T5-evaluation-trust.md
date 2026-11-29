@@ -374,6 +374,6 @@ Pairwise judge는 두 답 중 하나를 고른다. 사람과의 전체 일치율
 
 **통합 프로젝트** 평가 도구, 타당성 근거와 실패 분석 보고서
 
-**연계 과정** [Agent Engineer](../pathways/agent-engineer.md), [Model Engineer](../pathways/model-engineer.md), [AI Platform Engineer](../pathways/platform-engineer.md), [Applied AI / AX](../pathways/applied-ai-ax.md)
+평가 과제를 직접 만들려면 [CS329Z HW2](../courses/CS329Z-2026-autumn.md#hw2)를, 언어 모델 평가를 공부하려면 [CS336 6주 강의](../courses/CS336-2026-spring.md#week-6)를 본다. 서비스 품질은 [T3 장애 복구 실습](T3-systems-inference.md#serving-lab)에서, 업무 효과는 [T6 수작업과 AI 도구 비교](T6-product-transformation.md#finish-p2)에서 검증한다.
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t5) / [환자와 시점에 따른 데이터 누출 확인하기](../domains/healthcare.md) / [다른 트랙 보기](../../README.md#tracks)

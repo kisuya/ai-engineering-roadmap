@@ -4,7 +4,9 @@
 
 [전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses)
 
-[Agent Engineer 주차별 강의와 과제](../pathways/agent-engineer.md#schedule) / 선택 [문서 도우미 실습](../pathways/f2-t4-pilot.md)
+**Stanford CS329Z (2026년 가을)** [선수지식](../courses/CS329Z-2026-autumn.md#prerequisites) / [주차별 강의](../courses/CS329Z-2026-autumn.md#schedule) / [HW1 에이전트 구현](../courses/CS329Z-2026-autumn.md#hw1) / [HW2 평가 과제 설계](../courses/CS329Z-2026-autumn.md#hw2) / [학기 프로젝트](../courses/CS329Z-2026-autumn.md#project)
+
+**로드맵 선택 실습** [문서 도우미 실습](../labs/document_qa/README.md)
 
 <a id="학습할-내용"></a>
 
@@ -99,7 +101,7 @@
 - <a id="topic-t4-rag-agentic"></a>[Self-RAG와 검색을 수행하는 Agent](../topics/TECHNOLOGY_CATALOG.md#tech-agentic-rag)
 - <a id="topic-t4-rag-hybrid"></a>[구조 및 비구조 지식을 사용하는 앱](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-apps)
 
-[검색 근거와 RAG 응답](../topics/README.md#content-rag)에서 날짜가 다른 규정을 비교한다. [문서 도우미 실습](../pathways/f2-t4-pilot.md#compare-context)에서는 검색 결과와 실제 인용을 코드로 확인한다.
+[검색 근거와 RAG 응답](../topics/README.md#content-rag)에서 날짜가 다른 규정을 비교한다. [문서 도우미 실습](../labs/document_qa/README.md#compare-context)에서는 검색 결과와 실제 인용을 코드로 확인한다.
 
 **강의에서 볼 부분**
 
@@ -387,6 +389,6 @@ Agentic RAG를 직접 구현하려면 [Agent Harness](../topics/TECHNOLOGY_CATAL
 
 **통합 프로젝트** 근거, 도구 권한, 실패 복구와 평가를 갖춘 agent
 
-**핵심 과정** [Agent Engineer](../pathways/agent-engineer.md) / **연계 과정** [Applied AI / AX](../pathways/applied-ai-ax.md)
+**관련 프로젝트** [CS329Z 에이전트 설계와 평가](../courses/CS329Z-2026-autumn.md#project) / [T6 업무 프로토타입으로 변경 효과 검증하기](T6-product-transformation.md#finish-p3)
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t4) / [계약 문구로 답변의 인용 검토하기](../domains/legal.md) / [다른 트랙 보기](../../README.md#tracks)

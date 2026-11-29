@@ -234,6 +234,6 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 **통합 프로젝트** 품질 검사와 검색 평가를 갖춘 지식 pipeline
 
-**연계 과정** [Agent Engineer](../pathways/agent-engineer.md), [Model Engineer](../pathways/model-engineer.md), [AI Platform Engineer](../pathways/platform-engineer.md), [Applied AI / AX](../pathways/applied-ai-ax.md)
+CS329Z에서는 [HW1에서 이메일 검색기](../courses/CS329Z-2026-autumn.md#hw1)를 만들고, CS336에서는 [A4에서 사전훈련 데이터](../courses/CS336-2026-spring.md#a4)를 정제한다.
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t1) / [그래프에서 공정 관계 조회하기](../modalities/graph.md) / [다른 트랙 보기](../../README.md#tracks)

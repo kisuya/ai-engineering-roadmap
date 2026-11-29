@@ -4,6 +4,8 @@
 
 [전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses)
 
+**로드맵 실습** [추론 서비스 부하 측정과 장애 복구](#serving-lab)
+
 <a id="학습-목표"></a>
 
 ## 세부 영역
@@ -241,6 +243,23 @@ Draft 모델이 여러 토큰을 제안하면 target 모델은 이를 한 번에
 
 **함께 볼 내용**: [T6 AI Product & Transformation](T6-product-transformation.md#engineering-q5), [T4 Applications & Agents](T4-applications-agents.md#engineering-q5)
 
+<a id="serving-lab"></a>
+<a id="finish-p4"></a>
+
+## 추론 서비스 부하 측정과 장애 복구
+
+직접 실행하고 재시작할 수 있는 작은 추론 서비스와 고정된 요청 집합을 준비한다. 이 실습에서는 품질과 비용을 함께 측정하고, 장애가 난 서비스를 복구한 뒤 운영을 재개할지 판단한다. [실습 목표 P4](../topics/README.md#depth)
+
+1. **정상 상태를 측정한다.** 요청별 정답과 허용 오류율, p95 지연 목표를 먼저 정한다. 같은 요청 집합을 두 부하 수준에서 실행해 정확성, 오류율, 지연, 처리량과 요청당 비용을 기록한다. 자원 단가를 가정했다면 계산식을 남긴다.
+2. **장애를 재현하고 복구한다.** 프로세스를 중단했다가 복구하고 같은 요청을 다시 보낸다. 정상 응답이 돌아오기까지 걸린 시간과 복구 전후의 품질, 오류율, 지연을 비교한다.
+3. **새 조건에서 혼자 판단한다.** 새로운 부하 패턴이나 장애 조건 하나를 받아 병목을 찾는다. 설정 하나를 바꾸거나 되돌린 뒤 같은 조건으로 측정하고, 변경을 유지할지 결정한다.
+
+**제출물** 서비스와 부하 테스트 실행 명령, 고정 요청과 환경 설정, 측정 원본, SLO와 단가 가정, 복구 기록, 변경 판단을 제출한다. 도움을 받은 부분과 직접 확인한 결과를 표시한다.
+
+**완료 기준** 다른 사람이 명령을 따라 정상, 장애, 복구 상태를 재현할 수 있다. 같은 품질 기준에서 처리량, 지연과 비용을 비교하고, 어느 조건에서 변경을 되돌릴지 측정값으로 설명한다.
+
+측정을 준비할 때는 [모델 서빙과 KV Cache](../topics/README.md#content-serving-cache)를, 결과를 해석할 때는 [평가 기준](../topics/README.md#content-validity)과 [신뢰도와 지속 평가](../topics/README.md#content-reliability)를 참고한다. 병목에 따라 [GPU 커널 측정](../topics/README.md#content-gpu-kernels), [Speculative Decoding](../topics/README.md#content-speculative-decoding), [양자화](../topics/README.md#content-quantization-compilers)로 이어진다.
+
 <a id="project-assessment"></a>
 
 ## 프로젝트 평가 기준
@@ -282,8 +301,6 @@ Draft 모델이 여러 토큰을 제안하면 target 모델은 이를 한 번에
 <a id="통합-프로젝트"></a>
 <a id="관련-학습-과정"></a>
 
-**통합 프로젝트** 품질과 성능, 비용을 비교한 모델 실행 시스템
-
-**핵심 과정** [AI Platform Engineer](../pathways/platform-engineer.md) / **연계 과정** [Model Engineer](../pathways/model-engineer.md)
+추론 서비스를 직접 운영하려면 [부하 측정과 장애 복구 실습](#serving-lab)으로, 훈련 시스템을 최적화하려면 [CS336 A2의 프로파일링과 분산 훈련](../courses/CS336-2026-spring.md#a2)으로 이어진다.
 
 [이 분야의 학습 주제](../topics/README.md#content-area-t3) / [비디오의 프레임 수와 입력량](../modalities/video.md) / [다른 트랙 보기](../../README.md#tracks)

@@ -1,6 +1,8 @@
-# Agent Engineer
+# CS329Z Engineering AI Agents (2026년 가을)
 
-Stanford **CS329Z Engineering AI Agents**의 2026년 가을 수업을 따라간다. 이메일을 검색하고 도구를 호출하는 에이전트를 직접 만든 뒤, 다른 에이전트의 능력을 시험할 과제를 설계한다. 학기 내내 진행하는 프로젝트에서는 주제를 직접 정하고, 어떤 조건에서 시스템이 성공하거나 실패하는지 검증한다.
+이메일을 검색하고 도구를 호출하는 에이전트를 직접 만든 뒤, 다른 에이전트의 능력을 시험할 과제를 설계한다. 두 과제와 병행하는 학기 프로젝트에서는 주제를 직접 정하고 어떤 조건에서 시스템이 성공하거나 실패하는지 검증한다.
+
+[주차별 강의](#schedule) / [HW1 에이전트 구현](#hw1) / [HW2 평가 과제 설계](#hw2) / [학기 프로젝트](#project)
 
 <a id="module-agent-entry"></a>
 <a id="prerequisites"></a>
@@ -72,6 +74,6 @@ Stanford **CS329Z Engineering AI Agents**의 2026년 가을 수업을 따라간�
 
 ## 선택 실습. 문서 도우미
 
-로드맵에서 제공하는 짧은 실습이다. Python 표준 라이브러리와 모의 API로 유효한 문서를 고르고, 답변에 붙은 인용이 맞는지 검사한다. 외부 API 키 없이 실행할 수 있다. [문서 도우미 실습과 시작 코드](f2-t4-pilot.md)
+로드맵에서 제공하는 짧은 실습이다. Python 표준 라이브러리와 모의 API로 유효한 문서를 고르고, 답변에 붙은 인용이 맞는지 검사한다. 외부 API 키 없이 실행할 수 있다. [문서 도우미 실습과 시작 코드](../labs/document_qa/README.md)
 
-[역할별 학습 과정](README.md) / [T4 Applications & Agents](../tracks/T4-applications-agents.md)
+[T4 Applications & Agents](../tracks/T4-applications-agents.md) / [CS329Z 강의 원문과 주제별 자료](README.md#offering-stanford-cs329z-2026-autumn)

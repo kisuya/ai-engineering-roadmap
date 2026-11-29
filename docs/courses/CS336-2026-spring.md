@@ -1,6 +1,8 @@
-# Model Engineer
+# CS336 Language Modeling from Scratch (2026년 봄)
 
-Stanford **CS336 Language Modeling from Scratch**의 2026년 봄 수업은 텍스트를 토큰으로 나누고 작은 Transformer를 직접 훈련하는 데서 시작한다. 이어서 GPU 병목을 줄이고, 같은 연산 예산을 모델 크기와 데이터에 어떻게 나눌지 실험한다. 마지막 두 과제에서는 사전훈련 데이터를 정제하고, 이미 훈련된 모델이 수학 문제를 더 잘 풀도록 보상을 주며 훈련한다.
+텍스트를 토큰으로 나누고 작은 Transformer를 직접 훈련하는 데서 시작한다. 이어서 GPU 병목을 줄이고, 같은 연산 예산을 모델 크기와 데이터에 어떻게 나눌지 실험한다. 마지막 두 과제에서는 사전훈련 데이터를 정제하고, 이미 훈련된 모델이 수학 문제를 더 잘 풀도록 보상을 주며 훈련한다.
+
+[선수지식](#prerequisites) / [주차별 강의](#schedule) / [다섯 과제의 원문과 시작 코드](#assignments)
 
 <a id="prerequisites"></a>
 
@@ -82,7 +84,7 @@ CS336 과제를 마친 뒤 결과를 더 살펴보고 싶을 때 쓰는 로드�
 - <a id="finish-p4"></a>**P4 실험 재현**. 데이터 분할과 예산을 고정하고 훈련 설정 하나를 바꾼다. 코드, 설정, 실행 명령, 비교표와 오류 사례를 남긴다. 다른 사람이 두 실험을 다시 실행해 미리 정한 오차 범위에서 결과를 확인할 수 있으면 목표에 도달한다.
 - <a id="finish-p5"></a>**P5 독립 가설 검증**. 재현한 실험에서 실패 유형을 하나 골라 가설과 기각 조건을 먼저 적는다. 같은 예산의 비교군과 새로운 표본 또는 seed에서 실험한다. 반복 결과와 반례를 근거로 가설이 성립하는 범위와 한계를 설명한다.
 
-[역할별 학습 과정](README.md) / [T2 Models & Training](../tracks/T2-models-training.md)
+[T2 Models & Training](../tracks/T2-models-training.md) / [CS336 강의 원문과 주제별 자료](README.md#offering-stanford-cs336-2026-spring)
 
 [a1-pdf]: https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf
 [a1-code]: https://github.com/stanford-cs336/assignment1-basics/tree/a158843b20107949f1a8d7df1b05cd33b9166712

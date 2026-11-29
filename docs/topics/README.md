@@ -1,8 +1,8 @@
 # 주제별 학습
 
-각 주제의 원리와 예제를 읽고, 실습과 확인 질문으로 이해한 내용을 점검한다. 기술의 분류와 선수관계는 [분야별 상세](TECHNOLOGY_CATALOG.md), 과정별 학습 흐름은 [학습 과정](../pathways/README.md)에서 볼 수 있다.
+각 주제의 원리와 예제를 읽고, 실습과 확인 질문으로 이해한 내용을 점검한다. 기술 분류와 구현 선수지식은 [기술별 상세](TECHNOLOGY_CATALOG.md)에서, 분야별 학습 흐름은 [여섯 트랙](../../README.md#tracks)에서 볼 수 있다.
 
-각 주제의 **Stanford 강의에서 배우는 내용**에는 원 강의가 다룬 부분과 자료의 위치를 적었다. **실습과 확인 기준**은 이 로드맵의 연습문제다. [문서 도우미 실습](../pathways/f2-t4-pilot.md)에는 합성 문서, 모의 API와 시작 코드가 있다.
+각 주제에서 Stanford 강의가 다룬 내용과 원문을 읽고, 로드맵의 연습문제로 직접 확인할 수 있다. [문서 도우미 실습](../labs/document_qa/README.md)에는 합성 문서, 모의 API와 시작 코드가 있다. [자료의 수준과 실습 목표](#depth)
 
 <a id="contents"></a>
 
@@ -82,12 +82,12 @@
 - 손실이 감소해도 평가 성능이 나빠질 수 있는 이유는 무엇인가?
 - 기울기 검사 실패와 과적합은 어떻게 구분하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer 선수지식](../pathways/model-engineer.md#prerequisites) | 딥러닝 기초와 PyTorch |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 모델 동작과 실행의 경계 |
+| [CS336 선수지식](../courses/CS336-2026-spring.md#prerequisites) | 딥러닝 기초와 PyTorch |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 모델 동작과 실행의 경계 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -99,7 +99,7 @@
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/F1-ai-computational.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/F1-ai-computational.md) / [주제 목록](#contents)
 
 <a id="content-llm-foundations"></a>
 
@@ -158,13 +158,13 @@
 - 문서를 프롬프트에 넣는 것과 미세조정은 무엇이 다른가?
 - 모델의 응답만으로 사실을 확정하면 어떤 문제가 생기는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A1](../pathways/model-engineer.md#a1) | 다음 토큰 예측과 언어 모델의 생성 결과 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 모델 동작과 실행의 경계 |
-| [Agent Engineer 2주 강의](../pathways/agent-engineer.md#week-2) | 추론 방식과 문맥 길이가 응답에 미치는 영향 |
+| [CS336 A1](../courses/CS336-2026-spring.md#a1) | 다음 토큰 예측과 언어 모델의 생성 결과 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 모델 동작과 실행의 경계 |
+| [CS329Z 2주 강의](../courses/CS329Z-2026-autumn.md#week-2) | 추론 방식과 문맥 길이가 응답에 미치는 영향 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -175,7 +175,7 @@
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/F1-ai-computational.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f1-3) / [이 분야의 학습 흐름](../foundations/F1-ai-computational.md) / [주제 목록](#contents)
 
 <a id="content-area-f2"></a>
 
@@ -240,12 +240,12 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 - 기능 목록과 수용 조건은 어떻게 다른가?
 - 코드 작성 도움을 받았을 때 무엇을 직접 설명할 수 있어야 하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 구현과 검사, 실행 환경 관리 |
+| [T6 업무 프로토타입 검증](../tracks/T6-product-transformation.md#finish-p3) | 도구 활용과 수용 조건, 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -256,7 +256,7 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-3) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-3) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [주제 목록](#contents)
 
 <a id="content-coding-context"></a>
 
@@ -323,11 +323,11 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 - 프로젝트 문맥이 부족한 실패와 모델 능력의 한계를 어떻게 구분하는가?
 - 어떤 절차를 재사용 규칙으로 만들고 어떤 판단을 사람에게 남길 것인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 구현과 검사, 실행 환경 관리 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -344,7 +344,7 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-5) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-5) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [주제 목록](#contents)
 
 <a id="content-verification-delivery"></a>
 
@@ -397,7 +397,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 #### 실습과 확인 기준
 
-상태를 저장하는 작은 앱에서 재시작 후 데이터가 사라지거나 권한이 다른 사용자에게 결과가 보이는 사례를 고른다. 사용자, 입력, 초기 상태를 고정하고 로컬과 배포 환경의 결과를 비교한다. 결함 재현부터 연습하려면 [문서 도우미의 G02](../pathways/f2-t4-pilot.md#reproduce-response)에서 수정 전후에 같은 테스트를 실행한다.
+상태를 저장하는 작은 앱에서 재시작 후 데이터가 사라지거나 권한이 다른 사용자에게 결과가 보이는 사례를 고른다. 사용자, 입력, 초기 상태를 고정하고 로컬과 배포 환경의 결과를 비교한다. 결함 재현부터 연습하려면 [문서 도우미의 G02](../labs/document_qa/README.md#reproduce-response)에서 수정 전후에 같은 테스트를 실행한다.
 
 **제출물**: 결함 재현서, 검사 기록과 배포 확인서
 
@@ -411,12 +411,12 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 - 기존 검사 통과만으로 확인할 수 없는 내용은 무엇인가?
 - 로컬에서 성공한 기능이 배포 환경에서 실패하는 원인은 무엇인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 구현과 검사, 실행 환경 관리 |
+| [T6 업무 프로토타입 검증](../tracks/T6-product-transformation.md#finish-p3) | 도구 활용과 수용 조건, 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -431,7 +431,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-6) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-f2-6) / [이 분야의 학습 흐름](../foundations/F2-software-engineering.md) / [주제 목록](#contents)
 
 <a id="content-area-t1"></a>
 
@@ -507,11 +507,11 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 - 중복 제거가 성능에 항상 같은 영향을 주는가?
 - 필터링 뒤 어떤 분포 변화가 생겼는지 어떻게 확인하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A4](../pathways/model-engineer.md#a4) | Common Crawl 정제와 중복 제거가 모델 성능에 미치는 영향 |
+| [CS336 A4](../courses/CS336-2026-spring.md#a4) | Common Crawl 정제와 중복 제거가 모델 성능에 미치는 영향 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -522,7 +522,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-1) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-1) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [주제 목록](#contents)
 
 <a id="content-retrieval-ranking"></a>
 
@@ -581,11 +581,11 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 - 검색 점수가 높다는 것과 사실이 맞다는 것은 어떻게 다른가?
 - 자료가 검색되지 않았을 때 생성 모델만 바꾸면 해결되는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | BM25 검색기를 직접 구현하고 이메일 질의에 적용 |
+| [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1) | BM25 검색기를 직접 구현하고 이메일 질의에 적용 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -596,7 +596,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [주제 목록](#contents)
 
 <a id="content-knowledge-graphs"></a>
 
@@ -655,11 +655,11 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 - 어떤 질문에는 관계 표현이 유용한가?
 - 그래프에 포함되지 않은 사실을 어떻게 처리할 것인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 업무 지식의 구조와 출처 |
+| [T6 업무 프로토타입 검증](../tracks/T6-product-transformation.md#finish-p3) | 업무 지식의 구조와 출처 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -670,7 +670,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t1-3) / [이 분야의 학습 흐름](../tracks/T1-data-knowledge.md) / [주제 목록](#contents)
 
 <a id="content-area-t2"></a>
 
@@ -750,12 +750,12 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 - 어휘 선택은 입력 길이에 어떤 영향을 주는가?
 - 검색용 임베딩과 언어 모델의 토큰 임베딩은 같은 용도인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A1](../pathways/model-engineer.md#a1) | BPE 토크나이저와 Transformer 입력 표현 구현 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 함께 살펴보기 | 모델 구조와 계산의 이해 |
+| [CS336 A1](../courses/CS336-2026-spring.md#a1) | BPE 토크나이저와 Transformer 입력 표현 구현 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 모델 구조와 계산의 이해 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -768,7 +768,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-transformer"></a>
 
@@ -853,12 +853,12 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 - 마스킹이 없으면 어떤 정보가 새어 나갈 수 있는가?
 - 구조를 설명하는 능력과 훈련을 재현하는 능력은 어떻게 다른가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A1](../pathways/model-engineer.md#a1) | Transformer 언어 모델 구현과 훈련 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 함께 살펴보기 | 모델 구조와 계산의 이해 |
+| [CS336 A1](../courses/CS336-2026-spring.md#a1) | Transformer 언어 모델 구현과 훈련 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 모델 구조와 계산의 이해 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -872,7 +872,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-1) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-pretraining"></a>
 
@@ -948,11 +948,11 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 - 훈련 손실만으로 모델을 비교해도 되는가?
 - 학습률과 정밀도를 함께 바꾸면 원인 해석이 어떻게 달라지는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A1](../pathways/model-engineer.md#a1) | AdamW와 훈련 루프 구현, 손실과 생성 결과 확인 |
+| [CS336 A1](../courses/CS336-2026-spring.md#a1) | AdamW와 훈련 루프 구현, 손실과 생성 결과 확인 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -966,7 +966,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-scaling"></a>
 
@@ -1036,11 +1036,11 @@ Scaling Law는 정해진 조건에서 관측한 경향을 모델링한다. 작�
 - 어떤 조건이 바뀌면 추정 관계를 다시 확인해야 하는가?
 - 좋은 추정과 좋은 자원 배분 결정은 같은 것인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A3](../pathways/model-engineer.md#a3) | 모델 크기와 훈련 토큰 수, 검증 손실 예측 |
+| [CS336 A3](../courses/CS336-2026-spring.md#a3) | 모델 크기와 훈련 토큰 수, 검증 손실 예측 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1051,7 +1051,7 @@ Scaling Law는 정해진 조건에서 관측한 경향을 모델링한다. 작�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-2) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-finetuning"></a>
 
@@ -1127,12 +1127,12 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 - LoRA를 사용했다는 사실만으로 데이터 품질이 보장되는가?
 - 추가 문맥 제공으로 해결할 문제와 미세조정이 필요한 문제를 어떻게 나누는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A5 선택 보충](../pathways/model-engineer.md#a5-supplement) | 시연 데이터로 언어 모델을 지도 미세조정 |
-| [Agent Engineer 5주 강의](../pathways/agent-engineer.md#week-5) | 에이전트 실행 기록을 이용한 가중치 최적화 |
+| [CS336 A5 선택 보충](../courses/CS336-2026-spring.md#a5-supplement) | 시연 데이터로 언어 모델을 지도 미세조정 |
+| [CS329Z 5주 강의](../courses/CS329Z-2026-autumn.md#week-5) | 에이전트 실행 기록을 이용한 가중치 최적화 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1146,7 +1146,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-preference-alignment"></a>
 
@@ -1222,11 +1222,11 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 - 선호 일치와 사실 정확성은 같은 평가인가?
 - RLHF라는 강의 제목으로 어떤 구현을 확인할 수 없는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A5 선택 보충](../pathways/model-engineer.md#a5-supplement) | 선호 응답 쌍을 이용한 DPO |
+| [CS336 A5 선택 보충](../courses/CS336-2026-spring.md#a5-supplement) | 선호 응답 쌍을 이용한 DPO |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1238,7 +1238,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-verifiable-rewards"></a>
 
@@ -1307,11 +1307,11 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 - 검사기의 허점을 이용하면 어떤 결과가 생기는가?
 - GRPO와 RLVR를 같은 용어로 쓰면 무엇이 가려지는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer A5](../pathways/model-engineer.md#a5) | 수학 정답으로 보상을 주고 GRPO 훈련 결과 비교 |
+| [CS336 A5](../courses/CS336-2026-spring.md#a5) | 수학 정답으로 보상을 주고 GRPO 훈련 결과 비교 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1322,7 +1322,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-distillation"></a>
 
@@ -1408,7 +1408,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-3) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-diffusion-flow"></a>
 
@@ -1492,7 +1492,7 @@ Diffusion은 노이즈를 더하는 과정과 이를 되돌리는 생성 과정�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-vision-multimodal"></a>
 
@@ -1565,11 +1565,11 @@ Vision은 모달리티이며 의료나 제조 같은 적용 도메인과는 별�
 - 이미지와 언어가 서로 모순되면 어떻게 평가할 것인가?
 - 의료 영상을 사용했다는 사실만으로 임상 역량이 확인되는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer 9주 강의](../pathways/model-engineer.md#week-9) | 멀티모달 모델의 정렬 |
+| [CS336 9주 강의](../courses/CS336-2026-spring.md#week-9) | 멀티모달 모델의 정렬 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1580,7 +1580,7 @@ Vision은 모달리티이며 의료나 제조 같은 적용 도메인과는 별�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t2-4) / [이 분야의 학습 흐름](../tracks/T2-models-training.md) / [주제 목록](#contents)
 
 <a id="content-area-t3"></a>
 
@@ -1670,12 +1670,12 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 - 연산량이 같은 두 구현의 실행 시간이 다른 이유는 무엇인가?
 - 성능 개선이 특정 입력에만 나타나는지 어떻게 확인하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
-| [Model Engineer A2](../pathways/model-engineer.md#a2) | GPU 성능 측정과 FlashAttention-2 구현 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
+| [CS336 A2](../courses/CS336-2026-spring.md#a2) | GPU 성능 측정과 FlashAttention-2 구현 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1689,7 +1689,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [주제 목록](#contents)
 
 <a id="content-distributed-training"></a>
 
@@ -1765,12 +1765,12 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 - 활성값 재계산과 재시작용 체크포인트는 무엇이 다른가?
 - 어떤 상태가 빠지면 훈련을 같은 조건으로 재개하기 어려운가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
-| [Model Engineer A2](../pathways/model-engineer.md#a2) | 활성값 재계산과 분산 훈련의 메모리 사용량 측정 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
+| [CS336 A2](../courses/CS336-2026-spring.md#a2) | 활성값 재계산과 분산 훈련의 메모리 사용량 측정 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1782,7 +1782,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-1) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-1) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [주제 목록](#contents)
 
 <a id="content-serving-cache"></a>
 
@@ -1866,11 +1866,11 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 첫 응답 지연과 전체 완료 시간은 어떻게 다른가?
 - 캐시를 늘릴 때 동시 처리 용량에는 어떤 변화가 생길 수 있는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>기본 서비스와 부하 측정 / 핵심 학습 | 고정 요청으로 측정할 지연, 처리량과 캐시 조건 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 고정 요청으로 측정할 지연, 처리량과 캐시 조건 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1882,7 +1882,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [주제 목록](#contents)
 
 <a id="content-speculative-decoding"></a>
 
@@ -1966,11 +1966,11 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 후보 생성이 빨라도 전체 실행이 느려질 수 있는가?
 - 공정한 속도 비교를 위해 어떤 조건을 고정해야 하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1982,7 +1982,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-2) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [주제 목록](#contents)
 
 <a id="content-quantization-compilers"></a>
 
@@ -2054,11 +2054,11 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 정밀도를 낮춘 결과는 어떤 과업에서 다시 평가해야 하는가?
 - 실행 최적화의 이득을 다른 장치에도 적용하려면 무엇을 확인해야 하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2069,7 +2069,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t3-3) / [이 분야의 학습 흐름](../tracks/T3-systems-inference.md) / [주제 목록](#contents)
 
 <a id="content-area-t4"></a>
 
@@ -2122,7 +2122,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 #### 실습과 확인 기준
 
-답변과 인용 문서 ID를 반환하는 함수의 계약을 적는다. 모의 API가 목록을 반환하는 경우와, 형식은 올바르지만 이번에 보내지 않은 문서를 인용하는 경우를 각각 검사한다. 전자는 응답 형식, 후자는 호출 때 보낸 문맥과 대조해야 발견할 수 있다. [응답 검증 실습](../pathways/f2-t4-pilot.md#reproduce-response)
+답변과 인용 문서 ID를 반환하는 함수의 계약을 적는다. 모의 API가 목록을 반환하는 경우와, 형식은 올바르지만 이번에 보내지 않은 문서를 인용하는 경우를 각각 검사한다. 전자는 응답 형식, 후자는 호출 때 보낸 문맥과 대조해야 발견할 수 있다. [응답 검증 실습](../labs/document_qa/README.md#reproduce-response)
 
 **제출물**: API 계약, 응답 검사와 실패 기록
 
@@ -2136,12 +2136,12 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 스키마 검사만으로 확인할 수 없는 것은 무엇인가?
 - 자료와 지시가 충돌할 때 어떤 경계를 적용할 것인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 2주 강의](../pathways/agent-engineer.md#week-2) | 구조화된 출력과 문맥 설계 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
+| [CS329Z 2주 강의](../courses/CS329Z-2026-autumn.md#week-2) | 구조화된 출력과 문맥 설계 |
+| [T6 업무 프로토타입 검증](../tracks/T6-product-transformation.md#finish-p3) | 개념과 입출력 계약, 사용자 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2158,7 +2158,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-1) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-1) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-rag"></a>
 
@@ -2226,7 +2226,7 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 
 #### 실습과 확인 기준
 
-위 출장비 사례에서 먼저 두 규정을 모두 제공하고, 다음에는 최신 규정을 검색 후보에서 빼 본다. 매번 검색한 문서 ID, 답변, 인용을 나란히 기록한다. 코드로는 [두 가지 문맥 선택 방식](../pathways/f2-t4-pilot.md#compare-context)을 같은 질문으로 비교한다.
+위 출장비 사례에서 먼저 두 규정을 모두 제공하고, 다음에는 최신 규정을 검색 후보에서 빼 본다. 매번 검색한 문서 ID, 답변, 인용을 나란히 기록한다. 코드로는 [두 가지 문맥 선택 방식](../labs/document_qa/README.md#compare-context)을 같은 질문으로 비교한다.
 
 **제출물**: 검색 및 응답 코드, 근거 목록과 실패 분석
 
@@ -2240,12 +2240,12 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 - 검색 결과가 정확해도 응답이 틀릴 수 있는 이유는 무엇인가?
 - 반복 검색의 종료 조건을 어떻게 검증할 것인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | 여러 이메일을 검색해 답변 구성 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
+| [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1) | 여러 이메일을 검색해 답변 구성 |
+| [T6 업무 프로토타입 검증](../tracks/T6-product-transformation.md#finish-p3) | 개념과 입출력 계약, 사용자 결과 확인 부분 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2261,7 +2261,7 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-2) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-2) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-tools-mcp"></a>
 
@@ -2324,11 +2324,11 @@ MCP는 도구와 자료를 연결하는 프로토콜이다. 도구 호출을 텍
 - 호출 스키마가 맞아도 실행을 거부해야 하는 경우는 무엇인가?
 - Function Calling과 MCP를 같은 기능으로 설명하면 무엇이 빠지는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 3주 강의](../pathways/agent-engineer.md#week-3) | 함수 호출과 MCP 인터페이스 |
+| [CS329Z 3주 강의](../courses/CS329Z-2026-autumn.md#week-3) | 함수 호출과 MCP 인터페이스 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2344,7 +2344,7 @@ MCP는 도구와 자료를 연결하는 프로토콜이다. 도구 호출을 텍
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-harness"></a>
 
@@ -2426,11 +2426,11 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 도구 성공과 과업 성공을 어떻게 구분하는가?
 - 승인 대기 중 요청이 바뀌면 어떤 상태를 검사해야 하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | 도구 실행 루프에 승인 절차 구현 |
+| [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1) | 도구 실행 루프에 승인 절차 구현 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2443,7 +2443,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-memory"></a>
 
@@ -2525,11 +2525,11 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 기억이 잘못 저장된 실패와 검색이 잘못된 실패는 어떻게 다른가?
 - 삭제 이후 응답에서 같은 정보가 다시 나타나면 무엇을 조사해야 하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | 세션 문맥을 압축하고 메모리를 저장 |
+| [CS329Z HW1](../courses/CS329Z-2026-autumn.md#hw1) | 세션 문맥을 압축하고 메모리를 저장 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2547,7 +2547,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 </details>
 
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-3) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-planning"></a>
 
@@ -2606,11 +2606,11 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 재계획을 너무 자주 또는 너무 드물게 하면 어떤 문제가 생기는가?
 - 긴 문맥과 장기 과업 수행 능력은 같은 것인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 4주 강의](../pathways/agent-engineer.md#week-4) | ReAct와 워크플로 설계 패턴 |
+| [CS329Z 4주 강의](../courses/CS329Z-2026-autumn.md#week-4) | ReAct와 워크플로 설계 패턴 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2624,7 +2624,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-self-improving"></a>
 
@@ -2687,11 +2687,11 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 반복 실행의 적응을 모델 훈련이라고 불러도 되는가?
 - 자기 개선이 실제 과업의 개선인지 어떻게 확인하는가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 11주 예정 강의](../pathways/agent-engineer.md#week-11) | 코딩 에이전트의 구조와 실행 환경 |
+| [CS329Z 11주 예정 강의](../courses/CS329Z-2026-autumn.md#week-11) | 코딩 에이전트의 구조와 실행 환경 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2704,7 +2704,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-agent-frontiers"></a>
 
@@ -2759,11 +2759,11 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 어떤 과업에서 협업의 이득을 기대할 수 있는가?
 - 통신 비용과 중복 작업은 어떻게 측정할 것인가?
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 5주 강의](../pathways/agent-engineer.md#week-5) | 협업 방식과 프롬프트 최적화 |
+| [CS329Z 5주 강의](../courses/CS329Z-2026-autumn.md#week-5) | 협업 방식과 프롬프트 최적화 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2774,7 +2774,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t4-4) / [이 분야의 학습 흐름](../tracks/T4-applications-agents.md) / [주제 목록](#contents)
 
 <a id="content-area-t5"></a>
 
@@ -2874,14 +2874,14 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 7주 강의](../pathways/agent-engineer.md#week-7) | 요청, 환경, 종료 조건, 채점기로 평가 과업 설계 |
-| [Model Engineer 6주 강의](../pathways/model-engineer.md#week-6) | 언어 모델 평가 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 핵심 학습 | 평가 기준과 실제 작업 결과의 검증 |
+| [CS329Z 7주 강의](../courses/CS329Z-2026-autumn.md#week-7) | 요청, 환경, 종료 조건, 채점기로 평가 과업 설계 |
+| [CS336 6주 강의](../courses/CS336-2026-spring.md#week-6) | 언어 모델 평가 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 실행 품질과 변화, 보안 경계의 평가 |
+| [T6 AI 도구의 업무 효과 비교](../tracks/T6-product-transformation.md#finish-p2) | 평가 기준과 실제 작업 결과의 검증 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2896,7 +2896,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [주제 목록](#contents)
 
 <a id="content-predictive-measurement"></a>
 
@@ -2975,7 +2975,7 @@ CS321M의 공개 competition은 예측 평가 모델을 구체적인 산출물�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-1) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [주제 목록](#contents)
 
 <a id="content-judging"></a>
 
@@ -3074,12 +3074,12 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 8주 강의](../pathways/agent-engineer.md#week-8) | LLM 채점기의 편향과 판정 방식 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 선택 심화 | 반복적인 응답 채점이 필요한 과업에서 사람과 Judge의 판정을 비교 |
+| [CS329Z 8주 강의](../courses/CS329Z-2026-autumn.md#week-8) | LLM 채점기의 편향과 판정 방식 |
+| [T6 AI 도구의 업무 효과 비교](../tracks/T6-product-transformation.md#finish-p2) | 반복적인 응답 채점이 필요한 과업에서 사람과 Judge의 판정을 비교 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3098,7 +3098,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [주제 목록](#contents)
 
 <a id="content-agent-evaluation"></a>
 
@@ -3174,11 +3174,11 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer HW2](../pathways/agent-engineer.md#hw2) | 평가 과제 설계와 다섯 번의 독립 실행 분석 |
+| [CS329Z HW2](../courses/CS329Z-2026-autumn.md#hw2) | 평가 과제 설계와 다섯 번의 독립 실행 분석 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3192,7 +3192,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-2) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [주제 목록](#contents)
 
 <a id="content-reliability"></a>
 
@@ -3276,13 +3276,13 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Model Engineer 선택 연구 실습](../pathways/model-engineer.md#finish-p5) | 새 표본에서 개선 가설을 재검증 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 사용 범위와 책임 판단 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
+| [T2 선택 실습. 연구 가설 검증](../courses/CS336-2026-spring.md#finish-p5) | 새 표본에서 개선 가설을 재검증 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 실행 품질과 변화, 보안 경계의 평가 |
+| [T6 AI 도구의 업무 효과 비교](../tracks/T6-product-transformation.md#finish-p2) | 관측 범위와 정보 제공 및 판단 책임 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3296,7 +3296,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [주제 목록](#contents)
 
 <a id="content-security"></a>
 
@@ -3376,13 +3376,13 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Agent Engineer 9주 강의](../pathways/agent-engineer.md#week-9) | 도구 권한과 사람의 승인, 개인정보 보호 |
-| [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 사용 범위와 책임 판단 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
+| [CS329Z 9주 강의](../courses/CS329Z-2026-autumn.md#week-9) | 도구 권한과 사람의 승인, 개인정보 보호 |
+| [T3 추론 서비스 부하 측정과 장애 복구](../tracks/T3-systems-inference.md#serving-lab) | 실행 품질과 변화, 보안 경계의 평가 |
+| [T6 AI 도구의 업무 효과 비교](../tracks/T6-product-transformation.md#finish-p2) | 관측 범위와 정보 제공 및 판단 책임 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3395,7 +3395,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t5-3) / [이 분야의 학습 흐름](../tracks/T5-evaluation-trust.md) / [주제 목록](#contents)
 
 <a id="content-impact-review"></a>
 
@@ -3505,11 +3505,11 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무와 수작업 기준 / 핵심 학습 | 관측과 가설, 구현 및 효과 검증 |
+| [T6 AI 도구의 업무 효과 비교](../tracks/T6-product-transformation.md#finish-p2) | 관측과 가설, 구현 및 효과 검증 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3521,7 +3521,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-1) / [이 분야의 학습 흐름](../tracks/T6-product-transformation.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-1) / [이 분야의 학습 흐름](../tracks/T6-product-transformation.md) / [주제 목록](#contents)
 
 <a id="content-product"></a>
 
@@ -3637,11 +3637,11 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-#### 관련 학습 과정
+#### 관련 강의와 실습
 
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
+| 강의 또는 실습 | 이 주제를 사용하는 곳 |
 | --- | --- |
-| [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 핵심 학습 | 관측과 가설, 구현 및 효과 검증 |
+| [T6 업무 프로토타입 검증](../tracks/T6-product-transformation.md#finish-p3) | 관측과 가설, 구현 및 효과 검증 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3653,7 +3653,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 </details>
 
-[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-2) / [이 분야의 학습 흐름](../tracks/T6-product-transformation.md) / [학습 과정](../pathways/README.md) / [주제 목록](#contents)
+[소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-2) / [이 분야의 학습 흐름](../tracks/T6-product-transformation.md) / [주제 목록](#contents)
 
 <a id="content-workflow-adoption"></a>
 
@@ -3689,3 +3689,26 @@ CS146S 10~12쪽에서 소프트웨어 작업을 누가 맡고 결과를 어떻�
 <a id="강의별-참고-자료"></a>
 
 [강의별로 주제와 원문 찾기](../courses/README.md)
+
+<a id="depth"></a>
+
+## 자료의 수준과 학습 목표
+
+L1~L4는 자료에서 확인한 교육 요구의 깊이다. P1~P5는 이 로드맵의 실습에서 확인할 수행 목표다. 자료의 깊이와 학습자의 실제 수행은 별도로 확인한다.
+
+| 교육 깊이 | 내용과 요구 |
+| --- | --- |
+| L1 소개 | 목적과 적용 상황, 한계 소개 |
+| L2 원리 설명 | 구조와 알고리즘, 가정과 선택에 따른 장단점 설명 |
+| L3 구현 요구 | 구체적인 구현이나 실습 요구 |
+| L4 독립 연구와 개선 | 개선 가설과 baseline 비교, 효과와 한계 검증 |
+
+| 성취 목표 | 입증할 수행 |
+| --- | --- |
+| P1 Understand | AI의 가능성과 한계를 설명하고 주어진 사례의 주장과 근거를 구분한다. |
+| P2 Use & Collaborate | AI의 도움을 선택해 과업을 수행하고 결과를 직접 검증하며 수정한다. |
+| P3 Build | 도구와 서비스, 보고서 등의 결과물을 만들고 요구와 검사 방법, 변경 이유를 설명한다. |
+| P4 Engineer | 복잡한 시스템을 재현 가능하게 설계하고 품질, 보안과 운영 책임을 검증한다. |
+| P5 Research & Innovate | 한계를 분석해 개선 가설을 세우고 실험과 평가로 효과 및 한계를 밝힌다. |
+
+제출한 결과물과 직접 설명할 수 있는 내용을 함께 확인한다. 다른 과업에서도 같은 능력을 발휘하는지는 새 사례에서 확인한다.

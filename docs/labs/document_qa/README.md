@@ -1,4 +1,4 @@
-# F2에서 T4로 이어지는 첫 실습
+# 문서 도우미 실습
 
 오류를 성공으로 기록하는 문서 도우미를 고친다. 같은 코드에 검색을 붙여 어떤 문서가 답의 근거가 되는지 확인하고, 혼자서 폐기 문서와 잘못된 인용을 처리한다.
 
@@ -7,12 +7,12 @@
 작은 Python 함수를 읽고 입력 하나를 바꿔 결과를 확인할 수 있으면 시작한다. 저장소를 내려받아 다음 명령을 실행한다. Python 3 표준 라이브러리만 쓴다. 모의 모델은 전달받은 첫 문서의 본문과 ID를 돌려주거나 지정된 오류를 반환한다. 측정할 대상은 검색, 호출 경계와 내 코드의 동작이다.
 
 ```sh
-cd docs/pathways/labs/document_qa
+cd docs/labs/document_qa
 python3 check.py practice --case G01
 python3 check.py practice --case G02
 ```
 
-시작 코드에서 G01은 통과하고 G02는 실패한다. G02의 기대 상태와 실제 상태를 적고 어느 함수가 두 값을 갈라놓았는지 찾는다. 찾기 어렵다면 [결함 재현과 수정 검증](../topics/README.md#content-verification-delivery)을 읽고 같은 입력을 다시 실행한다. 안내 실습에서는 동료나 AI의 도움을 받아도 된다. 도움받은 내용과 직접 확인한 결과를 구분해 적는다. 제출할 수정은 [document_qa.py](labs/document_qa/document_qa.py)에 한다. [검사 도구](labs/document_qa/check.py)와 [연습 사례](labs/document_qa/practice.json)는 비교 기준으로 보관한다.
+시작 코드에서 G01은 통과하고 G02는 실패한다. G02의 기대 상태와 실제 상태를 적고 어느 함수가 두 값을 갈라놓았는지 찾는다. 찾기 어렵다면 [결함 재현과 수정 검증](../../topics/README.md#content-verification-delivery)을 읽고 같은 입력을 다시 실행한다. 안내 실습에서는 동료나 AI의 도움을 받아도 된다. 도움받은 내용과 직접 확인한 결과를 구분해 적는다. 제출할 수정은 [document_qa.py](document_qa.py)에 한다. [검사 도구](check.py)와 [연습 사례](practice.json)는 비교 기준으로 보관한다.
 
 <a id="reproduce-response"></a>
 
@@ -36,13 +36,13 @@ python3 check.py practice --case G02
 python3 check.py practice --compare
 ```
 
-표시되는 `calls`는 모의 모델에 실제로 보낸 문서 ID다. 기대값은 질문에 맞는 도우미의 동작이므로 고정 문서 전략에서는 일부 질문이 실패한다. 검색 전략의 다섯 사례가 모두 통과하면 독립 과제로 넘어간다. 이 비교는 모의 응답을 고정한 소규모 실험이다. [모델 API와 출력 계약](../topics/README.md#content-api-context), [검색 근거와 RAG 응답](../topics/README.md#content-rag)
+표시되는 `calls`는 모의 모델에 실제로 보낸 문서 ID다. 기대값은 질문에 맞는 도우미의 동작이므로 고정 문서 전략에서는 일부 질문이 실패한다. 검색 전략의 다섯 사례가 모두 통과하면 독립 과제로 넘어간다. 이 비교는 모의 응답을 고정한 소규모 실험이다. [모델 API와 출력 계약](../../topics/README.md#content-api-context), [검색 근거와 RAG 응답](../../topics/README.md#content-rag)
 
 <a id="independent-task"></a>
 
 ## 독립 과제. 바뀐 문서로 근거를 검증하기
 
-연습에 쓴 코드에서 시작한다. [새 업무 문서와 사례](labs/document_qa/independent.json)는 이때 처음 연다. 기존 실습 결과와 Python 문서는 참고할 수 있다. 구현, 테스트 작성과 최종 설명은 AI의 코드 생성이나 사람의 풀이 힌트 없이 진행한다. 도움을 받았다면 내용을 기록하고 새 사례로 독립 수행을 다시 확인한다.
+연습에 쓴 코드에서 시작한다. [새 업무 문서와 사례](independent.json)는 이때 처음 연다. 기존 실습 결과와 Python 문서는 참고할 수 있다. 구현, 테스트 작성과 최종 설명은 AI의 코드 생성이나 사람의 풀이 힌트 없이 진행한다. 도움을 받았다면 내용을 기록하고 새 사례로 독립 수행을 다시 확인한다.
 
 - 새 문서에는 폐기된 안내가 섞여 있다. 두 전략 모두 활성 문서만 사용해야 한다. 관련 문서가 모두 폐기됐으면 모델 호출 없이 `no_evidence`를 반환한다.
 - 모의 API가 형식에 맞는 답과 실제로 전송하지 않은 문서의 ID를 돌려줄 수 있다. 빈 문자열이나 공백뿐인 답은 거절한다. 인용 ID가 비어 있거나 하나라도 이번 호출의 문맥에 없으면 답을 거절한다. 거절할 때는 `api_error`와 빈 답, 빈 ID 목록을 반환한다.
@@ -68,4 +68,4 @@ python3 check.py practice --compare
 
 네 항목을 각각 확인하면 **문서 검색과 응답 검증 과업의 P3 Build 목표**를 달성한 것으로 판정한다. 미충족 항목은 실패한 계층으로 돌아가 보충한 뒤 다른 사례로 다시 평가한다.
 
-7~14일 뒤에는 [다른 업무의 사례](labs/document_qa/transfer.json)로 같은 코드를 검사한다. 기대값을 보기 전에 변경 조건의 영향을 예측하고 `python3 check.py transfer`를 실행한다. 새 실패 한 건을 직접 구성해 설명한다. 처음 통과한 결과와 지연 과제의 결과를 따로 남긴다. [Agent Engineer 강의와 과제 일정](agent-engineer.md#schedule)
+7~14일 뒤에는 [다른 업무의 사례](transfer.json)로 같은 코드를 검사한다. 기대값을 보기 전에 변경 조건의 영향을 예측하고 `python3 check.py transfer`를 실행한다. 새 실패 한 건을 직접 구성해 설명한다. 처음 통과한 결과와 지연 과제의 결과를 따로 남긴다. [T4 Applications & Agents](../../tracks/T4-applications-agents.md) / [CS329Z 강의와 과제 일정](../../courses/CS329Z-2026-autumn.md#schedule)

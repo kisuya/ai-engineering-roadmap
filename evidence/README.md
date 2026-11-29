@@ -120,7 +120,7 @@ CS329Z 11월 18일 강의와 CS146S 11월 17일 강의는 슬라이드 본문을
 
 ## CS329Z 2026 가을의 주차별 일정과 공개 과제
 
-2026년 11월 29일(Asia/Seoul)에 확인했다. [Agent Engineer](../docs/pathways/agent-engineer.md)의 강의일과 제출일은 해당 학기의 Class Schedule과 Deadlines를, 실제 제출 요구는 과제 PDF와 프로젝트 지침을 따른다.
+2026년 11월 29일(Asia/Seoul)에 확인했다. [CS329Z 강의 안내](../docs/courses/CS329Z-2026-autumn.md)의 강의일과 제출일은 해당 학기의 Class Schedule과 Deadlines를, 실제 제출 요구는 과제 PDF와 프로젝트 지침을 따른다.
 
 | 확인한 원문 | 원문 위치와 확인 내용 | SHA256 |
 | --- | --- | --- |
