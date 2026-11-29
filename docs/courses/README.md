@@ -111,7 +111,7 @@
 
 ### 과제와 평가
 
-구현 과제 5개가 있습니다. A5의 Safety/DPO 보충 과제는 선택입니다.
+토크나이저와 모델 구현, GPU 최적화, 규모 실험, 데이터 정제, 수학 추론 모델 훈련으로 이어진다. A5의 Safety/RLHF 보충 과제는 선택이다. [Model Engineer 주차별 강의와 다섯 과제 원문](../pathways/model-engineer.md#schedule)
 
 ### Syllabus에서 함께 볼 내용과 자료
 

@@ -86,7 +86,7 @@
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 모델 실험을 위한 계산과 동작 원리 |
+| [Model Engineer 선수지식](../pathways/model-engineer.md#prerequisites) | 딥러닝 기초와 PyTorch |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 모델 동작과 실행의 경계 |
 
 <details>
@@ -162,7 +162,7 @@
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 모델 실험을 위한 계산과 동작 원리 |
+| [Model Engineer A1](../pathways/model-engineer.md#a1) | 다음 토큰 예측과 언어 모델의 생성 결과 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 모델 동작과 실행의 경계 |
 | [Agent Engineer 2주 강의](../pathways/agent-engineer.md#week-2) | 추론 방식과 문맥 길이가 응답에 미치는 영향 |
 
@@ -244,7 +244,6 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
 
@@ -328,7 +327,6 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
 
 <details>
@@ -417,7 +415,6 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
 
@@ -514,7 +511,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>훈련 데이터 / 핵심 학습 | 수집과 선택, 중복 및 누출 검사 |
+| [Model Engineer A4](../pathways/model-engineer.md#a4) | Common Crawl 정제와 중복 제거가 모델 성능에 미치는 영향 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -589,7 +586,6 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | BM25 검색기를 직접 구현하고 이메일 질의에 적용 |
-| [Model Engineer](../pathways/model-engineer.md)<br>훈련 데이터 / 함께 살펴보기 | 검색과 평가 데이터의 구성 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -758,7 +754,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>입력 표현과 모델 구조 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer A1](../pathways/model-engineer.md#a1) | BPE 토크나이저와 Transformer 입력 표현 구현 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 함께 살펴보기 | 모델 구조와 계산의 이해 |
 
 <details>
@@ -861,7 +857,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>입력 표현과 모델 구조 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer A1](../pathways/model-engineer.md#a1) | Transformer 언어 모델 구현과 훈련 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 함께 살펴보기 | 모델 구조와 계산의 이해 |
 
 <details>
@@ -956,7 +952,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>사전훈련과 규모 실험 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer A1](../pathways/model-engineer.md#a1) | AdamW와 훈련 루프 구현, 손실과 생성 결과 확인 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1044,7 +1040,7 @@ Scaling Law는 정해진 조건에서 관측한 경향을 모델링한다. 작�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>사전훈련과 규모 실험 / 선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer A3](../pathways/model-engineer.md#a3) | 모델 크기와 훈련 토큰 수, 검증 손실 예측 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1135,7 +1131,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer A5 선택 보충](../pathways/model-engineer.md#a5-supplement) | 시연 데이터로 언어 모델을 지도 미세조정 |
 | [Agent Engineer 5주 강의](../pathways/agent-engineer.md#week-5) | 에이전트 실행 기록을 이용한 가중치 최적화 |
 
 <details>
@@ -1230,7 +1226,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer A5 선택 보충](../pathways/model-engineer.md#a5-supplement) | 선호 응답 쌍을 이용한 DPO |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1315,7 +1311,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer A5](../pathways/model-engineer.md#a5) | 수학 정답으로 보상을 주고 GRPO 훈련 결과 비교 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1402,12 +1398,6 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 - 교사의 어떤 오류가 학생에게 전달될 수 있는가?
 - 작은 모델이라는 이유만으로 경제성이 좋아졌다고 판단할 수 있는가?
 
-#### 관련 학습 과정
-
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
-| --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
-
 <details>
 <summary>참고 자료와 읽을 부분</summary>
 
@@ -1491,12 +1481,6 @@ Diffusion은 노이즈를 더하는 과정과 이를 되돌리는 생성 과정�
 
 - 노이즈 과정과 생성 과정은 어떤 관계인가?
 - 수치 계산 설정이 바뀌면 비교를 어떻게 통제해야 하는가?
-
-#### 관련 학습 과정
-
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
-| --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1585,7 +1569,7 @@ Vision은 모달리티이며 의료나 제조 같은 적용 도메인과는 별�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>선택 심화 | 연결한 원문 범위의 원리와 실험 선택 |
+| [Model Engineer 9주 강의](../pathways/model-engineer.md#week-9) | 멀티모달 모델의 정렬 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1691,7 +1675,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
-| [Model Engineer](../pathways/model-engineer.md)<br>실행과 확장 / 함께 살펴보기 | 훈련 병목과 분산 실행 |
+| [Model Engineer A2](../pathways/model-engineer.md#a2) | GPU 성능 측정과 FlashAttention-2 구현 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -1786,7 +1770,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>병목에 따른 선택 심화 / 선택 심화 | 실측한 병목 또는 훈련 인프라 과업에 맞춰 선택 |
-| [Model Engineer](../pathways/model-engineer.md)<br>실행과 확장 / 함께 살펴보기 | 훈련 병목과 분산 실행 |
+| [Model Engineer A2](../pathways/model-engineer.md#a2) | 활성값 재계산과 분산 훈련의 메모리 사용량 측정 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2895,7 +2879,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer 7주 강의](../pathways/agent-engineer.md#week-7) | 요청, 환경, 종료 조건, 채점기로 평가 과업 설계 |
-| [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 핵심 학습 | 모델 비교와 측정의 해석 |
+| [Model Engineer 6주 강의](../pathways/model-engineer.md#week-6) | 언어 모델 평가 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 핵심 학습 | 평가 기준과 실제 작업 결과의 검증 |
 
@@ -2981,12 +2965,6 @@ CS321M의 공개 competition은 예측 평가 모델을 구체적인 산출물�
 - 예측 점수 하나로 평가 방법의 타당성을 결론낼 수 있는가?
 
 </details>
-
-#### 관련 학습 과정
-
-| 과정과 모듈 | 이 과정에서 공부할 범위 |
-| --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>선택 심화 | 평가 방법을 개발하는 연구 지향 내용 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3101,7 +3079,6 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Agent Engineer 8주 강의](../pathways/agent-engineer.md#week-8) | LLM 채점기의 편향과 판정 방식 |
-| [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 선택 심화 | 모델 비교와 측정의 해석 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 선택 심화 | 반복적인 응답 채점이 필요한 과업에서 사람과 Judge의 판정을 비교 |
 
 <details>
@@ -3303,7 +3280,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 핵심 학습 | 모델 비교와 측정의 해석 |
+| [Model Engineer 선택 연구 실습](../pathways/model-engineer.md#finish-p5) | 새 표본에서 개선 가설을 재검증 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 사용 범위와 책임 판단 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
 

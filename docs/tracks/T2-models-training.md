@@ -2,7 +2,7 @@
 
 문장이 토큰과 벡터로 바뀌고 Transformer가 다음 토큰의 확률을 계산하는 과정을 다룬다. 사전훈련과 미세조정에서는 무엇을 바꿔 모델을 훈련하는지, 정렬에서는 어떤 피드백으로 모델의 응답을 바꾸는지 살펴본다. 이미지 생성과 멀티모달 모델은 별도의 갈래다.
 
-[전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses)
+[전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses) / [Model Engineer 주차별 강의와 과제](../pathways/model-engineer.md#schedule)
 
 <a id="학습-목표"></a>
 

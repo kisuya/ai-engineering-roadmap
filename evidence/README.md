@@ -137,3 +137,22 @@ CS329Z 11월 18일 강의와 CS146S 11월 17일 강의는 슬라이드 본문을
 [이전 LLM-as-a-Judge 판정](stanford/decisions.md#coverage-0049)은 수강 안내를 근거로 한 L3 기록이다. 15강 슬라이드에서 확인한 교육 깊이는 L2 원리 설명이고, HW1의 5.11절은 제공된 judge를 사용한다. [에이전트 평가](stanford/decisions.md#coverage-0048)와 [오류 분석](stanford/decisions.md#coverage-0050)은 HW2의 구현 및 결과 분석 과제로 확인했다.
 
 로컬 보관본 `cs329z-fall2026-20261129.zip`에는 위 원문, 두 과제의 실행 안내와 파일별 해시가 있다. 압축 파일 SHA256은 `e513d09d2a5f045ac441d57a26a60b3a26d0d756391ccfe05f867efe22ad93f3`이다.
+
+## CS336 2026년 봄 강의와 과제
+
+2026년 11월 29일(Asia/Seoul)에 [공식 강의계획](https://cs336.stanford.edu/#schedule)과 과제 PDF 여섯 개를 대조했다. 개설 학기는 [Stanford 카탈로그](https://explorecourses.stanford.edu/search?view=xml&academicYear=20252026&q=CS+336&filter-coursestatus-Active=on)의 기존 보관본에서 확인했다. 2025-2026 Spring, Class 2299다. 강의계획의 Prerequisites, Coursework와 3월 30일~6월 3일 Schedule을 사용했다. 날짜는 강의계획에 공지된 일정이다.
+
+| 과제 원문 | 확인한 범위 | SHA256 |
+| --- | --- | --- |
+| [A1 v26.0.3](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) | 1절 제출물, 2~7절. BPE와 모델 구현, 훈련과 평가. | `cf402d1c6d3c66da035bdf33b3e2c1bbc4bb92a78b006ee36577e925a265e328` |
+| [A2 v26.1.3](https://github.com/stanford-cs336/assignment2-systems/blob/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf) | 1절 시작 코드 선택과 제출물, 2~9절. 프로파일링, Triton 커널, 분산 훈련. | `f5667e3b6fac23c3a6d4ad4a999445b96aab3fb2246904d13ec86b79320b1a84` |
+| [A3 v26.0.4](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf) | 1절 제출물, 2절 IsoFLOPs, 3절 수강생 API와 12시간 실험 예산, 48시간 목표의 훈련 설정 예측. | `6d8013835b9c4bca226425bd2799fc7d18b2dfba48558df11b5be715ee936bc1` |
+| [A4 v26.0.1](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) | 1절 제출물, 2~4절. Common Crawl 정제와 중복 제거, 동일한 훈련 조건에서 검증 손실 비교. | `2b0660d0d1e96366c4688f9606c707c668a1fa76396c563b21a6fc75863fb59e` |
+| [A5 v26.0.0](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf) | 1절 제출물, 3~7절. GSM8K 프롬프팅, GRPO, 정책 경사 추정 변형과 off-policy 실험. | `c93d503a69aef4aa7519b7fc664abebbf2ebf5e5e88379a7ed92f4c209a2d26a` |
+| [A5 선택 보충 v26.0.0](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) | 1절과 SFT, DPO 문제. 보충 과제 전체가 선택임을 명시한다. | `30a2de73c2b95b9302bf31640f5f6016ef884d611cba94c9a0fdb1e505ad07e3` |
+
+과제별 코드는 공지된 마감일의 Stanford 현지 날짜까지 배포된 판본에 고정했다. A3의 기존 조사 기록은 v26.0.5이고, 이번 주차 안내는 5월 6일 수업 시점의 v26.0.4를 사용한다. API 접근 조건은 과제 3.2절, 독학용 환경은 [같은 판본의 README](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/README.md#for-non-students)에 있다. 일정표의 A5 선택 링크에는 2025년 파일명이 남아 있어 과제 저장소에서 표지에 Spring 2026으로 적힌 [보충 원문](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)을 확인했다.
+
+공식 일정의 실행형 강의 9개는 강의별 trace 데이터를, 슬라이드 8개는 [학기 말 저장소 판본](https://github.com/stanford-cs336/lectures/tree/8b59b50730766695c2ffedd1a79c50cd09b9eb91)을 확인했다. 6월 1일 Daniel Selsam 강연은 일정표에 개별 자료가 없다. 6월 3일 Dan Fu 강연은 [Stanford Online의 해당 학기 영상](https://www.youtube.com/watch?v=9EEm4iMAF5s)으로 연결했다.
+
+로컬 보관본 `cs336-spring2026-20261129.zip`에 강의계획과 카탈로그 보관본, 과제 원문, A3의 독학용 안내와 데이터, 강의별 원문 주소와 해시가 있다. 압축 파일 SHA256은 `0f87e61020df45015566ac17839f9b1adf71a0e8f6b2dd565015e3ffbe904406`이다.

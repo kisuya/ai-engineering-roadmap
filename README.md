@@ -1,17 +1,26 @@
 # AI Education Roadmap
 
-AI로 풀 문제를 정의하는 데서 시작해 데이터, 모델, 시스템, 앱을 만드는 기술과 그 결과를 평가하고 업무에 적용하는 방법을 살펴봅니다.
-
-[공통 역량과 기반](#foundations) / [전문 트랙](#tracks) / [도메인](#domains) / [모달리티](#modalities)
-
 <a id="learning-materials"></a>
 <a id="pathways"></a>
 
-[역할별 과정과 프로젝트](docs/pathways/README.md) / [주제별 설명과 실습](docs/topics/README.md)
+## 역할별 과정
+
+두 과정 모두 선수지식부터 주차별 강의와 과제까지 수업 순서대로 볼 수 있습니다.
+
+- **[Agent Engineer](docs/pathways/agent-engineer.md)** (Stanford CS329Z). 이메일을 검색하고 도구를 쓰는 에이전트를 만듭니다. 과제에서 평가 방법을 익히고, 학기 프로젝트에서 직접 정한 문제로 검증합니다.
+- **[Model Engineer](docs/pathways/model-engineer.md)** (Stanford CS336). 토크나이저와 Transformer를 구현하고 작은 언어 모델을 훈련합니다. GPU 병목과 데이터가 성능에 미치는 영향을 실험합니다.
+
+[모든 역할별 과정 보기](docs/pathways/README.md)
+
+## [T1~T6 분야별 자료](#tracks)
+
+궁금한 기술부터 골라 개념, 실습, 강의 원문을 찾아볼 수 있습니다. 예를 들어 GPU 커널은 [T3 AI Systems & Inference](docs/tracks/T3-systems-inference.md)에서, RAG와 도구 호출은 [T4 Applications & Agents](docs/tracks/T4-applications-agents.md)에서 다룹니다. [주제별 설명과 실습](docs/topics/README.md)
 
 <a id="fields"></a>
 
 ## 전체 지도
+
+[공통 역량과 기반](#foundations) / [전문 트랙](#tracks) / [도메인](#domains) / [모달리티](#modalities)
 
 ![F0 공통 역량, F1과 F2의 두 기반, 여섯 전문 트랙, 도메인과 모달리티의 두 적용 축](docs/assets/learning-roadmap-594e6c1ea9ea.svg)
 
