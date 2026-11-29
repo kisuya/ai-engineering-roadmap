@@ -2,18 +2,16 @@
 
 문장이 토큰과 벡터로 바뀌고 Transformer가 다음 토큰의 확률을 계산하는 과정을 다룬다. 사전훈련과 미세조정에서는 무엇을 바꿔 모델을 훈련하는지, 정렬에서는 어떤 피드백으로 모델의 응답을 바꾸는지 살펴본다. 이미지 생성과 멀티모달 모델은 별도의 갈래다.
 
-[전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses)
-
-**Stanford CS336 (2026년 봄)** [선수지식](../courses/CS336-2026-spring.md#prerequisites) / [주차별 강의](../courses/CS336-2026-spring.md#schedule) / [A1~A5 과제 원문과 시작 코드](../courses/CS336-2026-spring.md#assignments)
+[Stanford CS336 2026년 봄 강의](../resources/courses/CS336-2026-spring.md#schedule)에서는 [다섯 과제](../resources/courses/CS336-2026-spring.md#assignments)를 통해 토크나이저와 Transformer를 직접 구현하고, GPU 성능 측정부터 수학 문제를 푸는 모델의 훈련까지 실험한다.
 
 <a id="학습-목표"></a>
 
 ## 세부 영역
 
-- <a id="study-area-t2-1"></a>[Model Architectures](../topics/TECHNOLOGY_CATALOG.md#area-t2-1): 입력의 토큰화와 임베딩, Attention과 Transformer, 신경망 구조를 다룬다.
-- <a id="study-area-t2-2"></a>[Pretraining & Optimization](../topics/TECHNOLOGY_CATALOG.md#area-t2-2): 모델의 사전훈련과 최적화, 데이터와 연산 규모에 따른 성능 변화를 다룬다.
-- <a id="study-area-t2-3"></a>[Adaptation & Alignment](../topics/TECHNOLOGY_CATALOG.md#area-t2-3): 미세조정과 파라미터 효율화, 강화학습과 선호 최적화, 증류와 모델 정렬을 다룬다.
-- <a id="study-area-t2-4"></a>[Modality-Specific Models](../topics/TECHNOLOGY_CATALOG.md#area-t2-4): 이미지와 음성, 그래프와 복합 입력을 다루는 모델 및 생성 모델군을 다룬다.
+- <a id="study-area-t2-1"></a>[Model Architectures](../resources/technology-catalog.md#area-t2-1): 입력의 토큰화와 임베딩, Attention과 Transformer, 신경망 구조를 다룬다.
+- <a id="study-area-t2-2"></a>[Pretraining & Optimization](../resources/technology-catalog.md#area-t2-2): 모델의 사전훈련과 최적화, 데이터와 연산 규모에 따른 성능 변화를 다룬다.
+- <a id="study-area-t2-3"></a>[Adaptation & Alignment](../resources/technology-catalog.md#area-t2-3): 미세조정과 파라미터 효율화, 강화학습과 선호 최적화, 증류와 모델 정렬을 다룬다.
+- <a id="study-area-t2-4"></a>[Modality-Specific Models](../resources/technology-catalog.md#area-t2-4): 이미지와 음성, 그래프와 복합 입력을 다루는 모델 및 생성 모델군을 다룬다.
 
 <a id="technology-map"></a>
 <a id="세부-기술-지도"></a>
@@ -21,28 +19,17 @@
 <details>
 <summary>세부 기술 지도</summary>
 
-![T2의 세부 영역과 소속 기술](../assets/technology-map-t2.svg)
+![T2의 세부 영역과 소속 기술](../resources/maps/technology-map-t2.svg)
 
 <a id="prerequisites"></a>
 
-상자는 같은 분야에 속한 기술을 묶습니다. 각 기술의 정의와 구현에 필요한 선수지식은 [기술별 설명](../topics/TECHNOLOGY_CATALOG.md#area-t2)에서 확인할 수 있습니다.
+상자는 같은 분야에 속한 기술을 묶습니다. 각 기술의 정의와 구현에 필요한 선수지식은 [기술별 설명](../resources/technology-catalog.md#area-t2)에서 확인할 수 있습니다.
 
 </details>
 
 ## 학습할 내용
 
 각 주제의 실습은 작은 예제로 직접 풀 수 있다. 훈련 코드와 데이터셋을 사용하는 과제는 해당 주제의 강의 원문에서 확인한다.
-
-- [토큰화와 임베딩](#study-t2-representations)
-- [Attention과 Transformer](#study-t2-transformer)
-- [Language Model의 생성 과정](#study-t2-generation)
-- [사전훈련과 최적화](#study-t2-pretraining)
-- [Scaling Laws와 자원 배분](#study-t2-scaling)
-- [미세조정과 PEFT](#study-t2-finetuning)
-- [선호 데이터와 모델 정렬](#study-t2-alignment)
-- [Reasoning RL과 지식 증류](#study-t2-reasoning-distillation)
-- [Diffusion과 Flow Matching](#study-t2-diffusion)
-- [Vision과 멀티모달 모델](#study-t2-vision)
 
 <a id="study-t2-representations"></a>
 
@@ -52,22 +39,22 @@
 
 ### 토큰화와 임베딩
 
-BPE는 말뭉치에서 자주 이웃하는 토큰 쌍을 하나로 합친다. 토큰의 ID가 정해지면 임베딩 행렬에서 그 ID에 해당하는 행을 꺼낸다.
+BPE는 말뭉치에서 자주 이웃하는 토큰 쌍을 하나로 합친다. 토큰의 ID가 정해지면 임베딩 행렬에서 그 ID에 해당하는 행을 꺼낸다. [같은 문자열을 두 어휘로 토큰화](../applications/modalities/language.md)하면 어휘에 따라 토큰 수가 어떻게 달라지는지 확인할 수 있다.
 
-**로드맵 실습** 세 단어로 병합표를 만들고, 새 단어를 ID로 바꿨다가 원문으로 복원한다. 병합된 토큰의 임베딩도 찾는다. [병합표에서 임베딩까지](../topics/README.md#lab-bpe)
+**로드맵 실습** 세 단어로 병합표를 만들고, 새 단어를 ID로 바꿨다가 원문으로 복원한다. 병합된 토큰의 임베딩도 찾는다. [병합표에서 임베딩까지](../resources/topics.md#lab-bpe)
 
 **원문에서 읽을 부분** CS336 2026 봄 A1에서 BPE 학습, 인코딩과 디코딩, 임베딩 조회를 차례로 읽는다. [A1 PDF 9쪽 train_bpe, 11쪽 tokenizer, 18쪽 embedding](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
 
-- <a id="topic-t2-representations-unicode"></a>[Unicode, UTF-8과 Byte-level Tokenization](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
-- <a id="topic-t2-representations-bpe"></a>[Subword Tokenization과 BPE](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
-- <a id="topic-t2-representations-vocabulary"></a>[Vocabulary, Token ID와 인코딩 및 디코딩](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
-- <a id="topic-t2-representations-word-vectors"></a>[Word2vec, GloVe와 Word Embedding](../topics/TECHNOLOGY_CATALOG.md#tech-embeddings)
-- <a id="topic-t2-representations-multilingual"></a>[다국어 토큰화와 언어별 토큰 비용](../topics/TECHNOLOGY_CATALOG.md#tech-tokenization)
+- <a id="topic-t2-representations-unicode"></a>[Unicode, UTF-8과 Byte-level Tokenization](../resources/technology-catalog.md#tech-tokenization)
+- <a id="topic-t2-representations-bpe"></a>[Subword Tokenization과 BPE](../resources/technology-catalog.md#tech-tokenization)
+- <a id="topic-t2-representations-vocabulary"></a>[Vocabulary, Token ID와 인코딩 및 디코딩](../resources/technology-catalog.md#tech-tokenization)
+- <a id="topic-t2-representations-word-vectors"></a>[Word2vec, GloVe와 Word Embedding](../resources/technology-catalog.md#tech-embeddings)
+- <a id="topic-t2-representations-multilingual"></a>[다국어 토큰화와 언어별 토큰 비용](../resources/technology-catalog.md#tech-tokenization)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[토큰화와 임베딩](../topics/README.md#content-representations)
+[토큰화와 임베딩](../resources/topics.md#content-representations)
 
 - [CS 336 2026 봄: Assignment 1 Sections 1–2: BPE, Unicode encodings, subword tokenization, PDF 1, 3, 4, 5, 6, 7, 8, 9쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
 - [CS 224N 2026 겨울: Jan 8: Word Vectors](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
@@ -86,20 +73,20 @@ BPE는 말뭉치에서 자주 이웃하는 토큰 쌍을 하나로 합친다. �
 
 Causal self-attention은 각 위치에서 자신과 앞선 토큰의 value를 가중합한다. 뒤쪽 토큰을 바꿔 앞선 위치의 출력까지 달라진다면 마스크가 잘못된 것이다.
 
-**로드맵 실습** 세 토큰의 attention을 손으로 계산하고, 마지막 value만 바꿔 앞의 두 출력이 그대로인지 검사한다. [미래 토큰을 가리는 마스크](../topics/README.md#lab-causal)
+**로드맵 실습** 세 토큰의 attention을 손으로 계산하고, 마지막 value만 바꿔 앞의 두 출력이 그대로인지 검사한다. [미래 토큰을 가리는 마스크](../resources/topics.md#lab-causal)
 
 **원문에서 읽을 부분** CS336 2026 봄 A1에서 점수를 가중치로 바꾸는 softmax, 마스크를 적용하는 attention, 여러 head를 합치는 순서를 본다. [A1 PDF 24~26쪽, scaled_dot_product_attention부터 transformer_block까지](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
 
-- <a id="topic-t2-transformer-attention"></a>[Attention Mechanism과 Transformer Architecture](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
-- <a id="topic-t2-transformer-families"></a>[Transformer Model Family와 구조 선택](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
-- <a id="topic-t2-transformer-heads"></a>[MHA, MQA와 GQA](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
-- <a id="topic-t2-transformer-positions"></a>[Position Embedding과 RoPE](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
-- <a id="topic-t2-transformer-moe"></a>[Mixture of Experts와 Attention 대안](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
+- <a id="topic-t2-transformer-attention"></a>[Attention Mechanism과 Transformer Architecture](../resources/technology-catalog.md#tech-transformers)
+- <a id="topic-t2-transformer-families"></a>[Transformer Model Family와 구조 선택](../resources/technology-catalog.md#tech-model-architectures)
+- <a id="topic-t2-transformer-heads"></a>[MHA, MQA와 GQA](../resources/technology-catalog.md#tech-transformers)
+- <a id="topic-t2-transformer-positions"></a>[Position Embedding과 RoPE](../resources/technology-catalog.md#tech-transformers)
+- <a id="topic-t2-transformer-moe"></a>[Mixture of Experts와 Attention 대안](../resources/technology-catalog.md#tech-model-architectures)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[Attention, Transformer와 모델 구조](../topics/README.md#content-transformer)
+[Attention, Transformer와 모델 구조](../resources/topics.md#content-transformer)
 
 - [CME 295 2026 가을: Lecture 1: Transformers](https://cme295.stanford.edu/syllabus/)
 - [CS 224N 2026 겨울: Jan 20: Transformers](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
@@ -118,19 +105,19 @@ Causal self-attention은 각 위치에서 자신과 앞선 토큰의 value를 �
 
 모델이 낸 logit을 temperature로 나눈 뒤 softmax를 취하면 다음 토큰의 분포가 달라진다. Top-p sampling은 확률이 큰 토큰부터 누적해 정해 둔 확률을 채우는 가장 작은 후보 집합을 쓴다.
 
-**로드맵 실습** 두 토큰의 logit을 고정한 채 temperature만 바꾸고, 같은 top-p에서 어떤 토큰이 후보로 남는지 계산한다. [Temperature와 top-p로 다음 토큰 고르기](../topics/README.md#lab-decoding)
+**로드맵 실습** 두 토큰의 logit을 고정한 채 temperature만 바꾸고, 같은 top-p에서 어떤 토큰이 후보로 남는지 계산한다. [Temperature와 top-p로 다음 토큰 고르기](../resources/topics.md#lab-decoding)
 
 **원문에서 읽을 부분** CS336 2026 봄 A1에서 temperature에 따른 분포와 nucleus sampling을 설명하는 부분을 읽은 뒤 구현할 종료 조건을 본다. [A1 6절과 decoding 문제, PDF 37~38쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
 
-- <a id="topic-t2-generation-rnn"></a>[RNN Language Model과 Transformer 비교](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
-- <a id="topic-t2-generation-sampling"></a>[Temperature와 Sampling Strategy](../topics/TECHNOLOGY_CATALOG.md#tech-transformers)
-- <a id="topic-t2-generation-context"></a>[Context Length와 생성 제어](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
-- <a id="topic-t2-generation-masked"></a>[Autoregressive Model과 Masked Language Model](../topics/TECHNOLOGY_CATALOG.md#tech-model-architectures)
+- <a id="topic-t2-generation-rnn"></a>[RNN Language Model과 Transformer 비교](../resources/technology-catalog.md#tech-model-architectures)
+- <a id="topic-t2-generation-sampling"></a>[Temperature와 Sampling Strategy](../resources/technology-catalog.md#tech-transformers)
+- <a id="topic-t2-generation-context"></a>[Context Length와 생성 제어](../resources/technology-catalog.md#tech-model-architectures)
+- <a id="topic-t2-generation-masked"></a>[Autoregressive Model과 Masked Language Model](../resources/technology-catalog.md#tech-model-architectures)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[Attention, Transformer와 모델 구조](../topics/README.md#content-transformer), [LLM의 동작과 활용의 경계](../topics/README.md#content-llm-foundations)
+[Attention, Transformer와 모델 구조](../resources/topics.md#content-transformer), [LLM의 동작과 활용의 경계](../resources/topics.md#content-llm-foundations)
 
 - [CS 224N 2026 겨울: Jan 15: Language Models and RNNs](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
 - [CME 295 2026 가을: Lecture 1: Transformers](https://cme295.stanford.edu/syllabus/)
@@ -150,19 +137,19 @@ Causal self-attention은 각 위치에서 자신과 앞선 토큰의 value를 �
 
 사전훈련에서는 앞 문맥으로 다음 토큰을 예측하고 정답 토큰의 음의 로그 확률을 줄인다. 같은 훈련 예제에서도 학습률에 따라 가중치가 움직이는 폭과 검증 손실이 달라진다.
 
-**로드맵 실습** 다음 토큰이 A였던 예제로 가중치를 한 번 갱신한다. 두 학습률에서 훈련 손실과 별도 검증셋의 손실을 비교한다. [한 번의 갱신과 검증 손실](../topics/README.md#lab-training-step)
+**로드맵 실습** 다음 토큰이 A였던 예제로 가중치를 한 번 갱신한다. 두 학습률에서 훈련 손실과 별도 검증셋의 손실을 비교한다. [한 번의 갱신과 검증 손실](../resources/topics.md#lab-training-step)
 
 **원문에서 읽을 부분** CS336 2026 봄 A1에서 손실의 정의, optimizer가 갱신하는 상태, 훈련 루프에서 기록할 값을 본다. [A1 PDF 29쪽 cross_entropy, 32쪽 adamw, 36~37쪽 training_together](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
 
-- <a id="topic-t2-pretraining-objective"></a>[Language Modeling 목적과 Cross-entropy Loss](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining)
-- <a id="topic-t2-pretraining-optimizer"></a>[Optimizer와 훈련 Hyperparameter](../topics/TECHNOLOGY_CATALOG.md#tech-training-optimization)
-- <a id="topic-t2-pretraining-loop"></a>[훈련 Loop와 모델 상태 저장](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining)
-- <a id="topic-t2-pretraining-lifecycle"></a>[Pretraining, Continued Training과 Curriculum](../topics/TECHNOLOGY_CATALOG.md#tech-pretraining)
+- <a id="topic-t2-pretraining-objective"></a>[Language Modeling 목적과 Cross-entropy Loss](../resources/technology-catalog.md#tech-pretraining)
+- <a id="topic-t2-pretraining-optimizer"></a>[Optimizer와 훈련 Hyperparameter](../resources/technology-catalog.md#tech-training-optimization)
+- <a id="topic-t2-pretraining-loop"></a>[훈련 Loop와 모델 상태 저장](../resources/technology-catalog.md#tech-pretraining)
+- <a id="topic-t2-pretraining-lifecycle"></a>[Pretraining, Continued Training과 Curriculum](../resources/technology-catalog.md#tech-pretraining)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[사전훈련과 최적화 실험](../topics/README.md#content-pretraining)
+[사전훈련과 최적화 실험](../resources/topics.md#content-pretraining)
 
 - [CS 336 2026 봄: Assignment 1, checkpointing과 training_together, PDF 36~37쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
 - [CS 336 2026 봄: Lectures 3–4: Architectures, hyperparameters, attention alternatives and mixture of experts](https://cs336.stanford.edu/)
@@ -181,18 +168,18 @@ Causal self-attention은 각 위치에서 자신과 앞선 토큰의 value를 �
 
 모델 규모와 훈련 토큰 수를 함께 바꾸면 어느 쪽이 손실을 낮췄는지 해석하기 어렵다. IsoFLOPs 비교는 계산 예산을 고정하고 그 안에서 모델과 데이터에 얼마씩 배분할지 살핀다.
 
-**로드맵 실습** 가상 실험 네 건을 연산 예산별로 묶고 각 예산에서 손실이 가장 낮은 모델을 고른다. [같은 연산 예산에서 모델 크기 고르기](../topics/README.md#lab-isoflops)
+**로드맵 실습** 가상 실험 네 건을 연산 예산별로 묶고 각 예산에서 손실이 가장 낮은 모델을 고른다. [같은 연산 예산에서 모델 크기 고르기](../resources/topics.md#lab-isoflops)
 
 **원문에서 읽을 부분** CS336 2026 봄 A3에서 합성 훈련 기록의 세 필드와 예산별 최솟값을 고르는 절차를 읽는다. 원 과제는 여러 예산에 곡선을 적합해 외삽한다. [A3 PDF 2~3쪽, chinchilla_isoflops](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf)
 
-- <a id="topic-t2-scaling-resources"></a>[FLOPs와 Memory 계산](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws)
-- <a id="topic-t2-scaling-laws"></a>[Scaling Law의 적합과 성능 예측](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws)
-- <a id="topic-t2-scaling-allocation"></a>[모델 크기, 데이터와 계산 예산의 선택](../topics/TECHNOLOGY_CATALOG.md#tech-scaling-laws)
+- <a id="topic-t2-scaling-resources"></a>[FLOPs와 Memory 계산](../resources/technology-catalog.md#tech-scaling-laws)
+- <a id="topic-t2-scaling-laws"></a>[Scaling Law의 적합과 성능 예측](../resources/technology-catalog.md#tech-scaling-laws)
+- <a id="topic-t2-scaling-allocation"></a>[모델 크기, 데이터와 계산 예산의 선택](../resources/technology-catalog.md#tech-scaling-laws)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling)
+[Scaling Laws와 자원 배분 실험](../resources/topics.md#content-scaling)
 
 - [CS 336 2026 봄: Lecture 2: PyTorch, FLOPs, memory, arithmetic intensity](https://cs336.stanford.edu/)
 - [CS 336 2026 봄: Lectures 9 and 11: Scaling laws](https://cs336.stanford.edu/)
@@ -209,19 +196,19 @@ Causal self-attention은 각 위치에서 자신과 앞선 토큰의 value를 �
 
 SFT에서는 입력과 모범 답변으로 훈련 목표를 정한다. LoRA를 쓰면 기본 가중치는 고정하고 두 작은 행렬의 곱으로 가중치 변화량을 표현할 수 있다.
 
-**로드맵 실습** 같은 SFT 예제에 대해 전체 가중치를 갱신할 때와 LoRA를 쓸 때 훈련할 파라미터 수를 비교한다. [SFT 예제와 LoRA 행렬 설계](../topics/README.md#lab-lora)
+**로드맵 실습** 같은 SFT 예제에 대해 전체 가중치를 갱신할 때와 LoRA를 쓸 때 훈련할 파라미터 수를 비교한다. [SFT 예제와 LoRA 행렬 설계](../resources/topics.md#lab-lora)
 
 **원문에서 읽을 부분** CME295 2026 가을 Lecture 3에서 SFT 데이터의 형식과 LoRA 갱신식, 어댑터 교체 그림을 읽는다. [SFT, PDF 42~43쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=42), [LoRA, PDF 53~55쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=53)
 
-- <a id="topic-t2-finetuning-sft"></a>[Supervised Fine-Tuning과 Instruction Data](../topics/TECHNOLOGY_CATALOG.md#tech-sft)
-- <a id="topic-t2-finetuning-peft"></a>[Parameter-efficient Fine-Tuning](../topics/TECHNOLOGY_CATALOG.md#tech-peft)
-- <a id="topic-t2-finetuning-lora"></a>[LoRA와 효율적인 모델 적응](../topics/TECHNOLOGY_CATALOG.md#tech-lora)
-- <a id="topic-t2-finetuning-vision"></a>[DreamBooth와 이미지 모델의 미세조정](../topics/TECHNOLOGY_CATALOG.md#tech-finetuning)
+- <a id="topic-t2-finetuning-sft"></a>[Supervised Fine-Tuning과 Instruction Data](../resources/technology-catalog.md#tech-sft)
+- <a id="topic-t2-finetuning-peft"></a>[Parameter-efficient Fine-Tuning](../resources/technology-catalog.md#tech-peft)
+- <a id="topic-t2-finetuning-lora"></a>[LoRA와 효율적인 모델 적응](../resources/technology-catalog.md#tech-lora)
+- <a id="topic-t2-finetuning-vision"></a>[DreamBooth와 이미지 모델의 미세조정](../resources/technology-catalog.md#tech-finetuning)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[미세조정, SFT와 PEFT](../topics/README.md#content-finetuning)
+[미세조정, SFT와 PEFT](../resources/topics.md#content-finetuning)
 
 - [CME 295 2026 가을: Lecture 3: LLM training](https://cme295.stanford.edu/syllabus/)
 - [CS 224N 2026 겨울: Jan 29: Post-training (RLHF, SFT, DPO)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
@@ -240,19 +227,19 @@ SFT에서는 입력과 모범 답변으로 훈련 목표를 정한다. LoRA를 �
 
 선호 데이터에는 같은 요청에 대한 두 답과 어느 쪽을 택했는지가 담긴다. DPO는 선택된 답의 상대적인 확률이 기준 모델에 비해 얼마나 높아졌는지를 훈련에 쓴다.
 
-**로드맵 실습** 근거 문서에 맞는 답을 선택하고, 모델이 두 답에 부여하는 상대 확률이 바뀔 때 DPO 손실을 계산한다. [선호 쌍과 DPO 손실](../topics/README.md#lab-preference)
+**로드맵 실습** 근거 문서에 맞는 답을 선택하고, 모델이 두 답에 부여하는 상대 확률이 바뀔 때 DPO 손실을 계산한다. [선호 쌍과 DPO 손실](../resources/topics.md#lab-preference)
 
 **원문에서 읽을 부분** CME295 2026 가을 Lecture 3에서 선호 쌍을 만드는 예와 RLHF 절차, DPO 비교를 읽는다. CS336의 DPO 구현은 선택 보충 과제다. [Lecture 3, PDF 68~71쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=68), [DPO 비교, PDF 87~88쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=87), [CS336 2026 봄 A5 Supplement, PDF 16~17쪽 look_at_hh와 dpo_loss](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)
 
-- <a id="topic-t2-alignment-rlhf"></a>[RLHF, Reward와 PPO](../topics/TECHNOLOGY_CATALOG.md#tech-rlhf)
-- <a id="topic-t2-alignment-dpo"></a>[선호 비교와 Direct Preference Optimization](../topics/TECHNOLOGY_CATALOG.md#tech-dpo)
-- <a id="topic-t2-alignment-constitution"></a>[Constitutional AI와 피드백 기반 정렬](../topics/TECHNOLOGY_CATALOG.md#tech-model-alignment)
-- <a id="topic-t2-alignment-hacking"></a>[Reward Hacking과 보상 최적화의 한계](../topics/TECHNOLOGY_CATALOG.md#tech-model-alignment)
+- <a id="topic-t2-alignment-rlhf"></a>[RLHF, Reward와 PPO](../resources/technology-catalog.md#tech-rlhf)
+- <a id="topic-t2-alignment-dpo"></a>[선호 비교와 Direct Preference Optimization](../resources/technology-catalog.md#tech-dpo)
+- <a id="topic-t2-alignment-constitution"></a>[Constitutional AI와 피드백 기반 정렬](../resources/technology-catalog.md#tech-model-alignment)
+- <a id="topic-t2-alignment-hacking"></a>[Reward Hacking과 보상 최적화의 한계](../resources/technology-catalog.md#tech-model-alignment)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment)
+[선호 데이터와 모델 정렬](../resources/topics.md#content-preference-alignment)
 
 - [CME 295 2026 가을: Lecture 4: Reinforcement learning with LLMs](https://cme295.stanford.edu/syllabus/)
 - [CS 224N 2026 겨울: Jan 29: Post-training (RLHF, SFT, DPO)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
@@ -274,20 +261,20 @@ SFT에서는 입력과 모범 답변으로 훈련 목표를 정한다. LoRA를 �
 
 RLVR에서는 답을 검사할 수 있는 규칙으로 보상을 만든다. GRPO는 한 요청에 대한 여러 응답의 보상을 비교한다. 증류에서는 교사가 제시한 출력이나 확률 분포가 학생의 훈련 신호가 된다.
 
-**로드맵 실습** 같은 산술 문제의 응답 네 개에 보상을 매긴 뒤, 같은 정답을 교사에게서 배울 때에는 어떤 신호를 받을지 비교한다. [같은 요청 안에서 보상 비교하기](../topics/README.md#lab-group-reward), [학생의 예측을 교사 분포와 비교하기](../topics/README.md#lab-teacher-signal)
+**로드맵 실습** 같은 산술 문제의 응답 네 개에 보상을 매긴 뒤, 같은 정답을 교사에게서 배울 때에는 어떤 신호를 받을지 비교한다. [같은 요청 안에서 보상 비교하기](../resources/topics.md#lab-group-reward), [학생의 예측을 교사 분포와 비교하기](../resources/topics.md#lab-teacher-signal)
 
 **원문에서 읽을 부분** CS336 2026 봄 A5에서 응답별 보상과 그룹 정규화를 읽는다. CME295에서는 학생이 생성한 문맥에 교사 분포를 붙이는 과정을 본다. [A5 PDF 16~18쪽, compute_rollout_rewards와 compute_group_normalized_rewards_grpo](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf), [CME295 2026 가을 Lecture 3, PDF 126~129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=126)
 
-- <a id="topic-t2-reasoning-distillation-reward"></a>[검증 가능한 Reward와 Policy Gradient](../topics/TECHNOLOGY_CATALOG.md#tech-rlvr)
-- <a id="topic-t2-reasoning-distillation-grpo"></a>[GRPO와 RLVR 기반 Reasoning](../topics/TECHNOLOGY_CATALOG.md#tech-rlvr)
-- <a id="topic-t2-reasoning-distillation-scaling-rl"></a>[Train-time Scaling과 Reasoning RL](../topics/TECHNOLOGY_CATALOG.md#tech-rlvr)
-- <a id="topic-t2-reasoning-distillation-distill"></a>[Teacher와 Student Model의 지식 증류](../topics/TECHNOLOGY_CATALOG.md#tech-distillation)
-- <a id="topic-t2-reasoning-distillation-opd"></a>[On-policy Distillation](../topics/TECHNOLOGY_CATALOG.md#tech-distillation)
+- <a id="topic-t2-reasoning-distillation-reward"></a>[검증 가능한 Reward와 Policy Gradient](../resources/technology-catalog.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-grpo"></a>[GRPO와 RLVR 기반 Reasoning](../resources/technology-catalog.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-scaling-rl"></a>[Train-time Scaling과 Reasoning RL](../resources/technology-catalog.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-distill"></a>[Teacher와 Student Model의 지식 증류](../resources/technology-catalog.md#tech-distillation)
+- <a id="topic-t2-reasoning-distillation-opd"></a>[On-policy Distillation](../resources/technology-catalog.md#tech-distillation)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards), [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation)
+[검증 가능한 보상과 GRPO](../resources/topics.md#content-verifiable-rewards), [지식 증류와 학생 모델 평가](../resources/topics.md#content-distillation)
 
 - [CS 336 2026 봄: Lecture 16: Post-training - RLVR](https://cs336.stanford.edu/)
 - [CME 295 2026 가을: Lecture 4: Reinforcement learning with LLMs](https://cme295.stanford.edu/syllabus/)
@@ -307,20 +294,20 @@ RLVR에서는 답을 검사할 수 있는 규칙으로 보상을 만든다. GRPO
 
 Diffusion 모델은 잡음이 섞인 표본에서 역방향 생성에 필요한 정보를 추정한다. Flow Matching에서는 시간과 위치에 따른 속도장을 학습하고, 생성할 때 이 속도장을 따라 이동한다.
 
-**로드맵 실습** 숫자 하나에 정해 둔 잡음을 섞고, 같은 두 끝점을 직선으로 이을 때의 중간 위치와 속도를 계산한다. [잡음과 속도장을 한 차원에서 비교하기](../topics/README.md#lab-noise-flow)
+**로드맵 실습** 숫자 하나에 정해 둔 잡음을 섞고, 같은 두 끝점을 직선으로 이을 때의 중간 위치와 속도를 계산한다. [잡음과 속도장을 한 차원에서 비교하기](../resources/topics.md#lab-noise-flow)
 
 **원문에서 읽을 부분** CME296 2026 봄에는 전방 잡음 과정과 속도장 그림이 있다. 텍스트로 확장하는 예는 CME295의 마스킹 과정에서 본다. [CME296 Lecture 1, PDF 49~53쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf#page=49), [Lecture 3, PDF 19~20쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf#page=19), [CME295 2026 가을 Lecture 8, PDF 43~52쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture8.pdf#page=43)
 
-- <a id="topic-t2-diffusion-ddpm"></a>[DDPM, ELBO와 DDIM Sampling](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion)
-- <a id="topic-t2-diffusion-score"></a>[Score Matching, Denoising과 SDE](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion)
-- <a id="topic-t2-diffusion-flow"></a>[Conditional Flow Matching과 Rectified Flow](../topics/TECHNOLOGY_CATALOG.md#tech-flow-matching)
-- <a id="topic-t2-diffusion-guidance"></a>[Latent Diffusion과 Classifier-free Guidance](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion)
-- <a id="topic-t2-diffusion-language"></a>[Continuous, Discrete와 Masked Diffusion LLM](../topics/TECHNOLOGY_CATALOG.md#tech-diffusion)
+- <a id="topic-t2-diffusion-ddpm"></a>[DDPM, ELBO와 DDIM Sampling](../resources/technology-catalog.md#tech-diffusion)
+- <a id="topic-t2-diffusion-score"></a>[Score Matching, Denoising과 SDE](../resources/technology-catalog.md#tech-diffusion)
+- <a id="topic-t2-diffusion-flow"></a>[Conditional Flow Matching과 Rectified Flow](../resources/technology-catalog.md#tech-flow-matching)
+- <a id="topic-t2-diffusion-guidance"></a>[Latent Diffusion과 Classifier-free Guidance](../resources/technology-catalog.md#tech-diffusion)
+- <a id="topic-t2-diffusion-language"></a>[Continuous, Discrete와 Masked Diffusion LLM](../resources/technology-catalog.md#tech-diffusion)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[Diffusion과 Flow Matching](../topics/README.md#content-diffusion-flow)
+[Diffusion과 Flow Matching](../resources/topics.md#content-diffusion-flow)
 
 - [CME 296 2026 봄: Lecture 1: Diffusion](https://cme296.stanford.edu/syllabus/)
 - [CME 296 2026 봄: Lecture 2: Score matching](https://cme296.stanford.edu/syllabus/)
@@ -340,20 +327,20 @@ Diffusion 모델은 잡음이 섞인 표본에서 역방향 생성에 필요한 
 
 CLIP은 이미지와 텍스트를 같은 표현 공간에 놓고 서로 맞는 쌍의 유사도를 높인다. 이미지로 설명을 찾을 때는 유사도 행렬의 행을, 설명으로 이미지를 찾을 때는 열을 읽는다.
 
-**로드맵 실습** 작은 유사도 행렬에서 이미지와 설명을 양방향으로 짝짓고, 설명 하나를 바꾸면 어느 쪽 검색에서 오류가 나는지 기록한다. [이미지와 설명의 짝 찾기](../topics/README.md#lab-image-text)
+**로드맵 실습** 작은 유사도 행렬에서 이미지와 설명을 양방향으로 짝짓고, 설명 하나를 바꾸면 어느 쪽 검색에서 오류가 나는지 기록한다. [이미지와 설명의 짝 찾기](../resources/topics.md#lab-image-text)
 
 **원문에서 읽을 부분** CME296 2026 봄 Lecture 4에서 두 인코더의 투영과 CLIP 손실을 읽는다. Lecture 5에서는 이미지 생성 모델 DiT에 조건을 주입하는 구조를 비교한다. [Lecture 4, PDF 104~108쪽과 116~118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104), [Lecture 5, PDF 51쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf#page=51)
 
-- <a id="topic-t2-vision-contrastive"></a>[Contrastive Learning, CLIP과 SigLIP](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models)
-- <a id="topic-t2-vision-architectures"></a>[U-Net, DiT와 Multimodal DiT](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models)
-- <a id="topic-t2-vision-unified"></a>[언어와 이미지의 통합 모델 구조](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models)
-- <a id="topic-t2-vision-video"></a>[Image Generation에서 Video Generation으로 확장](../topics/TECHNOLOGY_CATALOG.md#tech-vision-models)
-- <a id="topic-t2-vision-transcription"></a>[Vision-Language Model을 이용한 Transcription](../topics/TECHNOLOGY_CATALOG.md#tech-multimodal-models)
+- <a id="topic-t2-vision-contrastive"></a>[Contrastive Learning, CLIP과 SigLIP](../resources/technology-catalog.md#tech-vision-models)
+- <a id="topic-t2-vision-architectures"></a>[U-Net, DiT와 Multimodal DiT](../resources/technology-catalog.md#tech-vision-models)
+- <a id="topic-t2-vision-unified"></a>[언어와 이미지의 통합 모델 구조](../resources/technology-catalog.md#tech-multimodal-models)
+- <a id="topic-t2-vision-video"></a>[Image Generation에서 Video Generation으로 확장](../resources/technology-catalog.md#tech-vision-models)
+- <a id="topic-t2-vision-transcription"></a>[Vision-Language Model을 이용한 Transcription](../resources/technology-catalog.md#tech-multimodal-models)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal)
+[Vision과 멀티모달 모델](../resources/topics.md#content-vision-multimodal)
 
 - [CME 296 2026 봄: Lecture 4: Latent space and guidance](https://cme296.stanford.edu/syllabus/)
 - [CME 296 2026 봄: Lecture 5: Image generation architectures](https://cme296.stanford.edu/syllabus/)
@@ -384,10 +371,10 @@ CLIP은 이미지와 텍스트를 같은 표현 공간에 놓고 서로 맞는 �
 
 | 강의 안내 | 학기 | 원문 |
 | --- | --- | --- |
-| <a id="cs-224n-natural-language-processing-with-deep-learning"></a>[CS 224N: Natural Language Processing with Deep Learning](../courses/README.md#offering-stanford-cs224n-2026-winter) | 2026 겨울 | [강의계획](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) |
-| <a id="cs-336-language-modeling-from-scratch"></a>[CS 336: Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring) | 2026 봄 | [강의계획](https://cs336.stanford.edu/) |
-| <a id="cme-295-transformers-and-large-language-models"></a>[CME 295: Transformers and Large Language Models](../courses/README.md#offering-stanford-cme295-2026-autumn) | 2026 가을 | [강의계획](https://cme295.stanford.edu/syllabus/) |
-| <a id="cme-296-diffusion-and-large-vision-models"></a>[CME 296: Diffusion and Large Vision Models](../courses/README.md#offering-stanford-cme296-2026-spring) | 2026 봄 | [강의계획](https://cme296.stanford.edu/syllabus/) |
+| <a id="cs-224n-natural-language-processing-with-deep-learning"></a>[CS 224N: Natural Language Processing with Deep Learning](../resources/courses/README.md#offering-stanford-cs224n-2026-winter) | 2026 겨울 | [강의계획](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) |
+| <a id="cs-336-language-modeling-from-scratch"></a>[CS 336: Language Modeling from Scratch](../resources/courses/README.md#offering-stanford-cs336-2026-spring) | 2026 봄 | [강의계획](https://cs336.stanford.edu/) |
+| <a id="cme-295-transformers-and-large-language-models"></a>[CME 295: Transformers and Large Language Models](../resources/courses/README.md#offering-stanford-cme295-2026-autumn) | 2026 가을 | [강의계획](https://cme295.stanford.edu/syllabus/) |
+| <a id="cme-296-diffusion-and-large-vision-models"></a>[CME 296: Diffusion and Large Vision Models](../resources/courses/README.md#offering-stanford-cme296-2026-spring) | 2026 봄 | [강의계획](https://cme296.stanford.edu/syllabus/) |
 
 <a id="study-flow"></a>
 
@@ -395,15 +382,15 @@ CLIP은 이미지와 텍스트를 같은 표현 공간에 놓고 서로 맞는 �
 
 | 권장 순서 | 연습할 내용 | 설명과 실습 |
 | --- | --- | --- |
-| <a id="step-1"></a><a id="1-표현과-모델-구조"></a>1. 표현과 모델 구조 | 입력 표현과 모델 구조를 구현해 동작을 확인한다. | [토큰화와 임베딩](../topics/README.md#content-representations), [Attention, Transformer와 모델 구조](../topics/README.md#content-transformer) |
-| <a id="step-2"></a><a id="2-훈련과-최적화"></a>2. 훈련과 최적화 | 소규모 훈련을 재현하고 손실과 자원 사용을 분석한다. | [사전훈련과 최적화 실험](../topics/README.md#content-pretraining), [Scaling Laws와 자원 배분 실험](../topics/README.md#content-scaling) |
-| <a id="step-3"></a><a id="3-적응과-alignment"></a>3. 적응과 alignment | 목표에 맞는 적응 방법을 선택하고 대조 실험한다. | [미세조정, SFT와 PEFT](../topics/README.md#content-finetuning), [선호 데이터와 모델 정렬](../topics/README.md#content-preference-alignment) |
-| <a id="step-4"></a><a id="4-모달리티별-모델"></a>4. 모달리티별 모델 | 입력 유형과 과업에 맞는 모델군을 선택해 구조와 훈련 방법을 실험한다. | [Diffusion과 Flow Matching](../topics/README.md#content-diffusion-flow), [Vision과 멀티모달 모델](../topics/README.md#content-vision-multimodal) |
-| <a id="step-5"></a><a id="5-평가와-개선"></a>5. 평가와 개선 | baseline과 비교해 개선 효과와 한계를 설명한다. | [지식 증류와 학생 모델 평가](../topics/README.md#content-distillation), [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging), [에이전트 평가와 실패 분석](../topics/README.md#content-agent-evaluation) |
+| <a id="step-1"></a><a id="1-표현과-모델-구조"></a>1. 표현과 모델 구조 | 입력 표현과 모델 구조를 구현해 동작을 확인한다. | [토큰화와 임베딩](../resources/topics.md#content-representations), [Attention, Transformer와 모델 구조](../resources/topics.md#content-transformer) |
+| <a id="step-2"></a><a id="2-훈련과-최적화"></a>2. 훈련과 최적화 | 소규모 훈련을 재현하고 손실과 자원 사용을 분석한다. | [사전훈련과 최적화 실험](../resources/topics.md#content-pretraining), [Scaling Laws와 자원 배분 실험](../resources/topics.md#content-scaling) |
+| <a id="step-3"></a><a id="3-적응과-alignment"></a>3. 적응과 alignment | 목표에 맞는 적응 방법을 선택하고 대조 실험한다. | [미세조정, SFT와 PEFT](../resources/topics.md#content-finetuning), [선호 데이터와 모델 정렬](../resources/topics.md#content-preference-alignment) |
+| <a id="step-4"></a><a id="4-모달리티별-모델"></a>4. 모달리티별 모델 | 입력 유형과 과업에 맞는 모델군을 선택해 구조와 훈련 방법을 실험한다. | [Diffusion과 Flow Matching](../resources/topics.md#content-diffusion-flow), [Vision과 멀티모달 모델](../resources/topics.md#content-vision-multimodal) |
+| <a id="step-5"></a><a id="5-평가와-개선"></a>5. 평가와 개선 | baseline과 비교해 개선 효과와 한계를 설명한다. | [지식 증류와 학생 모델 평가](../resources/topics.md#content-distillation), [모델 평가, LLM Judge와 사람의 판정](../resources/topics.md#content-judging), [에이전트 평가와 실패 분석](../resources/topics.md#content-agent-evaluation) |
 
 <a id="이어서-공부할-주제"></a>
 
-**선택 심화** [검증 가능한 보상과 GRPO](../topics/README.md#content-verifiable-rewards)
+**선택 심화** [검증 가능한 보상과 GRPO](../resources/topics.md#content-verifiable-rewards)
 
 <a id="필요한-기초"></a>
 
@@ -414,6 +401,4 @@ CLIP은 이미지와 텍스트를 같은 표현 공간에 놓고 서로 맞는 �
 
 **통합 프로젝트** 훈련 코드와 baseline 비교, 오류 분석을 갖춘 모델 실험
 
-**선택 실습** [CS336 과제 결과로 모델 실험 재현과 연구 가설 검증하기](../courses/CS336-2026-spring.md#completion)
-
-[이 분야의 학습 주제](../topics/README.md#content-area-t2) / [같은 문자열을 두 어휘로 토큰화하기](../modalities/language.md) / [다른 트랙 보기](../../README.md#tracks)
+**선택 실습** [CS336 과제 결과로 모델 실험 재현과 연구 가설 검증하기](../resources/courses/CS336-2026-spring.md#completion)

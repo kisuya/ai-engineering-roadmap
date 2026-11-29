@@ -1,8 +1,8 @@
 # 강의 원문과 판정 근거
 
-2026년 11월 22일 기준으로 Stanford 강의 13개의 개설 기록 20건을 조사했다. [학기별 기술 판정](stanford/decisions.md)에서 158개 판정의 근거가 된 강의자료, 과제와 원문 위치를 읽을 수 있다. 학습에 사용할 자료와 읽을 부분은 [강의별 안내](../docs/courses/README.md)에 있다.
+이 폴더에는 로드맵에서 소개한 강의 내용과 과제를 어떤 원문에서 확인했는지 기록한다. 공부할 때 사용할 실러버스와 과제는 [강의별 안내](../docs/resources/courses/README.md)에서 바로 열 수 있다.
 
-예를 들어 CS224N의 2026년 겨울 학기에는 Transformer를 직접 구현하고 훈련하는 과제가 있다. 해당 판정에는 과제 번호와 쪽수, 구현 수준으로 본 이유가 남아 있다. [판정 기록](stanford/decisions.md#coverage-0001), [Assignment 3 원문](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf)
+2026년 11월 22일 기준으로 Stanford 강의 13개의 개설 기록 20건을 조사해 [학기별 기술 판정 158건](stanford/decisions.md)을 남겼다. 예를 들어 CS224N의 2026년 겨울 학기에 Transformer 직접 구현을 배운다는 설명은 Assignment 3에 근거한다. 기록에서 과제 번호와 쪽수, 구현 수준으로 본 이유를 확인할 수 있다. [판정 기록](stanford/decisions.md#coverage-0001), [Assignment 3 원문](https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf)
 
 ## 판정을 읽는 기준
 
@@ -120,7 +120,7 @@ CS329Z 11월 18일 강의와 CS146S 11월 17일 강의는 슬라이드 본문을
 
 ## CS329Z 2026 가을의 주차별 일정과 공개 과제
 
-2026년 11월 29일(Asia/Seoul)에 확인했다. [CS329Z 강의 안내](../docs/courses/CS329Z-2026-autumn.md)의 강의일과 제출일은 해당 학기의 Class Schedule과 Deadlines를, 실제 제출 요구는 과제 PDF와 프로젝트 지침을 따른다.
+2026년 11월 29일(Asia/Seoul)에 확인했다. [CS329Z 강의 안내](../docs/resources/courses/CS329Z-2026-autumn.md)의 강의일과 제출일은 해당 학기의 Class Schedule과 Deadlines를, 실제 제출 요구는 과제 PDF와 프로젝트 지침을 따른다.
 
 | 확인한 원문 | 원문 위치와 확인 내용 | SHA256 |
 | --- | --- | --- |
