@@ -20,7 +20,7 @@
 
 [모달리티와 도메인으로 찾기](#facets)는 별도의 적용 축이다. 분야와 세부 영역, 기술의 소속 및 상위 개념은 **분류 관계**다. **구현 선수 기술**은 해당 기술을 직접 구현할 때 필요한 지식이며, **권장 학습 순서**는 필수 조건과 별도로 표시한다. 참고 강의의 공식 수강 조건과는 구분한다.
 
-기술별 연습 목표는 직접 구현하는 L3 수준을 기준으로 한다. 참고 자료에는 원 강의의 설명 및 과제 수준과 필수, 선택 여부를 표시했다. 아직 공개되지 않은 내용은 예정 자료로 구분한다.
+연습과 결과물은 이 로드맵에서 제안한다. 강의 자료에 붙은 L1~L4는 원 강의에서 확인한 깊이이며, 필수와 선택도 그 강의를 기준으로 한다.
 
 <a id="area-f0"></a>
 
@@ -30,78 +30,12 @@ AI와 협업하면서 문제를 정의하고 해결책을 구성하며 결과를
 
 [F0 학습 안내와 실습](../foundations/F0-ai-problem-solving.md)에서 AI 문제 해결과 판단을 연습한다.
 
-<a id="area-f0-1"></a>
-
-### F0.1 AI Literacy
-
-AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
-
-| 관찰할 행동 | 남길 결과물 |
-| --- | --- |
-| [AI의 동작 설명](../foundations/F0-ai-problem-solving.md#uc-literacy-mechanism) | 작동 과정 그림과 한계 설명 |
-| [출력의 한계 식별](../foundations/F0-ai-problem-solving.md#uc-literacy-limits) | 오류 및 미확인 항목 목록 |
-| [AI 사용 선택](../foundations/F0-ai-problem-solving.md#uc-literacy-choice) | 사용 여부와 대안 비교표 |
-
-<a id="area-f0-2"></a>
-
-### F0.2 Problem Framing
-
-문제와 증상을 구분하고 성공 기준과 제약조건을 정한다.
-
-| 관찰할 행동 | 남길 결과물 |
-| --- | --- |
-| [문제와 증상 구분](../foundations/F0-ai-problem-solving.md#uc-problem-need) | 사용자, 문제와 범위를 적은 문제 정의서 |
-| [제약조건 확인](../foundations/F0-ai-problem-solving.md#uc-problem-constraints) | 출처가 연결된 제약조건 표 |
-| [검증 가능한 성공 기준](../foundations/F0-ai-problem-solving.md#uc-problem-success) | 성공 기준과 통과 및 실패 예시 |
-
-<a id="area-f0-3"></a>
-
-### F0.3 AI Collaboration
-
-맥락과 역할을 정해 AI와 협업하고 제안을 비교하며 개선한다.
-
-| 관찰할 행동 | 남길 결과물 |
-| --- | --- |
-| [맥락과 역할 전달](../foundations/F0-ai-problem-solving.md#uc-collab-context) | 맥락과 역할을 포함한 협업 계획 |
-| [대안 비교와 수정](../foundations/F0-ai-problem-solving.md#uc-collab-compare) | 대안 비교표와 수정 이력 |
-| [위임과 중단 경계](../foundations/F0-ai-problem-solving.md#uc-collab-delegate) | 위임 범위와 중단 조건 |
-
-<a id="area-f0-4"></a>
-
-### F0.4 Critical Verification & Judgment
-
-주장을 근거와 대조하고 오류와 불확실성을 확인해 판단한다.
-
-| 관찰할 행동 | 남길 결과물 |
-| --- | --- |
-| [주장 분해와 오류 발견](../foundations/F0-ai-problem-solving.md#uc-verify-claims) | 주장별 판정과 계산 기록 |
-| [근거 확인](../foundations/F0-ai-problem-solving.md#uc-verify-evidence) | 출처 ID와 위치가 있는 검증표 |
-| [판단과 재검사](../foundations/F0-ai-problem-solving.md#uc-verify-decision) | 판단 이유와 재검사 결과 |
-
-<a id="area-f0-5"></a>
-
-### F0.5 Systems Thinking
-
-입력과 처리, 출력과 의존관계, 실패 조건을 설명한다.
-
-| 관찰할 행동 | 남길 결과물 |
-| --- | --- |
-| [구성요소와 정보 흐름](../foundations/F0-ai-problem-solving.md#uc-system-flow) | 정보 흐름도 |
-| [예외와 실패 조건](../foundations/F0-ai-problem-solving.md#uc-system-failure) | 예외 사례와 대응표 |
-| [해결책 경계와 개선](../foundations/F0-ai-problem-solving.md#uc-system-boundary) | 책임 경계와 개선안 |
-
-<a id="area-f0-6"></a>
-
-### F0.6 Ownership & Responsible AI
-
-AI 사용 여부와 정보 제공 범위를 결정하고 결과의 책임을 맡는다.
-
-| 관찰할 행동 | 남길 결과물 |
-| --- | --- |
-| [정보와 권한 경계](../foundations/F0-ai-problem-solving.md#uc-responsibility-data) | 정보 분류와 제공 범위 |
-| [사용 공개와 판단 책임](../foundations/F0-ai-problem-solving.md#uc-responsibility-decide) | AI 사용 내역과 책임 메모 |
-| [영향과 직접 판단](../foundations/F0-ai-problem-solving.md#uc-responsibility-impact) | 영향 검토와 사람에게 넘길 조건 |
-
+- <a id="area-f0-1"></a><a id="f01-ai-literacy"></a>[F0.1 AI Literacy](../foundations/F0-ai-problem-solving.md#area-f0-1)
+- <a id="area-f0-2"></a><a id="f02-problem-framing"></a>[F0.2 Problem Framing](../foundations/F0-ai-problem-solving.md#area-f0-2)
+- <a id="area-f0-3"></a><a id="f03-ai-collaboration"></a>[F0.3 AI Collaboration](../foundations/F0-ai-problem-solving.md#area-f0-3)
+- <a id="area-f0-4"></a><a id="f04-critical-verification--judgment"></a>[F0.4 Critical Verification & Judgment](../foundations/F0-ai-problem-solving.md#area-f0-4)
+- <a id="area-f0-5"></a><a id="f05-systems-thinking"></a>[F0.5 Systems Thinking](../foundations/F0-ai-problem-solving.md#area-f0-5)
+- <a id="area-f0-6"></a><a id="f06-ownership--responsible-ai"></a>[F0.6 Ownership & Responsible AI](../foundations/F0-ai-problem-solving.md#area-f0-6)
 <a id="area-f1"></a>
 
 ## F1 AI & Computational Foundations
@@ -127,16 +61,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 상위 분야: [F1 AI & Computational Foundations](#area-f1)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Linear Algebra](#tech-linear-algebra) | 벡터, 행렬, 선형사상으로 계산을 표현한다. |
-| [Multivariable Calculus](#tech-calculus) | 미분과 연쇄법칙으로 변화율을 계산한다. |
-| [Probability](#tech-probability) | 불확실성을 분포, 조건부 확률, 기댓값으로 표현한다. |
-| [Statistics & Inference](#tech-statistics) | 표본으로부터 모집단에 대한 불확실성을 추론한다. |
-| [Optimization](#tech-optimization) | 목적함수와 제약 아래 해를 탐색한다. |
-| [Information Theory](#tech-information-theory) | 엔트로피, 교차엔트로피, KL로 정보와 분포 차이를 표현한다. |
+[Linear Algebra](#tech-linear-algebra), [Multivariable Calculus](#tech-calculus), [Probability](#tech-probability), [Statistics & Inference](#tech-statistics), [Optimization](#tech-optimization), [Information Theory](#tech-information-theory)
 
 <a id="tech-linear-algebra"></a>
 
@@ -157,16 +82,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 행렬 분해와 차원 변환을 계산하고 수치 결과를 검산한다.
 
-**연습 목표 (L3 구현)**: 행렬 분해와 차원 변환을 계산하고 수치 결과를 검산한다.
-
-**완성할 결과물**: 행렬 계산 노트와 검산 코드
-
-</details>
-
-[세부 영역](#area-f1-1) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 행렬 계산 노트와 검산 코드
 
 <a id="tech-calculus"></a>
 
@@ -191,16 +109,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 합성 함수의 gradient를 유도하고 유한차분과 비교한다.
 
-**연습 목표 (L3 구현)**: 합성 함수의 gradient를 유도하고 유한차분과 비교한다.
-
-**완성할 결과물**: 도함수 유도와 수치 검증
-
-</details>
-
-[세부 영역](#area-f1-1) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 도함수 유도와 수치 검증
 
 <a id="tech-probability"></a>
 
@@ -221,16 +132,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 조건부 분포와 기댓값을 계산하고 표본 시뮬레이션으로 확인한다.
 
-**연습 목표 (L3 구현)**: 조건부 분포와 기댓값을 계산하고 표본 시뮬레이션으로 확인한다.
-
-**완성할 결과물**: 확률 모델과 시뮬레이션
-
-</details>
-
-[세부 영역](#area-f1-1) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 확률 모델과 시뮬레이션
 
 <a id="tech-statistics"></a>
 
@@ -253,16 +157,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 추정량과 신뢰구간을 계산하고 표본 가정을 명시한다.
 
-**연습 목표 (L3 구현)**: 추정량과 신뢰구간을 계산하고 표본 가정을 명시한다.
-
-**완성할 결과물**: 추정 보고서와 재현 계산
-
-</details>
-
-[세부 영역](#area-f1-1) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 추정 보고서와 재현 계산
 
 <a id="tech-optimization"></a>
 
@@ -285,16 +182,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** gradient 기반 최적화를 구현하고 수렴, 발산 조건을 비교한다.
 
-**연습 목표 (L3 구현)**: gradient 기반 최적화를 구현하고 수렴, 발산 조건을 비교한다.
-
-**완성할 결과물**: 최적화 실험과 수렴 곡선
-
-</details>
-
-[세부 영역](#area-f1-1) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 최적화 실험과 수렴 곡선
 
 <a id="tech-information-theory"></a>
 
@@ -312,16 +202,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 | --- | --- |
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L2 원리 설명, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 교차엔트로피와 KL을 계산하고 언어 모델 손실과 연결한다.
 
-**연습 목표 (L3 구현)**: 교차엔트로피와 KL을 계산하고 언어 모델 손실과 연결한다.
-
-**완성할 결과물**: 정보량 계산과 손실 분석
-
-</details>
-
-[세부 영역](#area-f1-1) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 정보량 계산과 손실 분석
 
 <a id="area-f1-2"></a>
 
@@ -331,13 +214,7 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 상위 분야: [F1 AI & Computational Foundations](#area-f1)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Algorithms & Data Structures](#tech-algorithms) | 효율적인 자료구조와 절차를 선택한다. |
-| [Artificial Intelligence & Search](#tech-ai-search) | 상태, 목표, 탐색, 의사결정으로 AI 문제를 정식화한다. |
-| [Logic & Probabilistic Reasoning](#tech-knowledge-logic) | 논리 제약과 확률적 추론의 기본을 이해한다. |
+[Algorithms & Data Structures](#tech-algorithms), [Artificial Intelligence & Search](#tech-ai-search), [Logic & Probabilistic Reasoning](#tech-knowledge-logic)
 
 <a id="tech-algorithms"></a>
 
@@ -358,16 +235,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 자료구조와 탐색 알고리즘을 구현하고 복잡도를 분석한다.
 
-**연습 목표 (L3 구현)**: 자료구조와 탐색 알고리즘을 구현하고 복잡도를 분석한다.
-
-**완성할 결과물**: 구현과 시간, 공간 복잡도 근거
-
-</details>
-
-[세부 영역](#area-f1-2) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 구현과 시간, 공간 복잡도 근거
 
 <a id="tech-ai-search"></a>
 
@@ -381,16 +251,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 관련 학습 자료는 [방향 그래프에서 최단 경로 찾기](../foundations/F1-ai-computational.md#너비-우선-탐색bfs)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 상태 공간 문제를 모델링하고 탐색 전략을 비교한다.
 
-**연습 목표 (L3 구현)**: 상태 공간 문제를 모델링하고 탐색 전략을 비교한다.
-
-**완성할 결과물**: 탐색 구현과 문제 정식화
-
-</details>
-
-[세부 영역](#area-f1-2) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 탐색 구현과 문제 정식화
 
 <a id="tech-knowledge-logic"></a>
 
@@ -404,16 +267,9 @@ AI의 수학과 통계, 알고리즘과 모델 원리를 설명하고 계산한�
 
 관련 학습 자료는 [주머니 예제로 조건부확률 갱신하기](../foundations/F1-ai-computational.md#관측에-따른-추론)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 작은 논리, 확률 모델에서 질의를 계산하고 가정을 설명한다.
 
-**연습 목표 (L3 구현)**: 작은 논리, 확률 모델에서 질의를 계산하고 가정을 설명한다.
-
-**완성할 결과물**: 추론 예제와 검증
-
-</details>
-
-[세부 영역](#area-f1-2) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 추론 예제와 검증
 
 <a id="area-f1-3"></a>
 
@@ -423,14 +279,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F1 AI & Computational Foundations](#area-f1)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Machine Learning Fundamentals](#tech-machine-learning) | 데이터로부터 예측 규칙을 학습하고 일반화를 평가한다. |
-| [Neural Networks & Backpropagation](#tech-neural-networks) | 미분 가능한 계층과 역전파로 함수를 학습한다. |
-| [Deep Learning Practice](#tech-deep-learning) | 다층 모델의 훈련, 정규화, 디버깅을 수행한다. |
-| [LLM Fundamentals](#tech-llm-fundamentals) | 토큰 예측, 문맥, 샘플링, 훈련과 활용의 차이를 이해한다. |
+[Machine Learning Fundamentals](#tech-machine-learning), [Neural Networks & Backpropagation](#tech-neural-networks), [Deep Learning Practice](#tech-deep-learning), [LLM Fundamentals](#tech-llm-fundamentals)
 
 <a id="tech-machine-learning"></a>
 
@@ -453,16 +302,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 훈련, 검증, 테스트 데이터 분할과 baseline을 구성하고 오차를 분석한다.
 
-**연습 목표 (L3 구현)**: 훈련, 검증, 테스트 데이터 분할과 baseline을 구성하고 오차를 분석한다.
-
-**완성할 결과물**: 재현 가능한 ML 실험
-
-</details>
-
-[세부 영역](#area-f1-3) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 재현 가능한 ML 실험
 
 <a id="tech-neural-networks"></a>
 
@@ -489,16 +331,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 소형 신경망의 순전파, 역전파를 구현하고 gradient를 검증한다.
 
-**연습 목표 (L3 구현)**: 소형 신경망의 순전파, 역전파를 구현하고 gradient를 검증한다.
-
-**완성할 결과물**: 신경망 코드와 gradient 검사
-
-</details>
-
-[세부 영역](#area-f1-3) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 신경망 코드와 gradient 검사
 
 <a id="tech-deep-learning"></a>
 
@@ -525,16 +360,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 훈련 불안정과 과적합을 진단하고 대조 실험으로 수정한다.
 
-**연습 목표 (L3 구현)**: 훈련 불안정과 과적합을 진단하고 대조 실험으로 수정한다.
-
-**완성할 결과물**: 훈련 로그와 오류 분석
-
-</details>
-
-[세부 영역](#area-f1-3) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 훈련 로그와 오류 분석
 
 <a id="tech-llm-fundamentals"></a>
 
@@ -567,18 +395,11 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 토큰화와 생성 예제를 분석하고 훈련과 추론, 앱의 경계를 설명한다.
 
-**연습 목표 (L3 구현)**: 토큰화와 생성 예제를 분석하고 훈련과 추론, 앱의 경계를 설명한다.
-
-**완성할 결과물**: 생성 실험과 구성 요소 설명
+**결과물** 생성 실험과 구성 요소 설명
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
-
-</details>
-
-[세부 영역](#area-f1-3) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
 
 <a id="area-f1-4"></a>
 
@@ -588,11 +409,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F1 AI & Computational Foundations](#area-f1)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Numerical Methods & Differential Equations](#tech-numerical-methods) | 연속 과정과 수치 오차를 계산한다. |
+[Numerical Methods & Differential Equations](#tech-numerical-methods)
 
 <a id="tech-numerical-methods"></a>
 
@@ -613,16 +430,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 간단한 ODE를 수치 적분하고 오차, 안정성을 비교한다.
 
-**연습 목표 (L3 구현)**: 간단한 ODE를 수치 적분하고 오차, 안정성을 비교한다.
-
-**완성할 결과물**: 수치 해석 실험
-
-</details>
-
-[세부 영역](#area-f1-4) / [분야의 전체 구성](#area-f1) / [전체 지도](../../README.md#fields)
+**결과물** 수치 해석 실험
 
 <a id="area-f2"></a>
 
@@ -654,12 +464,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Programming & Python](#tech-programming) | 프로그램, 타입, 모듈, 예외, 패키지의 기본을 다룬다. |
-| [Version Control & Collaboration](#tech-version-control) | 버전, 분기, 변경 이력을 관리한다. |
+[Programming & Python](#tech-programming), [Version Control & Collaboration](#tech-version-control)
 
 <a id="tech-programming"></a>
 
@@ -684,18 +489,11 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 입출력 계약과 오류 처리가 있는 모듈을 직접 작성한다.
 
-**연습 목표 (L3 구현)**: 입출력 계약과 오류 처리가 있는 모듈을 직접 작성한다.
-
-**완성할 결과물**: 실행 가능한 프로그램과 사용 예제
+**결과물** 실행 가능한 프로그램과 사용 예제
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
-
-</details>
-
-[세부 영역](#area-f2-1) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
 
 <a id="tech-version-control"></a>
 
@@ -716,18 +514,11 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 브랜치와 PR로 변경을 전달하고 충돌을 해결한다.
 
-**연습 목표 (L3 구현)**: 브랜치와 PR로 변경을 전달하고 충돌을 해결한다.
-
-**완성할 결과물**: 저장소 이력과 검토 가능한 변경
+**결과물** 저장소 이력과 검토 가능한 변경
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
-
-</details>
-
-[세부 영역](#area-f2-1) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
 
 <a id="area-f2-2"></a>
 
@@ -737,13 +528,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Software Architecture & Design](#tech-architecture) | 책임, 경계, 인터페이스, 비기능 요구를 설계한다. |
-| [State, Storage & Transactions](#tech-state-storage) | 상태, 영속성, 일관성, 동시성을 관리한다. |
-| [Authentication & OAuth Integration](#tech-oauth-identity) | 인증, 토큰, 권한 범위를 소프트웨어에 통합한다. |
+[Software Architecture & Design](#tech-architecture), [State, Storage & Transactions](#tech-state-storage), [Authentication & OAuth Integration](#tech-oauth-identity)
 
 <a id="tech-architecture"></a>
 
@@ -770,18 +555,11 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 구성 요소 경계와 실패 처리를 설계하고 대안을 비교한다.
 
-**연습 목표 (L3 구현)**: 구성 요소 경계와 실패 처리를 설계하고 대안을 비교한다.
-
-**완성할 결과물**: 아키텍처 결정 기록과 동작 예제
+**결과물** 아키텍처 결정 기록과 동작 예제
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
-
-</details>
-
-[세부 영역](#area-f2-2) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
 
 <a id="tech-state-storage"></a>
 
@@ -808,16 +586,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 재시작과 동시 요청에도 일관된 상태를 유지하도록 구현한다.
 
-**연습 목표 (L3 구현)**: 재시작과 동시 요청에도 일관된 상태를 유지하도록 구현한다.
-
-**완성할 결과물**: 상태 저장 코드와 복구 시나리오
-
-</details>
-
-[세부 영역](#area-f2-2) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 상태 저장 코드와 복구 시나리오
 
 <a id="tech-oauth-identity"></a>
 
@@ -845,20 +616,13 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** OAuth 교환, 갱신, 최소 scope와 만료 실패 처리를 구현한다.
 
-**연습 목표 (L3 구현)**: OAuth 교환, 갱신, 최소 scope와 만료 실패 처리를 구현한다.
-
-**완성할 결과물**: 인증 흐름과 실패 경로 테스트
+**결과물** 인증 흐름과 실패 경로 테스트
 
 **관련 평가 기준**: [보안과 권한](../tracks/T5-evaluation-trust.md#engineering-q2)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
-
-</details>
-
-[세부 영역](#area-f2-2) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
 
 <a id="area-f2-3"></a>
 
@@ -868,12 +632,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Requirements Engineering](#tech-requirements) | 사용자 요구, 제약, 수용 조건을 명확히 한다. |
-| [Executable Specifications](#tech-executable-spec) | 행동 계약을 실행 가능한 검사로 연결한다. |
+[Requirements Engineering](#tech-requirements), [Executable Specifications](#tech-executable-spec)
 
 <a id="tech-requirements"></a>
 
@@ -902,16 +661,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 모호한 요청을 검증 가능한 수용 조건과 범위로 바꾼다.
 
-**연습 목표 (L3 구현)**: 모호한 요청을 검증 가능한 수용 조건과 범위로 바꾼다.
-
-**완성할 결과물**: 요구 명세와 수용 기준
-
-</details>
-
-[세부 영역](#area-f2-3) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 요구 명세와 수용 기준
 
 <a id="tech-executable-spec"></a>
 
@@ -927,16 +679,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 관련 학습 자료는 [사용자 요구를 수용 조건과 테스트로 바꾸기](../foundations/F2-software-engineering.md#study-f2-spec)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 요구에서 계약, 예제, 수용 테스트를 유도한다.
 
-**연습 목표 (L3 구현)**: 요구에서 계약, 예제, 수용 테스트를 유도한다.
-
-**완성할 결과물**: 명세와 요구 추적 가능한 검사
-
-</details>
-
-[세부 영역](#area-f2-3) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 명세와 요구 추적 가능한 검사
 
 <a id="area-f2-4"></a>
 
@@ -946,12 +691,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [AI-Native Development](#tech-ai-native-workflow) | 사람과 모델의 역할을 나누어 개발 절차를 설계한다. |
-| [Reusable Agent Skills](#tech-agent-skills) | 반복 개발 절차를 선택 조건과 판단 규칙으로 패키징한다. |
+[AI-Native Development](#tech-ai-native-workflow), [Reusable Agent Skills](#tech-agent-skills)
 
 <a id="tech-ai-native-workflow"></a>
 
@@ -969,16 +709,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 | --- | --- |
 | [CS 146S 2026 가을](https://themodernsoftware.dev/)<br>원 강의: L3 구현 요구, 필수 | [Week 4 Parts I–III](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md)<br>[Parts I–III](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week3/assignment.md) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 작업 분해, 문맥 제공, 사람의 검토 지점이 있는 개발 흐름을 운영한다.
 
-**연습 목표 (L3 구현)**: 작업 분해, 문맥 제공, 사람의 검토 지점이 있는 개발 흐름을 운영한다.
-
-**완성할 결과물**: 개발 로그와 검증 결과
-
-</details>
-
-[세부 영역](#area-f2-4) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 개발 로그와 검증 결과
 
 <a id="tech-agent-skills"></a>
 
@@ -1003,16 +736,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 재사용 skill을 작성하고 발동, 비발동과 실제 실행을 검증한다.
 
-**연습 목표 (L3 구현)**: 재사용 skill을 작성하고 발동, 비발동과 실제 실행을 검증한다.
-
-**완성할 결과물**: skill 문서와 trigger 검사 기록
-
-</details>
-
-[세부 영역](#area-f2-4) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** skill 문서와 trigger 검사 기록
 
 <a id="area-f2-5"></a>
 
@@ -1022,12 +748,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Agent-Assisted Coding](#tech-coding-agent-use) | 기존 Coding Agent를 사용해 구현하고 수정한다. |
-| [Development Context & Repository Readiness](#tech-agent-context-dev) | 개발 에이전트에 프로젝트 규약과 필요한 문맥을 제공한다. |
+[Agent-Assisted Coding](#tech-coding-agent-use), [Development Context & Repository Readiness](#tech-agent-context-dev)
 
 <a id="tech-coding-agent-use"></a>
 
@@ -1061,16 +782,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 코딩 에이전트로 변경을 만들고 사람이 동작과 코드를 확인한다.
 
-**연습 목표 (L3 구현)**: 코딩 에이전트로 변경을 만들고 사람이 동작과 코드를 확인한다.
-
-**완성할 결과물**: 개발 세션 기록과 검증된 변경
-
-</details>
-
-[세부 영역](#area-f2-5) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 개발 세션 기록과 검증된 변경
 
 <a id="tech-agent-context-dev"></a>
 
@@ -1090,16 +804,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 | --- | --- |
 | [CS 146S 2026 가을](https://themodernsoftware.dev/)<br>원 강의: L3 구현 요구, 필수 | [Week 4 Parts I–III](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md)<br>[Parts I–V](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week1/assignment.md) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 저장소 규약과 도구, 검사 진입점을 정리하고 실패 전후를 비교한다.
 
-**연습 목표 (L3 구현)**: 저장소 규약과 도구, 검사 진입점을 정리하고 실패 전후를 비교한다.
-
-**완성할 결과물**: 저장소 가이드와 개발 세션 분석
-
-</details>
-
-[세부 영역](#area-f2-5) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 저장소 가이드와 개발 세션 분석
 
 <a id="area-f2-6"></a>
 
@@ -1109,12 +816,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Testing & Verification](#tech-software-testing) | 결함을 재현하고 요구 충족 여부와 회귀를 검증한다. |
-| [Formal Methods & Verification](#tech-formal-verification) | 형식적 계약과 증명으로 특정 성질을 검증한다. |
+[Testing & Verification](#tech-software-testing), [Formal Methods & Verification](#tech-formal-verification)
 
 <a id="tech-software-testing"></a>
 
@@ -1147,20 +849,13 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 결함을 재현하고 수정 후 회귀 검사와 수동 확인을 수행한다.
 
-**연습 목표 (L3 구현)**: 결함을 재현하고 수정 후 회귀 검사와 수동 확인을 수행한다.
-
-**완성할 결과물**: 재현 절차와 검사 결과
+**결과물** 재현 절차와 검사 결과
 
 **관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
 
 **이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
-
-</details>
-
-[세부 영역](#area-f2-6) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
 
 <a id="tech-formal-verification"></a>
 
@@ -1174,16 +869,9 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 허용된 전이를 읽는다. S0에서 시작해 “두 변수가 동시에 참이 될 수 없다”는 주장을 깨는 가장 짧은 경로를 그려 본다. S1 또는 S2를 거쳐 두 번 만에 S3에 도달하면 반례가 된다. [CS357 2019 가을 보충 읽기, Model Checking 6~9쪽](https://web.stanford.edu/class/cs357/lecture12.pdf#page=6)
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 작은 상태 기계의 불변식을 명세하고 반례를 검사한다.
 
-**연습 목표 (L3 구현)**: 작은 상태 기계의 불변식을 명세하고 반례를 검사한다.
-
-**완성할 결과물**: 형식 명세와 검증 결과
-
-</details>
-
-[세부 영역](#area-f2-6) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 형식 명세와 검증 결과
 
 <a id="area-f2-7"></a>
 
@@ -1193,12 +881,7 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Code Review & Quality Engineering](#tech-code-review) | 변경의 정확성, 유지보수성, 위험을 검토한다. |
-| [Static Analysis & Secure Coding](#tech-static-analysis) | 실행 전에 규칙과 자료 흐름을 분석해 결함을 찾는다. |
+[Code Review & Quality Engineering](#tech-code-review), [Static Analysis & Secure Coding](#tech-static-analysis)
 
 <a id="tech-code-review"></a>
 
@@ -1214,16 +897,9 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 
 관련 학습 자료는 [저장소의 변경 검토와 코드 리뷰](../foundations/F2-software-engineering.md#study-f2-readiness)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 변경 근거와 코드, 실행 증거를 연결하여 actionable review를 작성한다.
 
-**연습 목표 (L3 구현)**: 변경 근거와 코드, 실행 증거를 연결하여 actionable review를 작성한다.
-
-**완성할 결과물**: 코드 리뷰와 수정 확인
-
-</details>
-
-[세부 영역](#area-f2-7) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 코드 리뷰와 수정 확인
 
 <a id="tech-static-analysis"></a>
 
@@ -1241,16 +917,9 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 | --- | --- |
 | [CS 193V 2026 가을](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)<br>원 강의: L3 구현 요구, 필수 | [A8 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)<br>[A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 정적 분석 결과를 분류하고 실제 결함과 오탐을 확인한다.
 
-**연습 목표 (L3 구현)**: 정적 분석 결과를 분류하고 실제 결함과 오탐을 확인한다.
-
-**완성할 결과물**: 분석 설정과 수정, 오탐 근거
-
-</details>
-
-[세부 영역](#area-f2-7) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 분석 설정과 수정, 오탐 근거
 
 <a id="area-f2-8"></a>
 
@@ -1260,12 +929,7 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [DevOps & CI/CD](#tech-cicd) | 반복 가능한 빌드, 검사, 배포 흐름을 구성한다. |
-| [Release & Delivery Operations](#tech-delivery-operations) | 환경, 설정, 버전, 서비스 상태를 관리한다. |
+[DevOps & CI/CD](#tech-cicd), [Release & Delivery Operations](#tech-delivery-operations)
 
 <a id="tech-cicd"></a>
 
@@ -1288,16 +952,9 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 품질 gate와 배포, rollback 절차가 있는 pipeline을 구성한다.
 
-**연습 목표 (L3 구현)**: 품질 gate와 배포, rollback 절차가 있는 pipeline을 구성한다.
-
-**완성할 결과물**: CI 설정과 배포, 복구 기록
-
-</details>
-
-[세부 영역](#area-f2-8) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** CI 설정과 배포, 복구 기록
 
 <a id="tech-delivery-operations"></a>
 
@@ -1315,18 +972,11 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 | --- | --- |
 | [CS 193V 2026 가을](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)<br>원 강의: L3 구현 요구, 필수 | [A8 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)<br>[A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 환경 분리와 버전 배포를 수행하고 복구를 검증한다.
 
-**연습 목표 (L3 구현)**: 환경 분리와 버전 배포를 수행하고 복구를 검증한다.
-
-**완성할 결과물**: 배포 매뉴얼과 운영 검사
+**결과물** 배포 매뉴얼과 운영 검사
 
 **관련 평가 기준**: [관측과 복구](../tracks/T3-systems-inference.md#engineering-q3)
-
-</details>
-
-[세부 영역](#area-f2-8) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
 
 <a id="area-f2-9"></a>
 
@@ -1336,11 +986,7 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 
 상위 분야: [F2 Modern Software Engineering](#area-f2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Software Factory & Engineering Loops](#tech-engineering-loops) | 명세, 구현, 검사, 피드백의 반복을 통제한다. |
+[Software Factory & Engineering Loops](#tech-engineering-loops)
 
 <a id="tech-engineering-loops"></a>
 
@@ -1360,16 +1006,9 @@ Stanford CS357의 예제에서 두 불리언 변수가 만드는 네 상태와 �
 | --- | --- |
 | [CS 146S 2026 가을](https://themodernsoftware.dev/)<br>원 강의: L2 원리 설명, 필수 | [Week 5 Parts I–II](https://github.com/mihail911/modern-software-dev-assignments/blob/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 실패 유형과 품질 gate에 따라 개발 루프를 개선한다.
 
-**연습 목표 (L3 구현)**: 실패 유형과 품질 gate에 따라 개발 루프를 개선한다.
-
-**완성할 결과물**: 루프 설계와 반복별 검증 기록
-
-</details>
-
-[세부 영역](#area-f2-9) / [분야의 전체 구성](#area-f2) / [전체 지도](../../README.md#fields)
+**결과물** 루프 설계와 반복별 검증 기록
 
 **다른 분야에서 함께 쓰는 기술**
 
@@ -1402,15 +1041,7 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 상위 분야: [T1 Data & Knowledge](#area-t1)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Data Collection & Processing](#tech-data-collection) | 수집한 원시 데이터를 목적에 맞는 형식으로 변환한다. |
-| [Data Quality](#tech-data-quality) | 완전성, 정확성, 중복, 분포를 점검한다. |
-| [Data Curation & Filtering](#tech-data-curation) | 훈련과 활용 목적에 맞는 데이터 선택 기준을 적용한다. |
-| [Deduplication](#tech-deduplication) | 정확 중복과 근사 중복을 찾아 중복 훈련과 유출을 줄인다. |
-| [Synthetic Data](#tech-synthetic-data) | 목적과 검증 기준에 따라 합성 데이터를 만든다. |
+[Data Collection & Processing](#tech-data-collection), [Data Quality](#tech-data-quality), [Data Curation & Filtering](#tech-data-curation), [Deduplication](#tech-deduplication), [Synthetic Data](#tech-synthetic-data)
 
 <a id="tech-data-collection"></a>
 
@@ -1435,16 +1066,9 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 원시 자료를 파싱, 정제하고 처리 손실을 보고한다.
 
-**연습 목표 (L3 구현)**: 원시 자료를 파싱, 정제하고 처리 손실을 보고한다.
-
-**완성할 결과물**: 변환 pipeline과 샘플 검사
-
-</details>
-
-[세부 영역](#area-t1-1) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 변환 pipeline과 샘플 검사
 
 <a id="tech-data-quality"></a>
 
@@ -1469,16 +1093,9 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 품질 규칙을 구현하고 오류, 누락, 분포 이상을 식별한다.
 
-**연습 목표 (L3 구현)**: 품질 규칙을 구현하고 오류, 누락, 분포 이상을 식별한다.
-
-**완성할 결과물**: 품질 검사와 오류 표본
-
-</details>
-
-[세부 영역](#area-t1-1) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 품질 검사와 오류 표본
 
 <a id="tech-data-curation"></a>
 
@@ -1505,16 +1122,9 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 필터링 기준을 구현하고 선택 전후 데이터와 모델 결과를 비교한다.
 
-**연습 목표 (L3 구현)**: 필터링 기준을 구현하고 선택 전후 데이터와 모델 결과를 비교한다.
-
-**완성할 결과물**: 필터 코드와 비교 실험
-
-</details>
-
-[세부 영역](#area-t1-1) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 필터 코드와 비교 실험
 
 <a id="tech-deduplication"></a>
 
@@ -1534,16 +1144,9 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 | --- | --- |
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 정확, 근사 중복 제거를 구현하고 오탐, 누락을 확인한다.
 
-**연습 목표 (L3 구현)**: 정확, 근사 중복 제거를 구현하고 오탐, 누락을 확인한다.
-
-**완성할 결과물**: 중복 제거 코드와 검증 집합
-
-</details>
-
-[세부 영역](#area-t1-1) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 중복 제거 코드와 검증 집합
 
 <a id="tech-synthetic-data"></a>
 
@@ -1557,16 +1160,9 @@ AI에 쓸 데이터를 수집하고 품질을 관리하며, 저장과 검색, �
 
 CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 회차를 찾을 수 있다. 같은 페이지의 로드맵 실습에서는 표본의 품질과 중복을 확인한다. [T1 데이터 품질과 구성](../tracks/T1-data-knowledge.md#study-t1-quality)
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 합성 데이터 생성, 필터, 실제 데이터 비교 실험을 수행한다.
 
-**연습 목표 (L3 구현)**: 합성 데이터 생성, 필터, 실제 데이터 비교 실험을 수행한다.
-
-**완성할 결과물**: 생성 pipeline과 품질 평가
-
-</details>
-
-[세부 영역](#area-t1-1) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 생성 pipeline과 품질 평가
 
 <a id="area-t1-2"></a>
 
@@ -1576,13 +1172,7 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 상위 분야: [T1 Data & Knowledge](#area-t1)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Data Engineering & Pipelines](#tech-data-pipelines) | 수집, 변환, 저장 단계를 재현 가능하게 연결한다. |
-| [Data Storage & Modeling](#tech-data-storage) | 질의, 일관성, 비용 요구에 맞게 데이터를 저장한다. |
-| [Data Lineage & Provenance](#tech-data-lineage) | 원천부터 변환을 거쳐 사용까지 데이터 이력을 추적한다. |
+[Data Engineering & Pipelines](#tech-data-pipelines), [Data Storage & Modeling](#tech-data-storage), [Data Lineage & Provenance](#tech-data-lineage)
 
 <a id="tech-data-pipelines"></a>
 
@@ -1611,16 +1201,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 재시도, 멱등성, 스키마 검사를 가진 pipeline을 구성한다.
 
-**연습 목표 (L3 구현)**: 재시도, 멱등성, 스키마 검사를 가진 pipeline을 구성한다.
-
-**완성할 결과물**: 실행 DAG와 재처리 검증
-
-</details>
-
-[세부 영역](#area-t1-2) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 실행 DAG와 재처리 검증
 
 <a id="tech-data-storage"></a>
 
@@ -1641,16 +1224,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 저장 모델과 색인을 설계하고 질의 특성을 검증한다.
 
-**연습 목표 (L3 구현)**: 저장 모델과 색인을 설계하고 질의 특성을 검증한다.
-
-**완성할 결과물**: 데이터 모델과 질의 실험
-
-</details>
-
-[세부 영역](#area-t1-2) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 데이터 모델과 질의 실험
 
 <a id="tech-data-lineage"></a>
 
@@ -1673,18 +1249,11 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 입력 버전과 변환, 산출물 관계를 추적 가능하게 기록한다.
 
-**연습 목표 (L3 구현)**: 입력 버전과 변환, 산출물 관계를 추적 가능하게 기록한다.
-
-**완성할 결과물**: lineage manifest와 재현 실행
+**결과물** lineage manifest와 재현 실행
 
 **관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
-
-</details>
-
-[세부 영역](#area-t1-2) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
 
 <a id="area-t1-3"></a>
 
@@ -1694,15 +1263,7 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 상위 분야: [T1 Data & Knowledge](#area-t1)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Information Retrieval](#tech-information-retrieval) | 질의에 관련된 자료를 찾는다. |
-| [Search Ranking & Reranking](#tech-ranking) | 검색 후보를 목적에 따라 점수화하고 정렬한다. |
-| [Vector Search](#tech-vector-search) | 임베딩 공간에서 근접 자료를 검색한다. |
-| [Knowledge Representation](#tech-knowledge-representation) | 개체, 관계, 규칙으로 지식을 표현한다. |
-| [Knowledge Graphs](#tech-knowledge-graphs) | 관계형 지식 그래프를 구축하고 질의한다. |
+[Information Retrieval](#tech-information-retrieval), [Search Ranking & Reranking](#tech-ranking), [Vector Search](#tech-vector-search), [Knowledge Representation](#tech-knowledge-representation), [Knowledge Graphs](#tech-knowledge-graphs)
 
 <a id="tech-information-retrieval"></a>
 
@@ -1729,18 +1290,11 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 검색 색인, 질의, relevance 평가를 구현한다.
 
-**연습 목표 (L3 구현)**: 검색 색인, 질의, relevance 평가를 구현한다.
-
-**완성할 결과물**: 검색 시스템과 relevance 집합
+**결과물** 검색 시스템과 relevance 집합
 
 **이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
-
-</details>
-
-[세부 영역](#area-t1-3) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
 
 <a id="tech-ranking"></a>
 
@@ -1760,16 +1314,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 | --- | --- |
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 검색, reranking 대안을 비교하고 순위 품질을 측정한다.
 
-**연습 목표 (L3 구현)**: 검색, reranking 대안을 비교하고 순위 품질을 측정한다.
-
-**완성할 결과물**: 순위 모델과 검색 평가
-
-</details>
-
-[세부 영역](#area-t1-3) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 순위 모델과 검색 평가
 
 <a id="tech-vector-search"></a>
 
@@ -1785,16 +1332,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 관련 학습 자료는 [검색 인덱스와 순위화](../tracks/T1-data-knowledge.md#study-t1-search)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 벡터 색인과 근사 검색을 구현하고 recall, 지연을 비교한다.
 
-**연습 목표 (L3 구현)**: 벡터 색인과 근사 검색을 구현하고 recall, 지연을 비교한다.
-
-**완성할 결과물**: 검색 코드와 recall/latency 실험
-
-</details>
-
-[세부 영역](#area-t1-3) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 검색 코드와 recall/latency 실험
 
 <a id="tech-knowledge-representation"></a>
 
@@ -1817,16 +1357,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 개체 식별과 관계 제약이 있는 지식 모델을 설계한다.
 
-**연습 목표 (L3 구현)**: 개체 식별과 관계 제약이 있는 지식 모델을 설계한다.
-
-**완성할 결과물**: 온톨로지와 질의 예제
-
-</details>
-
-[세부 영역](#area-t1-3) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 온톨로지와 질의 예제
 
 <a id="tech-knowledge-graphs"></a>
 
@@ -1853,16 +1386,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 근거와 ID를 보존하는 그래프 추출, 질의를 구현한다.
 
-**연습 목표 (L3 구현)**: 근거와 ID를 보존하는 그래프 추출, 질의를 구현한다.
-
-**완성할 결과물**: 지식 그래프와 검증 질의
-
-</details>
-
-[세부 영역](#area-t1-3) / [분야의 전체 구성](#area-t1) / [전체 지도](../../README.md#fields)
+**결과물** 지식 그래프와 검증 질의
 
 **다른 분야에서 함께 쓰는 기술**
 
@@ -1896,14 +1422,7 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 상위 분야: [T2 Models & Training](#area-t2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Tokenization](#tech-tokenization) | 원시 입력을 모델의 기호 시퀀스로 변환한다. |
-| [Embeddings](#tech-embeddings) | 기호와 자료를 연속 벡터로 표현한다. |
-| [Transformers & Attention](#tech-transformers) | attention 기반 시퀀스 모델을 구성한다. |
-| [Neural Architectures & Mixture of Experts](#tech-model-architectures) | 연산, 용량, 모달리티에 따른 구조를 선택한다. |
+[Tokenization](#tech-tokenization), [Embeddings](#tech-embeddings), [Transformers & Attention](#tech-transformers), [Neural Architectures & Mixture of Experts](#tech-model-architectures)
 
 <a id="tech-tokenization"></a>
 
@@ -1933,16 +1452,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** BPE tokenizer를 구현하고 훈련, 인코딩, 디코딩을 검증한다.
 
-**연습 목표 (L3 구현)**: BPE tokenizer를 구현하고 훈련, 인코딩, 디코딩을 검증한다.
-
-**완성할 결과물**: tokenizer 코드와 round-trip 검사
-
-</details>
-
-[세부 영역](#area-t2-1) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** tokenizer 코드와 round-trip 검사
 
 <a id="tech-embeddings"></a>
 
@@ -1972,16 +1484,9 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 임베딩 훈련, 활용과 유사도 오류를 실험한다.
 
-**연습 목표 (L3 구현)**: 임베딩 훈련, 활용과 유사도 오류를 실험한다.
-
-**완성할 결과물**: 임베딩 실험과 오류 분석
-
-</details>
-
-[세부 영역](#area-t2-1) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 임베딩 실험과 오류 분석
 
 <a id="tech-transformers"></a>
 
@@ -2014,16 +1519,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** attention과 Transformer 블록을 구현하고 훈련을 검증한다.
 
-**연습 목표 (L3 구현)**: attention과 Transformer 블록을 구현하고 훈련을 검증한다.
-
-**완성할 결과물**: 모델 코드와 정확성, 훈련 검사
-
-</details>
-
-[세부 영역](#area-t2-1) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 모델 코드와 정확성, 훈련 검사
 
 <a id="tech-model-architectures"></a>
 
@@ -2041,16 +1539,9 @@ attention 기반 시퀀스 모델을 구성한다.
 | --- | --- |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 2, PDF 32, 42, 57, 74, 107, 121쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 구조 대안을 구현하고 parameter, 연산, 품질을 비교한다.
 
-**연습 목표 (L3 구현)**: 구조 대안을 구현하고 parameter, 연산, 품질을 비교한다.
-
-**완성할 결과물**: 구조 비교 실험
-
-</details>
-
-[세부 영역](#area-t2-1) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 구조 비교 실험
 
 <a id="area-t2-2"></a>
 
@@ -2060,13 +1551,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 상위 분야: [T2 Models & Training](#area-t2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Pretraining](#tech-pretraining) | 대규모 일반 데이터로 모델의 기본 능력을 형성하는 사전훈련을 수행한다. |
-| [Training Optimization](#tech-training-optimization) | 훈련 알고리즘, 수치 정밀도와 메모리 전략을 선택한다. |
-| [Scaling Laws](#tech-scaling-laws) | 데이터, 연산, 규모에 따른 성능 경향을 추정한다. |
+[Pretraining](#tech-pretraining), [Training Optimization](#tech-training-optimization), [Scaling Laws](#tech-scaling-laws)
 
 <a id="tech-pretraining"></a>
 
@@ -2098,16 +1583,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 소형 모델의 사전훈련 pipeline을 구성하고 훈련 지표를 분석한다.
 
-**연습 목표 (L3 구현)**: 소형 모델의 사전훈련 pipeline을 구성하고 훈련 지표를 분석한다.
-
-**완성할 결과물**: 훈련 코드, checkpoint, 실험 기록
-
-</details>
-
-[세부 영역](#area-t2-2) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 훈련 코드, checkpoint, 실험 기록
 
 <a id="tech-training-optimization"></a>
 
@@ -2136,16 +1614,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** optimizer와 학습률 전략을 구현하고 안정성을 비교한다.
 
-**연습 목표 (L3 구현)**: optimizer와 학습률 전략을 구현하고 안정성을 비교한다.
-
-**완성할 결과물**: 최적화 실험과 손실 곡선
-
-</details>
-
-[세부 영역](#area-t2-2) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 최적화 실험과 손실 곡선
 
 <a id="tech-scaling-laws"></a>
 
@@ -2165,16 +1636,9 @@ attention 기반 시퀀스 모델을 구성한다.
 | --- | --- |
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [A3 v26.0.5, overview / Scaling Laws Review, PDF 1, 2, 3쪽](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 여러 규모의 실험으로 곡선을 적합하고 외삽 불확실성을 보고한다.
 
-**연습 목표 (L3 구현)**: 여러 규모의 실험으로 곡선을 적합하고 외삽 불확실성을 보고한다.
-
-**완성할 결과물**: 적합 코드와 추정 오차
-
-</details>
-
-[세부 영역](#area-t2-2) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 적합 코드와 추정 오차
 
 <a id="area-t2-3"></a>
 
@@ -2184,20 +1648,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 상위 분야: [T2 Models & Training](#area-t2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Fine-Tuning & Model Adaptation](#tech-finetuning) | 기존 모델을 목적 데이터에 적응시킨다. |
-| [Supervised Fine-Tuning](#tech-sft) | 정답 시연 데이터로 모델 출력을 학습한다. |
-| [Parameter-Efficient Fine-Tuning](#tech-peft) | 일부 파라미터만 조정하여 적응 비용을 줄인다. |
-| [LoRA](#tech-lora) | 저랭크 갱신 행렬을 이용해 모델을 적응시킨다. |
-| [Reinforcement Learning](#tech-reinforcement-learning) | 환경, 보상, 정책을 통해 행동을 학습한다. |
-| [RLHF](#tech-rlhf) | 선호와 보상 모델을 통해 모델 행동을 조정한다. |
-| [Direct Preference Optimization](#tech-dpo) | 선호 쌍으로 정책을 직접 최적화한다. |
-| [Reasoning RL & GRPO](#tech-rlvr) | 검증 가능한 보상을 사용해 추론 정책을 학습한다. |
-| [Knowledge Distillation](#tech-distillation) | 교사 모델의 출력과 행동을 학생 모델로 이전한다. |
-| [Model Alignment](#tech-model-alignment) | 모델 행동을 목표, 선호, 제약과 일치시킨다. |
+[Fine-Tuning & Model Adaptation](#tech-finetuning), [Supervised Fine-Tuning](#tech-sft), [Parameter-Efficient Fine-Tuning](#tech-peft), [LoRA](#tech-lora), [Reinforcement Learning](#tech-reinforcement-learning), [RLHF](#tech-rlhf), [Direct Preference Optimization](#tech-dpo), [Reasoning RL & GRPO](#tech-rlvr), [Knowledge Distillation](#tech-distillation), [Model Alignment](#tech-model-alignment)
 
 <a id="tech-finetuning"></a>
 
@@ -2218,16 +1669,9 @@ attention 기반 시퀀스 모델을 구성한다.
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
 | [CME 296 2026 봄](https://cme296.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 사전훈련 모델의 적응 전후 성능과 회귀를 평가한다.
 
-**연습 목표 (L3 구현)**: 사전훈련 모델의 적응 전후 성능과 회귀를 평가한다.
-
-**완성할 결과물**: 적응 실험과 평가
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 적응 실험과 평가
 
 <a id="tech-sft"></a>
 
@@ -2260,16 +1704,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 시연 데이터와 masking을 검증하고 SFT 실험을 수행한다.
 
-**연습 목표 (L3 구현)**: 시연 데이터와 masking을 검증하고 SFT 실험을 수행한다.
-
-**완성할 결과물**: SFT 설정과 오류 분석
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** SFT 설정과 오류 분석
 
 <a id="tech-peft"></a>
 
@@ -2293,16 +1730,9 @@ attention 기반 시퀀스 모델을 구성한다.
 | --- | --- |
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 9: PEFT, low-rank composition, PDF 23, 44, 46, 47, 49, 50쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** full tuning과 PEFT의 품질, 메모리 비용을 비교한다.
 
-**연습 목표 (L3 구현)**: full tuning과 PEFT의 품질, 메모리 비용을 비교한다.
-
-**완성할 결과물**: 적응 비교 실험
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 적응 비교 실험
 
 <a id="tech-lora"></a>
 
@@ -2335,16 +1765,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 저랭크 adapter를 적용하고 rank에 따른 품질, 비용을 비교한다.
 
-**연습 목표 (L3 구현)**: 저랭크 adapter를 적용하고 rank에 따른 품질, 비용을 비교한다.
-
-**완성할 결과물**: LoRA 실험과 가중치 관리
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** LoRA 실험과 가중치 관리
 
 <a id="tech-reinforcement-learning"></a>
 
@@ -2369,16 +1792,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 작은 환경의 정책 훈련을 구현하고 보상, 탐험 효과를 비교한다.
 
-**연습 목표 (L3 구현)**: 작은 환경의 정책 훈련을 구현하고 보상, 탐험 효과를 비교한다.
-
-**완성할 결과물**: RL 코드와 재현 실험
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** RL 코드와 재현 실험
 
 <a id="tech-rlhf"></a>
 
@@ -2409,16 +1825,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 선호, 보상, 정책 최적화의 연결을 구현하고 reward hacking을 점검한다.
 
-**연습 목표 (L3 구현)**: 선호, 보상, 정책 최적화의 연결을 구현하고 reward hacking을 점검한다.
-
-**완성할 결과물**: RLHF 실험과 안전성 분석
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** RLHF 실험과 안전성 분석
 
 <a id="tech-dpo"></a>
 
@@ -2450,16 +1859,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 선호 데이터와 DPO 목적함수를 구현하고 baseline과 비교한다.
 
-**연습 목표 (L3 구현)**: 선호 데이터와 DPO 목적함수를 구현하고 baseline과 비교한다.
-
-**완성할 결과물**: DPO 실험과 선호 검증
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** DPO 실험과 선호 검증
 
 <a id="tech-rlvr"></a>
 
@@ -2490,16 +1892,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** GRPO 훈련과 보상 계산을 구현하고 추론 성능을 비교한다.
 
-**연습 목표 (L3 구현)**: GRPO 훈련과 보상 계산을 구현하고 추론 성능을 비교한다.
-
-**완성할 결과물**: 정책 훈련 코드와 평가
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 정책 훈련 코드와 평가
 
 <a id="tech-distillation"></a>
 
@@ -2525,16 +1920,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 교사 데이터 생성과 학생 모델 훈련을 수행하고 전이 한계를 평가한다.
 
-**연습 목표 (L3 구현)**: 교사 데이터 생성과 학생 모델 훈련을 수행하고 전이 한계를 평가한다.
-
-**완성할 결과물**: 증류 실험과 품질, 비용 비교
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 증류 실험과 품질, 비용 비교
 
 <a id="tech-model-alignment"></a>
 
@@ -2561,16 +1949,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 목표 행동과 실패 유형을 정의하고 적응 방법의 효과를 평가한다.
 
-**연습 목표 (L3 구현)**: 목표 행동과 실패 유형을 정의하고 적응 방법의 효과를 평가한다.
-
-**완성할 결과물**: 정렬 목표와 검증 실험
-
-</details>
-
-[세부 영역](#area-t2-3) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 정렬 목표와 검증 실험
 
 <a id="area-t2-4"></a>
 
@@ -2580,17 +1961,7 @@ attention 기반 시퀀스 모델을 구성한다.
 
 상위 분야: [T2 Models & Training](#area-t2)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Generative Models](#tech-generative-models) | 데이터 분포를 학습해 표본을 생성한다. |
-| [Diffusion & Score-Based Models](#tech-diffusion) | 노이즈 과정과 역과정으로 데이터를 생성한다. |
-| [Flow Matching](#tech-flow-matching) | 분포를 잇는 velocity field를 학습한다. |
-| [Vision Models](#tech-vision-models) | 이미지 특징, 인식, 생성 구조를 다룬다. |
-| [Speech & Audio Models](#tech-speech-models) | 음성과 오디오의 시간적 구조를 모델링한다. |
-| [Graph Neural Networks](#tech-graph-neural-networks) | 그래프 구조 위에서 메시지 전달을 학습한다. |
-| [Multimodal Models](#tech-multimodal-models) | 서로 다른 입력 유형을 표현하고 정렬해 결합한다. |
+[Generative Models](#tech-generative-models), [Diffusion & Score-Based Models](#tech-diffusion), [Flow Matching](#tech-flow-matching), [Vision Models](#tech-vision-models), [Speech & Audio Models](#tech-speech-models), [Graph Neural Networks](#tech-graph-neural-networks), [Multimodal Models](#tech-multimodal-models)
 
 <a id="tech-generative-models"></a>
 
@@ -2606,16 +1977,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 관련 학습 자료는 [잡음과 속도장으로 살펴보는 생성 모델](../tracks/T2-models-training.md#study-t2-diffusion)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 소형 생성 모델을 훈련하고 표본, 모드, 지표의 한계를 분석한다.
 
-**연습 목표 (L3 구현)**: 소형 생성 모델을 훈련하고 표본, 모드, 지표의 한계를 분석한다.
-
-**완성할 결과물**: 생성 코드와 평가
-
-</details>
-
-[세부 영역](#area-t2-4) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 생성 코드와 평가
 
 <a id="tech-diffusion"></a>
 
@@ -2644,16 +2008,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** denoising 목적함수와 sampler를 구현하고 속도, 품질을 비교한다.
 
-**연습 목표 (L3 구현)**: denoising 목적함수와 sampler를 구현하고 속도, 품질을 비교한다.
-
-**완성할 결과물**: 확산 모델과 sampling 실험
-
-</details>
-
-[세부 영역](#area-t2-4) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** 확산 모델과 sampling 실험
 
 <a id="tech-flow-matching"></a>
 
@@ -2682,16 +2039,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** conditional flow matching과 ODE sampling을 구현한다.
 
-**연습 목표 (L3 구현)**: conditional flow matching과 ODE sampling을 구현한다.
-
-**완성할 결과물**: flow 모델과 수치 적분 실험
-
-</details>
-
-[세부 영역](#area-t2-4) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** flow 모델과 수치 적분 실험
 
 <a id="tech-vision-models"></a>
 
@@ -2716,16 +2066,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 영상 데이터 분할과 시각 모델의 훈련, 평가를 수행한다.
 
-**연습 목표 (L3 구현)**: 영상 데이터 분할과 시각 모델의 훈련, 평가를 수행한다.
-
-**완성할 결과물**: vision 모델과 오류 분석
-
-</details>
-
-[세부 영역](#area-t2-4) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** vision 모델과 오류 분석
 
 <a id="tech-speech-models"></a>
 
@@ -2746,16 +2089,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 음성 모델의 전처리, 추론, 평가 pipeline을 구성한다.
 
-**연습 목표 (L3 구현)**: 음성 모델의 전처리, 추론, 평가 pipeline을 구성한다.
-
-**완성할 결과물**: audio 실험과 평가
-
-</details>
-
-[세부 영역](#area-t2-4) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** audio 실험과 평가
 
 <a id="tech-graph-neural-networks"></a>
 
@@ -2778,16 +2114,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 메시지 전달 모델을 구현하고 그래프 분할 누출을 검사한다.
 
-**연습 목표 (L3 구현)**: 메시지 전달 모델을 구현하고 그래프 분할 누출을 검사한다.
-
-**완성할 결과물**: GNN 실험과 split 검증
-
-</details>
-
-[세부 영역](#area-t2-4) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** GNN 실험과 split 검증
 
 <a id="tech-multimodal-models"></a>
 
@@ -2814,16 +2143,9 @@ attention 기반 시퀀스 모델을 구성한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 두 모달리티를 결합하고 단일 모달리티 baseline과 비교한다.
 
-**연습 목표 (L3 구현)**: 두 모달리티를 결합하고 단일 모달리티 baseline과 비교한다.
-
-**완성할 결과물**: multimodal 실험과 대조 분석
-
-</details>
-
-[세부 영역](#area-t2-4) / [분야의 전체 구성](#area-t2) / [전체 지도](../../README.md#fields)
+**결과물** multimodal 실험과 대조 분석
 
 **다른 분야에서 함께 쓰는 기술**
 
@@ -2856,14 +2178,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 상위 분야: [T3 AI Systems & Inference](#area-t3)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [GPU & Parallel Computing](#tech-gpu-computing) | 계층적 메모리와 병렬 실행으로 연산을 수행한다. |
-| [Distributed Training Systems](#tech-distributed-training) | 여러 장치에 연산과 모델 상태를 분산해 모델을 훈련한다. |
-| [Training Checkpointing & Recovery](#tech-training-checkpointing) | 훈련 중 활성값 재계산과 모델 상태의 저장 및 복구를 설계한다. |
-| [Distributed Systems](#tech-distributed-systems) | 실패하는 여러 프로세스의 통신과 일관성을 관리한다. |
+[GPU & Parallel Computing](#tech-gpu-computing), [Distributed Training Systems](#tech-distributed-training), [Training Checkpointing & Recovery](#tech-training-checkpointing), [Distributed Systems](#tech-distributed-systems)
 
 <a id="tech-gpu-computing"></a>
 
@@ -2890,16 +2205,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 병렬 연산의 처리량, 메모리 병목을 측정한다.
 
-**연습 목표 (L3 구현)**: 병렬 연산의 처리량, 메모리 병목을 측정한다.
-
-**완성할 결과물**: GPU 실험과 profile
-
-</details>
-
-[세부 영역](#area-t3-1) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** GPU 실험과 profile
 
 <a id="tech-distributed-training"></a>
 
@@ -2920,16 +2228,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** DDP, 상태 sharding을 구현하고 정확성, 통신량을 비교한다.
 
-**연습 목표 (L3 구현)**: DDP, 상태 sharding을 구현하고 정확성, 통신량을 비교한다.
-
-**완성할 결과물**: 다중 장치 훈련과 검증
-
-</details>
-
-[세부 영역](#area-t3-1) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 다중 장치 훈련과 검증
 
 <a id="tech-training-checkpointing"></a>
 
@@ -2950,16 +2251,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** activation 재계산과 checkpoint 복구의 메모리, 시간 비용을 측정한다.
 
-**연습 목표 (L3 구현)**: activation 재계산과 checkpoint 복구의 메모리, 시간 비용을 측정한다.
-
-**완성할 결과물**: checkpoint 코드와 복구 실험
-
-</details>
-
-[세부 영역](#area-t3-1) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** checkpoint 코드와 복구 실험
 
 <a id="tech-distributed-systems"></a>
 
@@ -2982,16 +2276,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 실패, 중복 전달, 재시도를 고려한 분산 작업을 구현한다.
 
-**연습 목표 (L3 구현)**: 실패, 중복 전달, 재시도를 고려한 분산 작업을 구현한다.
-
-**완성할 결과물**: 분산 시나리오와 장애 검사
-
-</details>
-
-[세부 영역](#area-t3-1) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 분산 시나리오와 장애 검사
 
 <a id="area-t3-2"></a>
 
@@ -3001,15 +2288,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 상위 분야: [T3 AI Systems & Inference](#area-t3)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Model Serving](#tech-model-serving) | 모델 요청을 받아 생성 결과를 서비스한다. |
-| [Distributed Inference](#tech-distributed-inference) | 모델 추론을 여러 장치와 노드에 배치한다. |
-| [Prefill, Decode & Disaggregation](#tech-prefill-decode) | 입력 처리와 토큰 생성 단계의 실행을 분리하고 조율한다. |
-| [KV Cache Management](#tech-kv-cache) | 이전 토큰의 key/value 상태를 저장해 재사용한다. |
-| [Speculative Decoding](#tech-speculative-decoding) | 후보 생성과 검증으로 생성 속도를 높인다. |
+[Model Serving](#tech-model-serving), [Distributed Inference](#tech-distributed-inference), [Prefill, Decode & Disaggregation](#tech-prefill-decode), [KV Cache Management](#tech-kv-cache), [Speculative Decoding](#tech-speculative-decoding)
 
 <a id="tech-model-serving"></a>
 
@@ -3036,16 +2315,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** batch, 대기열, 취소가 있는 serving endpoint를 구성한다.
 
-**연습 목표 (L3 구현)**: batch, 대기열, 취소가 있는 serving endpoint를 구성한다.
-
-**완성할 결과물**: serving 코드와 부하 측정
-
-</details>
-
-[세부 영역](#area-t3-2) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** serving 코드와 부하 측정
 
 <a id="tech-distributed-inference"></a>
 
@@ -3065,16 +2337,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | --- | --- |
 | [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 분산 배치 전략의 통신량, 처리량, 지연을 비교한다.
 
-**연습 목표 (L3 구현)**: 분산 배치 전략의 통신량, 처리량, 지연을 비교한다.
-
-**완성할 결과물**: 분산 serving 실험
-
-</details>
-
-[세부 영역](#area-t3-2) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 분산 serving 실험
 
 <a id="tech-prefill-decode"></a>
 
@@ -3096,16 +2361,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | --- | --- |
 | [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** prefill과 decode 자원 요구를 측정하고 분리 전략을 비교한다.
 
-**연습 목표 (L3 구현)**: prefill과 decode 자원 요구를 측정하고 분리 전략을 비교한다.
-
-**완성할 결과물**: 실행 단계별 부하 실험
-
-</details>
-
-[세부 영역](#area-t3-2) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 실행 단계별 부하 실험
 
 <a id="tech-kv-cache"></a>
 
@@ -3126,16 +2384,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** cache 활용, 회수 전략과 메모리, 지연 영향을 검증한다.
 
-**연습 목표 (L3 구현)**: cache 활용, 회수 전략과 메모리, 지연 영향을 검증한다.
-
-**완성할 결과물**: cache 구현과 메모리 profile
-
-</details>
-
-[세부 영역](#area-t3-2) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** cache 구현과 메모리 profile
 
 <a id="tech-speculative-decoding"></a>
 
@@ -3156,16 +2407,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** draft, 검증 절차와 수용률, 속도, 출력 동등성을 분석한다.
 
-**연습 목표 (L3 구현)**: draft, 검증 절차와 수용률, 속도, 출력 동등성을 분석한다.
-
-**완성할 결과물**: 추측 디코딩 비교 실험
-
-</details>
-
-[세부 영역](#area-t3-2) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 추측 디코딩 비교 실험
 
 <a id="area-t3-3"></a>
 
@@ -3175,16 +2419,7 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 상위 분야: [T3 AI Systems & Inference](#area-t3)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Quantization](#tech-quantization) | 낮은 정밀도로 모델과 연산의 자원 사용을 줄인다. |
-| [Model Compression](#tech-model-compression) | 모델 표현과 연산을 줄이되 목표 품질을 유지한다. |
-| [GPU Kernels](#tech-gpu-kernels) | 장치 수준 연산 코드를 설계한다. |
-| [Triton Programming](#tech-triton) | 타일 기반 GPU kernel을 구현한다. |
-| [AI Compilers](#tech-ai-compilers) | 모델 그래프를 실행 가능한 최적화 코드로 변환한다. |
-| [Performance Profiling & Benchmarking](#tech-profiling) | 시간, 메모리, 연산, 통신의 병목을 측정한다. |
+[Quantization](#tech-quantization), [Model Compression](#tech-model-compression), [GPU Kernels](#tech-gpu-kernels), [Triton Programming](#tech-triton), [AI Compilers](#tech-ai-compilers), [Performance Profiling & Benchmarking](#tech-profiling)
 
 <a id="tech-quantization"></a>
 
@@ -3204,16 +2439,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | --- | --- |
 | [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L1 소개, 필수 | [Lectures 3–15](https://cs349e.github.io/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 정밀도별 오차, 속도, 메모리 사용을 비교한다.
 
-**연습 목표 (L3 구현)**: 정밀도별 오차, 속도, 메모리 사용을 비교한다.
-
-**완성할 결과물**: 양자화 실험과 품질 검증
-
-</details>
-
-[세부 영역](#area-t3-3) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 양자화 실험과 품질 검증
 
 <a id="tech-model-compression"></a>
 
@@ -3227,16 +2455,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 관련 학습 자료는 [양자화 전후의 크기와 오차](../tracks/T3-systems-inference.md#study-t3-compilers)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 압축 방법의 품질, 자원 tradeoff를 측정한다.
 
-**연습 목표 (L3 구현)**: 압축 방법의 품질, 자원 tradeoff를 측정한다.
-
-**완성할 결과물**: 압축 baseline 비교
-
-</details>
-
-[세부 영역](#area-t3-3) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 압축 baseline 비교
 
 <a id="tech-gpu-kernels"></a>
 
@@ -3265,16 +2486,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 연산 kernel을 구현하고 reference와 정확성, 성능을 비교한다.
 
-**연습 목표 (L3 구현)**: 연산 kernel을 구현하고 reference와 정확성, 성능을 비교한다.
-
-**완성할 결과물**: kernel 코드와 benchmark
-
-</details>
-
-[세부 영역](#area-t3-3) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** kernel 코드와 benchmark
 
 <a id="tech-triton"></a>
 
@@ -3294,16 +2508,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | --- | --- |
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** Triton attention kernel을 구현하고 동작, 속도를 검사한다.
 
-**연습 목표 (L3 구현)**: Triton attention kernel을 구현하고 동작, 속도를 검사한다.
-
-**완성할 결과물**: Triton 코드와 성능 결과
-
-</details>
-
-[세부 영역](#area-t3-3) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** Triton 코드와 성능 결과
 
 <a id="tech-ai-compilers"></a>
 
@@ -3321,16 +2528,9 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | --- | --- |
 | [CS 349E 2026 가을](https://cs349e.github.io/)<br>원 강의: L1 소개, 필수 | [Lectures 3–15](https://cs349e.github.io/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 작은 그래프 변환과 코드 생성의 의미 보존을 검증한다.
 
-**연습 목표 (L3 구현)**: 작은 그래프 변환과 코드 생성의 의미 보존을 검증한다.
-
-**완성할 결과물**: compiler pass와 동등성 검사
-
-</details>
-
-[세부 영역](#area-t3-3) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** compiler pass와 동등성 검사
 
 <a id="tech-profiling"></a>
 
@@ -3350,18 +2550,11 @@ GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 
 | --- | --- |
 | [CS 336 2026 봄](https://cs336.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** warmup, 동기화, 표본 오차를 통제한 profile을 작성한다.
 
-**연습 목표 (L3 구현)**: warmup, 동기화, 표본 오차를 통제한 profile을 작성한다.
-
-**완성할 결과물**: 재현 가능한 benchmark
+**결과물** 재현 가능한 benchmark
 
 **관련 평가 기준**: [관측과 복구](../tracks/T3-systems-inference.md#engineering-q3)
-
-</details>
-
-[세부 영역](#area-t3-3) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
 
 <a id="area-t3-4"></a>
 
@@ -3371,13 +2564,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 상위 분야: [T3 AI Systems & Inference](#area-t3)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [GPU Cluster Infrastructure](#tech-gpu-clusters) | 장치, 네트워크, 스케줄러를 운영한다. |
-| [Capacity & SLO Management](#tech-capacity-management) | 요청 부하와 목표 지연에 맞춰 용량을 계획한다. |
-| [Inference Cost Optimization](#tech-inference-economics) | 품질, 지연, 처리량과 실행 비용을 함께 최적화한다. |
+[GPU Cluster Infrastructure](#tech-gpu-clusters), [Capacity & SLO Management](#tech-capacity-management), [Inference Cost Optimization](#tech-inference-economics)
 
 <a id="tech-gpu-clusters"></a>
 
@@ -3391,16 +2578,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 관련 학습 자료는 [여러 장치에서 모델 상태를 나눌 때의 메모리](../tracks/T3-systems-inference.md#study-t3-distributed)에서 볼 수 있다. 클러스터를 직접 구성하는 실습 환경은 별도로 제공하지 않는다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 작업 배치와 자원, 장애 처리를 시뮬레이션한다.
 
-**연습 목표 (L3 구현)**: 작업 배치와 자원, 장애 처리를 시뮬레이션한다.
-
-**완성할 결과물**: cluster 설계와 운영 시나리오
-
-</details>
-
-[세부 영역](#area-t3-4) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** cluster 설계와 운영 시나리오
 
 <a id="tech-capacity-management"></a>
 
@@ -3414,16 +2594,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 관련 학습 자료는 [요청 처리량, 지연 목표와 서버 비용](../tracks/T3-systems-inference.md#engineering-q5)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 트래픽, tail latency를 측정하고 증설, 제한 정책을 설계한다.
 
-**연습 목표 (L3 구현)**: 트래픽, tail latency를 측정하고 증설, 제한 정책을 설계한다.
-
-**완성할 결과물**: 용량 모델과 부하 실험
-
-</details>
-
-[세부 영역](#area-t3-4) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
+**결과물** 용량 모델과 부하 실험
 
 <a id="tech-inference-economics"></a>
 
@@ -3444,18 +2617,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 주어진 workload의 단위 요청 비용과 서비스 성능을 비교한다.
 
-**연습 목표 (L3 구현)**: 주어진 workload의 단위 요청 비용과 서비스 성능을 비교한다.
-
-**완성할 결과물**: 비용 모델과 serving 결과
+**결과물** 비용 모델과 serving 결과
 
 **관련 평가 기준**: [비용과 자원](../tracks/T3-systems-inference.md#engineering-q5)
-
-</details>
-
-[세부 영역](#area-t3-4) / [분야의 전체 구성](#area-t3) / [전체 지도](../../README.md#fields)
 
 **다른 분야에서 함께 쓰는 기술**
 
@@ -3488,13 +2654,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 상위 분야: [T4 Applications & Agents](#area-t4)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [LLM API Integration](#tech-llm-api) | 모델 호출, 스트리밍, 실패, 응답 계약을 앱에 통합한다. |
-| [Prompt & Context Engineering](#tech-prompt-context) | 지시, 예제, 자료를 문맥 예산 안에 구성한다. |
-| [Structured Output](#tech-structured-output) | 생성 결과를 스키마와 문법 제약에 맞춘다. |
+[LLM API Integration](#tech-llm-api), [Prompt & Context Engineering](#tech-prompt-context), [Structured Output](#tech-structured-output)
 
 <a id="tech-llm-api"></a>
 
@@ -3525,18 +2685,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 취소, timeout, 재시도, 오류 처리가 있는 API adapter를 구현한다.
 
-**연습 목표 (L3 구현)**: 취소, timeout, 재시도, 오류 처리가 있는 API adapter를 구현한다.
-
-**완성할 결과물**: 호출 코드와 실패 경로 검사
+**결과물** 호출 코드와 실패 경로 검사
 
 **이 기술을 연습하는 모듈**: [모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app)
-
-</details>
-
-[세부 영역](#area-t4-1) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-prompt-context"></a>
 
@@ -3569,18 +2722,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 문맥 선택 전략을 평가 집합으로 비교한다.
 
-**연습 목표 (L3 구현)**: 문맥 선택 전략을 평가 집합으로 비교한다.
-
-**완성할 결과물**: prompt 버전과 평가 결과
+**결과물** prompt 버전과 평가 결과
 
 **이 기술을 연습하는 모듈**: [모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app)
-
-</details>
-
-[세부 영역](#area-t4-1) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-structured-output"></a>
 
@@ -3602,18 +2748,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 | [CS 224V 2026 가을](https://web.stanford.edu/class/cs224v/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 9: Task-Oriented Agents, PDF 4, 23, 40쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 출력 검증과 오류 복구를 구현하고 위반을 측정한다.
 
-**연습 목표 (L3 구현)**: 출력 검증과 오류 복구를 구현하고 위반을 측정한다.
-
-**완성할 결과물**: schema와 검증 실험
+**결과물** schema와 검증 실험
 
 **이 기술을 연습하는 모듈**: [모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app)
-
-</details>
-
-[세부 영역](#area-t4-1) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="area-t4-2"></a>
 
@@ -3623,13 +2762,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 상위 분야: [T4 Applications & Agents](#area-t4)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Retrieval-Augmented Generation](#tech-rag) | 검색 근거와 생성을 결합한다. |
-| [Agentic RAG](#tech-agentic-rag) | 질의, 검색, 검증을 반복하는 검색 작업을 설계한다. |
-| [Knowledge Applications](#tech-knowledge-apps) | 구조 지식과 비구조 지식을 결합한 질의와 발견을 위한 앱을 만든다. |
+[Retrieval-Augmented Generation](#tech-rag), [Agentic RAG](#tech-agentic-rag), [Knowledge Applications](#tech-knowledge-apps)
 
 <a id="tech-rag"></a>
 
@@ -3665,18 +2798,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 검색, 근거 선택, 인용, 답변 생성을 구현하고 오류를 분리한다.
 
-**연습 목표 (L3 구현)**: 검색, 근거 선택, 인용, 답변 생성을 구현하고 오류를 분리한다.
-
-**완성할 결과물**: RAG pipeline과 근거 평가
+**결과물** RAG pipeline과 근거 평가
 
 **이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
-
-</details>
-
-[세부 영역](#area-t4-2) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-agentic-rag"></a>
 
@@ -3705,16 +2831,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 검색 행동과 종료 조건을 가진 반복 검색기를 구현한다.
 
-**연습 목표 (L3 구현)**: 검색 행동과 종료 조건을 가진 반복 검색기를 구현한다.
-
-**완성할 결과물**: 검색 agent와 trace 평가
-
-</details>
-
-[세부 영역](#area-t4-2) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** 검색 agent와 trace 평가
 
 <a id="tech-knowledge-apps"></a>
 
@@ -3732,16 +2851,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | --- | --- |
 | [CS 224V 2026 가을](https://web.stanford.edu/class/cs224v/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 6: Graphs and Tables, PDF 2, 3, 4, 5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 자연어 질의를 지식 질의와 근거 있는 결과로 변환한다.
 
-**연습 목표 (L3 구현)**: 자연어 질의를 지식 질의와 근거 있는 결과로 변환한다.
-
-**완성할 결과물**: 지식 앱과 오류 분석
-
-</details>
-
-[세부 영역](#area-t4-2) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** 지식 앱과 오류 분석
 
 <a id="area-t4-3"></a>
 
@@ -3751,20 +2863,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 상위 분야: [T4 Applications & Agents](#area-t4)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Tool Use & Function Calling](#tech-tool-use) | 모델이 외부 기능을 호출하게 한다. |
-| [Model Context Protocol Integration](#tech-mcp) | 표준 프로토콜로 도구와 자료를 연결한다. |
-| [Agent Harness](#tech-agent-harness) | 모델, 도구, 문맥, 검사, 종료 조건을 묶는다. |
-| [Agent Runtime](#tech-agent-runtime) | 에이전트의 실행, 복구, 격리, 수명주기를 관리한다. |
-| [Workflow Orchestration](#tech-workflow-orchestration) | 작업 단계, 분기, 병렬, 재시도를 조율한다. |
-| [Agent State](#tech-agent-state) | 과업 진행과 관측 상태를 명시적으로 관리한다. |
-| [Agent Memory](#tech-agent-memory) | 과업 간 유용한 정보를 저장하고 필요할 때 회수하거나 갱신한다. |
-| [Multi-Agent Systems](#tech-multi-agent) | 여러 agent의 역할, 통신, 협업을 설계한다. |
-| [Planning & Reasoning](#tech-planning) | 목표를 행동과 하위 목표로 분해하고 검증한다. |
-| [Human-in-the-Loop Systems](#tech-human-in-loop) | 사람의 승인, 수정, 이관을 실행에 포함한다. |
+[Tool Use & Function Calling](#tech-tool-use), [Model Context Protocol Integration](#tech-mcp), [Agent Harness](#tech-agent-harness), [Agent Runtime](#tech-agent-runtime), [Workflow Orchestration](#tech-workflow-orchestration), [Agent State](#tech-agent-state), [Agent Memory](#tech-agent-memory), [Multi-Agent Systems](#tech-multi-agent), [Planning & Reasoning](#tech-planning), [Human-in-the-Loop Systems](#tech-human-in-loop)
 
 <a id="tech-tool-use"></a>
 
@@ -3794,18 +2893,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 도구 스키마, 검증, 실패 처리를 가진 실행 루프를 구현한다.
 
-**연습 목표 (L3 구현)**: 도구 스키마, 검증, 실패 처리를 가진 실행 루프를 구현한다.
-
-**완성할 결과물**: 도구 호출 코드와 trace
+**결과물** 도구 호출 코드와 trace
 
 **이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-mcp"></a>
 
@@ -3836,18 +2928,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** MCP 서버와 client 통합, 프로토콜 검사를 구현한다.
 
-**연습 목표 (L3 구현)**: MCP 서버와 client 통합, 프로토콜 검사를 구현한다.
-
-**완성할 결과물**: MCP server와 통합 검사
+**결과물** MCP server와 통합 검사
 
 **이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-agent-harness"></a>
 
@@ -3875,18 +2960,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 프레임워크 없이 실행 루프와 trace, 평가 지점을 구현한다.
 
-**연습 목표 (L3 구현)**: 프레임워크 없이 실행 루프와 trace, 평가 지점을 구현한다.
-
-**완성할 결과물**: harness 구현과 시나리오 검사
+**결과물** harness 구현과 시나리오 검사
 
 **이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone)
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-agent-runtime"></a>
 
@@ -3902,18 +2980,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 관련 학습 자료는 [에이전트 실행과 중단 조건](../tracks/T4-applications-agents.md#study-t4-harness)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 재시작, 중단, 복구 가능한 agent 실행 환경을 구성한다.
 
-**연습 목표 (L3 구현)**: 재시작, 중단, 복구 가능한 agent 실행 환경을 구성한다.
-
-**완성할 결과물**: runtime과 crash/replay 실험
+**결과물** runtime과 crash/replay 실험
 
 **관련 평가 기준**: [관측과 복구](../tracks/T3-systems-inference.md#engineering-q3)
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-workflow-orchestration"></a>
 
@@ -3936,16 +3007,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 명시적 상태 전이와 멱등 작업을 가진 workflow를 구현한다.
 
-**연습 목표 (L3 구현)**: 명시적 상태 전이와 멱등 작업을 가진 workflow를 구현한다.
-
-**완성할 결과물**: workflow 코드와 실패 실험
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** workflow 코드와 실패 실험
 
 <a id="tech-agent-state"></a>
 
@@ -3973,18 +3037,11 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 상태 모델, 전이, 저장을 구현하고 replay 일관성을 검사한다.
 
-**연습 목표 (L3 구현)**: 상태 모델, 전이, 저장을 구현하고 replay 일관성을 검사한다.
-
-**완성할 결과물**: state model과 전이 검사
+**결과물** state model과 전이 검사
 
 **이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-agent-memory"></a>
 
@@ -4015,20 +3072,13 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** memory 저장, 검색, 수정, 만료를 구현하고 효과, 오염을 평가한다.
 
-**연습 목표 (L3 구현)**: memory 저장, 검색, 수정, 만료를 구현하고 효과, 오염을 평가한다.
-
-**완성할 결과물**: memory subsystem과 평가
+**결과물** memory subsystem과 평가
 
 **관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
 
 **이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="tech-multi-agent"></a>
 
@@ -4048,16 +3098,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | --- | --- |
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L1 소개, 필수 | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 단일 agent baseline과 비교해 협업 이득, 오류, 비용을 측정한다.
 
-**연습 목표 (L3 구현)**: 단일 agent baseline과 비교해 협업 이득, 오류, 비용을 측정한다.
-
-**완성할 결과물**: 다중 agent 실험과 trace
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** 다중 agent 실험과 trace
 
 <a id="tech-planning"></a>
 
@@ -4077,16 +3120,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 계획, 관측, 수정, 종료를 가진 작업 수행기를 구현한다.
 
-**연습 목표 (L3 구현)**: 계획, 관측, 수정, 종료를 가진 작업 수행기를 구현한다.
-
-**완성할 결과물**: planning 코드와 성공, 실패 사례
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** planning 코드와 성공, 실패 사례
 
 <a id="tech-human-in-loop"></a>
 
@@ -4106,20 +3142,13 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | --- | --- |
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 13–14, PDF 20, 21, 22쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 승인 경계와 escalation, 대기, 복구 경로를 구현한다.
 
-**연습 목표 (L3 구현)**: 승인 경계와 escalation, 대기, 복구 경로를 구현한다.
-
-**완성할 결과물**: 승인 workflow와 audit trace
+**결과물** 승인 workflow와 audit trace
 
 **관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
 
 **이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
-
-</details>
-
-[세부 영역](#area-t4-3) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 <a id="area-t4-4"></a>
 
@@ -4129,15 +3158,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 상위 분야: [T4 Applications & Agents](#area-t4)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Long-Horizon Agents](#tech-long-horizon) | 긴 작업에서 문맥, 상태, 진행을 유지한다. |
-| [Coding Agent Engineering](#tech-coding-agents) | 코드 탐색, 편집, 실행, 검증 도구를 가진 agent를 구현한다. |
-| [Computer-Use Agents](#tech-computer-use) | 시각 정보와 UI 관측을 행동으로 연결한다. |
-| [Self-Improving Agents](#tech-self-improving-agents) | 실행 근거를 이용해 agent 구성을 개선한다. |
-| [Agent Optimization](#tech-agent-optimization) | prompt, 도구, harness, 정책의 조합을 개선한다. |
+[Long-Horizon Agents](#tech-long-horizon), [Coding Agent Engineering](#tech-coding-agents), [Computer-Use Agents](#tech-computer-use), [Self-Improving Agents](#tech-self-improving-agents), [Agent Optimization](#tech-agent-optimization)
 
 <a id="tech-long-horizon"></a>
 
@@ -4157,16 +3178,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 | --- | --- |
 | [CS 224V 2026 가을](https://web.stanford.edu/class/cs224v/)<br>원 강의: L2 원리 설명, 필수 | [Lecture 10: SLIDERS, PDF 1, 2, 4, 40, 45, 47, 48쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 중단과 문맥 제한 아래 장기 작업의 성공률을 평가한다.
 
-**연습 목표 (L3 구현)**: 중단과 문맥 제한 아래 장기 작업의 성공률을 평가한다.
-
-**완성할 결과물**: 장기 과업 benchmark와 trace
-
-</details>
-
-[세부 영역](#area-t4-4) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** 장기 과업 benchmark와 trace
 
 <a id="tech-coding-agents"></a>
 
@@ -4200,16 +3214,9 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 코드 변경 harness를 만들고 격리된 저장소 과제로 평가한다.
 
-**연습 목표 (L3 구현)**: 코드 변경 harness를 만들고 격리된 저장소 과제로 평가한다.
-
-**완성할 결과물**: coding agent와 재현 가능한 과업
-
-</details>
-
-[세부 영역](#area-t4-4) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** coding agent와 재현 가능한 과업
 
 <a id="tech-computer-use"></a>
 
@@ -4232,16 +3239,9 @@ CME295는 컴퓨터 조작을 에이전트의 응용 사례로 소개한다. 로
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** UI 관측, 행동, 상태 확인을 가진 agent를 평가한다.
 
-**연습 목표 (L3 구현)**: UI 관측, 행동, 상태 확인을 가진 agent를 평가한다.
-
-**완성할 결과물**: computer-use 실험과 안전 경계
-
-</details>
-
-[세부 영역](#area-t4-4) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** computer-use 실험과 안전 경계
 
 <a id="tech-self-improving-agents"></a>
 
@@ -4261,16 +3261,9 @@ CME295는 컴퓨터 조작을 에이전트의 응용 사례로 소개한다. 로
 | --- | --- |
 | [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 분리한 평가 집합과 budget으로 개선 루프의 이득을 검증한다.
 
-**연습 목표 (L3 구현)**: 분리한 평가 집합과 budget으로 개선 루프의 이득을 검증한다.
-
-**완성할 결과물**: 개선 전후 실험과 오염 검사
-
-</details>
-
-[세부 영역](#area-t4-4) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
+**결과물** 개선 전후 실험과 오염 검사
 
 <a id="tech-agent-optimization"></a>
 
@@ -4297,18 +3290,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 고정 평가 집합, 비용 한도에서 구성 대안을 비교한다.
 
-**연습 목표 (L3 구현)**: 고정 평가 집합, 비용 한도에서 구성 대안을 비교한다.
-
-**완성할 결과물**: 최적화 실험과 baseline
+**결과물** 최적화 실험과 baseline
 
 **관련 평가 기준**: [비용과 자원](../tracks/T3-systems-inference.md#engineering-q5)
-
-</details>
-
-[세부 영역](#area-t4-4) / [분야의 전체 구성](#area-t4) / [전체 지도](../../README.md#fields)
 
 **다른 분야에서 함께 쓰는 기술**
 
@@ -4343,15 +3329,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 상위 분야: [T5 Evaluation & Trust](#area-t5)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Evaluation Methodology](#tech-evaluation-methodology) | 측정 대상, 절차, 판정 기준을 정식화한다. |
-| [Benchmark Design](#tech-benchmark-design) | 대표 과업, 환경, scorer, 분할을 설계한다. |
-| [Measurement Validity](#tech-measurement-validity) | 지표가 목표 개념과 사용 목적을 지지하는지 판단한다. |
-| [Statistical Reliability](#tech-statistical-reliability) | 측정의 변동, 잡음, 일반화 불확실성을 추정한다. |
-| [Predictive Measurement Models](#tech-predictive-evaluation) | 문항 반응과 잠재 변수를 이용해 측정 결과를 예측한다. |
+[Evaluation Methodology](#tech-evaluation-methodology), [Benchmark Design](#tech-benchmark-design), [Measurement Validity](#tech-measurement-validity), [Statistical Reliability](#tech-statistical-reliability), [Predictive Measurement Models](#tech-predictive-evaluation)
 
 <a id="tech-evaluation-methodology"></a>
 
@@ -4379,16 +3357,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 측정 주장과 평가 절차, 오류 원인을 대응시킨다.
 
-**연습 목표 (L3 구현)**: 측정 주장과 평가 절차, 오류 원인을 대응시킨다.
-
-**완성할 결과물**: 평가 설계와 타당성 근거
-
-</details>
-
-[세부 영역](#area-t5-1) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** 평가 설계와 타당성 근거
 
 <a id="tech-benchmark-design"></a>
 
@@ -4409,16 +3380,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | [CS 321M 2026 봄](https://aims.stanford.edu/cs321m)<br>원 강의: L1 소개, 필수 | [Course structure / Lecture materials](https://aims.stanford.edu/cs321m) |
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L3 구현 요구, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 오염, 편향, 난도를 통제하는 benchmark를 구성한다.
 
-**연습 목표 (L3 구현)**: 오염, 편향, 난도를 통제하는 benchmark를 구성한다.
-
-**완성할 결과물**: benchmark와 검증 기록
-
-</details>
-
-[세부 영역](#area-t5-1) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** benchmark와 검증 기록
 
 <a id="tech-measurement-validity"></a>
 
@@ -4439,16 +3403,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | [CS 321M 2026 봄](https://aims.stanford.edu/cs321m)<br>원 강의: L3 구현 요구, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
 | [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 구성, 외적, 결과적 타당성의 주장과 반례를 분석한다.
 
-**연습 목표 (L3 구현)**: 구성, 외적, 결과적 타당성의 주장과 반례를 분석한다.
-
-**완성할 결과물**: 타당성 감사 보고서
-
-</details>
-
-[세부 영역](#area-t5-1) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** 타당성 감사 보고서
 
 <a id="tech-statistical-reliability"></a>
 
@@ -4476,16 +3433,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 반복, 표본, rater에 따른 변동과 신뢰구간을 분석한다.
 
-**연습 목표 (L3 구현)**: 반복, 표본, rater에 따른 변동과 신뢰구간을 분석한다.
-
-**완성할 결과물**: 측정 신뢰도 분석
-
-</details>
-
-[세부 영역](#area-t5-1) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** 측정 신뢰도 분석
 
 <a id="tech-predictive-evaluation"></a>
 
@@ -4505,16 +3455,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | --- | --- |
 | [CS 321M 2026 봄](https://aims.stanford.edu/cs321m)<br>원 강의: L3 구현 요구, 필수 | [Competition sections 1–3, Grading 3.1, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1u-DZASH-PyuGUOolwFVjR8IFGBI1cWRR/view) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** IRT 또는 predictive evaluator를 적합하고 holdout 성능을 검증한다.
 
-**연습 목표 (L3 구현)**: IRT 또는 predictive evaluator를 적합하고 holdout 성능을 검증한다.
-
-**완성할 결과물**: 측정 모델과 held-out 평가
-
-</details>
-
-[세부 영역](#area-t5-1) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** 측정 모델과 held-out 평가
 
 <a id="area-t5-2"></a>
 
@@ -4524,16 +3467,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 상위 분야: [T5 Evaluation & Trust](#area-t5)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Model Evaluation](#tech-model-evaluation) | 고정한 입력과 작업에서 모델 성능을 평가한다. |
-| [Agent Evaluation](#tech-agent-evaluation) | 환경 상태와 행동 궤적을 포함해 agent를 평가한다. |
-| [LLM-as-a-Judge](#tech-llm-judge) | 모델 기반 판정의 일치, 편향, 한계를 검증한다. |
-| [Human Evaluation](#tech-human-evaluation) | 사람의 평가 절차, 표본, rater 일치를 설계한다. |
-| [Error Analysis](#tech-error-analysis) | 오류를 분류하고 원인과 개선 방향을 검증한다. |
-| [Continuous Evaluation](#tech-continuous-evaluation) | 변경하거나 운영하는 동안 평가를 지속하고 회귀를 탐지한다. |
+[Model Evaluation](#tech-model-evaluation), [Agent Evaluation](#tech-agent-evaluation), [LLM-as-a-Judge](#tech-llm-judge), [Human Evaluation](#tech-human-evaluation), [Error Analysis](#tech-error-analysis), [Continuous Evaluation](#tech-continuous-evaluation)
 
 <a id="tech-model-evaluation"></a>
 
@@ -4568,18 +3502,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 분할과 metric 계약을 갖는 모델 비교를 수행한다.
 
-**연습 목표 (L3 구현)**: 분할과 metric 계약을 갖는 모델 비교를 수행한다.
-
-**완성할 결과물**: 모델 평가 harness와 결과
+**결과물** 모델 평가 harness와 결과
 
 **관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
-
-</details>
-
-[세부 영역](#area-t5-2) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="tech-agent-evaluation"></a>
 
@@ -4612,18 +3539,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 작업, 초기 환경, 종료, scorer를 정의하고 실패를 분석한다.
 
-**연습 목표 (L3 구현)**: 작업, 초기 환경, 종료, scorer를 정의하고 실패를 분석한다.
-
-**완성할 결과물**: agent eval suite와 trace
+**결과물** agent eval suite와 trace
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone)
-
-</details>
-
-[세부 영역](#area-t5-2) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="tech-llm-judge"></a>
 
@@ -4654,18 +3574,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** judge와 인간의 일치, 순서, 표현 편향을 비교한다.
 
-**연습 목표 (L3 구현)**: judge와 인간의 일치, 순서, 표현 편향을 비교한다.
-
-**완성할 결과물**: judge 검증과 오류 분석
+**결과물** judge 검증과 오류 분석
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
-
-</details>
-
-[세부 영역](#area-t5-2) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="tech-human-evaluation"></a>
 
@@ -4687,16 +3600,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | [CS 321M 2026 봄](https://aims.stanford.edu/cs321m)<br>원 강의: L2 원리 설명, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L2 원리 설명, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 평가 rubric과 rater calibration, 합의를 분석한다.
 
-**연습 목표 (L3 구현)**: 평가 rubric과 rater calibration, 합의를 분석한다.
-
-**완성할 결과물**: 인간 평가 설계와 신뢰도
-
-</details>
-
-[세부 영역](#area-t5-2) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** 인간 평가 설계와 신뢰도
 
 <a id="tech-error-analysis"></a>
 
@@ -4716,18 +3622,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 실패 표본 taxonomy를 만들고 수정 전후 변화를 확인한다.
 
-**연습 목표 (L3 구현)**: 실패 표본 taxonomy를 만들고 수정 전후 변화를 확인한다.
-
-**완성할 결과물**: 오류 분류와 개선 실험
+**결과물** 오류 분류와 개선 실험
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
-
-</details>
-
-[세부 영역](#area-t5-2) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="tech-continuous-evaluation"></a>
 
@@ -4747,20 +3646,13 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | --- | --- |
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L2 원리 설명, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 버전별 평가와 quality gate, rollback 기준을 구성한다.
 
-**연습 목표 (L3 구현)**: 버전별 평가와 quality gate, rollback 기준을 구성한다.
-
-**완성할 결과물**: 회귀 평가와 배포 gate
+**결과물** 회귀 평가와 배포 gate
 
 **관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
 
 **이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
-
-</details>
-
-[세부 영역](#area-t5-2) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="area-t5-3"></a>
 
@@ -4770,17 +3662,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 상위 분야: [T5 Evaluation & Trust](#area-t5)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Distribution Shift & Robustness](#tech-distribution-shift) | 배포 분포와 교란에 따른 성능 변화를 평가한다. |
-| [Interpretability](#tech-interpretability) | 모델 내부와 출력 원인에 관한 가설을 조사한다. |
-| [AI Safety & Alignment Assurance](#tech-safety) | 위해 시나리오와 제약 충족 여부를 검증한다. |
-| [Security Evaluation & Red Teaming](#tech-security-evaluation) | 공격 관점에서 시스템의 보안 실패를 찾는다. |
-| [Prompt Injection Defense](#tech-prompt-injection) | 비신뢰 입력이 지시와 권한 경계를 넘는 것을 방어한다. |
-| [Privacy Engineering](#tech-privacy) | 개인정보의 수집, 사용, 보존, 누출을 통제한다. |
-| [Fairness & Responsible AI](#tech-fairness) | 집단과 사용 맥락별로 오류와 영향을 평가한다. |
+[Distribution Shift & Robustness](#tech-distribution-shift), [Interpretability](#tech-interpretability), [AI Safety & Alignment Assurance](#tech-safety), [Security Evaluation & Red Teaming](#tech-security-evaluation), [Prompt Injection Defense](#tech-prompt-injection), [Privacy Engineering](#tech-privacy), [Fairness & Responsible AI](#tech-fairness)
 
 <a id="tech-distribution-shift"></a>
 
@@ -4800,16 +3682,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | --- | --- |
 | [STATS 357 2026 봄](https://tijana-zrnic.github.io/stats357/)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Adaptive Conformal Inference; course reading [12], PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2106.00170) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 변형, 도메인 이동 실험으로 실패와 불확실성을 분석한다.
 
-**연습 목표 (L3 구현)**: 변형, 도메인 이동 실험으로 실패와 불확실성을 분석한다.
-
-**완성할 결과물**: shift 실험과 견고성 보고서
-
-</details>
-
-[세부 영역](#area-t5-3) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** shift 실험과 견고성 보고서
 
 <a id="tech-interpretability"></a>
 
@@ -4823,16 +3698,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 관련 학습 자료는 [모델 행동을 설명하고 사용자에게 미치는 영향 검토하기](../tracks/T5-evaluation-trust.md#study-t5-interpretability)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 해석 기법을 적용하고 충실도, 반례를 검증한다.
 
-**연습 목표 (L3 구현)**: 해석 기법을 적용하고 충실도, 반례를 검증한다.
-
-**완성할 결과물**: 해석 실험과 한계
-
-</details>
-
-[세부 영역](#area-t5-3) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** 해석 실험과 한계
 
 <a id="tech-safety"></a>
 
@@ -4846,16 +3714,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 관련 학습 자료는 [에이전트의 권한 경계와 개인정보 보호](../tracks/T5-evaluation-trust.md#study-t5-safety)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 위해 모델과 방어, 실패 검증을 설계한다.
 
-**연습 목표 (L3 구현)**: 위해 모델과 방어, 실패 검증을 설계한다.
-
-**완성할 결과물**: 안전성 평가와 잔여 위험
-
-</details>
-
-[세부 영역](#area-t5-3) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** 안전성 평가와 잔여 위험
 
 <a id="tech-security-evaluation"></a>
 
@@ -4882,18 +3743,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 공격 집합과 통제된 환경에서 방어 전후 결과를 평가한다.
 
-**연습 목표 (L3 구현)**: 공격 집합과 통제된 환경에서 방어 전후 결과를 평가한다.
-
-**완성할 결과물**: red-team 계획과 재현 근거
+**결과물** red-team 계획과 재현 근거
 
 **관련 평가 기준**: [보안과 권한](../tracks/T5-evaluation-trust.md#engineering-q2)
-
-</details>
-
-[세부 영역](#area-t5-3) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="tech-prompt-injection"></a>
 
@@ -4913,18 +3767,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | --- | --- |
 | [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 13–14, PDF 20, 21, 22쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 공격 입력과 권한 경계 검사를 구성하고 우회율을 측정한다.
 
-**연습 목표 (L3 구현)**: 공격 입력과 권한 경계 검사를 구성하고 우회율을 측정한다.
-
-**완성할 결과물**: 공격, 방어 평가와 trace
+**결과물** 공격, 방어 평가와 trace
 
 **관련 평가 기준**: [보안과 권한](../tracks/T5-evaluation-trust.md#engineering-q2)
-
-</details>
-
-[세부 영역](#area-t5-3) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="tech-privacy"></a>
 
@@ -4942,18 +3789,11 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | --- | --- |
 | [CS 193V 2026 가을](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)<br>원 강의: L2 원리 설명, 필수 | [A10 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 민감 데이터 흐름과 제거, 보존, 접근 정책을 검증한다.
 
-**연습 목표 (L3 구현)**: 민감 데이터 흐름과 제거, 보존, 접근 정책을 검증한다.
-
-**완성할 결과물**: privacy model과 검사
+**결과물** privacy model과 검사
 
 **관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
-
-</details>
-
-[세부 영역](#area-t5-3) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
 
 <a id="tech-fairness"></a>
 
@@ -4967,16 +3807,9 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 관련 학습 자료는 [모델 행동을 설명하고 사용자에게 미치는 영향 검토하기](../tracks/T5-evaluation-trust.md#study-t5-interpretability)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 집단별 지표와 상충하는 공정성 기준을 분석한다.
 
-**연습 목표 (L3 구현)**: 집단별 지표와 상충하는 공정성 기준을 분석한다.
-
-**완성할 결과물**: fairness 분석과 의사결정 근거
-
-</details>
-
-[세부 영역](#area-t5-3) / [분야의 전체 구성](#area-t5) / [전체 지도](../../README.md#fields)
+**결과물** fairness 분석과 의사결정 근거
 
 **다른 분야에서 함께 쓰는 기술**
 
@@ -5013,13 +3846,7 @@ AI 적용 기회를 찾고 사용자 조사로 문제의 범위와 성공 기준
 
 상위 분야: [T6 AI Product & Transformation](#area-t6)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [AI Opportunity Discovery](#tech-opportunity-discovery) | AI의 가치와 적합성을 가진 문제를 찾는다. |
-| [Problem Definition](#tech-problem-definition) | 범위, 사용자, 성공, 실패 조건을 정한다. |
-| [User Research](#tech-user-research) | 관찰과 인터뷰로 사용자의 작업과 요구를 조사한다. |
+[AI Opportunity Discovery](#tech-opportunity-discovery), [Problem Definition](#tech-problem-definition), [User Research](#tech-user-research)
 
 <a id="tech-opportunity-discovery"></a>
 
@@ -5037,16 +3864,9 @@ AI의 가치와 적합성을 가진 문제를 찾는다.
 | --- | --- |
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L3 구현 요구, 필수 | [Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 실제 문제와 비AI 대안을 비교하여 AI 적합성을 판단한다.
 
-**연습 목표 (L3 구현)**: 실제 문제와 비AI 대안을 비교하여 AI 적합성을 판단한다.
-
-**완성할 결과물**: 기회 평가와 대안 분석
-
-</details>
-
-[세부 영역](#area-t6-1) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
+**결과물** 기회 평가와 대안 분석
 
 <a id="tech-problem-definition"></a>
 
@@ -5076,16 +3896,9 @@ AI의 가치와 적합성을 가진 문제를 찾는다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 사용자 작업과 측정 가능한 성공 조건을 명세한다.
 
-**연습 목표 (L3 구현)**: 사용자 작업과 측정 가능한 성공 조건을 명세한다.
-
-**완성할 결과물**: problem brief와 목표 지표
-
-</details>
-
-[세부 영역](#area-t6-1) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
+**결과물** problem brief와 목표 지표
 
 <a id="tech-user-research"></a>
 
@@ -5104,16 +3917,9 @@ AI의 가치와 적합성을 가진 문제를 찾는다.
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L3 구현 요구, 필수 | [Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) |
 | [CS 193V 2026 가을](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)<br>원 강의: L3 구현 요구, 필수 | [A4 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 인터뷰 근거로 작업, 요구, 반례를 정리한다.
 
-**연습 목표 (L3 구현)**: 인터뷰 근거로 작업, 요구, 반례를 정리한다.
-
-**완성할 결과물**: 연구 기록과 근거 있는 인사이트
-
-</details>
-
-[세부 영역](#area-t6-1) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
+**결과물** 연구 기록과 근거 있는 인사이트
 
 <a id="area-t6-2"></a>
 
@@ -5123,14 +3929,7 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 
 상위 분야: [T6 AI Product & Transformation](#area-t6)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [AI Product Design](#tech-product-design) | 확률적 기능의 사용자 경험, 통제, 오류를 설계한다. |
-| [AI Product Engineering & Prototyping](#tech-product-engineering) | 제품 가설을 작동하는 통합 시스템으로 만든다. |
-| [Human-AI Interaction](#tech-human-ai-interaction) | 사람과 AI의 역할, 상호작용, 신뢰를 설계한다. |
-| [Product Evaluation](#tech-product-evaluation) | 기술 지표를 사용자의 결과와 연결한다. |
+[AI Product Design](#tech-product-design), [AI Product Engineering & Prototyping](#tech-product-engineering), [Human-AI Interaction](#tech-human-ai-interaction), [Product Evaluation](#tech-product-evaluation)
 
 <a id="tech-product-design"></a>
 
@@ -5153,16 +3952,9 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 실패, 불확실성, 사람 개입을 포함한 제품 흐름을 설계한다.
 
-**연습 목표 (L3 구현)**: 실패, 불확실성, 사람 개입을 포함한 제품 흐름을 설계한다.
-
-**완성할 결과물**: prototype과 사용자 검증
-
-</details>
-
-[세부 영역](#area-t6-2) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
+**결과물** prototype과 사용자 검증
 
 <a id="tech-product-engineering"></a>
 
@@ -5191,16 +3983,9 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 사용자 질문부터 실행과 평가까지 연결한 prototype을 구현한다.
 
-**연습 목표 (L3 구현)**: 사용자 질문부터 실행과 평가까지 연결한 prototype을 구현한다.
-
-**완성할 결과물**: 작동 제품과 검증 보고서
-
-</details>
-
-[세부 영역](#area-t6-2) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
+**결과물** 작동 제품과 검증 보고서
 
 <a id="tech-human-ai-interaction"></a>
 
@@ -5214,16 +3999,9 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 
 관련 학습 자료는 [화면 흐름, 프로토타입과 사용자 테스트](../tracks/T6-product-transformation.md#study-t6-prototype)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 사용자 통제와 복구가 있는 상호작용을 평가한다.
 
-**연습 목표 (L3 구현)**: 사용자 통제와 복구가 있는 상호작용을 평가한다.
-
-**완성할 결과물**: 상호작용 설계와 사용성 근거
-
-</details>
-
-[세부 영역](#area-t6-2) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
+**결과물** 상호작용 설계와 사용성 근거
 
 <a id="tech-product-evaluation"></a>
 
@@ -5243,18 +4021,11 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 | --- | --- |
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L3 구현 요구, 필수 | [Project gates](https://www.msande203.com/project/) |
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 제품 성공 기준, 실패 조건, 출시 판단을 실험 근거로 방어한다.
 
-**연습 목표 (L3 구현)**: 제품 성공 기준, 실패 조건, 출시 판단을 실험 근거로 방어한다.
-
-**완성할 결과물**: 제품 평가와 ship 결정 보고서
+**결과물** 제품 평가와 ship 결정 보고서
 
 **이 기술을 연습하는 모듈**: [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone)
-
-</details>
-
-[세부 영역](#area-t6-2) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
 
 <a id="area-t6-3"></a>
 
@@ -5264,14 +4035,7 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 
 상위 분야: [T6 AI Product & Transformation](#area-t6)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Workflow & Business Process Redesign](#tech-workflow-redesign) | AI를 포함하도록 조직의 작업 흐름을 바꾼다. |
-| [AI Adoption & Change Management](#tech-adoption-change) | 도입, 훈련, 책임, 저항을 다룬다. |
-| [AI Economics & ROI](#tech-ai-economics) | 비용, 효익, 불확실성을 사업 의사결정에 연결한다. |
-| [AI-Native Organizations](#tech-ai-native-org) | AI 역량을 중심으로 운영, 역할, 통제를 재설계한다. |
+[Workflow & Business Process Redesign](#tech-workflow-redesign), [AI Adoption & Change Management](#tech-adoption-change), [AI Economics & ROI](#tech-ai-economics), [AI-Native Organizations](#tech-ai-native-org)
 
 <a id="tech-workflow-redesign"></a>
 
@@ -5285,18 +4049,11 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 관련 학습 자료는 [업무 인계 비용을 계산하고 도입 범위 판단하기](../tracks/T6-product-transformation.md#study-t6-adoption)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 현재, 목표 프로세스의 병목과 역할 변경을 비교한다.
 
-**연습 목표 (L3 구현)**: 현재, 목표 프로세스의 병목과 역할 변경을 비교한다.
-
-**완성할 결과물**: 프로세스 지도와 전환 계획
+**결과물** 프로세스 지도와 전환 계획
 
 **관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
-
-</details>
-
-[세부 영역](#area-t6-3) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
 
 <a id="tech-adoption-change"></a>
 
@@ -5317,16 +4074,9 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 도입 실험과 이해관계자, 교육, 책임 계획을 수립한다.
 
-**연습 목표 (L3 구현)**: 도입 실험과 이해관계자, 교육, 책임 계획을 수립한다.
-
-**완성할 결과물**: adoption 계획과 검증 지표
-
-</details>
-
-[세부 영역](#area-t6-3) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
+**결과물** adoption 계획과 검증 지표
 
 <a id="tech-ai-economics"></a>
 
@@ -5342,18 +4092,11 @@ AI를 포함하도록 조직의 작업 흐름을 바꾼다.
 
 관련 학습 자료는 [업무 인계 비용을 계산하고 도입 범위 판단하기](../tracks/T6-product-transformation.md#study-t6-adoption)에서 볼 수 있다.
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 전체 비용과 편익, 민감도를 계산하고 ROI 가정을 검증한다.
 
-**연습 목표 (L3 구현)**: 전체 비용과 편익, 민감도를 계산하고 ROI 가정을 검증한다.
-
-**완성할 결과물**: 경제성 모델과 가정 근거
+**결과물** 경제성 모델과 가정 근거
 
 **관련 평가 기준**: [비용과 자원](../tracks/T3-systems-inference.md#engineering-q5)
-
-</details>
-
-[세부 영역](#area-t6-3) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
 
 <a id="tech-ai-native-org"></a>
 
@@ -5376,18 +4119,11 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 조직 운영 모델과 책임, 성과, 통제의 변화를 설계한다.
 
-**연습 목표 (L3 구현)**: 조직 운영 모델과 책임, 성과, 통제의 변화를 설계한다.
-
-**완성할 결과물**: 운영 모델과 검증 계획
+**결과물** 운영 모델과 검증 계획
 
 **관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
-
-</details>
-
-[세부 영역](#area-t6-3) / [분야의 전체 구성](#area-t6) / [전체 지도](../../README.md#fields)
 
 **다른 분야에서 함께 쓰는 기술**
 
@@ -5415,11 +4151,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 [전체 분야 목록](#categories) / [전체 지도](../../README.md#fields)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Control & Dynamics](#tech-control-dynamics) | 로봇 등 물리 시스템의 동역학과 제어를 모델링한다. |
+[Control & Dynamics](#tech-control-dynamics)
 
 <a id="tech-control-dynamics"></a>
 
@@ -5442,16 +4174,9 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 간단한 시스템의 상태 방정식과 제어기를 시뮬레이션한다.
 
-**연습 목표 (L3 구현)**: 간단한 시스템의 상태 방정식과 제어기를 시뮬레이션한다.
-
-**완성할 결과물**: 제어 시뮬레이션과 안정성 분석
-
-</details>
-
-[세부 영역](#area-d-robotics) / [분야의 전체 구성](#area-d-robotics) / [전체 지도](../../README.md#fields)
+**결과물** 제어 시뮬레이션과 안정성 분석
 
 <a id="area-d-healthcare"></a>
 
@@ -5461,11 +4186,7 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 [전체 분야 목록](#categories) / [전체 지도](../../README.md#fields)
 
-**기술 목록**
-
-| 기술 | 다루는 내용 |
-| --- | --- |
-| [Clinical Domain Reasoning](#tech-clinical-context) | 의료 적용의 임상 맥락과 작업상의 제약을 이해한다. |
+[Clinical Domain Reasoning](#tech-clinical-context)
 
 <a id="tech-clinical-context"></a>
 
@@ -5488,15 +4209,8 @@ AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 </details>
 
-<details>
-<summary>구현 연습과 확인할 결과</summary>
+**연습** 전문가와 함께 임상 워크플로와 오류 비용을 명세한다.
 
-**연습 목표 (L3 구현)**: 전문가와 함께 임상 워크플로와 오류 비용을 명세한다.
-
-**완성할 결과물**: 도메인 전문가 검토를 받은 작업 명세
-
-</details>
-
-[세부 영역](#area-d-healthcare) / [분야의 전체 구성](#area-d-healthcare) / [전체 지도](../../README.md#fields)
+**결과물** 도메인 전문가 검토를 받은 작업 명세
 
 [학습 로드맵으로 돌아가기](../../README.md)

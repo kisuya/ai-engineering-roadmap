@@ -1,17 +1,13 @@
 # AI Education Roadmap
 
-AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요한 기술을 한눈에 보고 공부할 수 있는 로드맵입니다.
+AI로 풀 문제를 정의하는 데서 시작해 데이터, 모델, 시스템, 앱을 만드는 기술과 그 결과를 평가하고 업무에 적용하는 방법을 살펴봅니다.
 
 [공통 역량과 기반](#foundations) / [전문 트랙](#tracks) / [도메인](#domains) / [모달리티](#modalities)
 
 <a id="learning-materials"></a>
-
 <a id="pathways"></a>
 
-- [역할별 과정](docs/pathways/README.md): 여러 트랙을 조합한 학습 흐름과 프로젝트
-- [주제별 설명과 실습](docs/topics/README.md): 개념과 예제, 실습과 확인 기준
-- [기술별 참고](docs/topics/TECHNOLOGY_CATALOG.md): 기술의 정의와 분류, 구현 선수지식과 참고 강의
-- [강의별 자료](docs/courses/README.md)에서 학기별 강의계획과 과제 원문을 볼 수 있습니다.
+[역할별 과정과 프로젝트](docs/pathways/README.md) / [주제별 설명과 실습](docs/topics/README.md)
 
 <a id="fields"></a>
 
@@ -25,7 +21,7 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 ![전문 트랙 사이의 자료와 기능 전달](docs/assets/track-connections.svg)
 
-화살표는 자료와 기능이 전달되는 방향입니다. 수강 순서나 필수 선수관계를 뜻하지 않습니다. 모델 API와 검색 자료를 쓰는 앱은 사전훈련 구현 없이도 만들 수 있습니다.
+각 트랙은 따로 공부할 수 있습니다. 화살표는 자료와 기능이 전달되는 방향입니다. 예를 들어 T4에서 문서 도우미를 만들 때 T1의 검색 결과와 T3의 추론 API를 함께 쓸 수 있습니다.
 
 <a id="parts"></a>
 
@@ -35,7 +31,7 @@ AI의 기초부터 모델과 시스템 개발, 실제 업무 적용까지 필요
 
 ### F 공통 역량과 기반
 
-F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반입니다.
+F0는 모든 분야에서 쓰는 공통 역량입니다. F1과 F2는 각각 모델의 원리와 소프트웨어 개발을 다루는 두 기반입니다.
 
 - [F0 AI 문제 해결과 판단](docs/foundations/F0-ai-problem-solving.md): 문제 정의, 근거 확인과 결과 검증
 - [F1 AI와 계산의 기반](docs/foundations/F1-ai-computational.md): 수학과 통계, 알고리즘과 모델 원리
@@ -56,7 +52,7 @@ F0는 전반에 쓰이는 공통 역량이며, F1과 F2는 동등한 두 기반�
 
 ### 도메인
 
-AI를 적용하는 업무와 산업, 연구 환경입니다. 각 분야에서 어떤 트랙의 기술을 쓰는지 살펴보고, 실제 업무를 본뜬 과제를 연습합니다.
+AI를 적용하는 업무와 산업, 연구 환경에 따라 실습을 모았습니다.
 
 - [Software Engineering](docs/domains/software-engineering.md) 모델 호출 오류와 잘못된 문서 인용을 테스트로 찾아 수정한다.
 - [Enterprise AI / AX](docs/domains/enterprise-ai.md) 승인과 예외 처리를 포함해 업무 시간이 얼마나 줄었는지 계산한다.
@@ -82,3 +78,7 @@ AI가 다루는 데이터의 유형과 표현 방식입니다. 같은 제조 검
 - [Multimodal](docs/modalities/multimodal.md) 이미지와 텍스트의 유사도에서 색이나 속성이 다른 오답을 찾는다.
 - [Graph / Knowledge](docs/modalities/graph.md) 개체 ID와 간선의 방향을 보존해 두 단계의 관계를 조회한다.
 - [Spatial / Embodied](docs/modalities/spatial.md) 카메라 좌표와 깊이로 3차원 점이 이미지에 나타나는 위치를 계산한다.
+
+## 참고 자료
+
+[기술별 정의와 구현 선수지식](docs/topics/TECHNOLOGY_CATALOG.md) / [강의별 실러버스와 과제 원문](docs/courses/README.md)

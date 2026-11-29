@@ -16,29 +16,12 @@ AI를 사용할지 결정하고 문제를 설명하며, 제안을 근거와 대�
 
 AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
-<a id="uc-literacy-mechanism"></a>
+| 연습할 일 | 남길 결과물 | 관련 기술 |
+| --- | --- | --- |
+| <a id="uc-literacy-mechanism"></a>**AI의 동작 설명**<br>데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다. | 작동 과정 그림과 한계 설명 | [LLM Fundamentals](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals), [Machine Learning Fundamentals](../topics/TECHNOLOGY_CATALOG.md#tech-machine-learning) |
+| <a id="uc-literacy-limits"></a>**출력의 한계 식별**<br>그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다. | 오류 및 미확인 항목 목록 | [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Fairness & Responsible AI](../topics/TECHNOLOGY_CATALOG.md#tech-fairness) |
+| <a id="uc-literacy-choice"></a>**AI 사용 선택**<br>같은 과업의 AI 사용과 직접 수행 방법을 비교하고 선택 이유를 설명한다. | 사용 여부와 대안 비교표 | [Human-AI Interaction](../topics/TECHNOLOGY_CATALOG.md#tech-human-ai-interaction) |
 
-**AI의 동작 설명**: 데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다.
-
-남길 결과물: 작동 과정 그림과 한계 설명.
-
-전문 기술로 이어가기: [LLM Fundamentals](../topics/TECHNOLOGY_CATALOG.md#tech-llm-fundamentals), [Machine Learning Fundamentals](../topics/TECHNOLOGY_CATALOG.md#tech-machine-learning)
-
-<a id="uc-literacy-limits"></a>
-
-**출력의 한계 식별**: 그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다.
-
-남길 결과물: 오류 및 미확인 항목 목록.
-
-전문 기술로 이어가기: [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Fairness & Responsible AI](../topics/TECHNOLOGY_CATALOG.md#tech-fairness)
-
-<a id="uc-literacy-choice"></a>
-
-**AI 사용 선택**: 같은 과업의 AI 사용과 직접 수행 방법을 비교하고 선택 이유를 설명한다.
-
-남길 결과물: 사용 여부와 대안 비교표.
-
-전문 기술로 이어가기: [Human-AI Interaction](../topics/TECHNOLOGY_CATALOG.md#tech-human-ai-interaction)
 
 <a id="area-f0-2"></a>
 
@@ -46,29 +29,12 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 문제와 증상을 구분하고 성공 기준과 제약조건을 정한다.
 
-<a id="uc-problem-need"></a>
+| 연습할 일 | 남길 결과물 | 관련 기술 |
+| --- | --- | --- |
+| <a id="uc-problem-need"></a>**문제와 증상 구분**<br>누구에게 어떤 불편이 있는지 기술하고 도구 선택 전에 해결할 문제를 한 문장으로 정의한다. | 사용자, 문제와 범위를 적은 문제 정의서 | [Problem Definition](../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition), [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements) |
+| <a id="uc-problem-constraints"></a>**제약조건 확인**<br>주어진 조건과 추가 확인이 필요한 조건을 나누고 대안의 실행 가능성을 검사한다. | 출처가 연결된 제약조건 표 | [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements), [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec) |
+| <a id="uc-problem-success"></a>**검증 가능한 성공 기준**<br>좋아 보인다는 표현을 관찰 가능한 결과와 검사 방법으로 바꾸고 우선순위를 정한다. | 성공 기준과 통과 및 실패 예시 | [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec), [Product Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation) |
 
-**문제와 증상 구분**: 누구에게 어떤 불편이 있는지 기술하고 도구 선택 전에 해결할 문제를 한 문장으로 정의한다.
-
-남길 결과물: 사용자, 문제와 범위를 적은 문제 정의서.
-
-전문 기술로 이어가기: [Problem Definition](../topics/TECHNOLOGY_CATALOG.md#tech-problem-definition), [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements)
-
-<a id="uc-problem-constraints"></a>
-
-**제약조건 확인**: 주어진 조건과 추가 확인이 필요한 조건을 나누고 대안의 실행 가능성을 검사한다.
-
-남길 결과물: 출처가 연결된 제약조건 표.
-
-전문 기술로 이어가기: [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements), [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec)
-
-<a id="uc-problem-success"></a>
-
-**검증 가능한 성공 기준**: 좋아 보인다는 표현을 관찰 가능한 결과와 검사 방법으로 바꾸고 우선순위를 정한다.
-
-남길 결과물: 성공 기준과 통과 및 실패 예시.
-
-전문 기술로 이어가기: [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec), [Product Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-product-evaluation)
 
 <a id="area-f0-3"></a>
 
@@ -76,29 +42,12 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 맥락과 역할을 정해 AI와 협업하고 제안을 비교하며 개선한다.
 
-<a id="uc-collab-context"></a>
+| 연습할 일 | 남길 결과물 | 관련 기술 |
+| --- | --- | --- |
+| <a id="uc-collab-context"></a>**맥락과 역할 전달**<br>목표, 자료, 제약, 원하는 출력과 사람이 결정할 부분을 AI에 전달할 지시문으로 작성한다. | 맥락과 역할을 포함한 협업 계획 | [Prompt & Context Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-prompt-context), [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use) |
+| <a id="uc-collab-compare"></a>**대안 비교와 수정**<br>두 제안을 같은 기준으로 비교하고 근거가 부족한 제안을 수정하거나 거절한다. | 대안 비교표와 수정 이력 | [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis), [Human-AI Interaction](../topics/TECHNOLOGY_CATALOG.md#tech-human-ai-interaction) |
+| <a id="uc-collab-delegate"></a>**위임과 중단 경계**<br>AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다. | 위임 범위와 중단 조건 | [Human-in-the-Loop Systems](../topics/TECHNOLOGY_CATALOG.md#tech-human-in-loop), [Workflow & Business Process Redesign](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign) |
 
-**맥락과 역할 전달**: 목표, 자료, 제약, 원하는 출력과 사람이 결정할 부분을 AI에 전달할 지시문으로 작성한다.
-
-남길 결과물: 맥락과 역할을 포함한 협업 계획.
-
-전문 기술로 이어가기: [Prompt & Context Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-prompt-context), [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use)
-
-<a id="uc-collab-compare"></a>
-
-**대안 비교와 수정**: 두 제안을 같은 기준으로 비교하고 근거가 부족한 제안을 수정하거나 거절한다.
-
-남길 결과물: 대안 비교표와 수정 이력.
-
-전문 기술로 이어가기: [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis), [Human-AI Interaction](../topics/TECHNOLOGY_CATALOG.md#tech-human-ai-interaction)
-
-<a id="uc-collab-delegate"></a>
-
-**위임과 중단 경계**: AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다.
-
-남길 결과물: 위임 범위와 중단 조건.
-
-전문 기술로 이어가기: [Human-in-the-Loop Systems](../topics/TECHNOLOGY_CATALOG.md#tech-human-in-loop), [Workflow & Business Process Redesign](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign)
 
 <a id="area-f0-4"></a>
 
@@ -106,29 +55,12 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 주장을 근거와 대조하고 오류와 불확실성을 확인해 판단한다.
 
-<a id="uc-verify-claims"></a>
+| 연습할 일 | 남길 결과물 | 관련 기술 |
+| --- | --- | --- |
+| <a id="uc-verify-claims"></a>**주장 분해와 오류 발견**<br>응답의 사실, 계산, 추론과 제안을 분리하고 제공된 자료와 대조해 오류를 찾는다. | 주장별 판정과 계산 기록 | [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing), [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis) |
+| <a id="uc-verify-evidence"></a>**근거 확인**<br>주장과 출처의 위치를 연결하고 자료가 입증하지 못하는 범위를 명시한다. | 출처 ID와 위치가 있는 검증표 | [Data Lineage & Provenance](../topics/TECHNOLOGY_CATALOG.md#tech-data-lineage), [Measurement Validity](../topics/TECHNOLOGY_CATALOG.md#tech-measurement-validity) |
+| <a id="uc-verify-decision"></a>**판단과 재검사**<br>근거와 불확실성을 바탕으로 채택, 수정, 보류를 결정하고 바뀐 조건에서 다시 검사한다. | 판단 이유와 재검사 결과 | [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Continuous Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-continuous-evaluation) |
 
-**주장 분해와 오류 발견**: 응답의 사실, 계산, 추론과 제안을 분리하고 제공된 자료와 대조해 오류를 찾는다.
-
-남길 결과물: 주장별 판정과 계산 기록.
-
-전문 기술로 이어가기: [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing), [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis)
-
-<a id="uc-verify-evidence"></a>
-
-**근거 확인**: 주장과 출처의 위치를 연결하고 자료가 입증하지 못하는 범위를 명시한다.
-
-남길 결과물: 출처 ID와 위치가 있는 검증표.
-
-전문 기술로 이어가기: [Data Lineage & Provenance](../topics/TECHNOLOGY_CATALOG.md#tech-data-lineage), [Measurement Validity](../topics/TECHNOLOGY_CATALOG.md#tech-measurement-validity)
-
-<a id="uc-verify-decision"></a>
-
-**판단과 재검사**: 근거와 불확실성을 바탕으로 채택, 수정, 보류를 결정하고 바뀐 조건에서 다시 검사한다.
-
-남길 결과물: 판단 이유와 재검사 결과.
-
-전문 기술로 이어가기: [Model Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Continuous Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-continuous-evaluation)
 
 <a id="area-f0-5"></a>
 
@@ -136,29 +68,12 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 입력과 처리, 출력과 의존관계, 실패 조건을 설명한다.
 
-<a id="uc-system-flow"></a>
+| 연습할 일 | 남길 결과물 | 관련 기술 |
+| --- | --- | --- |
+| <a id="uc-system-flow"></a>**구성요소와 정보 흐름**<br>문제를 입력, 처리, 출력으로 나누고 구성요소 사이의 의존관계를 표현한다. | 정보 흐름도 | [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture), [Workflow Orchestration](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-orchestration) |
+| <a id="uc-system-failure"></a>**예외와 실패 조건**<br>누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다. | 예외 사례와 대응표 | [Agent State](../topics/TECHNOLOGY_CATALOG.md#tech-agent-state), [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing) |
+| <a id="uc-system-boundary"></a>**해결책 경계와 개선**<br>해결책이 책임질 범위와 다른 사람 또는 시스템에 맡길 부분을 구분해 수정한다. | 책임 경계와 개선안 | [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture), [Workflow & Business Process Redesign](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign) |
 
-**구성요소와 정보 흐름**: 문제를 입력, 처리, 출력으로 나누고 구성요소 사이의 의존관계를 표현한다.
-
-남길 결과물: 정보 흐름도.
-
-전문 기술로 이어가기: [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture), [Workflow Orchestration](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-orchestration)
-
-<a id="uc-system-failure"></a>
-
-**예외와 실패 조건**: 누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다.
-
-남길 결과물: 예외 사례와 대응표.
-
-전문 기술로 이어가기: [Agent State](../topics/TECHNOLOGY_CATALOG.md#tech-agent-state), [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing)
-
-<a id="uc-system-boundary"></a>
-
-**해결책 경계와 개선**: 해결책이 책임질 범위와 다른 사람 또는 시스템에 맡길 부분을 구분해 수정한다.
-
-남길 결과물: 책임 경계와 개선안.
-
-전문 기술로 이어가기: [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture), [Workflow & Business Process Redesign](../topics/TECHNOLOGY_CATALOG.md#tech-workflow-redesign)
 
 <a id="area-f0-6"></a>
 
@@ -166,29 +81,12 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 AI 사용 여부와 정보 제공 범위를 결정하고 결과의 책임을 맡는다.
 
-<a id="uc-responsibility-data"></a>
+| 연습할 일 | 남길 결과물 | 관련 기술 |
+| --- | --- | --- |
+| <a id="uc-responsibility-data"></a>**정보와 권한 경계**<br>공개 자료와 개인정보 또는 비공개 자료를 구분하고 입력 전 삭제, 대체 또는 보류를 결정한다. | 정보 분류와 제공 범위 | [Privacy Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-privacy), [Authentication & OAuth Integration](../topics/TECHNOLOGY_CATALOG.md#tech-oauth-identity) |
+| <a id="uc-responsibility-decide"></a>**사용 공개와 판단 책임**<br>AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다. | AI 사용 내역과 책임 메모 | [Human-in-the-Loop Systems](../topics/TECHNOLOGY_CATALOG.md#tech-human-in-loop), [Fairness & Responsible AI](../topics/TECHNOLOGY_CATALOG.md#tech-fairness) |
+| <a id="uc-responsibility-impact"></a>**영향과 직접 판단**<br>영향을 받는 사람과 불이익 가능성을 검토하고 AI 없이 직접 판단하거나 전문가에게 넘길 상황을 구분한다. | 영향 검토와 사람에게 넘길 조건 | [AI Safety & Alignment Assurance](../topics/TECHNOLOGY_CATALOG.md#tech-safety), [Human Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-human-evaluation) |
 
-**정보와 권한 경계**: 공개 자료와 개인정보 또는 비공개 자료를 구분하고 입력 전 삭제, 대체 또는 보류를 결정한다.
-
-남길 결과물: 정보 분류와 제공 범위.
-
-전문 기술로 이어가기: [Privacy Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-privacy), [Authentication & OAuth Integration](../topics/TECHNOLOGY_CATALOG.md#tech-oauth-identity)
-
-<a id="uc-responsibility-decide"></a>
-
-**사용 공개와 판단 책임**: AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다.
-
-남길 결과물: AI 사용 내역과 책임 메모.
-
-전문 기술로 이어가기: [Human-in-the-Loop Systems](../topics/TECHNOLOGY_CATALOG.md#tech-human-in-loop), [Fairness & Responsible AI](../topics/TECHNOLOGY_CATALOG.md#tech-fairness)
-
-<a id="uc-responsibility-impact"></a>
-
-**영향과 직접 판단**: 영향을 받는 사람과 불이익 가능성을 검토하고 AI 없이 직접 판단하거나 전문가에게 넘길 상황을 구분한다.
-
-남길 결과물: 영향 검토와 사람에게 넘길 조건.
-
-전문 기술로 이어가기: [AI Safety & Alignment Assurance](../topics/TECHNOLOGY_CATALOG.md#tech-safety), [Human Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-human-evaluation)
 
 ## 성취 수준과 학습자별 경로
 

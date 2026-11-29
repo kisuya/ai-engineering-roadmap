@@ -14,17 +14,6 @@
 
 ## 여섯 단계의 흐름
 
-```mermaid
-flowchart LR
-  M1["1단계: 개발과 계산 기반 점검"]
-  M2["2단계: 모델 API와 문맥 계약"]
-  M3["3단계: 검색과 상태, memory"]
-  M4["4단계: 도구와 harness, 사람의 개입"]
-  M5["5단계: 평가와 운영 품질"]
-  M6["6단계: Enterprise knowledge agent capstone"]
-  M1 --> M2 --> M3 --> M4 --> M5 --> M6
-```
-
 | 모듈 | 목표 |
 | --- | --- |
 | [1. 개발과 계산 기반 점검](#module-agent-entry) | 작은 코드베이스를 실행해 수정하고 검사한다. 모델이 만든 변경도 코드와 검사 결과로 검증한다. |
@@ -39,8 +28,6 @@ flowchart LR
 ## 1. 개발과 계산 기반 점검
 
 작은 코드베이스를 실행해 수정하고 검사한다. 모델이 만든 변경도 코드와 검사 결과로 검증한다.
-
-**목표 깊이**: Programming & Python L2; Version Control & Collaboration L2; Software Architecture & Design L2; LLM Fundamentals L2; Testing & Verification L2.
 
 ### 선수역량과 준비
 
@@ -111,8 +98,6 @@ Steps 3–7: 세 결함의 재현, 보고, 수정 후 검사와 수동 재확인
 ## 2. 모델 API와 문맥 계약
 
 모델 호출 기능을 만들고 입출력 계약과 실패 처리를 검사한다. 평가 질문은 처음부터 고정한다.
-
-**목표 깊이**: LLM API Integration L3; Prompt & Context Engineering L3; Structured Output L3.
 
 ### 선수역량과 준비
 
@@ -189,8 +174,6 @@ v26.0.0의 prompting baseline과 비교 실험의 출발점을 참고한다.
 
 문서 검색 결과를 근거로 답하는 앱을 만든다. 대화의 실행 상태와 장기 memory를 구분해 관리한다.
 
-**목표 깊이**: Information Retrieval L3; Retrieval-Augmented Generation L3; Agent State L3; Agent Memory L3.
-
 ### 선수역량과 준비
 
 앞선 단계: [모델 API와 문맥 계약](#module-agent-app).
@@ -265,8 +248,6 @@ Problems 5–7 및 11–12: 실행 transcript와 remember/recall, 세션 분리,
 ## 4. 도구와 harness, 사람의 개입
 
 도구 호출과 실행 루프를 직접 구현한다. 사람이 행동을 승인하거나 거절하고 실행을 중단할 수 있게 한다.
-
-**목표 깊이**: Tool Use & Function Calling L3; Model Context Protocol Integration L3; Agent Harness L3; Human-in-the-Loop Systems L3.
 
 ### 선수역량과 준비
 
@@ -353,8 +334,6 @@ Parts I–II, IV: 조합 가능한 도구, 구조화된 오류, 쓰기 제동 �
 ## 5. 평가와 운영 품질
 
 평가 결과의 신뢰성을 점검한다. 인증과 회귀 검사, 비용 측정을 연결해 운영 여부를 판단할 근거를 만든다.
-
-**목표 깊이**: Agent Evaluation L3; LLM-as-a-Judge L3; Error Analysis L3; Authentication & OAuth Integration L3; Continuous Evaluation L3.
 
 ### 선수역량과 준비
 
@@ -443,8 +422,6 @@ Sections 2–4: 주장, 근거, confidence와 여러 평가 차원을 구분하�
 ## 6. Enterprise knowledge agent capstone
 
 기업 지식 도우미를 통합하고 실패를 재현한다. 평가 결과를 바탕으로 출시 여부와 남은 한계를 설명한다.
-
-**목표 깊이**: Agent Harness L3; Agent Evaluation L3; Product Evaluation L3.
 
 ### 선수역량과 준비
 

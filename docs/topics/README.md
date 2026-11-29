@@ -19,7 +19,7 @@
 | [T5 Evaluation & Trust](#content-area-t5) | [평가 목적, Benchmark와 측정 타당성](#content-validity), [평가 결과의 예측 모델](#content-predictive-measurement), [모델 평가, LLM Judge와 사람의 판정](#content-judging), [에이전트 평가와 실패 분석](#content-agent-evaluation), [신뢰도, 분포 변화와 지속 평가](#content-reliability), [보안 평가, Prompt Injection과 개인정보](#content-security), [모델 행동의 해석과 사회적 영향](#content-impact-review) |
 | [T6 AI Product & Transformation](#content-area-t6) | [문제 발견과 사용자 조사](#content-discovery), [프로토타입, 제품 효과와 출시 판단](#content-product), [업무 도입, 승인과 비용](#content-workflow-adoption) |
 
-[강의별 참고 자료](#stanford-placement)에서도 주제를 찾을 수 있다. 참고 자료의 L1~L4는 원 강의가 다루는 수준이며 필수와 선택도 그 강의를 기준으로 표시했다. 우리 과정의 준비 사항과 실습 범위는 각 모듈에서 확인한다.
+[강의별 자료](../courses/README.md)에서는 같은 학기의 강의와 과제를 함께 볼 수 있다. L1~L4와 필수 및 선택 표시는 원 강의를 기준으로 한다.
 
 <a id="content-area-f1"></a>
 
@@ -38,14 +38,7 @@
 - 손실과 파라미터 갱신의 관계를 설명한다.
 - 오류와 과적합을 구분해 실험을 수정한다.
 
-**다루는 기술**: [Multivariable Calculus](TECHNOLOGY_CATALOG.md#tech-calculus), [Information Theory](TECHNOLOGY_CATALOG.md#tech-information-theory), [Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks), [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks) | [Linear Algebra](TECHNOLOGY_CATALOG.md#tech-linear-algebra) (L2 원리 설명) |
-| [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) | [Machine Learning Fundamentals](TECHNOLOGY_CATALOG.md#tech-machine-learning) (L2 원리 설명) |
+**기술과 구현 선수지식** [Multivariable Calculus](TECHNOLOGY_CATALOG.md#tech-calculus), [Information Theory](TECHNOLOGY_CATALOG.md#tech-information-theory), [Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks), [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning)
 
 #### 핵심 설명
 
@@ -102,10 +95,8 @@
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks)<br>원 강의: L3 구현 요구, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning)<br>원 강의: L3 구현 요구, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Multivariable Calculus](TECHNOLOGY_CATALOG.md#tech-calculus)<br>원 강의: L2 원리 설명, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Information Theory](TECHNOLOGY_CATALOG.md#tech-information-theory)<br>원 강의: L2 원리 설명, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
+| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks), [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning)<br>원 강의: L3 구현 요구, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
+| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Multivariable Calculus](TECHNOLOGY_CATALOG.md#tech-calculus), [Information Theory](TECHNOLOGY_CATALOG.md#tech-information-theory)<br>원 강의: L2 원리 설명, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
 
 </details>
 
@@ -124,13 +115,7 @@
 - 입력에서 토큰 생성까지의 과정을 설명한다.
 - 문맥 변경과 파라미터 훈련을 구분한다.
 
-**다루는 기술**: [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals) | [Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks) (L2 원리 설명) |
+**기술과 구현 선수지식** [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals)
 
 #### 핵심 설명
 
@@ -287,16 +272,7 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 - 작업에 필요한 저장소 문맥과 제약을 구성한다.
 - 반복 절차를 재사용 가능한 지시와 검사로 정리한다.
 
-**다루는 기술**: [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture), [AI-Native Development](TECHNOLOGY_CATALOG.md#tech-ai-native-workflow), [Reusable Agent Skills](TECHNOLOGY_CATALOG.md#tech-agent-skills), [Agent-Assisted Coding](TECHNOLOGY_CATALOG.md#tech-coding-agent-use), [Development Context & Repository Readiness](TECHNOLOGY_CATALOG.md#tech-agent-context-dev), [Software Factory & Engineering Loops](TECHNOLOGY_CATALOG.md#tech-engineering-loops)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명) |
-| [Agent-Assisted Coding](TECHNOLOGY_CATALOG.md#tech-coding-agent-use) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명), [Version Control & Collaboration](TECHNOLOGY_CATALOG.md#tech-version-control) (L2 원리 설명) |
-| [Development Context & Repository Readiness](TECHNOLOGY_CATALOG.md#tech-agent-context-dev) | [Version Control & Collaboration](TECHNOLOGY_CATALOG.md#tech-version-control) (L2 원리 설명) |
-| [Software Factory & Engineering Loops](TECHNOLOGY_CATALOG.md#tech-engineering-loops) | [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) (L2 원리 설명), [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing) (L2 원리 설명) |
+**기술과 구현 선수지식** [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture), [AI-Native Development](TECHNOLOGY_CATALOG.md#tech-ai-native-workflow), [Reusable Agent Skills](TECHNOLOGY_CATALOG.md#tech-agent-skills), [Agent-Assisted Coding](TECHNOLOGY_CATALOG.md#tech-coding-agent-use), [Development Context & Repository Readiness](TECHNOLOGY_CATALOG.md#tech-agent-context-dev), [Software Factory & Engineering Loops](TECHNOLOGY_CATALOG.md#tech-engineering-loops)
 
 #### 핵심 설명
 
@@ -386,15 +362,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 - 결함을 재현하고 수정 결과를 검사한다.
 - 상태 보존과 접근 제어, 배포 환경의 차이를 검토한다.
 
-**다루는 기술**: [State, Storage & Transactions](TECHNOLOGY_CATALOG.md#tech-state-storage), [Authentication & OAuth Integration](TECHNOLOGY_CATALOG.md#tech-oauth-identity), [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing), [Static Analysis & Secure Coding](TECHNOLOGY_CATALOG.md#tech-static-analysis), [Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [State, Storage & Transactions](TECHNOLOGY_CATALOG.md#tech-state-storage) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명) |
-| [Authentication & OAuth Integration](TECHNOLOGY_CATALOG.md#tech-oauth-identity) | [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture) (L2 원리 설명) |
-| [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명) |
+**기술과 구현 선수지식** [State, Storage & Transactions](TECHNOLOGY_CATALOG.md#tech-state-storage), [Authentication & OAuth Integration](TECHNOLOGY_CATALOG.md#tech-oauth-identity), [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing), [Static Analysis & Secure Coding](TECHNOLOGY_CATALOG.md#tech-static-analysis), [Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations)
 
 #### 핵심 설명
 
@@ -464,8 +432,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 | --- | --- |
 | [CS 146S 2026 가을](../courses/README.md#offering-stanford-cs146s-2026-autumn)<br>[Authentication & OAuth Integration](TECHNOLOGY_CATALOG.md#tech-oauth-identity)<br>원 강의: L3 구현 요구, 필수 | [Parts I–IV](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md) |
 | [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing)<br>원 강의: L3 구현 요구, 필수 | [Steps 3–7](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a3/) |
-| [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations)<br>원 강의: L3 구현 요구, 필수 | [A8 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)<br>[A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) |
-| [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[Static Analysis & Secure Coding](TECHNOLOGY_CATALOG.md#tech-static-analysis)<br>원 강의: L3 구현 요구, 필수 | [A8 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)<br>[A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) |
+| [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[Release & Delivery Operations](TECHNOLOGY_CATALOG.md#tech-delivery-operations), [Static Analysis & Secure Coding](TECHNOLOGY_CATALOG.md#tech-static-analysis)<br>원 강의: L3 구현 요구, 필수 | [A8 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)<br>[A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) |
 | [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[State, Storage & Transactions](TECHNOLOGY_CATALOG.md#tech-state-storage)<br>원 강의: L3 구현 요구, 필수 | [A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) |
 | [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[Authentication & OAuth Integration](TECHNOLOGY_CATALOG.md#tech-oauth-identity)<br>원 강의: L2 원리 설명, 필수 | [A10 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/) |
 
@@ -490,15 +457,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 - 수집과 변환, 선택 과정을 재현 가능하게 연결한다.
 - 중복과 데이터 분할의 누출을 검사한다.
 
-**다루는 기술**: [Data Collection & Processing](TECHNOLOGY_CATALOG.md#tech-data-collection), [Data Curation & Filtering](TECHNOLOGY_CATALOG.md#tech-data-curation), [Deduplication](TECHNOLOGY_CATALOG.md#tech-deduplication), [Data Engineering & Pipelines](TECHNOLOGY_CATALOG.md#tech-data-pipelines)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Data Curation & Filtering](TECHNOLOGY_CATALOG.md#tech-data-curation) | [Data Quality](TECHNOLOGY_CATALOG.md#tech-data-quality) (L2 원리 설명) |
-| [Deduplication](TECHNOLOGY_CATALOG.md#tech-deduplication) | [Algorithms & Data Structures](TECHNOLOGY_CATALOG.md#tech-algorithms) (L2 원리 설명) |
-| [Data Engineering & Pipelines](TECHNOLOGY_CATALOG.md#tech-data-pipelines) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명) |
+**기술과 구현 선수지식** [Data Collection & Processing](TECHNOLOGY_CATALOG.md#tech-data-collection), [Data Curation & Filtering](TECHNOLOGY_CATALOG.md#tech-data-curation), [Deduplication](TECHNOLOGY_CATALOG.md#tech-deduplication), [Data Engineering & Pipelines](TECHNOLOGY_CATALOG.md#tech-data-pipelines)
 
 #### 핵심 설명
 
@@ -566,10 +525,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Data Collection & Processing](TECHNOLOGY_CATALOG.md#tech-data-collection)<br>원 강의: L3 구현 요구, 필수 | [Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Data Curation & Filtering](TECHNOLOGY_CATALOG.md#tech-data-curation)<br>원 강의: L3 구현 요구, 필수 | [Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Deduplication](TECHNOLOGY_CATALOG.md#tech-deduplication)<br>원 강의: L3 구현 요구, 필수 | [Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Data Engineering & Pipelines](TECHNOLOGY_CATALOG.md#tech-data-pipelines)<br>원 강의: L3 구현 요구, 필수 | [Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) |
+| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Data Collection & Processing](TECHNOLOGY_CATALOG.md#tech-data-collection), [Data Curation & Filtering](TECHNOLOGY_CATALOG.md#tech-data-curation), [Deduplication](TECHNOLOGY_CATALOG.md#tech-deduplication), [Data Engineering & Pipelines](TECHNOLOGY_CATALOG.md#tech-data-pipelines)<br>원 강의: L3 구현 요구, 필수 | [Assignment 4 v26.0.1, overview, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf) |
 
 </details>
 
@@ -588,13 +544,7 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 - 인덱스 기반 검색과 순위화를 구현한다.
 - 검색 실패와 생성 실패를 따로 분석한다.
 
-**다루는 기술**: [Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval), [Search Ranking & Reranking](TECHNOLOGY_CATALOG.md#tech-ranking)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval) | [Algorithms & Data Structures](TECHNOLOGY_CATALOG.md#tech-algorithms) (L2 원리 설명) |
+**기술과 구현 선수지식** [Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval), [Search Ranking & Reranking](TECHNOLOGY_CATALOG.md#tech-ranking)
 
 #### 핵심 설명
 
@@ -650,8 +600,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Search Ranking & Reranking](TECHNOLOGY_CATALOG.md#tech-ranking)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
+| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval), [Search Ranking & Reranking](TECHNOLOGY_CATALOG.md#tech-ranking)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 
 </details>
 
@@ -670,13 +619,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 - 문서와 구조 지식의 차이를 설명한다.
 - 질의에 필요한 관계와 출처를 표현한다.
 
-**다루는 기술**: [Knowledge Graphs](TECHNOLOGY_CATALOG.md#tech-knowledge-graphs)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Knowledge Graphs](TECHNOLOGY_CATALOG.md#tech-knowledge-graphs) | [Knowledge Representation](TECHNOLOGY_CATALOG.md#tech-knowledge-representation) (L2 원리 설명), [Data Storage & Modeling](TECHNOLOGY_CATALOG.md#tech-data-storage) (L2 원리 설명) |
+**기술과 구현 선수지식** [Knowledge Graphs](TECHNOLOGY_CATALOG.md#tech-knowledge-graphs)
 
 #### 핵심 설명
 
@@ -755,14 +698,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 - 토큰화의 훈련과 인코딩 및 디코딩을 구분한다.
 - 임베딩의 용도와 유사도 해석의 한계를 설명한다.
 
-**다루는 기술**: [Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization), [Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명), [Algorithms & Data Structures](TECHNOLOGY_CATALOG.md#tech-algorithms) (L2 원리 설명) |
-| [Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings) | [Linear Algebra](TECHNOLOGY_CATALOG.md#tech-linear-algebra) (L2 원리 설명) |
+**기술과 구현 선수지식** [Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization), [Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings)
 
 #### 핵심 설명
 
@@ -837,8 +773,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 | --- | --- |
 | [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization)<br>원 강의: L3 구현 요구, 필수 | [Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) |
 | [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings)<br>원 강의: L3 구현 요구, 필수 | [ZIP student/exploring_word_vectors.ipynb, Parts 1–2](https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 1, PDF 24, 33, 56, 61, 66, 75쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 1, PDF 24, 33, 56, 61, 66, 75쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf) |
+| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization), [Embeddings](TECHNOLOGY_CATALOG.md#tech-embeddings)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 1, PDF 24, 33, 56, 61, 66, 75쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf) |
 
 </details>
 
@@ -858,13 +793,7 @@ Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으�
 - Attention과 마스킹의 역할을 설명한다.
 - 구현에서 요구되는 계산과 구조 소개를 구분한다.
 
-**다루는 기술**: [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers), [Neural Architectures & Mixture of Experts](TECHNOLOGY_CATALOG.md#tech-model-architectures)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) | [Neural Networks & Backpropagation](TECHNOLOGY_CATALOG.md#tech-neural-networks) (L2 원리 설명), [Linear Algebra](TECHNOLOGY_CATALOG.md#tech-linear-algebra) (L2 원리 설명) |
+**기술과 구현 선수지식** [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers), [Neural Architectures & Mixture of Experts](TECHNOLOGY_CATALOG.md#tech-model-architectures)
 
 #### 핵심 설명
 
@@ -967,14 +896,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 - 훈련 목적과 데이터 분할, 파라미터 갱신을 연결한다.
 - 최적화 설정의 영향을 같은 조건에서 비교한다.
 
-**다루는 기술**: [Pretraining](TECHNOLOGY_CATALOG.md#tech-pretraining), [Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Pretraining](TECHNOLOGY_CATALOG.md#tech-pretraining) | [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) (L2 원리 설명), [Data Engineering & Pipelines](TECHNOLOGY_CATALOG.md#tech-data-pipelines) (L2 원리 설명), [Tokenization](TECHNOLOGY_CATALOG.md#tech-tokenization) (L2 원리 설명) |
-| [Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization) | [Optimization](TECHNOLOGY_CATALOG.md#tech-optimization) (L2 원리 설명), [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명) |
+**기술과 구현 선수지식** [Pretraining](TECHNOLOGY_CATALOG.md#tech-pretraining), [Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization)
 
 #### 핵심 설명
 
@@ -1046,8 +968,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization)<br>원 강의: L3 구현 요구, 필수 | [Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Pretraining](TECHNOLOGY_CATALOG.md#tech-pretraining)<br>원 강의: L3 구현 요구, 필수 | [Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) |
+| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization), [Pretraining](TECHNOLOGY_CATALOG.md#tech-pretraining)<br>원 강의: L3 구현 요구, 필수 | [Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Pretraining](TECHNOLOGY_CATALOG.md#tech-pretraining)<br>원 강의: L2 원리 설명, 필수 | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) |
 | [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization)<br>원 강의: L2 원리 설명, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
 | [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Training Optimization](TECHNOLOGY_CATALOG.md#tech-training-optimization)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) |
@@ -1069,13 +990,7 @@ Mixture of Experts 등 구조 선택은 연산과 용량, 실행 방식에 영�
 - 자원 조건을 명시한 비교 실험을 설계한다.
 - 관측 범위 밖의 추정에 어떤 가정이 필요한지 설명한다.
 
-**다루는 기술**: [Scaling Laws](TECHNOLOGY_CATALOG.md#tech-scaling-laws)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Scaling Laws](TECHNOLOGY_CATALOG.md#tech-scaling-laws) | [Statistics & Inference](TECHNOLOGY_CATALOG.md#tech-statistics) (L2 원리 설명) |
+**기술과 구현 선수지식** [Scaling Laws](TECHNOLOGY_CATALOG.md#tech-scaling-laws)
 
 #### 핵심 설명
 
@@ -1160,14 +1075,7 @@ Scaling Law는 정해진 조건에서 관측한 경향을 모델링한다. 작�
 - SFT의 데이터와 목적을 설명한다.
 - PEFT와 LoRA의 분류 및 적용 범위를 구분한다.
 
-**다루는 기술**: [Fine-Tuning & Model Adaptation](TECHNOLOGY_CATALOG.md#tech-finetuning), [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft), [Parameter-Efficient Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-peft), [LoRA](TECHNOLOGY_CATALOG.md#tech-lora)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft) | [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명), [Data Curation & Filtering](TECHNOLOGY_CATALOG.md#tech-data-curation) (L2 원리 설명) |
-| [LoRA](TECHNOLOGY_CATALOG.md#tech-lora) | [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명), [Linear Algebra](TECHNOLOGY_CATALOG.md#tech-linear-algebra) (L2 원리 설명) |
+**기술과 구현 선수지식** [Fine-Tuning & Model Adaptation](TECHNOLOGY_CATALOG.md#tech-finetuning), [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft), [Parameter-Efficient Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-peft), [LoRA](TECHNOLOGY_CATALOG.md#tech-lora)
 
 #### 핵심 설명
 
@@ -1240,15 +1148,10 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft)<br>원 강의: L2 원리 설명, 필수 | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[LoRA](TECHNOLOGY_CATALOG.md#tech-lora)<br>원 강의: L2 원리 설명, 필수 | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Parameter-Efficient Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-peft)<br>원 강의: L2 원리 설명, 필수 | [Lecture 9: PEFT, low-rank composition, PDF 23, 44, 46, 47, 49, 50쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf) |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[LoRA](TECHNOLOGY_CATALOG.md#tech-lora)<br>원 강의: L2 원리 설명, 필수 | [Lecture 9: PEFT, low-rank composition, PDF 23, 44, 46, 47, 49, 50쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Fine-Tuning & Model Adaptation](TECHNOLOGY_CATALOG.md#tech-finetuning)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Fine-Tuning & Model Adaptation](TECHNOLOGY_CATALOG.md#tech-finetuning)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[LoRA](TECHNOLOGY_CATALOG.md#tech-lora)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) |
+| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft), [LoRA](TECHNOLOGY_CATALOG.md#tech-lora)<br>원 강의: L2 원리 설명, 필수 | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) |
+| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Parameter-Efficient Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-peft), [LoRA](TECHNOLOGY_CATALOG.md#tech-lora)<br>원 강의: L2 원리 설명, 필수 | [Lecture 9: PEFT, low-rank composition, PDF 23, 44, 46, 47, 49, 50쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf) |
+| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft), [Fine-Tuning & Model Adaptation](TECHNOLOGY_CATALOG.md#tech-finetuning)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
+| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Fine-Tuning & Model Adaptation](TECHNOLOGY_CATALOG.md#tech-finetuning), [Supervised Fine-Tuning](TECHNOLOGY_CATALOG.md#tech-sft), [LoRA](TECHNOLOGY_CATALOG.md#tech-lora)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) |
 
 </details>
 
@@ -1267,14 +1170,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 - 선호 데이터와 보상 모델의 역할을 구분한다.
 - RLHF와 DPO의 비교 조건과 검증 한계를 설명한다.
 
-**다루는 기술**: [RLHF](TECHNOLOGY_CATALOG.md#tech-rlhf), [Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo), [Model Alignment](TECHNOLOGY_CATALOG.md#tech-model-alignment)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [RLHF](TECHNOLOGY_CATALOG.md#tech-rlhf) | [Reinforcement Learning](TECHNOLOGY_CATALOG.md#tech-reinforcement-learning) (L2 원리 설명), [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명) |
-| [Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo) | [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명), [Probability](TECHNOLOGY_CATALOG.md#tech-probability) (L2 원리 설명) |
+**기술과 구현 선수지식** [RLHF](TECHNOLOGY_CATALOG.md#tech-rlhf), [Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo), [Model Alignment](TECHNOLOGY_CATALOG.md#tech-model-alignment)
 
 #### 핵심 설명
 
@@ -1346,10 +1242,8 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[RLHF](TECHNOLOGY_CATALOG.md#tech-rlhf)<br>원 강의: L2 원리 설명, 필수 | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo)<br>원 강의: L2 원리 설명, 필수 | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Model Alignment](TECHNOLOGY_CATALOG.md#tech-model-alignment)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
+| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[RLHF](TECHNOLOGY_CATALOG.md#tech-rlhf), [Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo)<br>원 강의: L2 원리 설명, 필수 | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) |
+| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Direct Preference Optimization](TECHNOLOGY_CATALOG.md#tech-dpo), [Model Alignment](TECHNOLOGY_CATALOG.md#tech-model-alignment)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
 
 </details>
 
@@ -1368,13 +1262,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 - 보상 계산과 정책 갱신의 역할을 구분한다.
 - 목표와 보상 함수가 어긋나는 사례를 설명한다.
 
-**다루는 기술**: [Reasoning RL & GRPO](TECHNOLOGY_CATALOG.md#tech-rlvr)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Reasoning RL & GRPO](TECHNOLOGY_CATALOG.md#tech-rlvr) | [Reinforcement Learning](TECHNOLOGY_CATALOG.md#tech-reinforcement-learning) (L2 원리 설명), [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) (L2 원리 설명) |
+**기술과 구현 선수지식** [Reasoning RL & GRPO](TECHNOLOGY_CATALOG.md#tech-rlvr)
 
 #### 핵심 설명
 
@@ -1550,14 +1438,7 @@ GRPO는 정책을 최적화하는 방법이며 검증 가능한 보상을 쓰는
 - 노이즈와 역과정, 분포를 잇는 흐름의 역할을 구분한다.
 - 수치 계산과 생성 결과의 평가를 연결한다.
 
-**다루는 기술**: [Diffusion & Score-Based Models](TECHNOLOGY_CATALOG.md#tech-diffusion), [Flow Matching](TECHNOLOGY_CATALOG.md#tech-flow-matching)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Diffusion & Score-Based Models](TECHNOLOGY_CATALOG.md#tech-diffusion) | [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명), [Probability](TECHNOLOGY_CATALOG.md#tech-probability) (L2 원리 설명) |
-| [Flow Matching](TECHNOLOGY_CATALOG.md#tech-flow-matching) | [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명), [Numerical Methods & Differential Equations](TECHNOLOGY_CATALOG.md#tech-numerical-methods) (L2 원리 설명) |
+**기술과 구현 선수지식** [Diffusion & Score-Based Models](TECHNOLOGY_CATALOG.md#tech-diffusion), [Flow Matching](TECHNOLOGY_CATALOG.md#tech-flow-matching)
 
 #### 핵심 설명
 
@@ -1647,13 +1528,7 @@ Diffusion은 노이즈를 더하는 과정과 이를 되돌리는 생성 과정�
 - 모달리티별 표현과 정렬의 역할을 설명한다.
 - 기술 지표와 사람의 평가를 구분한다.
 
-**다루는 기술**: [Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models), [Multimodal Models](TECHNOLOGY_CATALOG.md#tech-multimodal-models)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Multimodal Models](TECHNOLOGY_CATALOG.md#tech-multimodal-models) | [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명) |
+**기술과 구현 선수지식** [Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models), [Multimodal Models](TECHNOLOGY_CATALOG.md#tech-multimodal-models)
 
 #### 핵심 설명
 
@@ -1722,8 +1597,7 @@ Vision은 모달리티이며 의료나 제조 같은 적용 도메인과는 별�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf)<br>[Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Multimodal Models](TECHNOLOGY_CATALOG.md#tech-multimodal-models)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf)<br>[Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) |
+| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Vision Models](TECHNOLOGY_CATALOG.md#tech-vision-models), [Multimodal Models](TECHNOLOGY_CATALOG.md#tech-multimodal-models)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf)<br>[Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) |
 
 </details>
 
@@ -1747,14 +1621,7 @@ Vision은 모달리티이며 의료나 제조 같은 적용 도메인과는 별�
 - 연산과 메모리, 통신의 병목을 구분한다.
 - 커널 변경의 정확성과 성능을 대조한다.
 
-**다루는 기술**: [GPU & Parallel Computing](TECHNOLOGY_CATALOG.md#tech-gpu-computing), [GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels), [Triton Programming](TECHNOLOGY_CATALOG.md#tech-triton), [Performance Profiling & Benchmarking](TECHNOLOGY_CATALOG.md#tech-profiling)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [GPU & Parallel Computing](TECHNOLOGY_CATALOG.md#tech-gpu-computing) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명) |
-| [Performance Profiling & Benchmarking](TECHNOLOGY_CATALOG.md#tech-profiling) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명) |
+**기술과 구현 선수지식** [GPU & Parallel Computing](TECHNOLOGY_CATALOG.md#tech-gpu-computing), [GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels), [Triton Programming](TECHNOLOGY_CATALOG.md#tech-triton), [Performance Profiling & Benchmarking](TECHNOLOGY_CATALOG.md#tech-profiling)
 
 #### 핵심 설명
 
@@ -1836,9 +1703,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Performance Profiling & Benchmarking](TECHNOLOGY_CATALOG.md#tech-profiling)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Triton Programming](TECHNOLOGY_CATALOG.md#tech-triton)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
+| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Performance Profiling & Benchmarking](TECHNOLOGY_CATALOG.md#tech-profiling), [Triton Programming](TECHNOLOGY_CATALOG.md#tech-triton), [GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
 | [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels)<br>원 강의: L1 소개, 필수 | [Lectures 3–15](https://cs349e.github.io/) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[GPU Kernels](TECHNOLOGY_CATALOG.md#tech-gpu-kernels)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 | [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[GPU & Parallel Computing](TECHNOLOGY_CATALOG.md#tech-gpu-computing)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) |
@@ -1860,14 +1725,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 - 모델과 최적화 상태, 계산의 분산을 설명한다.
 - 활성값 재계산과 훈련 상태 복구를 구분한다.
 
-**다루는 기술**: [Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training), [Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training) | [GPU & Parallel Computing](TECHNOLOGY_CATALOG.md#tech-gpu-computing) (L2 원리 설명), [Distributed Systems](TECHNOLOGY_CATALOG.md#tech-distributed-systems) (L2 원리 설명), [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명) |
-| [Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing) | [Deep Learning Practice](TECHNOLOGY_CATALOG.md#tech-deep-learning) (L2 원리 설명), [State, Storage & Transactions](TECHNOLOGY_CATALOG.md#tech-state-storage) (L2 원리 설명) |
+**기술과 구현 선수지식** [Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training), [Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing)
 
 #### 핵심 설명
 
@@ -1940,10 +1798,8 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
+| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing), [Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training)<br>원 강의: L3 구현 요구, 필수 | [Assignment 2 v26.1.3, overview / profiling, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf) |
+| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Distributed Training Systems](TECHNOLOGY_CATALOG.md#tech-distributed-training), [Training Checkpointing & Recovery](TECHNOLOGY_CATALOG.md#tech-training-checkpointing)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
 
 </details>
 
@@ -1962,16 +1818,7 @@ Triton 등의 커널 구현은 장치에서 수행할 계산과 자료 배치를
 - 첫 응답과 이후 생성의 실행 특성을 구분한다.
 - 캐시와 요청 처리 전략의 효과를 평가한다.
 
-**다루는 기술**: [Model Serving](TECHNOLOGY_CATALOG.md#tech-model-serving), [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference), [Prefill, Decode & Disaggregation](TECHNOLOGY_CATALOG.md#tech-prefill-decode), [KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Model Serving](TECHNOLOGY_CATALOG.md#tech-model-serving) | [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture) (L2 원리 설명), [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals) (L2 원리 설명) |
-| [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference) | [Distributed Systems](TECHNOLOGY_CATALOG.md#tech-distributed-systems) (L2 원리 설명) |
-| [Prefill, Decode & Disaggregation](TECHNOLOGY_CATALOG.md#tech-prefill-decode) | [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) (L2 원리 설명) |
-| [KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache) | [Transformers & Attention](TECHNOLOGY_CATALOG.md#tech-transformers) (L2 원리 설명), [State, Storage & Transactions](TECHNOLOGY_CATALOG.md#tech-state-storage) (L2 원리 설명) |
+**기술과 구현 선수지식** [Model Serving](TECHNOLOGY_CATALOG.md#tech-model-serving), [Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference), [Prefill, Decode & Disaggregation](TECHNOLOGY_CATALOG.md#tech-prefill-decode), [KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache)
 
 #### 핵심 설명
 
@@ -2051,11 +1898,8 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Prefill, Decode & Disaggregation](TECHNOLOGY_CATALOG.md#tech-prefill-decode)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Distributed Inference](TECHNOLOGY_CATALOG.md#tech-distributed-inference), [Prefill, Decode & Disaggregation](TECHNOLOGY_CATALOG.md#tech-prefill-decode), [KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache), [Model Serving](TECHNOLOGY_CATALOG.md#tech-model-serving)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[KV Cache Management](TECHNOLOGY_CATALOG.md#tech-kv-cache)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 5, PDF 17, 48, 58, 72, 77, 104, 105, 139, 140쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Model Serving](TECHNOLOGY_CATALOG.md#tech-model-serving)<br>원 강의: L2 원리 설명, 필수 | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) |
 
 </details>
 
@@ -2074,13 +1918,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 후보 생성과 검증의 역할을 설명한다.
 - 후보 수락과 실제 성능의 관계를 평가한다.
 
-**다루는 기술**: [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding) | [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals) (L2 원리 설명), [Probability](TECHNOLOGY_CATALOG.md#tech-probability) (L2 원리 설명) |
+**기술과 구현 선수지식** [Speculative Decoding](TECHNOLOGY_CATALOG.md#tech-speculative-decoding)
 
 #### 핵심 설명
 
@@ -2182,13 +2020,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 수치 표현의 변경과 실행 코드 변환의 목적을 구분한다.
 - 현재 확보한 소개 근거와 필요한 설명 자료를 구분한다.
 
-**다루는 기술**: [Quantization](TECHNOLOGY_CATALOG.md#tech-quantization), [AI Compilers](TECHNOLOGY_CATALOG.md#tech-ai-compilers)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Quantization](TECHNOLOGY_CATALOG.md#tech-quantization) | [Linear Algebra](TECHNOLOGY_CATALOG.md#tech-linear-algebra) (L2 원리 설명) |
+**기술과 구현 선수지식** [Quantization](TECHNOLOGY_CATALOG.md#tech-quantization), [AI Compilers](TECHNOLOGY_CATALOG.md#tech-ai-compilers)
 
 #### 핵심 설명
 
@@ -2254,8 +2086,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Quantization](TECHNOLOGY_CATALOG.md#tech-quantization)<br>원 강의: L1 소개, 필수 | [Lectures 3–15](https://cs349e.github.io/) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[AI Compilers](TECHNOLOGY_CATALOG.md#tech-ai-compilers)<br>원 강의: L1 소개, 필수 | [Lectures 3–15](https://cs349e.github.io/) |
+| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>[Quantization](TECHNOLOGY_CATALOG.md#tech-quantization), [AI Compilers](TECHNOLOGY_CATALOG.md#tech-ai-compilers)<br>원 강의: L1 소개, 필수 | [Lectures 3–15](https://cs349e.github.io/) |
 
 </details>
 
@@ -2276,14 +2107,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 모델 호출과 응답 검사의 계약을 구성한다.
 - 문맥의 선택과 출력 스키마를 분리해 검사한다.
 
-**다루는 기술**: [LLM API Integration](TECHNOLOGY_CATALOG.md#tech-llm-api), [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context), [Structured Output](TECHNOLOGY_CATALOG.md#tech-structured-output)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [LLM API Integration](TECHNOLOGY_CATALOG.md#tech-llm-api) | [Programming & Python](TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명), [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture) (L2 원리 설명) |
-| [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context) | [LLM Fundamentals](TECHNOLOGY_CATALOG.md#tech-llm-fundamentals) (L2 원리 설명) |
+**기술과 구현 선수지식** [LLM API Integration](TECHNOLOGY_CATALOG.md#tech-llm-api), [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context), [Structured Output](TECHNOLOGY_CATALOG.md#tech-structured-output)
 
 #### 핵심 설명
 
@@ -2368,14 +2192,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 - 검색 자료를 근거로 사용하는 응답 계약을 설계한다.
 - 검색 실패와 생성 실패, 반복 검색의 차이를 검증한다.
 
-**다루는 기술**: [Retrieval-Augmented Generation](TECHNOLOGY_CATALOG.md#tech-rag), [Agentic RAG](TECHNOLOGY_CATALOG.md#tech-agentic-rag), [Knowledge Applications](TECHNOLOGY_CATALOG.md#tech-knowledge-apps)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Retrieval-Augmented Generation](TECHNOLOGY_CATALOG.md#tech-rag) | [LLM API Integration](TECHNOLOGY_CATALOG.md#tech-llm-api) (L2 원리 설명), [Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval) (L2 원리 설명) |
-| [Agentic RAG](TECHNOLOGY_CATALOG.md#tech-agentic-rag) | [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) (L2 원리 설명) |
+**기술과 구현 선수지식** [Retrieval-Augmented Generation](TECHNOLOGY_CATALOG.md#tech-rag), [Agentic RAG](TECHNOLOGY_CATALOG.md#tech-agentic-rag), [Knowledge Applications](TECHNOLOGY_CATALOG.md#tech-knowledge-apps)
 
 #### 핵심 설명
 
@@ -2478,14 +2295,7 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 - 호출 형식과 실행 권한을 검증한다.
 - 도구 호출 방식과 MCP 연동의 범위를 구분한다.
 
-**다루는 기술**: [Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use), [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use) | [LLM API Integration](TECHNOLOGY_CATALOG.md#tech-llm-api) (L2 원리 설명), [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture) (L2 원리 설명) |
-| [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp) | [Software Architecture & Design](TECHNOLOGY_CATALOG.md#tech-architecture) (L2 원리 설명) |
+**기술과 구현 선수지식** [Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use), [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp)
 
 #### 핵심 설명
 
@@ -2546,8 +2356,7 @@ MCP는 도구와 자료를 연결하는 프로토콜이다. 도구 호출을 텍
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
+| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use), [Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) |
 | [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use)<br>원 강의: L3 구현 요구, 필수 | [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) |
 | [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp)<br>원 강의: L1 소개, 필수 | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) |
 | [CS 146S 2026 가을](../courses/README.md#offering-stanford-cs146s-2026-autumn)<br>[Model Context Protocol Integration](TECHNOLOGY_CATALOG.md#tech-mcp)<br>원 강의: L3 구현 요구, 필수 | [Parts I–IV](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week2/assignment.md) |
@@ -2569,14 +2378,7 @@ MCP는 도구와 자료를 연결하는 프로토콜이다. 도구 호출을 텍
 - 실행 루프의 관측과 행동, 종료 조건을 명세한다.
 - 사람의 승인과 거절, 수정 개입을 구분한다.
 
-**다루는 기술**: [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness), [Human-in-the-Loop Systems](TECHNOLOGY_CATALOG.md#tech-human-in-loop)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) | [Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use) (L2 원리 설명), [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state) (L2 원리 설명) |
-| [Human-in-the-Loop Systems](TECHNOLOGY_CATALOG.md#tech-human-in-loop) | [Workflow Orchestration](TECHNOLOGY_CATALOG.md#tech-workflow-orchestration) (L2 원리 설명) |
+**기술과 구현 선수지식** [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness), [Human-in-the-Loop Systems](TECHNOLOGY_CATALOG.md#tech-human-in-loop)
 
 #### 핵심 설명
 
@@ -2675,14 +2477,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 상태와 메모리의 목적과 수명을 구분한다.
 - 세션 간 기억의 지속과 분리, 오류를 검증한다.
 
-**다루는 기술**: [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state), [Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state) | [State, Storage & Transactions](TECHNOLOGY_CATALOG.md#tech-state-storage) (L2 원리 설명) |
-| [Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory) | [Information Retrieval](TECHNOLOGY_CATALOG.md#tech-information-retrieval) (L2 원리 설명), [Data Storage & Modeling](TECHNOLOGY_CATALOG.md#tech-data-storage) (L2 원리 설명) |
+**기술과 구현 선수지식** [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state), [Agent Memory](TECHNOLOGY_CATALOG.md#tech-agent-memory)
 
 #### 핵심 설명
 
@@ -2786,13 +2581,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 계획과 실행 결과를 구분해 기록한다.
 - 긴 과업의 진행과 재계획 조건을 설명한다.
 
-**다루는 기술**: [Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning), [Long-Horizon Agents](TECHNOLOGY_CATALOG.md#tech-long-horizon)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Long-Horizon Agents](TECHNOLOGY_CATALOG.md#tech-long-horizon) | [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state) (L2 원리 설명), [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) (L2 원리 설명) |
+**기술과 구현 선수지식** [Planning & Reasoning](TECHNOLOGY_CATALOG.md#tech-planning), [Long-Horizon Agents](TECHNOLOGY_CATALOG.md#tech-long-horizon)
 
 #### 핵심 설명
 
@@ -2869,14 +2658,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - Coding Agent의 관측과 행동 도구를 설명한다.
 - 자기 개선의 변경 대상과 평가 분리를 명세한다.
 
-**다루는 기술**: [Coding Agent Engineering](TECHNOLOGY_CATALOG.md#tech-coding-agents), [Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Coding Agent Engineering](TECHNOLOGY_CATALOG.md#tech-coding-agents) | [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) (L2 원리 설명), [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing) (L2 원리 설명) |
-| [Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents) | [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation) (L2 원리 설명), [Agent Optimization](TECHNOLOGY_CATALOG.md#tech-agent-optimization) (L2 원리 설명) |
+**기술과 구현 선수지식** [Coding Agent Engineering](TECHNOLOGY_CATALOG.md#tech-coding-agents), [Self-Improving Agents](TECHNOLOGY_CATALOG.md#tech-self-improving-agents)
 
 #### 핵심 설명
 
@@ -2958,14 +2740,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 역할 분담과 통신, 평가의 질문을 명세한다.
 - 소개된 주제와 구현이 확인된 내용을 구분한다.
 
-**다루는 기술**: [Multi-Agent Systems](TECHNOLOGY_CATALOG.md#tech-multi-agent), [Agent Optimization](TECHNOLOGY_CATALOG.md#tech-agent-optimization)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Multi-Agent Systems](TECHNOLOGY_CATALOG.md#tech-multi-agent) | [Agent Harness](TECHNOLOGY_CATALOG.md#tech-agent-harness) (L2 원리 설명), [Workflow Orchestration](TECHNOLOGY_CATALOG.md#tech-workflow-orchestration) (L2 원리 설명) |
-| [Agent Optimization](TECHNOLOGY_CATALOG.md#tech-agent-optimization) | [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation) (L2 원리 설명), [Prompt & Context Engineering](TECHNOLOGY_CATALOG.md#tech-prompt-context) (L2 원리 설명) |
+**기술과 구현 선수지식** [Multi-Agent Systems](TECHNOLOGY_CATALOG.md#tech-multi-agent), [Agent Optimization](TECHNOLOGY_CATALOG.md#tech-agent-optimization)
 
 #### 핵심 설명
 
@@ -3016,8 +2791,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Multi-Agent Systems](TECHNOLOGY_CATALOG.md#tech-multi-agent)<br>원 강의: L1 소개, 필수 | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Agent Optimization](TECHNOLOGY_CATALOG.md#tech-agent-optimization)<br>원 강의: L1 소개, 필수 | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) |
+| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Multi-Agent Systems](TECHNOLOGY_CATALOG.md#tech-multi-agent), [Agent Optimization](TECHNOLOGY_CATALOG.md#tech-agent-optimization)<br>원 강의: L1 소개, 필수 | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) |
 
 </details>
 
@@ -3042,13 +2816,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 평가 대상과 사용 목적, 기준을 연결한다.
 - Benchmark 결과로 주장할 수 있는 범위를 설명한다.
 
-**다루는 기술**: [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology), [Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design), [Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology) | [Statistics & Inference](TECHNOLOGY_CATALOG.md#tech-statistics) (L2 원리 설명) |
+**기술과 구현 선수지식** [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology), [Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design), [Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity)
 
 #### 핵심 설명
 
@@ -3141,10 +2909,9 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity)<br>원 강의: L3 구현 요구, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
+| [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity), [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology)<br>원 강의: L3 구현 요구, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
 | [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design)<br>원 강의: L1 소개, 필수 | [Course structure / Lecture materials](https://aims.stanford.edu/cs321m) |
 | [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Measurement Validity](TECHNOLOGY_CATALOG.md#tech-measurement-validity)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Validity-centered framework; course reading [6], PDF 4, 6, 9, 10, 12쪽](https://arxiv.org/pdf/2505.10573) |
-| [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology)<br>원 강의: L3 구현 요구, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[Benchmark Design](TECHNOLOGY_CATALOG.md#tech-benchmark-design)<br>원 강의: L3 구현 요구, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology)<br>원 강의: L3 구현 요구, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf)<br>[Exercise 1: evidence comparison](https://www.msande203.com/evals/coding-productivity/) |
 
@@ -3165,13 +2932,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 - 피평가 시스템과 문항, 응답의 측정 단위를 구분한다.
 - 예측 평가에서 자료 분할과 일반화를 검토한다.
 
-**다루는 기술**: [Predictive Measurement Models](TECHNOLOGY_CATALOG.md#tech-predictive-evaluation)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Predictive Measurement Models](TECHNOLOGY_CATALOG.md#tech-predictive-evaluation) | [Statistics & Inference](TECHNOLOGY_CATALOG.md#tech-statistics) (L2 원리 설명), [Machine Learning Fundamentals](TECHNOLOGY_CATALOG.md#tech-machine-learning) (L2 원리 설명) |
+**기술과 구현 선수지식** [Predictive Measurement Models](TECHNOLOGY_CATALOG.md#tech-predictive-evaluation)
 
 #### 핵심 설명
 
@@ -3256,15 +3017,7 @@ CS321M의 공개 competition은 예측 평가 모델을 구체적인 산출물�
 - 평가 rubric과 예시 답안의 역할을 설명한다.
 - 판정의 일치와 편향, 오류를 별도로 분석한다.
 
-**다루는 기술**: [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation), [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge), [Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation) | [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology) (L2 원리 설명) |
-| [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge) | [LLM API Integration](TECHNOLOGY_CATALOG.md#tech-llm-api) (L2 원리 설명) |
-| [Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation) | [Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability) (L2 원리 설명) |
+**기술과 구현 선수지식** [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation), [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge), [Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation)
 
 #### 핵심 설명
 
@@ -3361,17 +3114,13 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
+| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation), [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
+| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge), [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
+| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation), [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
 | [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
 | [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [Exercises 1–3](https://www.msande203.com/evals/) |
 | [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
 | [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>[Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Validity Analysis, sections 2–4, PDF 1, 2, 3, 4, 5쪽](https://drive.google.com/file/d/1AhbuZ8I8jB8a3B1j_jB69sCkTvRLBitK/view) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Eval workflow card, steps 1–6, PDF 1, 2쪽](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf) |
 
@@ -3392,13 +3141,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 - 과업의 초기 상태와 성공 조건을 명세한다.
 - 실패를 검색, 행동과 환경의 원인으로 분해한다.
 
-**다루는 기술**: [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation) | [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology) (L2 원리 설명), [Agent State](TECHNOLOGY_CATALOG.md#tech-agent-state) (L2 원리 설명) |
+**기술과 구현 선수지식** [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)
 
 #### 핵심 설명
 
@@ -3470,12 +3213,10 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
+| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
+| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
 | [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation)<br>원 강의: L1 소개, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) |
 | [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L3 구현 요구, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
 
 </details>
 
@@ -3494,15 +3235,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 - 반복 측정의 변동과 분포 변화의 영향을 구분한다.
 - 회귀를 탐지할 평가와 관찰 범위를 설계한다.
 
-**다루는 기술**: [Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability), [Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift), [Continuous Evaluation](TECHNOLOGY_CATALOG.md#tech-continuous-evaluation)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability) | [Statistics & Inference](TECHNOLOGY_CATALOG.md#tech-statistics) (L2 원리 설명) |
-| [Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift) | [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation) (L2 원리 설명), [Statistics & Inference](TECHNOLOGY_CATALOG.md#tech-statistics) (L2 원리 설명) |
-| [Continuous Evaluation](TECHNOLOGY_CATALOG.md#tech-continuous-evaluation) | [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation) (L2 원리 설명), [DevOps & CI/CD](TECHNOLOGY_CATALOG.md#tech-cicd) (L2 원리 설명) |
+**기술과 구현 선수지식** [Statistical Reliability](TECHNOLOGY_CATALOG.md#tech-statistical-reliability), [Distribution Shift & Robustness](TECHNOLOGY_CATALOG.md#tech-distribution-shift), [Continuous Evaluation](TECHNOLOGY_CATALOG.md#tech-continuous-evaluation)
 
 #### 핵심 설명
 
@@ -3606,14 +3339,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 - 자료와 지시, 실행 권한의 경계를 구분한다.
 - 공격 또는 개인정보 노출의 실패를 재현한다.
 
-**다루는 기술**: [Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation), [Prompt Injection Defense](TECHNOLOGY_CATALOG.md#tech-prompt-injection), [Privacy Engineering](TECHNOLOGY_CATALOG.md#tech-privacy)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation) | [Testing & Verification](TECHNOLOGY_CATALOG.md#tech-software-testing) (L2 원리 설명) |
-| [Prompt Injection Defense](TECHNOLOGY_CATALOG.md#tech-prompt-injection) | [Tool Use & Function Calling](TECHNOLOGY_CATALOG.md#tech-tool-use) (L2 원리 설명) |
+**기술과 구현 선수지식** [Security Evaluation & Red Teaming](TECHNOLOGY_CATALOG.md#tech-security-evaluation), [Prompt Injection Defense](TECHNOLOGY_CATALOG.md#tech-prompt-injection), [Privacy Engineering](TECHNOLOGY_CATALOG.md#tech-privacy)
 
 #### 핵심 설명
 
@@ -3818,11 +3544,8 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[AI Opportunity Discovery](TECHNOLOGY_CATALOG.md#tech-opportunity-discovery)<br>원 강의: L3 구현 요구, 필수 | [Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) |
-| [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[Problem Definition](TECHNOLOGY_CATALOG.md#tech-problem-definition)<br>원 강의: L3 구현 요구, 필수 | [Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) |
-| [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[User Research](TECHNOLOGY_CATALOG.md#tech-user-research)<br>원 강의: L3 구현 요구, 필수 | [Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) |
-| [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[User Research](TECHNOLOGY_CATALOG.md#tech-user-research)<br>원 강의: L3 구현 요구, 필수 | [A4 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/) |
-| [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[Problem Definition](TECHNOLOGY_CATALOG.md#tech-problem-definition)<br>원 강의: L3 구현 요구, 필수 | [A4 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/) |
+| [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[AI Opportunity Discovery](TECHNOLOGY_CATALOG.md#tech-opportunity-discovery), [Problem Definition](TECHNOLOGY_CATALOG.md#tech-problem-definition), [User Research](TECHNOLOGY_CATALOG.md#tech-user-research)<br>원 강의: L3 구현 요구, 필수 | [Weeks 2, 4 deliverables](https://www.msande203.com/syllabus/) |
+| [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>[User Research](TECHNOLOGY_CATALOG.md#tech-user-research), [Problem Definition](TECHNOLOGY_CATALOG.md#tech-problem-definition)<br>원 강의: L3 구현 요구, 필수 | [A4 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/) |
 
 </details>
 
@@ -3845,14 +3568,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 - 제품 가설과 작동하는 기능, 평가 결과를 연결한다.
 - 출시 여부와 다음 개선의 근거를 설명한다.
 
-**다루는 기술**: [AI Product Engineering & Prototyping](TECHNOLOGY_CATALOG.md#tech-product-engineering), [Product Evaluation](TECHNOLOGY_CATALOG.md#tech-product-evaluation)
-
-**직접 구현에 필요한 선수지식**
-
-| 직접 구현할 기술 | 해당 구현의 선수지식 |
-| --- | --- |
-| [AI Product Engineering & Prototyping](TECHNOLOGY_CATALOG.md#tech-product-engineering) | [LLM API Integration](TECHNOLOGY_CATALOG.md#tech-llm-api) (L2 원리 설명), [Requirements Engineering](TECHNOLOGY_CATALOG.md#tech-requirements) (L2 원리 설명) |
-| [Product Evaluation](TECHNOLOGY_CATALOG.md#tech-product-evaluation) | [Problem Definition](TECHNOLOGY_CATALOG.md#tech-problem-definition) (L2 원리 설명), [Evaluation Methodology](TECHNOLOGY_CATALOG.md#tech-evaluation-methodology) (L2 원리 설명) |
+**기술과 구현 선수지식** [AI Product Engineering & Prototyping](TECHNOLOGY_CATALOG.md#tech-product-engineering), [Product Evaluation](TECHNOLOGY_CATALOG.md#tech-product-evaluation)
 
 #### 핵심 설명
 
@@ -3998,25 +3714,6 @@ CS146S 10~12쪽에서 소프트웨어 작업을 누가 맡고 결과를 어떻�
 [소속 세부 영역](TECHNOLOGY_CATALOG.md#area-t6-3) / [AI-native 업무와 조직](../tracks/T6-product-transformation.md#study-t6-adoption) / [주제 목록](#contents)
 
 <a id="stanford-placement"></a>
+<a id="강의별-참고-자료"></a>
 
-## 강의별 참고 자료
-
-강의와 함께 읽을 수 있는 주제다. 자료의 학기를 함께 표시했으며 같은 강의라도 다른 학기에는 내용과 과제가 달라질 수 있다.
-
-| 참고 강의와 자료 학기 | 함께 공부할 주제 |
-| --- | --- |
-| [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>Natural Language Processing with Deep Learning | [역전파와 신경망 실험](#content-neural-foundations), [토큰화와 임베딩](#content-representations), [Attention, Transformer와 모델 구조](#content-transformer), [사전훈련과 최적화 실험](#content-pretraining), [미세조정, SFT와 PEFT](#content-finetuning), [검색 근거와 RAG 응답](#content-rag), [Tool Use와 MCP 연동](#content-tools-mcp), [에이전트 상태와 장기 메모리](#content-memory), [Planning과 장기 과업](#content-planning), [모델 평가, LLM Judge와 사람의 판정](#content-judging), [에이전트 평가와 실패 분석](#content-agent-evaluation), [보안 평가, Prompt Injection과 개인정보](#content-security), [모델 행동의 해석과 사회적 영향](#content-impact-review) |
-| [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>Language Modeling from Scratch | [훈련 데이터의 수집과 파이프라인](#content-training-data), [토큰화와 임베딩](#content-representations), [Attention, Transformer와 모델 구조](#content-transformer), [사전훈련과 최적화 실험](#content-pretraining), [Scaling Laws와 자원 배분 실험](#content-scaling), [미세조정, SFT와 PEFT](#content-finetuning), [선호 데이터와 모델 정렬](#content-preference-alignment), [검증 가능한 보상과 GRPO](#content-verifiable-rewards), [GPU 계산, 커널과 성능 측정](#content-gpu-kernels), [분산 훈련과 체크포인트](#content-distributed-training), [모델 API, 문맥과 구조화 출력](#content-api-context), [모델 평가, LLM Judge와 사람의 판정](#content-judging) |
-| [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>Transformers and Large Language Models | [LLM의 동작과 활용의 경계](#content-llm-foundations), [토큰화와 임베딩](#content-representations), [Attention, Transformer와 모델 구조](#content-transformer), [사전훈련과 최적화 실험](#content-pretraining), [미세조정, SFT와 PEFT](#content-finetuning), [선호 데이터와 모델 정렬](#content-preference-alignment), [지식 증류와 학생 모델 평가](#content-distillation), [GPU 계산, 커널과 성능 측정](#content-gpu-kernels), [분산 훈련과 체크포인트](#content-distributed-training), [모델 서빙, Prefill/Decode와 KV Cache](#content-serving-cache), [Speculative Decoding의 후보와 검증](#content-speculative-decoding), [모델 API, 문맥과 구조화 출력](#content-api-context), [검색 근거와 RAG 응답](#content-rag), [Tool Use와 MCP 연동](#content-tools-mcp), [Agent Harness와 사람의 승인](#content-harness), [에이전트 상태와 장기 메모리](#content-memory), [Planning과 장기 과업](#content-planning), [Coding Agent 구현과 자기 개선](#content-self-improving), [모델 평가, LLM Judge와 사람의 판정](#content-judging), [에이전트 평가와 실패 분석](#content-agent-evaluation) |
-| [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>Diffusion and Large Vision Models | [사전훈련과 최적화 실험](#content-pretraining), [미세조정, SFT와 PEFT](#content-finetuning), [지식 증류와 학생 모델 평가](#content-distillation), [Diffusion과 Flow Matching](#content-diffusion-flow), [Vision과 멀티모달 모델](#content-vision-multimodal), [모델 평가, LLM Judge와 사람의 판정](#content-judging) |
-| [CS 349E 2026 가을](../courses/README.md#offering-stanford-cs349e-2026-autumn)<br>Efficient ML Inference at Scale | [GPU 계산, 커널과 성능 측정](#content-gpu-kernels), [모델 서빙, Prefill/Decode와 KV Cache](#content-serving-cache), [Speculative Decoding의 후보와 검증](#content-speculative-decoding), [양자화와 컴파일러](#content-quantization-compilers) |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>Engineering AI Agents | [검색 인덱스와 순위화](#content-retrieval-ranking), [모델 API, 문맥과 구조화 출력](#content-api-context), [검색 근거와 RAG 응답](#content-rag), [Tool Use와 MCP 연동](#content-tools-mcp), [Agent Harness와 사람의 승인](#content-harness), [에이전트 상태와 장기 메모리](#content-memory), [Multi-agent와 Agent Optimization](#content-agent-frontiers), [모델 평가, LLM Judge와 사람의 판정](#content-judging), [에이전트 평가와 실패 분석](#content-agent-evaluation), [보안 평가, Prompt Injection과 개인정보](#content-security) |
-| [CS 224V 2026 가을](../courses/README.md#offering-stanford-cs224v-2026-autumn)<br>Agentic AI | [구조 지식과 지식 그래프](#content-knowledge-graphs), [모델 API, 문맥과 구조화 출력](#content-api-context), [검색 근거와 RAG 응답](#content-rag), [Tool Use와 MCP 연동](#content-tools-mcp), [에이전트 상태와 장기 메모리](#content-memory), [Planning과 장기 과업](#content-planning) |
-| [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>Self Improving AI Agents | [에이전트 상태와 장기 메모리](#content-memory), [Planning과 장기 과업](#content-planning), [Coding Agent 구현과 자기 개선](#content-self-improving), [에이전트 평가와 실패 분석](#content-agent-evaluation) |
-| [CS 321M 2026 봄](../courses/README.md#offering-stanford-cs321m-2026-spring)<br>AI Measurement Science | [평가 목적, Benchmark와 측정 타당성](#content-validity), [평가 결과의 예측 모델](#content-predictive-measurement), [모델 평가, LLM Judge와 사람의 판정](#content-judging), [신뢰도, 분포 변화와 지속 평가](#content-reliability) |
-| [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>Reliability and Validity in Artificial Intelligence | [평가 목적, Benchmark와 측정 타당성](#content-validity), [모델 평가, LLM Judge와 사람의 판정](#content-judging), [신뢰도, 분포 변화와 지속 평가](#content-reliability) |
-| [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>Building and Evaluating AI Products | [모델 API, 문맥과 구조화 출력](#content-api-context), [평가 목적, Benchmark와 측정 타당성](#content-validity), [모델 평가, LLM Judge와 사람의 판정](#content-judging), [신뢰도, 분포 변화와 지속 평가](#content-reliability), [문제 발견과 사용자 조사](#content-discovery), [프로토타입, 제품 효과와 출시 판단](#content-product), [업무 도입, 승인과 비용](#content-workflow-adoption) |
-| [CS 146S 2026 가을](../courses/README.md#offering-stanford-cs146s-2026-autumn)<br>The Modern Software Developer | [Coding Agent의 문맥과 재사용 절차](#content-coding-context), [상태, 보안과 배포 결과 검증](#content-verification-delivery), [Tool Use와 MCP 연동](#content-tools-mcp), [업무 도입, 승인과 비용](#content-workflow-adoption) |
-| [CS 193V 2026 가을](../courses/README.md#offering-stanford-cs193v-2026-autumn)<br>Effective Vibecoding | [요구사항과 AI 개발의 수용 조건](#content-specification), [Coding Agent의 문맥과 재사용 절차](#content-coding-context), [상태, 보안과 배포 결과 검증](#content-verification-delivery), [보안 평가, Prompt Injection과 개인정보](#content-security), [문제 발견과 사용자 조사](#content-discovery), [프로토타입, 제품 효과와 출시 판단](#content-product) |
-
-[전체 지도](../../README.md) / [분야별 상세](TECHNOLOGY_CATALOG.md) / [역할별 과정](../pathways/README.md)
+[강의별로 주제와 원문 찾기](../courses/README.md)

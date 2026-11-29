@@ -4,7 +4,7 @@
 
 각 강의의 자료 학기, 선수지식과 과제, Syllabus 및 주제별 읽을 부분을 모았습니다. 강의는 여러 분야에 걸쳐 연결되며, 각 트랙에서는 그 분야에 해당하는 부분을 찾아볼 수 있습니다.
 
-아래 표는 공개 자료에서 확인한 부분입니다. 전체 Syllabus는 원문에서 읽을 수 있으며, 같은 강의라도 학기가 달라지면 내용과 과제도 달라질 수 있습니다. L1~L4와 필수 및 선택은 원 강의의 요구를 나타냅니다.
+아래 표는 공개 자료에서 확인한 부분입니다. 전체 Syllabus는 원문에서 읽을 수 있으며, 같은 강의라도 학기가 달라지면 내용과 과제도 달라질 수 있습니다. 선수지식과 필수 및 선택 표시는 원 강의를 기준으로 합니다. L1~L4는 강의 자료에서 확인한 교육의 깊이입니다.
 
 | 강의 | 자료 학기 | Syllabus와 강의계획 |
 | --- | --- | --- |
@@ -39,8 +39,6 @@
 필요한 배경: Python; calculus; linear algebra; probability/statistics
 
 권장: ML background (CS221/CS229/CS230/CS124 examples)
-
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
 
 ### 과제와 평가
 
@@ -91,6 +89,7 @@
 - [모델 평가, LLM Judge와 사람의 판정](../topics/README.md#content-judging)
 - [에이전트 평가와 실패 분석](../topics/README.md#content-agent-evaluation)
 - [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
+- [모델 행동의 해석과 사회적 영향](../topics/README.md#content-impact-review)
 
 [강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
@@ -109,8 +108,6 @@
 ### 선수지식
 
 필요한 배경: Python and software engineering; deep learning/PyTorch; systems memory hierarchy; calculus; linear algebra; probability/statistics; ML
-
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
 
 ### 과제와 평가
 
@@ -183,8 +180,6 @@
 ### 선수지식
 
 필요한 배경: calculus; linear algebra; basic ML
-
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
 
 ### 과제와 평가
 
@@ -266,8 +261,6 @@
 
 필요한 배경: linear algebra; probability; calculus; ML; differential equations (FAQ)
 
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
-
 ### 과제와 평가
 
 과제 없이 중간고사와 기말고사로 평가합니다.
@@ -316,8 +309,6 @@
 
 공식 선수조건은 이 자료에서 확인되지 않았습니다.
 
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
-
 ### 과제와 평가
 
 과제 4개와 프로젝트가 있습니다. 상세 과제는 Ed에서 배포됩니다. 아래에서는 공개된 강의계획과 지정 읽기 자료를 볼 수 있습니다.
@@ -356,8 +347,6 @@
 ### 선수지식
 
 다음 중 하나: CS224N; CS224U; CS224V; CS336; NLP background (동등한 배경 가능)
-
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
 
 ### 과제와 평가
 
@@ -420,8 +409,6 @@
 
 다음 중 하나: LINGUIST180; LINGUIST280; CS124; CS224N; CS224S; CS224U
 
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
-
 ### 과제와 평가
 
 과제와 학기 전체에 걸친 프로젝트가 있습니다. 이 안내는 과제별 상세 제출 요구까지 포함하지 않습니다.
@@ -471,8 +458,6 @@
 
 필요한 배경: CS224N or CS229S; Python; LLM APIs
 
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
-
 ### 과제와 평가
 
 과제 3개와 독창적 연구 프로젝트가 있습니다. 과제별 상세 채점 기준은 이 안내에서 제공하지 않습니다.
@@ -519,8 +504,6 @@
 
 필요한 배경: ML; probability/statistics; linear algebra/calculus; Python
 
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
-
 ### 과제와 평가
 
 타당성 분석 과제와 예측 평가 경진대회, 별도의 기말 프로젝트가 있습니다.
@@ -560,8 +543,6 @@
 ### 선수지식
 
 권장: probability; statistics; optimization; Python
-
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
 
 ### 과제와 평가
 
@@ -603,8 +584,6 @@
 
 권장: probability/statistics
 
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
-
 ### 과제와 평가
 
 Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계별 검토를 거칩니다. 평가 근거와 출시 여부 판단을 연결합니다.
@@ -641,6 +620,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 - [신뢰도, 분포 변화와 지속 평가](../topics/README.md#content-reliability)
 - [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
 - [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
+- [업무 도입, 승인과 비용](../topics/README.md#content-workflow-adoption)
 
 [강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
@@ -661,8 +641,6 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 필요한 배경: CS111; CS161
 
 권장: CS221; CS229
-
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
 
 ### 과제와 평가
 
@@ -693,6 +671,7 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 - [Coding Agent의 문맥과 재사용 절차](../topics/README.md#content-coding-context)
 - [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
 - [Tool Use와 MCP 연동](../topics/README.md#content-tools-mcp)
+- [업무 도입, 승인과 비용](../topics/README.md#content-workflow-adoption)
 
 [강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)
 
@@ -711,8 +690,6 @@ Discovery Brief와 작동하는 프로토타입을 만들고 프로젝트 단계
 ### 선수지식
 
 필요한 배경: CS106A (동등한 배경 가능)
-
-원 강의의 수강 조건입니다. 특정 주제만 읽거나 API를 활용하는 실습의 선수조건과는 구분합니다.
 
 ### 과제와 평가
 
@@ -750,5 +727,6 @@ AI 도구로 소프트웨어를 만들고 버그 보고서와 검증 결과를 �
 - [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
 - [보안 평가, Prompt Injection과 개인정보](../topics/README.md#content-security)
 - [문제 발견과 사용자 조사](../topics/README.md#content-discovery)
+- [프로토타입, 제품 효과와 출시 판단](../topics/README.md#content-product)
 
 [강의 목록](#stanford-courses) / [분야별 학습](../../README.md#parts)

@@ -2,7 +2,9 @@
 
 문서를 수집하고 버전과 출처를 기록한 뒤, 질문에 맞는 문서를 찾는 검색 인덱스를 만든다. 검색 결과가 빗나가면 원문 수집, 색인, 순위 계산 중 어디에서 필요한 문서가 빠졌는지 살핀다.
 
-[전체 지도](../../README.md) / [세부 영역과 기술](../topics/TECHNOLOGY_CATALOG.md#area-t1) / [Stanford 강의와 Syllabus](#courses)
+[전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses)
+
+<a id="학습-목표"></a>
 
 ## 세부 영역
 
@@ -10,21 +12,35 @@
 - <a id="study-area-t1-2"></a>[Storage & Pipelines](../topics/TECHNOLOGY_CATALOG.md#area-t1-2): 데이터의 변환과 저장을 연결하고 저장 구조와 원천 및 변환 이력을 관리한다.
 - <a id="study-area-t1-3"></a>[Retrieval & Knowledge](../topics/TECHNOLOGY_CATALOG.md#area-t1-3): 관련 자료의 검색과 순위화, 벡터 검색과 지식 표현, 지식 그래프를 다룬다.
 
+<a id="technology-map"></a>
+<a id="세부-기술-지도"></a>
+
+<details>
+<summary>세부 기술 지도</summary>
+
+![T1의 세부 영역과 소속 기술](../assets/technology-map-t1.svg)
+
+<a id="prerequisites"></a>
+
+상자는 같은 분야에 속한 기술을 묶습니다. 각 기술의 정의와 구현에 필요한 선수지식은 [기술별 설명](../topics/TECHNOLOGY_CATALOG.md#area-t1)에서 확인할 수 있습니다.
+
+</details>
+
 ## 학습할 내용
 
-아래 순서는 강의계획에서 확인한 주제를 묶은 학습 목차다. 구현할 때 필요한 선수지식은 [기술별 설명](../topics/TECHNOLOGY_CATALOG.md#area-t1)에서 확인할 수 있다.
-
-1. [데이터 수집과 파이프라인](#study-t1-sources)
-2. [데이터 품질과 구성](#study-t1-quality)
-3. [Agent를 위한 데이터](#study-t1-agent-data)
-4. [검색 인덱스와 순위화](#study-t1-search)
-5. [구조 지식과 혼합 데이터](#study-t1-structured)
+- [데이터 수집과 파이프라인](#study-t1-sources)
+- [데이터 품질과 구성](#study-t1-quality)
+- [Agent를 위한 데이터](#study-t1-agent-data)
+- [검색 인덱스와 순위화](#study-t1-search)
+- [구조 지식과 혼합 데이터](#study-t1-structured)
 
 <a id="study-t1-sources"></a>
 
 <a id="study-content-training-data"></a>
 
-### Step 1. 데이터 수집과 파이프라인
+<a id="step-1-데이터-수집과-파이프라인"></a>
+
+### 데이터 수집과 파이프라인
 
 HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그래야 변환 뒤에도 누락된 문단을 원문에서 다시 찾을 수 있다.
 
@@ -50,7 +66,9 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 <a id="study-t1-quality"></a>
 
-### Step 2. 데이터 품질과 구성
+<a id="step-2-데이터-품질과-구성"></a>
+
+### 데이터 품질과 구성
 
 품질 필터는 정한 기준에 따라 문서를 남기고, 중복 제거는 반복되는 줄이나 유사한 문서를 찾는다. 필터 순서와 데이터 혼합 비율에 따라 최종 표본이 달라진다.
 
@@ -75,7 +93,9 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 <a id="study-t1-agent-data"></a>
 
-### Step 3. Agent를 위한 데이터
+<a id="step-3-agent를-위한-데이터"></a>
+
+### Agent를 위한 데이터
 
 실행 기록에는 요청, 에이전트 행동과 결과가 남는다. 사람이 보여준 올바른 행동은 시범 자료로, 실행 뒤 남긴 교정 의견은 피드백으로 쓸 수 있다.
 
@@ -103,7 +123,9 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 <a id="study-content-retrieval-ranking"></a>
 
-### Step 4. 검색 인덱스와 순위화
+<a id="step-4-검색-인덱스와-순위화"></a>
+
+### 검색 인덱스와 순위화
 
 역색인은 단어에서 문서 ID를 찾고, BM25는 찾은 문서에 점수를 매겨 순서를 정한다. 정답 문서가 후보에서 빠졌는지, 후보에는 있지만 순위가 낮았는지를 따로 확인한다.
 
@@ -131,7 +153,9 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 <a id="study-content-knowledge-graphs"></a>
 
-### Step 5. 구조 지식과 혼합 데이터
+<a id="step-5-구조-지식과-혼합-데이터"></a>
+
+### 구조 지식과 혼합 데이터
 
 개체와 관계를 조회하면 표나 그래프에 기록한 사실을 찾을 수 있다. 이용 조건처럼 문장에만 있는 정보는 원문도 함께 검색해야 한다.
 
@@ -171,165 +195,45 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 ## 프로젝트 평가 기준
 
-각 분야에서 확인할 학습 목표와 결과물입니다. 실제 서비스의 운영 조건은 적용 환경과 책임 범위에 맞춰 별도로 확인합니다.
-
-| 확인할 항목 | 학습 수준 | 확인할 결과물 |
-| --- | --- | --- |
-| <a id="assessment-q1"></a>[품질과 회귀 검사](T5-evaluation-trust.md#quality-assurance) | L3 | 품질, 검색 relevance 검사 |
-| <a id="assessment-q2"></a>[보안과 권한](T5-evaluation-trust.md#engineering-q2) | L3 | 저장, 검색 접근 정책 |
-| <a id="assessment-q3"></a>[관측과 복구](T3-systems-inference.md#engineering-q3) | L3 | pipeline freshness, 재처리 |
-| <a id="assessment-q4"></a>[데이터의 출처와 관리](#engineering-q4) | L3 | lineage, 보존과 삭제, 동의 |
-| <a id="assessment-q5"></a>[비용과 자원](T3-systems-inference.md#engineering-q5) | L3 | 저장, 처리, 검색 단가 |
-| <a id="assessment-q6"></a>[사람의 승인과 책임](T4-applications-agents.md#engineering-q6) | L3 | curation 검토, 에스컬레이션 |
+| 확인할 항목 | 프로젝트에서 확인할 결과물 |
+| --- | --- |
+| <a id="assessment-q1"></a>[품질과 회귀 검사](T5-evaluation-trust.md#quality-assurance) | 품질, 검색 relevance 검사 |
+| <a id="assessment-q2"></a>[보안과 권한](T5-evaluation-trust.md#engineering-q2) | 저장, 검색 접근 정책 |
+| <a id="assessment-q3"></a>[관측과 복구](T3-systems-inference.md#engineering-q3) | pipeline freshness, 재처리 |
+| <a id="assessment-q4"></a>[데이터의 출처와 관리](#engineering-q4) | lineage, 보존과 삭제, 동의 |
+| <a id="assessment-q5"></a>[비용과 자원](T3-systems-inference.md#engineering-q5) | 저장, 처리, 검색 단가 |
+| <a id="assessment-q6"></a>[사람의 승인과 책임](T4-applications-agents.md#engineering-q6) | curation 검토, 에스컬레이션 |
 
 <a id="courses"></a>
 
 ## Stanford 강의와 Syllabus
 
-이 분야에 연결된 강의와 읽을 부분입니다. 강의 이름에서 선수지식과 과제, 평가 및 자료 목록을 볼 수 있습니다. 아래 연결은 강의 전체를 필수로 수강해야 한다는 뜻은 아닙니다.
-
-### [CS 336: Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring)
-
-2026 봄 / [Syllabus와 강의계획](https://cs336.stanford.edu/)
-
-**함께 읽을 주제**: [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data)
-
-**이 분야에서 볼 내용**: [Data Collection & Processing](../topics/TECHNOLOGY_CATALOG.md#tech-data-collection), [Data Curation & Filtering](../topics/TECHNOLOGY_CATALOG.md#tech-data-curation), [Deduplication](../topics/TECHNOLOGY_CATALOG.md#tech-deduplication), [Data Engineering & Pipelines](../topics/TECHNOLOGY_CATALOG.md#tech-data-pipelines)
-
-### [CS 329Z: Engineering AI Agents](../courses/README.md#offering-stanford-cs329z-2026-autumn)
-
-2026 가을 / [Syllabus와 강의계획](https://cs329z.stanford.edu/)
-
-**함께 읽을 주제**: [검색 인덱스와 순위화](../topics/README.md#content-retrieval-ranking)
-
-**이 분야에서 볼 내용**: [Information Retrieval](../topics/TECHNOLOGY_CATALOG.md#tech-information-retrieval), [Search Ranking & Reranking](../topics/TECHNOLOGY_CATALOG.md#tech-ranking)
-
-### [CS 224V: Agentic AI](../courses/README.md#offering-stanford-cs224v-2026-autumn)
-
-2026 가을 / [Syllabus와 강의계획](https://web.stanford.edu/class/cs224v/schedule.html)
-
-**함께 읽을 주제**: [구조 지식과 지식 그래프](../topics/README.md#content-knowledge-graphs)
-
-**이 분야에서 볼 내용**: [Knowledge Graphs](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-graphs)
-
-<details>
-<summary>전체 기술 지도, 구현 선수지식과 권장 학습 흐름</summary>
-
-## 학습 목표
-
-목적에 맞는 데이터를 구축하고 검색 가능한 지식으로 연결한다.
-
-<a id="technology-map"></a>
-
-## 세부 기술 지도
-
-![T1의 세부 영역과 소속 기술](../assets/technology-map-t1.svg)
-
-큰 상자는 세부 영역, 작은 상자는 소속 기술이다. 위치와 묶음은 분류를 보여주며 학습 순서를 뜻하지 않는다. 지도를 열어 기술 이름을 누르면 정의와 참고 자료를 읽을 수 있다.
-
-<details>
-<summary>세부 영역의 범위</summary>
-
-| 세부 영역 | 배우는 내용 |
-| --- | --- |
-| [Data Lifecycle & Quality](../topics/TECHNOLOGY_CATALOG.md#area-t1-1) | 데이터를 수집하고 품질을 점검하며, 정제와 중복 제거, 합성 데이터 생성을 다룬다. |
-| [Storage & Pipelines](../topics/TECHNOLOGY_CATALOG.md#area-t1-2) | 데이터의 변환과 저장을 연결하고 저장 구조와 원천 및 변환 이력을 관리한다. |
-| [Retrieval & Knowledge](../topics/TECHNOLOGY_CATALOG.md#area-t1-3) | 관련 자료의 검색과 순위화, 벡터 검색과 지식 표현, 지식 그래프를 다룬다. |
-
-</details>
-
-<a id="prerequisites"></a>
-
-<details>
-<summary>직접 구현에 필요한 선수관계</summary>
-
-선택한 기술을 직접 구현하기 전에 확인할 지식과 최소 수준이다. 기술의 분류나 아래의 권장 학습 흐름과 구분한다. API를 활용하는 모듈의 준비 사항은 해당 모듈에서 확인한다.
-
-| 직접 구현할 기술 | 먼저 확인할 선수지식 |
-| --- | --- |
-| [Data Engineering & Pipelines](../topics/TECHNOLOGY_CATALOG.md#tech-data-pipelines) | [Data Collection & Processing](../topics/TECHNOLOGY_CATALOG.md#tech-data-collection) (L2 원리 설명)<br>[Programming & Python](../topics/TECHNOLOGY_CATALOG.md#tech-programming) (L2 원리 설명) |
-| [Data Curation & Filtering](../topics/TECHNOLOGY_CATALOG.md#tech-data-curation) | [Data Quality](../topics/TECHNOLOGY_CATALOG.md#tech-data-quality) (L2 원리 설명) |
-| [Deduplication](../topics/TECHNOLOGY_CATALOG.md#tech-deduplication) | [Algorithms & Data Structures](../topics/TECHNOLOGY_CATALOG.md#tech-algorithms) (L2 원리 설명) |
-| [Data Lineage & Provenance](../topics/TECHNOLOGY_CATALOG.md#tech-data-lineage) | [Data Engineering & Pipelines](../topics/TECHNOLOGY_CATALOG.md#tech-data-pipelines) (L2 원리 설명) |
-| [Information Retrieval](../topics/TECHNOLOGY_CATALOG.md#tech-information-retrieval) | [Algorithms & Data Structures](../topics/TECHNOLOGY_CATALOG.md#tech-algorithms) (L2 원리 설명) |
-| [Search Ranking & Reranking](../topics/TECHNOLOGY_CATALOG.md#tech-ranking) | [Information Retrieval](../topics/TECHNOLOGY_CATALOG.md#tech-information-retrieval) (L2 원리 설명) |
-| [Vector Search](../topics/TECHNOLOGY_CATALOG.md#tech-vector-search) | [Embeddings](../topics/TECHNOLOGY_CATALOG.md#tech-embeddings) (L2 원리 설명)<br>[Information Retrieval](../topics/TECHNOLOGY_CATALOG.md#tech-information-retrieval) (L2 원리 설명) |
-| [Knowledge Graphs](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-graphs) | [Knowledge Representation](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-representation) (L2 원리 설명)<br>[Data Storage & Modeling](../topics/TECHNOLOGY_CATALOG.md#tech-data-storage) (L2 원리 설명) |
-
-</details>
-
-## 필요한 기초
-
-[F1의 수학과 모델 원리](../foundations/F1-ai-computational.md), [F2의 소프트웨어 개발과 검증](../foundations/F2-software-engineering.md) 중 실습에 필요한 부분을 보충한다. 직접 구현에 필요한 선수지식은 각 기술의 설명에서, 모듈의 준비 사항은 역할별 과정에서 확인한다.
+| 강의 안내 | 학기 | 원문 |
+| --- | --- | --- |
+| <a id="cs-336-language-modeling-from-scratch"></a>[CS 336: Language Modeling from Scratch](../courses/README.md#offering-stanford-cs336-2026-spring) | 2026 봄 | [강의계획](https://cs336.stanford.edu/) |
+| <a id="cs-329z-engineering-ai-agents"></a>[CS 329Z: Engineering AI Agents](../courses/README.md#offering-stanford-cs329z-2026-autumn) | 2026 가을 | [강의계획](https://cs329z.stanford.edu/) |
+| <a id="cs-224v-agentic-ai"></a>[CS 224V: Agentic AI](../courses/README.md#offering-stanford-cs224v-2026-autumn) | 2026 가을 | [강의계획](https://web.stanford.edu/class/cs224v/schedule.html) |
 
 <a id="study-flow"></a>
 
 ## 학습 흐름
 
-권장 학습 순서다. 모든 단계를 각 기술의 필수 선수조건으로 해석하지 않는다.
+| 권장 순서 | 연습할 내용 | 설명과 실습 |
+| --- | --- | --- |
+| <a id="step-1"></a><a id="1-데이터-수집과-품질"></a>1. 데이터 수집과 품질 | 수집과 정제 기준을 정하고 품질을 검사한다. | [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data) |
+| <a id="step-2"></a><a id="2-저장과-pipeline"></a>2. 저장과 pipeline | 변환과 저장을 재현하고 원천부터 사용까지 추적한다. | [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data) |
+| <a id="step-3"></a><a id="3-검색과-ranking"></a>3. 검색과 ranking | 검색 후보와 순위를 구현하고 관련성을 비교한다. | [검색 인덱스와 순위화](../topics/README.md#content-retrieval-ranking) |
+| <a id="step-4"></a><a id="4-지식-구조와-활용"></a>4. 지식 구조와 활용 | 문서와 구조화 지식을 질의 가능한 형태로 연결한다. | [구조 지식과 지식 그래프](../topics/README.md#content-knowledge-graphs), [검색 근거와 RAG 응답](../topics/README.md#content-rag) |
 
-<a id="step-1"></a>
+<a id="필요한-기초"></a>
 
-### 1. 데이터 수집과 품질
+기초를 보충하려면 [F1의 수학과 모델 원리](../foundations/F1-ai-computational.md)와 [F2의 소프트웨어 개발과 검증](../foundations/F2-software-engineering.md)에서 필요한 주제를 골라 보세요.
 
-수집과 정제 기준을 정하고 품질을 검사한다.
+<a id="통합-프로젝트"></a>
+<a id="관련-학습-과정"></a>
 
-**주요 기술**: [Data Collection & Processing](../topics/TECHNOLOGY_CATALOG.md#tech-data-collection), [Data Quality](../topics/TECHNOLOGY_CATALOG.md#tech-data-quality), [Data Curation & Filtering](../topics/TECHNOLOGY_CATALOG.md#tech-data-curation), [Deduplication](../topics/TECHNOLOGY_CATALOG.md#tech-deduplication)
+**통합 프로젝트** 품질 검사와 검색 평가를 갖춘 지식 pipeline
 
-**개념과 실습**
+**연계 과정** [Agent Engineer](../pathways/agent-engineer.md), [Model Engineer](../pathways/model-engineer.md), [AI Platform Engineer](../pathways/platform-engineer.md), [Applied AI / AX](../pathways/applied-ai-ax.md)
 
-- [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data)
-
-<a id="step-2"></a>
-
-### 2. 저장과 pipeline
-
-변환과 저장을 재현하고 원천부터 사용까지 추적한다.
-
-**주요 기술**: [Data Storage & Modeling](../topics/TECHNOLOGY_CATALOG.md#tech-data-storage), [Data Engineering & Pipelines](../topics/TECHNOLOGY_CATALOG.md#tech-data-pipelines), [Data Lineage & Provenance](../topics/TECHNOLOGY_CATALOG.md#tech-data-lineage)
-
-**개념과 실습**
-
-- [훈련 데이터의 수집과 파이프라인](../topics/README.md#content-training-data)
-
-<a id="step-3"></a>
-
-### 3. 검색과 ranking
-
-검색 후보와 순위를 구현하고 관련성을 비교한다.
-
-**주요 기술**: [Information Retrieval](../topics/TECHNOLOGY_CATALOG.md#tech-information-retrieval), [Search Ranking & Reranking](../topics/TECHNOLOGY_CATALOG.md#tech-ranking), [Vector Search](../topics/TECHNOLOGY_CATALOG.md#tech-vector-search)
-
-**개념과 실습**
-
-- [검색 인덱스와 순위화](../topics/README.md#content-retrieval-ranking)
-
-<a id="step-4"></a>
-
-### 4. 지식 구조와 활용
-
-문서와 구조화 지식을 질의 가능한 형태로 연결한다.
-
-**주요 기술**: [Knowledge Representation](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-representation), [Knowledge Graphs](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-graphs), [Knowledge Applications](../topics/TECHNOLOGY_CATALOG.md#tech-knowledge-apps)
-
-**개념과 실습**
-
-- [구조 지식과 지식 그래프](../topics/README.md#content-knowledge-graphs)
-- [검색 근거와 RAG 응답](../topics/README.md#content-rag)
-
-## 통합 프로젝트
-
-품질 검사와 검색 평가를 갖춘 지식 pipeline
-
-## 관련 학습 과정
-
-| 과정 | 이 트랙과의 연결 |
-| --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>[여섯 모듈의 상세 안내](../pathways/agent-engineer.md) | 다른 트랙과 함께 사용하는 분야 |
-| [Model Engineer](../pathways/model-engineer.md) | 다른 트랙과 함께 사용하는 분야 |
-| [AI Platform Engineer](../pathways/platform-engineer.md) | 다른 트랙과 함께 사용하는 분야 |
-| [Applied AI / AX](../pathways/applied-ai-ax.md) | 다른 트랙과 함께 사용하는 분야 |
-
-</details>
-
-[이 분야의 학습 주제](../topics/README.md#content-area-t1) / [도메인](../../README.md#domains) / [모달리티](../../README.md#modalities) / [다른 트랙 보기](../../README.md#tracks) / [전체 지도](../../README.md)
+[이 분야의 학습 주제](../topics/README.md#content-area-t1) / [그래프에서 공정 관계 조회하기](../modalities/graph.md) / [다른 트랙 보기](../../README.md#tracks)

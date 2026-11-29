@@ -20,19 +20,21 @@
 
 요구사항을 명세하는 일부터 테스트와 배포까지, 개발 과정에서 함께 쓰는 기술을 묶었다.
 
-1. [요구사항과 실행 가능한 명세](#study-f2-spec)
-2. [Coding Agent와 개발 환경](#study-f2-coding-agent)
-3. [개발 문맥과 재사용 절차](#study-f2-context)
-4. [Agent가 작업할 수 있는 저장소](#study-f2-readiness)
-5. [데이터 저장과 접근 제어](#study-f2-state-security)
-6. [테스트와 배포 결과 검증](#study-f2-testing-delivery)
-7. [비동기 개발과 Software Factory](#study-f2-background)
+- [요구사항과 실행 가능한 명세](#study-f2-spec)
+- [Coding Agent와 개발 환경](#study-f2-coding-agent)
+- [개발 문맥과 재사용 절차](#study-f2-context)
+- [Agent가 작업할 수 있는 저장소](#study-f2-readiness)
+- [데이터 저장과 접근 제어](#study-f2-state-security)
+- [테스트와 배포 결과 검증](#study-f2-testing-delivery)
+- [비동기 개발과 Software Factory](#study-f2-background)
 
 <a id="study-f2-spec"></a>
 
 <a id="study-content-specification"></a>
 
-### Step 1. 요구사항과 실행 가능한 명세
+<a id="step-1-요구사항과-실행-가능한-명세"></a>
+
+### 요구사항과 실행 가능한 명세
 
 사용자의 요구를 구현과 검증에 사용할 명세로 바꾼다.
 
@@ -52,7 +54,9 @@
 
 <a id="study-content-coding-context"></a>
 
-### Step 2. Coding Agent와 개발 환경
+<a id="step-2-coding-agent와-개발-환경"></a>
+
+### Coding Agent와 개발 환경
 
 개발자가 Coding Agent의 동작과 도구를 이해하고 활용한다.
 
@@ -71,7 +75,9 @@
 
 <a id="study-f2-context"></a>
 
-### Step 3. 개발 문맥과 재사용 절차
+<a id="step-3-개발-문맥과-재사용-절차"></a>
+
+### 개발 문맥과 재사용 절차
 
 저장소의 문서와 명세, Skills로 Agent에 전달할 문맥을 구성한다.
 
@@ -91,7 +97,9 @@
 
 <a id="study-f2-readiness"></a>
 
-### Step 4. Agent가 작업할 수 있는 저장소
+<a id="step-4-agent가-작업할-수-있는-저장소"></a>
+
+### Agent가 작업할 수 있는 저장소
 
 코드 구조와 문서, 검사 및 리뷰 흐름을 정리한다.
 
@@ -112,7 +120,9 @@
 
 <a id="study-content-verification-delivery"></a>
 
-### Step 5. 데이터 저장과 접근 제어
+<a id="step-5-데이터-저장과-접근-제어"></a>
+
+### 데이터 저장과 접근 제어
 
 앱의 상태와 데이터, 계정과 비밀정보를 관리한다.
 
@@ -130,7 +140,9 @@
 
 <a id="study-f2-testing-delivery"></a>
 
-### Step 6. 테스트와 배포 결과 검증
+<a id="step-6-테스트와-배포-결과-검증"></a>
+
+### 테스트와 배포 결과 검증
 
 실행 결과와 변경 내용을 확인하고 협업 및 배포에 연결한다.
 
@@ -152,7 +164,9 @@
 
 <a id="study-f2-background"></a>
 
-### Step 7. 비동기 개발과 Software Factory
+<a id="step-7-비동기-개발과-software-factory"></a>
+
+### 비동기 개발과 Software Factory
 
 개발 작업을 백그라운드 실행과 팀 운영으로 확장한다.
 
@@ -207,61 +221,36 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ## 프로젝트 평가 기준
 
-각 분야에서 확인할 학습 목표와 결과물입니다. 실제 서비스의 운영 조건은 적용 환경과 책임 범위에 맞춰 별도로 확인합니다.
-
-| 확인할 항목 | 학습 수준 | 확인할 결과물 |
-| --- | --- | --- |
-| <a id="assessment-q1"></a>[품질과 회귀 검사](#engineering-q1) | L3 | 수용, 회귀 검사 |
-| <a id="assessment-q2"></a>[보안과 권한](#engineering-q2) | L3 | 인증, 권한, secret 관리 |
-| <a id="assessment-q3"></a>[관측과 복구](#engineering-q3) | L3 | 배포 관측과 rollback |
-| <a id="assessment-q4"></a>[데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4) | L3 | 개발 입력의 보존과 삭제 정책 |
-| <a id="assessment-q5"></a>[비용과 자원](../tracks/T3-systems-inference.md#engineering-q5) | L3 | 개발, 운영 비용 추적 |
-| <a id="assessment-q6"></a>[사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6) | L3 | PR 승인과 개발 책임 |
-
-<details>
-<summary>전체 기술 분류와 권장 학습 흐름, 통합 프로젝트</summary>
+| 확인할 항목 | 프로젝트에서 확인할 결과물 |
+| --- | --- |
+| <a id="assessment-q1"></a>[품질과 회귀 검사](#engineering-q1) | 수용, 회귀 검사 |
+| <a id="assessment-q2"></a>[보안과 권한](#engineering-q2) | 인증, 권한, secret 관리 |
+| <a id="assessment-q3"></a>[관측과 복구](#engineering-q3) | 배포 관측과 rollback |
+| <a id="assessment-q4"></a>[데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4) | 개발 입력의 보존과 삭제 정책 |
+| <a id="assessment-q5"></a>[비용과 자원](../tracks/T3-systems-inference.md#engineering-q5) | 개발, 운영 비용 추적 |
+| <a id="assessment-q6"></a>[사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6) | PR 승인과 개발 책임 |
 
 <a id="세부-영역-1"></a>
+<a id="세부-영역별-기술-목록"></a>
 
-## 세부 영역별 기술 목록
-
-| 영역 | 기술 |
-| --- | --- |
-| [F2.1 Programming & Software Fundamentals](../topics/TECHNOLOGY_CATALOG.md#area-f2-1) | [Programming & Python](../topics/TECHNOLOGY_CATALOG.md#tech-programming), [Version Control & Collaboration](../topics/TECHNOLOGY_CATALOG.md#tech-version-control) |
-| [F2.2 Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#area-f2-2) | [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture), [State, Storage & Transactions](../topics/TECHNOLOGY_CATALOG.md#tech-state-storage), [Authentication & OAuth Integration](../topics/TECHNOLOGY_CATALOG.md#tech-oauth-identity) |
-| [F2.3 Requirements Engineering & Specification](../topics/TECHNOLOGY_CATALOG.md#area-f2-3) | [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements), [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec) |
-| [F2.4 AI-Native Development](../topics/TECHNOLOGY_CATALOG.md#area-f2-4) | [AI-Native Development](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-workflow), [Reusable Agent Skills](../topics/TECHNOLOGY_CATALOG.md#tech-agent-skills) |
-| [F2.5 Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#area-f2-5) | [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use), [Development Context & Repository Readiness](../topics/TECHNOLOGY_CATALOG.md#tech-agent-context-dev) |
-| [F2.6 Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#area-f2-6) | [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing), [Formal Methods & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-formal-verification) |
-| [F2.7 Code Review & Quality Engineering](../topics/TECHNOLOGY_CATALOG.md#area-f2-7) | [Code Review & Quality Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-code-review), [Static Analysis & Secure Coding](../topics/TECHNOLOGY_CATALOG.md#tech-static-analysis) |
-| [F2.8 DevOps, CI/CD & Delivery](../topics/TECHNOLOGY_CATALOG.md#area-f2-8) | [DevOps & CI/CD](../topics/TECHNOLOGY_CATALOG.md#tech-cicd), [Release & Delivery Operations](../topics/TECHNOLOGY_CATALOG.md#tech-delivery-operations) |
-| [F2.9 Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#area-f2-9) | [Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops) |
-
-위 묶음은 분류다. 실제 구현 선수지식은 각 기술의 설명에서 따로 확인한다.
+[전체 기술과 구현 선수지식](../topics/TECHNOLOGY_CATALOG.md#area-f2)
 
 ## 학습 흐름
 
-요구를 코드와 검사로 연결하고 AI 도구가 만든 변경도 직접 검증한다.
+| 권장 순서 | 연습할 내용 |
+| --- | --- |
+| 프로그래밍과 협업 | 입출력과 상태를 다루는 코드를 작성하고 변경 이력을 관리한다. |
+| 명세와 설계 | 요구를 수용 조건과 구성요소의 책임으로 나눈다. |
+| AI 도구와 개발 | 작업 문맥과 검토 지점을 정해 AI 도구로 변경을 만든다. |
+| 검사와 review | 결함을 재현하고 변경의 정확성과 위험을 검토한다. |
+| 배포와 개선 | 배포와 rollback을 재현하고 검사 결과를 다음 변경에 반영한다. |
 
-다음은 권장 구성이다. 모든 단계를 모든 기술의 필수 선수조건으로 사용하지 않는다.
+<a id="개념과-실습"></a>
 
-| 단계 | 주요 기술 | 학습 후 수행 |
-| --- | --- | --- |
-| 프로그래밍과 협업 | [Programming & Python](../topics/TECHNOLOGY_CATALOG.md#tech-programming), [Version Control & Collaboration](../topics/TECHNOLOGY_CATALOG.md#tech-version-control), [State, Storage & Transactions](../topics/TECHNOLOGY_CATALOG.md#tech-state-storage) | 입출력과 상태를 다루는 코드를 작성하고 변경 이력을 관리한다. |
-| 명세와 설계 | [Requirements Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-requirements), [Executable Specifications](../topics/TECHNOLOGY_CATALOG.md#tech-executable-spec), [Software Architecture & Design](../topics/TECHNOLOGY_CATALOG.md#tech-architecture) | 요구를 수용 조건과 구성요소의 책임으로 나눈다. |
-| AI 도구와 개발 | [AI-Native Development](../topics/TECHNOLOGY_CATALOG.md#tech-ai-native-workflow), [Agent-Assisted Coding](../topics/TECHNOLOGY_CATALOG.md#tech-coding-agent-use), [Development Context & Repository Readiness](../topics/TECHNOLOGY_CATALOG.md#tech-agent-context-dev), [Reusable Agent Skills](../topics/TECHNOLOGY_CATALOG.md#tech-agent-skills) | 작업 문맥과 검토 지점을 정해 AI 도구로 변경을 만든다. |
-| 검사와 review | [Testing & Verification](../topics/TECHNOLOGY_CATALOG.md#tech-software-testing), [Code Review & Quality Engineering](../topics/TECHNOLOGY_CATALOG.md#tech-code-review), [Static Analysis & Secure Coding](../topics/TECHNOLOGY_CATALOG.md#tech-static-analysis) | 결함을 재현하고 변경의 정확성과 위험을 검토한다. |
-| 배포와 개선 | [DevOps & CI/CD](../topics/TECHNOLOGY_CATALOG.md#tech-cicd), [Release & Delivery Operations](../topics/TECHNOLOGY_CATALOG.md#tech-delivery-operations), [Software Factory & Engineering Loops](../topics/TECHNOLOGY_CATALOG.md#tech-engineering-loops) | 배포와 rollback을 재현하고 검사 결과를 다음 변경에 반영한다. |
+**설명과 실습** [요구사항과 AI 개발의 수용 조건](../topics/README.md#content-specification), [Coding Agent의 문맥과 재사용 절차](../topics/README.md#content-coding-context), [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
 
-## 개념과 실습
+<a id="통합-프로젝트"></a>
 
-[요구사항과 AI 개발의 수용 조건](../topics/README.md#content-specification), [Coding Agent의 문맥과 재사용 절차](../topics/README.md#content-coding-context), [상태, 보안과 배포 결과 검증](../topics/README.md#content-verification-delivery)
-
-## 통합 프로젝트
-
-명세, 코드, 테스트와 배포 기록을 갖춘 소프트웨어
-
-</details>
-
+**통합 프로젝트** 명세, 코드, 테스트와 배포 기록을 갖춘 소프트웨어
 
 [이 파트의 전체 구성](../../README.md#foundations) / [전체 지도](../../README.md)
