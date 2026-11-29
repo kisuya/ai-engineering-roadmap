@@ -399,7 +399,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **결과물** 생성 실험과 구성 요소 설명
 
-**이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
+**관련 강의와 과제** [CS329Z 2주 강의](../pathways/agent-engineer.md#week-2)
 
 <a id="area-f1-4"></a>
 
@@ -493,8 +493,6 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 **결과물** 실행 가능한 프로그램과 사용 예제
 
-**이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
-
 <a id="tech-version-control"></a>
 
 #### Version Control & Collaboration
@@ -517,8 +515,6 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 **연습** 브랜치와 PR로 변경을 전달하고 충돌을 해결한다.
 
 **결과물** 저장소 이력과 검토 가능한 변경
-
-**이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
 
 <a id="area-f2-2"></a>
 
@@ -558,8 +554,6 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 **연습** 구성 요소 경계와 실패 처리를 설계하고 대안을 비교한다.
 
 **결과물** 아키텍처 결정 기록과 동작 예제
-
-**이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
 
 <a id="tech-state-storage"></a>
 
@@ -621,8 +615,6 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 **결과물** 인증 흐름과 실패 경로 테스트
 
 **관련 평가 기준**: [보안과 권한](../tracks/T5-evaluation-trust.md#engineering-q2)
-
-**이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
 <a id="area-f2-3"></a>
 
@@ -854,8 +846,6 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 **결과물** 재현 절차와 검사 결과
 
 **관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
-
-**이 기술을 연습하는 모듈**: [개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry)
 
 <a id="tech-formal-verification"></a>
 
@@ -1294,7 +1284,7 @@ CS336의 강의계획에서 합성 데이터와 데이터 혼합을 다루는 �
 
 **결과물** 검색 시스템과 relevance 집합
 
-**이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-ranking"></a>
 
@@ -2689,7 +2679,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** 호출 코드와 실패 경로 검사
 
-**이 기술을 연습하는 모듈**: [모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-prompt-context"></a>
 
@@ -2726,7 +2716,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** prompt 버전과 평가 결과
 
-**이 기술을 연습하는 모듈**: [모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-structured-output"></a>
 
@@ -2752,7 +2742,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** schema와 검증 실험
 
-**이 기술을 연습하는 모듈**: [모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app)
+**관련 강의와 과제** [CS329Z 2주 강의](../pathways/agent-engineer.md#week-2)
 
 <a id="area-t4-2"></a>
 
@@ -2802,7 +2792,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** RAG pipeline과 근거 평가
 
-**이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-agentic-rag"></a>
 
@@ -2897,7 +2887,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** 도구 호출 코드와 trace
 
-**이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-mcp"></a>
 
@@ -2932,7 +2922,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** MCP server와 통합 검사
 
-**이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
+**관련 강의와 과제** [CS329Z 3주 강의](../pathways/agent-engineer.md#week-3)
 
 <a id="tech-agent-harness"></a>
 
@@ -2964,7 +2954,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** harness 구현과 시나리오 검사
 
-**이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-agent-runtime"></a>
 
@@ -3041,7 +3031,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **결과물** state model과 전이 검사
 
-**이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-agent-memory"></a>
 
@@ -3078,7 +3068,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **관련 평가 기준**: [데이터의 출처와 관리](../tracks/T1-data-knowledge.md#engineering-q4)
 
-**이 기술을 연습하는 모듈**: [검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="tech-multi-agent"></a>
 
@@ -3148,7 +3138,7 @@ GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비
 
 **관련 평가 기준**: [사람의 승인과 책임](../tracks/T4-applications-agents.md#engineering-q6)
 
-**이 기술을 연습하는 모듈**: [도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness)
+**관련 강의와 과제** [CS329Z HW1](../pathways/agent-engineer.md#hw1)
 
 <a id="area-t4-4"></a>
 
@@ -3525,7 +3515,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
-| [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
+| [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW2 과제 4~5절](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf) |
 | [CS 329A 2025 가을](https://cs329a.stanford.edu/)<br>원 강의: L1 소개, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) |
 
 <details>
@@ -3543,7 +3533,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **결과물** agent eval suite와 trace
 
-**이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone)
+**관련 강의와 과제** [CS329Z HW2](../pathways/agent-engineer.md#hw2)
 
 <a id="tech-llm-judge"></a>
 
@@ -3563,7 +3553,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 | --- | --- |
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
-| [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
+| [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의 L2 원리 설명 | [11/11 강의 슬라이드 20쪽부터](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=20) |
 | [MS&E 203 2026 가을](https://www.msande203.com/)<br>원 강의: L3 구현 요구, 필수 | [Exercises 1–3](https://www.msande203.com/evals/) |
 | [CME 296 2026 봄](https://cme296.stanford.edu/)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
 
@@ -3578,7 +3568,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **결과물** judge 검증과 오류 분석
 
-**이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
+**관련 강의와 과제** [CS329Z 8주 강의](../pathways/agent-engineer.md#week-8)
 
 <a id="tech-human-evaluation"></a>
 
@@ -3618,7 +3608,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
-| [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
+| [CS 329Z 2026 가을](https://cs329z.stanford.edu/)<br>원 강의: L3 구현 요구, 필수 | [HW2 과제 4~5절](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf) |
 | [CS 224N 2026 겨울](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)<br>원 강의: L3 구현 요구, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
 | [CME 295 2026 가을](https://cme295.stanford.edu/syllabus/)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
 
@@ -3626,7 +3616,7 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 
 **결과물** 오류 분류와 개선 실험
 
-**이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
+**관련 강의와 과제** [CS329Z HW2](../pathways/agent-engineer.md#hw2)
 
 <a id="tech-continuous-evaluation"></a>
 
@@ -3651,8 +3641,6 @@ prompt, 도구, harness, 정책의 조합을 개선한다.
 **결과물** 회귀 평가와 배포 gate
 
 **관련 평가 기준**: [품질과 회귀 검사](../tracks/T5-evaluation-trust.md#quality-assurance)
-
-**이 기술을 연습하는 모듈**: [평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance)
 
 <a id="area-t5-3"></a>
 
@@ -4024,8 +4012,6 @@ AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의
 **연습** 제품 성공 기준, 실패 조건, 출시 판단을 실험 근거로 방어한다.
 
 **결과물** 제품 평가와 ship 결정 보고서
-
-**이 기술을 연습하는 모듈**: [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone)
 
 <a id="area-t6-3"></a>
 

@@ -4,7 +4,7 @@
 
 [전체 지도](../../README.md) / [세부 기술 지도](#technology-map) / [학습 흐름](#study-flow) / [강의 원문](#courses)
 
-[문서 도우미 실습](../pathways/f2-t4-pilot.md)
+[Agent Engineer 주차별 강의와 과제](../pathways/agent-engineer.md#schedule) / 선택 [문서 도우미 실습](../pathways/f2-t4-pilot.md)
 
 <a id="학습할-내용"></a>
 

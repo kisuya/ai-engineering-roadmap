@@ -2,14 +2,14 @@
 
 역할별 과정은 여러 트랙의 지식을 조합한다. 공통 설명과 연습은 주제별 학습 본문에서 읽고, 과정별 프로젝트와 평가 산출물은 각 안내에서 확인한다.
 
-| 과정 | 핵심 트랙 | 함께 쓰는 분야 | 프로젝트와 수료 기준 |
+| 과정 | 핵심 트랙 | 함께 쓰는 분야 | 프로젝트와 평가 |
 | --- | --- | --- | --- |
-| [Agent Engineer](agent-engineer.md) | [T4 Applications & Agents](../tracks/T4-applications-agents.md) | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 근거와 승인, 복구 및 평가를 갖춘 기업 지식 agent<br>[P4](agent-engineer.md#finish-p4) |
+| [Agent Engineer](agent-engineer.md) | [T4 Applications & Agents](../tracks/T4-applications-agents.md) | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | CS329Z 2026 가을 [주차별 강의와 과제](agent-engineer.md#schedule), [자유 주제 학기 프로젝트](agent-engineer.md#project) |
 | [Model Engineer](model-engineer.md) | [T2 Models & Training](../tracks/T2-models-training.md) | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T3 AI Systems & Inference](../tracks/T3-systems-inference.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 재현 가능한 훈련 실험과 독립 연구 가설 검증<br>[P4](model-engineer.md#finish-p4), [P5](model-engineer.md#finish-p5) |
 | [AI Platform Engineer](platform-engineer.md) | [T3 AI Systems & Inference](../tracks/T3-systems-inference.md) | [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [F2 Modern Software Engineering](../foundations/F2-software-engineering.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 품질과 성능, 비용 및 장애 복구를 검증한 AI 실행 기반<br>[P4](platform-engineer.md#finish-p4) |
 | [Applied AI / AX](applied-ai-ax.md) | [T6 AI Product & Transformation](../tracks/T6-product-transformation.md) | [F2 Modern Software Engineering](../foundations/F2-software-engineering.md), [T1 Data & Knowledge](../tracks/T1-data-knowledge.md), [T4 Applications & Agents](../tracks/T4-applications-agents.md), [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md) | 기존 도구의 업무 효과 판단서 또는 변경을 검증한 프로토타입<br>[P2](applied-ai-ax.md#finish-p2), [P3](applied-ai-ax.md#finish-p3) |
 
-[첫 파일럿 수업](f2-t4-pilot.md)에서는 F2에서 수정한 코드를 T4의 문서 검색에 사용한다. 합성 문서, 모의 API와 실행 검사를 함께 제공한다.
+선택 실습인 [문서 도우미](f2-t4-pilot.md)에서는 F2에서 수정한 코드를 T4의 문서 검색에 사용한다. 합성 문서, 모의 API와 실행 검사를 함께 제공한다.
 
 <a id="depth"></a>
 

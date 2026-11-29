@@ -350,7 +350,7 @@
 
 ### 과제와 평가
 
-응용 과제 2개와 과제 기반 퀴즈, 논문 영상 발표, 프로젝트가 있습니다. 카탈로그에는 과제 3개로 기재되어 있으므로 실제 과제 구성은 해당 학기의 수업 안내를 확인하세요.
+두 과제에서 에이전트를 구현하고 평가 과제를 만든다. 같은 기간에 자유 주제 프로젝트를 진행하며 과제별 퀴즈, 논문 영상 발표와 동료 검토도 성적에 반영된다. [주차별 강의, 과제 원문과 프로젝트 일정](../pathways/agent-engineer.md#schedule)
 
 ### Syllabus에서 함께 볼 내용과 자료
 
@@ -369,7 +369,8 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Agent Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [LLM-as-a-Judge](../topics/TECHNOLOGY_CATALOG.md#tech-llm-judge), [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis) | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) | L3 구현 요구, 필수 |
+| [Agent Evaluation](../topics/TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](../topics/TECHNOLOGY_CATALOG.md#tech-error-analysis) | [HW2 과제 4~5절](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf) | L3 구현 요구, 필수 |
+| [LLM-as-a-Judge](../topics/TECHNOLOGY_CATALOG.md#tech-llm-judge) | [11/11 강의 슬라이드 20쪽부터](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=20) | L2 원리 설명, 강의 주제 |
 | [Prompt Injection Defense](../topics/TECHNOLOGY_CATALOG.md#tech-prompt-injection) | [HW1 problems 13–14, PDF 20, 21, 22쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
 
 **[T1 Data & Knowledge](../tracks/T1-data-knowledge.md)**

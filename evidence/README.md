@@ -117,3 +117,23 @@ CS329Z 11월 18일 강의와 CS146S 11월 17일 강의는 슬라이드 본문을
 학기는 Stanford 개설 기록에서 확인했다. CS224N 재무 질의응답 보고서는 2024년 봄 프로젝트 목록에도 제목, 저자, PDF가 함께 있다. [BIODS 220](https://explorecourses.stanford.edu/search?view=xml&academicYear=20212022&q=BIODS+220&filter-coursestatus-Active=on), [CS 231A](https://explorecourses.stanford.edu/search?view=xml&academicYear=20242025&q=CS+231A&filter-coursestatus-Active=on), [CS 224S](https://explorecourses.stanford.edu/search?view=xml&academicYear=20232024&q=CS+224S&filter-coursestatus-Active=on), [CS 230](https://explorecourses.stanford.edu/search?view=xml&academicYear=20192020&q=CS+230&filter-coursestatus-Active=on), [CS 224N](https://explorecourses.stanford.edu/search?view=xml&academicYear=20232024&q=CS+224N&filter-coursestatus-Active=on), [CS 223A](https://explorecourses.stanford.edu/search?view=xml&academicYear=20252026&q=CS+223A&filter-coursestatus-Active=on) / [CS224N 2024 봄 프로젝트 목록](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/project.html) / [CS231A 자료 연결과 날짜](https://web.stanford.edu/class/cs231a/syllabus.html)
 
 기존 강의에서 연결한 원문은 CS193V 2026 가을 A4 Steps 4~5와 A6 Steps 2~5, MS&E 203 2026 가을 프로젝트 Gates 2~3과 3강 평가 카드, CS329Z 2026 가을 13강 34~37쪽이다. CS329A 2025 가을 7강의 지정 읽기에서는 논문 v1의 3쪽 그림 1을 사용했다. 데이터 표현에는 CS336 2026 봄 A1 v26.0.3의 2.2~2.4절, CME296 2026 봄 4강 82~89쪽, 104~106쪽, 115~118쪽과 8강 53~58쪽, CS224V 2026 가을 6강 4~5쪽과 13~19쪽을 사용했다. 위 보관본의 출처 목록에서 재확인한 원문의 URL과 해시, 이전 파일과의 일치 여부를 볼 수 있다.
+
+## CS329Z 2026 가을의 주차별 일정과 공개 과제
+
+2026년 11월 29일(Asia/Seoul)에 확인했다. [Agent Engineer](../docs/pathways/agent-engineer.md)의 강의일과 제출일은 해당 학기의 Class Schedule과 Deadlines를, 실제 제출 요구는 과제 PDF와 프로젝트 지침을 따른다.
+
+| 확인한 원문 | 원문 위치와 확인 내용 | SHA256 |
+| --- | --- | --- |
+| [개설 기록](https://explorecourses.stanford.edu/search?view=xml&academicYear=20262027&q=CS+329Z&filter-coursestatus-Active=on) | 2026-2027 Autumn, Class 27855. 카탈로그 설명은 과제 3개, 해당 학기 수강 안내와 마감표는 2개다. | `494ae5ca9f0936c5cf1e24cdf6940b37986df3e001bca29360b26286b4ad7c4e` |
+| [강의 일정과 마감표](https://cs329z.stanford.edu/) | Class Schedule과 Deadlines. 휴강 주간인 11월 23일에 HW2 과제를 제출하고 12월 2일에 동료 평가를 제출한다. | `34102d62ba9e72a398016d5cd978d0cabd902b4a685dcbb8843a74c84f294372` |
+| [수강 안내](https://cs329z.stanford.edu/logistics.html) | Prerequisites, Coursework, Grading. 선수지식, 과제별 퀴즈와 전체 성적 비중을 확인했다. | `fa1caad19dee2a9641be2040342451d20367df9b3083fe9e50d6852b089da502` |
+| [학기 프로젝트](https://cs329z.stanford.edu/project.html) | Teams & Mentors, Code Submission, Milestones. 1~3인 팀, 제출물과 분량, 시연 방식, 재현 요건을 명시한다. | `e4430455e0738eb57f6689124912f200f762e7754aaccb40fd8b6a21e50a7944` |
+| [HW1 v26.1.0](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | 4~5절의 검색과 harness 구현, 5.11절의 제공된 judge, 6~7절의 사용 기록과 설계 메모 제출. | `304eb36ef7bedbb88e288ffd2acf68e96e665872da0a61f4a3c20c1b9eb23888` |
+| [HW2 v26.1.0](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf) | 1.3~1.4절과 4~5절. 과제 한 개의 환경과 채점기를 구현하고 지정 에이전트를 다섯 번 실행한다. 동료 과제 세 개를 검토한다. | `294491b79a0f8b76f3db7293dcc2ae147a0573a6368693799b7f162552b743b5` |
+| [11월 11일 15강](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | PDF 12~22쪽. 코드, 사람, 모델을 이용한 채점 방식을 비교한다. | `545ac41688dbea919ca471c93ba3dbf89ee71f85fcfd19d0a4ad65fc073f950e` |
+
+수강 안내의 HW2 개요에는 LLM 채점을 한 건 이상 구현한다고 적혀 있다. 배포된 HW2의 4.1절은 실행 결과를 판별하는 채점기를 요구하며 LLM 사용을 지정하지 않는다. 동료 검토 수도 수강 안내의 일반 설명은 두 건, HW2 과제 5절과 마감표는 세 건이다. 현재 안내에는 HW2의 제출 지침을 적용했다.
+
+[이전 LLM-as-a-Judge 판정](stanford/decisions.md#coverage-0049)은 수강 안내를 근거로 한 L3 기록이다. 15강 슬라이드에서 확인한 교육 깊이는 L2 원리 설명이고, HW1의 5.11절은 제공된 judge를 사용한다. [에이전트 평가](stanford/decisions.md#coverage-0048)와 [오류 분석](stanford/decisions.md#coverage-0050)은 HW2의 구현 및 결과 분석 과제로 확인했다.
+
+로컬 보관본 `cs329z-fall2026-20261129.zip`에는 위 원문, 두 과제의 실행 안내와 파일별 해시가 있다. 압축 파일 SHA256은 `e513d09d2a5f045ac441d57a26a60b3a26d0d756391ccfe05f867efe22ad93f3`이다.

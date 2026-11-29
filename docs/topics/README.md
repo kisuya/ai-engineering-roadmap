@@ -88,7 +88,6 @@
 | --- | --- |
 | [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 모델 실험을 위한 계산과 동작 원리 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 모델 동작과 실행의 경계 |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>개발과 모델의 기반 / 기초 보충<br>[개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry) | API 활용에 필요한 원리 선택 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -165,7 +164,7 @@
 | --- | --- |
 | [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 모델 실험을 위한 계산과 동작 원리 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 모델 동작과 실행의 경계 |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>개발과 모델의 기반 / 기초 보충<br>[개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry) | API 활용에 필요한 원리 선택 |
+| [Agent Engineer 2주 강의](../pathways/agent-engineer.md#week-2) | 추론 방식과 문맥 길이가 응답에 미치는 영향 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -245,7 +244,6 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>개발과 모델의 기반 / 기초 보충<br>[개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry) | 기존 개발 도구 활용과 결과 검증 |
 | [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
@@ -330,7 +328,6 @@ AI 도구로 기능을 만드는 능력과 코드를 읽고 독립적으로 구�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>개발과 모델의 기반 / 기초 보충<br>[개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry) | 기존 개발 도구 활용과 결과 검증 |
 | [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
 
@@ -420,7 +417,6 @@ AI로 만든 소프트웨어의 결함과 저장 상태, 접근 경계와 배포
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>개발과 모델의 기반 / 기초 보충<br>[개발과 계산 기반 점검](../pathways/agent-engineer.md#module-agent-entry) | 기존 개발 도구 활용과 결과 검증 |
 | [Model Engineer](../pathways/model-engineer.md)<br>계산과 모델의 기반 / 기초 보충 | 실험 코드와 검토 절차 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>기반 보충 / 기초 보충 | 구현과 검사, 실행 환경 관리 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 도구 활용과 수용 조건, 결과 확인 부분 |
@@ -592,7 +588,7 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>검색과 지식, 상태 / 핵심 학습<br>[검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge) | 검색 후보와 순위의 구현 및 검사 |
+| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | BM25 검색기를 직접 구현하고 이메일 질의에 적용 |
 | [Model Engineer](../pathways/model-engineer.md)<br>훈련 데이터 / 함께 살펴보기 | 검색과 평가 데이터의 구성 |
 
 <details>
@@ -667,7 +663,6 @@ BM25 등의 점수는 정해진 토큰화와 통계에 따라 계산된다. 동�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>선택 심화 | 구조 지식을 사용하는 지식 앱 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 업무 지식의 구조와 출처 |
 
 <details>
@@ -1141,7 +1136,7 @@ PEFT는 적은 수의 파라미터를 조정하는 방법들을 묶는 분류다
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
 | [Model Engineer](../pathways/model-engineer.md)<br>적응과 정렬 / 핵심 학습 | 연결한 원문 범위의 원리와 실험 선택 |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>선택 심화 | RAG 및 문맥 구성과 미세조정의 선택 |
+| [Agent Engineer 5주 강의](../pathways/agent-engineer.md#week-5) | 에이전트 실행 기록을 이용한 가중치 최적화 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2161,7 +2156,7 @@ KV Cache는 이전 토큰의 계산 상태를 재사용한다. 메모리 사용�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>모델 API와 문맥 / 핵심 학습<br>[모델 API와 문맥 계약](../pathways/agent-engineer.md#module-agent-app), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 원리와 해당 기능의 구현 및 실패 검사 |
+| [Agent Engineer 2주 강의](../pathways/agent-engineer.md#week-2) | 구조화된 출력과 문맥 설계 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
 
 <details>
@@ -2265,7 +2260,7 @@ RAG는 질의에 필요한 자료를 찾아 모델의 문맥에 넣고 응답을
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>검색과 지식, 상태 / 핵심 학습<br>[검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 원리와 해당 기능의 구현 및 실패 검사 |
+| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | 여러 이메일을 검색해 답변 구성 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P3 프로토타입과 요구 변경 / 함께 살펴보기 | 개념과 입출력 계약, 사용자 결과 확인 부분 |
 
 <details>
@@ -2349,7 +2344,7 @@ MCP는 도구와 자료를 연결하는 프로토콜이다. 도구 호출을 텍
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>도구와 실행 제어 / 핵심 학습<br>[도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 원리와 해당 기능의 구현 및 실패 검사 |
+| [Agent Engineer 3주 강의](../pathways/agent-engineer.md#week-3) | 함수 호출과 MCP 인터페이스 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2451,7 +2446,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>도구와 실행 제어 / 핵심 학습<br>[도구와 harness, 사람의 개입](../pathways/agent-engineer.md#module-agent-harness), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 원리와 해당 기능의 구현 및 실패 검사 |
+| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | 도구 실행 루프에 승인 절차 구현 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2550,7 +2545,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>검색과 지식, 상태 / 핵심 학습<br>[검색과 상태, memory](../pathways/agent-engineer.md#module-agent-knowledge), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 원리와 해당 기능의 구현 및 실패 검사 |
+| [Agent Engineer HW1](../pathways/agent-engineer.md#hw1) | 세션 문맥을 압축하고 메모리를 저장 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2631,7 +2626,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>선택 심화 | 기본 Agent 구현 이후 비교하거나 확장할 주제 |
+| [Agent Engineer 4주 강의](../pathways/agent-engineer.md#week-4) | ReAct와 워크플로 설계 패턴 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2712,7 +2707,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>선택 심화 | 기본 Agent 구현 이후 비교하거나 확장할 주제 |
+| [Agent Engineer 11주 예정 강의](../pathways/agent-engineer.md#week-11) | 코딩 에이전트의 구조와 실행 환경 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2784,7 +2779,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>선택 심화 | 기본 Agent 구현 이후 비교하거나 확장할 주제 |
+| [Agent Engineer 5주 강의](../pathways/agent-engineer.md#week-5) | 협업 방식과 프롬프트 최적화 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -2899,7 +2894,7 @@ Harness는 모델과 도구, 문맥과 검사, 종료 조건을 묶는다. 도�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>평가와 품질 확인 / 함께 살펴보기<br>[평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance) | 평가 목적과 과업의 대표성 |
+| [Agent Engineer 7주 강의](../pathways/agent-engineer.md#week-7) | 요청, 환경, 종료 조건, 채점기로 평가 과업 설계 |
 | [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 핵심 학습 | 모델 비교와 측정의 해석 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 핵심 학습 | 평가 기준과 실제 작업 결과의 검증 |
@@ -3066,9 +3061,9 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 **[CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)**
 
-- **공식 과제**: HW1은 RAG에서 도구, terminal, memory, 사람 개입을 가진 harness를 직접 구축한다. HW2는 code grader, LLM judge, 과업 tuple, 오류 분석을 요구한다.
+- **강의 슬라이드** 모델 채점기의 편향과 점수 산정 방식을 비교한다.
 
-  자료 수준 L3 구현 요구 / 원 강의 주제 [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs329z.stanford.edu/logistics.html)
+  자료 수준 L2 원리 설명 / [11/11 강의 슬라이드 20쪽부터](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=20)
 
 #### 실습과 확인 기준
 
@@ -3105,7 +3100,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>평가와 품질 확인 / 핵심 학습<br>[평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 에이전트의 성공 조건과 실패, 판정 검증 |
+| [Agent Engineer 8주 강의](../pathways/agent-engineer.md#week-8) | LLM 채점기의 편향과 판정 방식 |
 | [Model Engineer](../pathways/model-engineer.md)<br>평가와 개선 / 선택 심화 | 모델 비교와 측정의 해석 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 업무 결과 비교 / 선택 심화 | 반복적인 응답 채점이 필요한 과업에서 사람과 Judge의 판정을 비교 |
 
@@ -3117,7 +3112,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 | [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation), [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [heading Winter 2026; Schedule A4 links](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/) (이 자료는 L1 소개)<br>[A4 parts 2–4; fixed-archive association; cover/body mismatch remains, PDF 1, 3, 4, 5, 6쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a4.pdf)<br>[ZIP cs224n-A4-student/README.md and task modules](https://web.stanford.edu/class/cs224n/assignments_w26/a4.zip) |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge), [Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
 | [CME 296 2026 봄](../courses/README.md#offering-stanford-cme296-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation), [Human Evaluation](TECHNOLOGY_CATALOG.md#tech-human-evaluation), [LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L2 원리 설명, 필수 | [Spring 2026 Lecture 7, PDF 23, 35, 38, 52, 53, 58, 97, 103, 109, 118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf) |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
+| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의 L2 원리 설명 | [11/11 강의 슬라이드 20쪽부터](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=20) |
 | [STATS 357 2026 봄](../courses/README.md#offering-stanford-stats357-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L2 원리 설명, 필수 | [Syllabus / Logistics](https://tijana-zrnic.github.io/stats357/) (이 자료는 L1 소개)<br>[Sections 2–4; course reading [2], PDF 2, 3, 11, 12, 13쪽](https://arxiv.org/pdf/2104.00673) |
 | [MS&E 203 2026 가을](../courses/README.md#offering-stanford-mse203-2026-autumn)<br>[LLM-as-a-Judge](TECHNOLOGY_CATALOG.md#tech-llm-judge)<br>원 강의: L3 구현 요구, 필수 | [Exercises 1–3](https://www.msande203.com/evals/) |
 | [CS 336 2026 봄](../courses/README.md#offering-stanford-cs336-2026-spring)<br>[Model Evaluation](TECHNOLOGY_CATALOG.md#tech-model-evaluation)<br>원 강의: L3 구현 요구, 선택 | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) |
@@ -3167,9 +3162,9 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 **[CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)**
 
-- **공식 과제**: HW1은 RAG에서 도구, terminal, memory, 사람 개입을 가진 harness를 직접 구축한다. HW2는 code grader, LLM judge, 과업 tuple, 오류 분석을 요구한다.
+- **공식 과제** 평가 과제 한 개를 설계하고 기준 풀이로 채점기를 검증한다. 지정 에이전트를 다섯 번 실행해 결과와 실패 원인을 보고한다.
 
-  자료 수준 L3 구현 요구 / 원 강의 주제 [Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation) / 원 강의 참여 조건: 필수 / [원문 자료](https://cs329z.stanford.edu/logistics.html)
+  자료 수준 L3 구현 요구 / 원 강의 필수 과제 / [HW2 과제 4~5절](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf)
 
 #### 실습과 확인 기준
 
@@ -3206,7 +3201,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>평가와 품질 확인 / 핵심 학습<br>[평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 에이전트의 성공 조건과 실패, 판정 검증 |
+| [Agent Engineer HW2](../pathways/agent-engineer.md#hw2) | 평가 과제 설계와 다섯 번의 독립 실행 분석 |
 
 <details>
 <summary>참고 자료와 읽을 부분</summary>
@@ -3214,7 +3209,7 @@ LLM Judge의 출력이 일관돼 보여도 기준에 맞는지는 별도 확인�
 | 참고 강의와 수준 | 읽을 부분 |
 | --- | --- |
 | [CME 295 2026 가을](../courses/README.md#offering-stanford-cme295-2026-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L2 원리 설명, 필수 | [Fall 2026 Lecture 7, PDF 31, 34, 39, 45, 63, 68, 74, 84쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture7.pdf) |
-| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L3 구현 요구, 필수 | [Coursework: HW1 / HW2](https://cs329z.stanford.edu/logistics.html) |
+| [CS 329Z 2026 가을](../courses/README.md#offering-stanford-cs329z-2026-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation), [Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L3 구현 요구, 필수 | [HW2 과제 4~5절](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf) |
 | [CS 329A 2025 가을](../courses/README.md#offering-stanford-cs329a-2025-autumn)<br>[Agent Evaluation](TECHNOLOGY_CATALOG.md#tech-agent-evaluation)<br>원 강의: L1 소개, 필수 | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) |
 | [CS 224N 2026 겨울](../courses/README.md#offering-stanford-cs224n-2026-winter)<br>[Error Analysis](TECHNOLOGY_CATALOG.md#tech-error-analysis)<br>원 강의: L3 구현 요구, 필수 | [A2 parts 1–3, PDF 1, 2, 4, 5, 7, 8쪽](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf) |
 
@@ -3408,7 +3403,7 @@ Prompt Injection과 승인 우회, 잘못된 도구 사용을 구분해 시험�
 
 | 과정과 모듈 | 이 과정에서 공부할 범위 |
 | --- | --- |
-| [Agent Engineer](../pathways/agent-engineer.md)<br>평가와 품질 확인 / 핵심 학습<br>[평가와 운영 품질](../pathways/agent-engineer.md#module-agent-assurance), [Enterprise knowledge agent capstone](../pathways/agent-engineer.md#module-agent-capstone) | 에이전트의 성공 조건과 실패, 판정 검증 |
+| [Agent Engineer 9주 강의](../pathways/agent-engineer.md#week-9) | 도구 권한과 사람의 승인, 개인정보 보호 |
 | [AI Platform Engineer](../pathways/platform-engineer.md)<br>장애 복구와 운영 판단 / 핵심 학습 | 실행 품질과 변화, 보안 경계의 평가 |
 | [Applied AI / AX](../pathways/applied-ai-ax.md)<br>P2 사용 범위와 책임 판단 / 함께 살펴보기 | 관측 범위와 정보 제공 및 판단 책임 |
 

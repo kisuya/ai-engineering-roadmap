@@ -287,6 +287,4 @@ B는 120,000원이며 일정과 재고 조건을 만족하므로 승인하면 �
 
 직접 제작하고 싶다면 F2의 명세와 테스트를, 데이터와 근거를 다루고 싶다면 T1을 선택한다. 평가 방법은 T5, 제품과 업무의 변화는 T6로 이어진다. 모델 원리를 더 깊게 공부하려면 F1을 보충한다.
 
-Agent Engineer로 진입할 때는 기존 프로그래밍과 개발 진단을 별도로 통과해야 한다. 이 F0 모듈 수료가 개발 기반을 대체하지 않는다.
-
-[Agent Engineer 진입 진단](../pathways/agent-engineer.md#module-agent-entry) | [분야별 기술](../topics/TECHNOLOGY_CATALOG.md)
+Agent Engineer에서 다루는 CS329Z는 자연어 처리 기초를 갖춘 학습자를 대상으로 한다. [Agent Engineer 선수지식](../pathways/agent-engineer.md#prerequisites), [분야별 기술](../topics/TECHNOLOGY_CATALOG.md)
