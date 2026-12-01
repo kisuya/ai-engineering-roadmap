@@ -145,8 +145,6 @@
 
 **설명과 실습**: [상태, 보안과 배포 결과 검증](F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)
 
-[G02 결함 재현 실습](../resources/document_qa/README.md#reproduce-response)에서는 모의 API가 잘못된 형식으로 응답해도 앱이 성공을 기록하는 오류를 고친다. 같은 입력의 수정 전후 결과와 직접 작성한 회귀 테스트를 남긴다.
-
 **강의에서 볼 부분**
 
 - [CS 193V 2026 가을: What Will We Cover? Weeks 1–2: Technical Foundations; lecture links Sep 24–Oct 1](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus)

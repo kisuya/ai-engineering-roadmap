@@ -20,7 +20,7 @@ Stanford CS336 2026 봄 A1에서 Unicode와 UTF-8을 다룬 뒤, 자주 이웃�
 
 **확인할 결과** 어휘별 토큰열과 길이. 바이트 어휘에서는 5토큰, 병합 뒤에는 3토큰이다. 실제 모델의 값을 구하려면 그 모델의 토크나이저가 필요하다.
 
-텍스트 처리를 실제 문서 도우미와 테스트로 연결하려면 [Software Engineering](../domains/software-engineering.md)에서 이어서 연습할 수 있다.
+검색한 텍스트와 답변의 인용이 일치하는지 확인하는 방법은 [T4.2 Knowledge Applications](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)에서 다룬다.
 
 <details>
 <summary>관련 기술과 더 읽을 자료</summary>

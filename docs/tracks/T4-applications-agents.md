@@ -109,7 +109,7 @@
 - <a id="topic-t4-rag-agentic"></a>[Self-RAG와 검색을 수행하는 Agent](T4-applications-agents/T4.2-knowledge-applications.md#tech-agentic-rag)
 - <a id="topic-t4-rag-hybrid"></a>[구조 및 비구조 지식을 사용하는 앱](T4-applications-agents/T4.2-knowledge-applications.md#tech-knowledge-apps)
 
-[검색 근거와 RAG 응답](T4-applications-agents/T4.2-knowledge-applications.md#content-rag)에서 날짜가 다른 규정을 비교한다. 직접 실행하려면 [문서 도우미 실습의 시작 코드](../resources/document_qa/README.md)로 [검색 방식에 따른 응답과 인용](../resources/document_qa/README.md#compare-context)을 비교한다.
+[검색 근거와 RAG 응답](T4-applications-agents/T4.2-knowledge-applications.md#content-rag)에서 날짜가 다른 규정을 비교한다.
 
 **강의에서 볼 부분**
 
