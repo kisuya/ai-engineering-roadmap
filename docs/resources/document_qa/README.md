@@ -12,7 +12,7 @@ python3 check.py practice --case G01
 python3 check.py practice --case G02
 ```
 
-시작 코드에서 G01은 통과하고 G02는 실패한다. G02의 기대 상태와 실제 상태를 적고 어느 함수가 두 값을 갈라놓았는지 찾는다. 찾기 어렵다면 [결함 재현과 수정 검증](../topics.md#content-verification-delivery)을 읽고 같은 입력을 다시 실행한다. 안내 실습에서는 동료나 AI의 도움을 받아도 된다. 도움받은 내용과 직접 확인한 결과를 구분해 적는다. 제출할 수정은 [document_qa.py](document_qa.py)에 한다. [검사 도구](check.py)와 [연습 사례](practice.json)는 비교 기준으로 보관한다.
+시작 코드에서 G01은 통과하고 G02는 실패한다. G02의 기대 상태와 실제 상태를 적고 어느 함수가 두 값을 갈라놓았는지 찾는다. 찾기 어렵다면 [결함 재현과 수정 검증](../../foundations/F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)을 읽고 같은 입력을 다시 실행한다. 안내 실습에서는 동료나 AI의 도움을 받아도 된다. 도움받은 내용과 직접 확인한 결과를 구분해 적는다. 제출할 수정은 [document_qa.py](document_qa.py)에 한다. [검사 도구](check.py)와 [연습 사례](practice.json)는 비교 기준으로 보관한다.
 
 <a id="reproduce-response"></a>
 
@@ -36,7 +36,7 @@ python3 check.py practice --case G02
 python3 check.py practice --compare
 ```
 
-표시되는 `calls`는 모의 모델에 실제로 보낸 문서 ID다. 기대값은 질문에 맞는 도우미의 동작이므로 고정 문서 전략에서는 일부 질문이 실패한다. 검색 전략의 다섯 사례가 모두 통과하면 독립 과제로 넘어간다. 이 비교는 모의 응답을 고정한 소규모 실험이다. [모델 API와 출력 계약](../topics.md#content-api-context), [검색 근거와 RAG 응답](../topics.md#content-rag)
+표시되는 `calls`는 모의 모델에 실제로 보낸 문서 ID다. 기대값은 질문에 맞는 도우미의 동작이므로 고정 문서 전략에서는 일부 질문이 실패한다. 검색 전략의 다섯 사례가 모두 통과하면 독립 과제로 넘어간다. 이 비교는 모의 응답을 고정한 소규모 실험이다. [모델 API와 출력 계약](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#content-api-context), [검색 근거와 RAG 응답](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)
 
 <a id="independent-task"></a>
 

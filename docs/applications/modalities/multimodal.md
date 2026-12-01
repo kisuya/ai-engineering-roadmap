@@ -28,12 +28,12 @@ Stanford CME296 2026 봄 4강의 두 투영과 유사도 식을 먼저 본다. �
 
 ## 기술 개요
 
-- [Multimodal Models](../../resources/technology-catalog.md#tech-multimodal-models): 서로 다른 입력 유형을 표현하고 정렬해 결합한다.
-- [Computer-Use Agents](../../resources/technology-catalog.md#tech-computer-use): 시각 정보와 UI 관측을 행동으로 연결한다.
+- [Multimodal Models](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-multimodal-models): 서로 다른 입력 유형을 표현하고 정렬해 결합한다.
+- [Computer-Use Agents](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#tech-computer-use): 시각 정보와 UI 관측을 행동으로 연결한다.
 
 ## 설명과 실습
 
-- [Vision과 멀티모달 모델](../../resources/topics.md#content-vision-multimodal): 이미지와 언어 등 서로 다른 입력의 표현과 결합을 다룬다.
+- [Vision과 멀티모달 모델](../../tracks/T2-models-training/T2.4-modality-specific-models.md#content-vision-multimodal): 이미지와 언어 등 서로 다른 입력의 표현과 결합을 다룬다.
 
 ## 기술별 원문 자료
 

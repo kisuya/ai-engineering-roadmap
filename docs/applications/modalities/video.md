@@ -28,12 +28,12 @@ Stanford CME296 2026 봄 8강은 이미지 생성에서 영상 생성으로 넘�
 
 ## 기술 개요
 
-- [Diffusion & Score-Based Models](../../resources/technology-catalog.md#tech-diffusion): 노이즈 과정과 역과정으로 데이터를 생성한다.
-- [Flow Matching](../../resources/technology-catalog.md#tech-flow-matching): 분포를 잇는 velocity field를 학습한다.
+- [Diffusion & Score-Based Models](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-diffusion): 노이즈 과정과 역과정으로 데이터를 생성한다.
+- [Flow Matching](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-flow-matching): 분포를 잇는 velocity field를 학습한다.
 
 ## 설명과 실습
 
-- [Diffusion과 Flow Matching](../../resources/topics.md#content-diffusion-flow): 생성 과정을 분포와 연속 변화의 관점에서 비교한다.
+- [Diffusion과 Flow Matching](../../tracks/T2-models-training/T2.4-modality-specific-models.md#content-diffusion-flow): 생성 과정을 분포와 연속 변화의 관점에서 비교한다.
 
 ## 기술별 원문 자료
 

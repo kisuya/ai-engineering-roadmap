@@ -4,6 +4,8 @@ AI를 사용할지 결정하고 문제를 설명하며, 제안을 근거와 대�
 
 문제를 한 문장으로 정리하기 어려우면 인터뷰 기록에서 사용자의 필요를 찾는 예를 먼저 읽는다. 아래의 팀 행사와 지역 모임은 이 로드맵에서 만든 실습이다. [Stanford CS193V 2026 가을 과제 4, Steps 4~5](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews)
 
+<a id="area-f0"></a>
+
 ## F0에서 기르는 역량
 
 진단에서 이미 할 수 있는 행동은 기존 결과물로 확인하고 필요한 부분만 연습한다. 이 역량은 이후 F1/F2와 전문 트랙의 프로젝트에서도 계속 사용한다.
@@ -16,9 +18,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-literacy-mechanism"></a>**AI의 동작 설명**<br>데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다. | 작동 과정 그림과 한계 설명 | [LLM Fundamentals](../resources/technology-catalog.md#tech-llm-fundamentals), [Machine Learning Fundamentals](../resources/technology-catalog.md#tech-machine-learning) |
-| <a id="uc-literacy-limits"></a>**출력의 한계 식별**<br>그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다. | 오류 및 미확인 항목 목록 | [Model Evaluation](../resources/technology-catalog.md#tech-model-evaluation), [Fairness & Responsible AI](../resources/technology-catalog.md#tech-fairness) |
-| <a id="uc-literacy-choice"></a>**AI 사용 선택**<br>같은 과업의 AI 사용과 직접 수행 방법을 비교하고 선택 이유를 설명한다. | 사용 여부와 대안 비교표 | [Human-AI Interaction](../resources/technology-catalog.md#tech-human-ai-interaction) |
+| <a id="uc-literacy-mechanism"></a>**AI의 동작 설명**<br>데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다. | 작동 과정 그림과 한계 설명 | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-machine-learning) |
+| <a id="uc-literacy-limits"></a>**출력의 한계 식별**<br>그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다. | 오류 및 미확인 항목 목록 | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-fairness) |
+| <a id="uc-literacy-choice"></a>**AI 사용 선택**<br>같은 과업의 AI 사용과 직접 수행 방법을 비교하고 선택 이유를 설명한다. | 사용 여부와 대안 비교표 | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
 
 
 <a id="area-f0-2"></a>
@@ -29,9 +31,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-problem-need"></a>**문제와 증상 구분**<br>누구에게 어떤 불편이 있는지 기술하고 도구 선택 전에 해결할 문제를 한 문장으로 정의한다. | 사용자, 문제와 범위를 적은 문제 정의서 | [Problem Definition](../resources/technology-catalog.md#tech-problem-definition), [Requirements Engineering](../resources/technology-catalog.md#tech-requirements) |
-| <a id="uc-problem-constraints"></a>**제약조건 확인**<br>주어진 조건과 추가 확인이 필요한 조건을 나누고 대안의 실행 가능성을 검사한다. | 출처가 연결된 제약조건 표 | [Requirements Engineering](../resources/technology-catalog.md#tech-requirements), [Executable Specifications](../resources/technology-catalog.md#tech-executable-spec) |
-| <a id="uc-problem-success"></a>**검증 가능한 성공 기준**<br>좋아 보인다는 표현을 관찰 가능한 결과와 검사 방법으로 바꾸고 우선순위를 정한다. | 성공 기준과 통과 및 실패 예시 | [Executable Specifications](../resources/technology-catalog.md#tech-executable-spec), [Product Evaluation](../resources/technology-catalog.md#tech-product-evaluation) |
+| <a id="uc-problem-need"></a>**문제와 증상 구분**<br>누구에게 어떤 불편이 있는지 기술하고 도구 선택 전에 해결할 문제를 한 문장으로 정의한다. | 사용자, 문제와 범위를 적은 문제 정의서 | [Problem Definition](../tracks/T6-product-transformation/T6.1-opportunity-discovery.md#tech-problem-definition), [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements) |
+| <a id="uc-problem-constraints"></a>**제약조건 확인**<br>주어진 조건과 추가 확인이 필요한 조건을 나누고 대안의 실행 가능성을 검사한다. | 출처가 연결된 제약조건 표 | [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements), [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec) |
+| <a id="uc-problem-success"></a>**검증 가능한 성공 기준**<br>좋아 보인다는 표현을 관찰 가능한 결과와 검사 방법으로 바꾸고 우선순위를 정한다. | 성공 기준과 통과 및 실패 예시 | [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec), [Product Evaluation](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-product-evaluation) |
 
 
 <a id="area-f0-3"></a>
@@ -42,9 +44,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-collab-context"></a>**맥락과 역할 전달**<br>목표, 자료, 제약, 원하는 출력과 사람이 결정할 부분을 AI에 전달할 지시문으로 작성한다. | 맥락과 역할을 포함한 협업 계획 | [Prompt & Context Engineering](../resources/technology-catalog.md#tech-prompt-context), [Agent-Assisted Coding](../resources/technology-catalog.md#tech-coding-agent-use) |
-| <a id="uc-collab-compare"></a>**대안 비교와 수정**<br>두 제안을 같은 기준으로 비교하고 근거가 부족한 제안을 수정하거나 거절한다. | 대안 비교표와 수정 이력 | [Error Analysis](../resources/technology-catalog.md#tech-error-analysis), [Human-AI Interaction](../resources/technology-catalog.md#tech-human-ai-interaction) |
-| <a id="uc-collab-delegate"></a>**위임과 중단 경계**<br>AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다. | 위임 범위와 중단 조건 | [Human-in-the-Loop Systems](../resources/technology-catalog.md#tech-human-in-loop), [Workflow & Business Process Redesign](../resources/technology-catalog.md#tech-workflow-redesign) |
+| <a id="uc-collab-context"></a>**맥락과 역할 전달**<br>목표, 자료, 제약, 원하는 출력과 사람이 결정할 부분을 AI에 전달할 지시문으로 작성한다. | 맥락과 역할을 포함한 협업 계획 | [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) |
+| <a id="uc-collab-compare"></a>**대안 비교와 수정**<br>두 제안을 같은 기준으로 비교하고 근거가 부족한 제안을 수정하거나 거절한다. | 대안 비교표와 수정 이력 | [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis), [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
+| <a id="uc-collab-delegate"></a>**위임과 중단 경계**<br>AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다. | 위임 범위와 중단 조건 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
 
 
 <a id="area-f0-4"></a>
@@ -55,9 +57,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-verify-claims"></a>**주장 분해와 오류 발견**<br>응답의 사실, 계산, 추론과 제안을 분리하고 제공된 자료와 대조해 오류를 찾는다. | 주장별 판정과 계산 기록 | [Testing & Verification](../resources/technology-catalog.md#tech-software-testing), [Error Analysis](../resources/technology-catalog.md#tech-error-analysis) |
-| <a id="uc-verify-evidence"></a>**근거 확인**<br>주장과 출처의 위치를 연결하고 자료가 입증하지 못하는 범위를 명시한다. | 출처 ID와 위치가 있는 검증표 | [Data Lineage & Provenance](../resources/technology-catalog.md#tech-data-lineage), [Measurement Validity](../resources/technology-catalog.md#tech-measurement-validity) |
-| <a id="uc-verify-decision"></a>**판단과 재검사**<br>근거와 불확실성을 바탕으로 채택, 수정, 보류를 결정하고 바뀐 조건에서 다시 검사한다. | 판단 이유와 재검사 결과 | [Model Evaluation](../resources/technology-catalog.md#tech-model-evaluation), [Continuous Evaluation](../resources/technology-catalog.md#tech-continuous-evaluation) |
+| <a id="uc-verify-claims"></a>**주장 분해와 오류 발견**<br>응답의 사실, 계산, 추론과 제안을 분리하고 제공된 자료와 대조해 오류를 찾는다. | 주장별 판정과 계산 기록 | [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing), [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis) |
+| <a id="uc-verify-evidence"></a>**근거 확인**<br>주장과 출처의 위치를 연결하고 자료가 입증하지 못하는 범위를 명시한다. | 출처 ID와 위치가 있는 검증표 | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [Measurement Validity](../tracks/T5-evaluation-trust/T5.1-measurement-science.md#tech-measurement-validity) |
+| <a id="uc-verify-decision"></a>**판단과 재검사**<br>근거와 불확실성을 바탕으로 채택, 수정, 보류를 결정하고 바뀐 조건에서 다시 검사한다. | 판단 이유와 재검사 결과 | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Continuous Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-continuous-evaluation) |
 
 
 <a id="area-f0-5"></a>
@@ -68,9 +70,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-system-flow"></a>**구성요소와 정보 흐름**<br>문제를 입력, 처리, 출력으로 나누고 구성요소 사이의 의존관계를 표현한다. | 정보 흐름도 | [Software Architecture & Design](../resources/technology-catalog.md#tech-architecture), [Workflow Orchestration](../resources/technology-catalog.md#tech-workflow-orchestration) |
-| <a id="uc-system-failure"></a>**예외와 실패 조건**<br>누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다. | 예외 사례와 대응표 | [Agent State](../resources/technology-catalog.md#tech-agent-state), [Testing & Verification](../resources/technology-catalog.md#tech-software-testing) |
-| <a id="uc-system-boundary"></a>**해결책 경계와 개선**<br>해결책이 책임질 범위와 다른 사람 또는 시스템에 맡길 부분을 구분해 수정한다. | 책임 경계와 개선안 | [Software Architecture & Design](../resources/technology-catalog.md#tech-architecture), [Workflow & Business Process Redesign](../resources/technology-catalog.md#tech-workflow-redesign) |
+| <a id="uc-system-flow"></a>**구성요소와 정보 흐름**<br>문제를 입력, 처리, 출력으로 나누고 구성요소 사이의 의존관계를 표현한다. | 정보 흐름도 | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow Orchestration](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-workflow-orchestration) |
+| <a id="uc-system-failure"></a>**예외와 실패 조건**<br>누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다. | 예외 사례와 대응표 | [Agent State](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-state), [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing) |
+| <a id="uc-system-boundary"></a>**해결책 경계와 개선**<br>해결책이 책임질 범위와 다른 사람 또는 시스템에 맡길 부분을 구분해 수정한다. | 책임 경계와 개선안 | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
 
 
 <a id="area-f0-6"></a>
@@ -81,14 +83,25 @@ AI 사용 여부와 정보 제공 범위를 결정하고 결과의 책임을 맡
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-responsibility-data"></a>**정보와 권한 경계**<br>공개 자료와 개인정보 또는 비공개 자료를 구분하고 입력 전 삭제, 대체 또는 보류를 결정한다. | 정보 분류와 제공 범위 | [Privacy Engineering](../resources/technology-catalog.md#tech-privacy), [Authentication & OAuth Integration](../resources/technology-catalog.md#tech-oauth-identity) |
-| <a id="uc-responsibility-decide"></a>**사용 공개와 판단 책임**<br>AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다. | AI 사용 내역과 책임 메모 | [Human-in-the-Loop Systems](../resources/technology-catalog.md#tech-human-in-loop), [Fairness & Responsible AI](../resources/technology-catalog.md#tech-fairness) |
-| <a id="uc-responsibility-impact"></a>**영향과 직접 판단**<br>영향을 받는 사람과 불이익 가능성을 검토하고 AI 없이 직접 판단하거나 전문가에게 넘길 상황을 구분한다. | 영향 검토와 사람에게 넘길 조건 | [AI Safety & Alignment Assurance](../resources/technology-catalog.md#tech-safety), [Human Evaluation](../resources/technology-catalog.md#tech-human-evaluation) |
+| <a id="uc-responsibility-data"></a>**정보와 권한 경계**<br>공개 자료와 개인정보 또는 비공개 자료를 구분하고 입력 전 삭제, 대체 또는 보류를 결정한다. | 정보 분류와 제공 범위 | [Privacy Engineering](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-privacy), [Authentication & OAuth Integration](F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity) |
+| <a id="uc-responsibility-decide"></a>**사용 공개와 판단 책임**<br>AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다. | AI 사용 내역과 책임 메모 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-fairness) |
+| <a id="uc-responsibility-impact"></a>**영향과 직접 판단**<br>영향을 받는 사람과 불이익 가능성을 검토하고 AI 없이 직접 판단하거나 전문가에게 넘길 상황을 구분한다. | 영향 검토와 사람에게 넘길 조건 | [AI Safety & Alignment Assurance](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-safety), [Human Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-human-evaluation) |
 
+
+<a id="depth"></a>
 
 ## 성취 수준과 학습자별 경로
 
-여기서 사용하는 P1~P5는 과업별 학습 목표를 나타낸다. 연령이나 학력에 따른 등급이 아니다. 같은 사람도 과업마다 수준이 다를 수 있다. 스스로 설명하고 수행할 수 있는지를 기준으로 확인한다.
+강의 자료의 L1~L4는 원 강의에서 요구한 깊이를 나타낸다.
+
+| 교육 깊이 | 내용과 요구 |
+| --- | --- |
+| L1 소개 | 목적과 적용 상황, 한계 소개 |
+| L2 원리 설명 | 구조와 알고리즘, 가정과 선택에 따른 장단점 설명 |
+| L3 구현 요구 | 구체적인 구현이나 실습 요구 |
+| L4 독립 연구와 개선 | 개선 가설과 baseline 비교, 효과와 한계 검증 |
+
+P1~P5는 과업별 수행 목표다. 같은 사람도 과업에 따라 수준이 달라질 수 있다. 결과물과 학습자가 직접 설명한 내용을 함께 보고, 다른 과업에 적용할 수 있는지는 새 사례에서 확인한다.
 
 | 성취 수준 | 수행 | 확인할 증거 |
 | --- | --- | --- |
@@ -285,4 +298,4 @@ B는 120,000원이며 일정과 재고 조건을 만족하므로 승인하면 �
 
 직접 제작하고 싶다면 F2의 명세와 테스트를, 데이터와 근거를 다루고 싶다면 T1을 선택한다. 평가 방법은 T5, 제품과 업무의 변화는 T6로 이어진다. 모델 원리를 더 깊게 공부하려면 F1을 보충한다.
 
-CS329Z는 자연어 처리 기초를 갖춘 학습자를 대상으로 한다. [CS329Z 선수지식](../resources/courses/CS329Z-2026-autumn.md#prerequisites), [분야별 기술](../resources/technology-catalog.md)
+CS329Z는 자연어 처리 기초를 갖춘 학습자를 대상으로 한다. [CS329Z 선수지식](../resources/courses/CS329Z-2026-autumn.md#prerequisites), [분야별 기술](../../README.md#tracks)

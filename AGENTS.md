@@ -2,11 +2,11 @@
 
 ## 편집할 파일
 
-최상위 README와 `docs/`의 Markdown, SVG, 실습 파일을 직접 수정한다. 문서 생성 단계는 없다. 학습자에게 필요한 내용은 이 파일들만으로 읽고 실행할 수 있어야 한다. 강의 원문과 조사 판정은 [근거 보관소](evidence/README.md)에 둔다. 수업 운영이나 조사 관리 절차를 학습자 문서의 입구에 넣지 않는다.
+최상위 README와 `docs/`의 Markdown, SVG, 실습 파일을 직접 수정한다. 문서 생성 단계는 없다. 학습자에게 필요한 내용은 이 파일들만으로 읽고 실행할 수 있어야 한다. 학습 문서에는 강의 원문과 읽을 위치를 직접 연결한다. [기존 원문 확인 기록과 판정 근거](https://github.com/kisuya/ai-engineering-roadmap/blob/824440892968105c15b21c50adbe94a765b7facb/evidence/README.md)는 조사 당시 버전에서 볼 수 있다. 새 조사 기록과 로컬 원문 보관본은 프로젝트와 같은 상위 경로의 `ai-engineering-roadmap-evidence/`에 둔다. 수업 운영이나 조사 관리 절차를 학습자 문서의 입구에 넣지 않는다.
 
 README에는 전체 지도와 분야별 입구를 둔다. 기초는 `docs/foundations/`에, 전문 트랙은 `docs/tracks/`에 둔다. 분야별 페이지에는 학습 주제와 실습, 같은 학기의 원문 자료를 함께 싣는다. 적용 분야는 `docs/applications/domains/`와 `docs/applications/modalities/`로 나눈다.
 
-여러 분야에서 함께 쓰는 본문과 기술 사전은 `docs/resources/`에서 직접 관리한다. 학기별 강의 안내는 그 안의 `courses/`, 문서 도우미 실습은 `document_qa/`, 지도 그림은 `maps/`에 둔다. 분야별 본문에서 해당 절이나 과제로 직접 연결한다.
+주제별 학습 본문과 기술별 정의는 소속 분야 문서와 이름이 같은 폴더 안에 세부 영역별로 함께 둔다. 여러 분야에서 쓰는 주제는 소속 영역에 한 번만 쓰고 해당 절로 연결한다. 도메인에 고유한 선수지식은 그 도메인 문서에 둔다. `docs/resources/`에는 학기별 강의 안내, 공통 실습 코드, 지도 그림을 둔다. 기존에 공유한 `topics.md`와 `technology-catalog.md` 주소에서는 해당 본문의 새 위치로 연결한다.
 
 ## 분야와 학습 순서
 

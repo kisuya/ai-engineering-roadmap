@@ -28,8 +28,8 @@ Stanford MS&E 203 2026 가을 프로젝트에서는 팀의 결정권을 문서�
 
 ## 기술 개요
 
-- [AI Adoption & Change Management](../../resources/technology-catalog.md#tech-adoption-change): 도입, 훈련, 책임, 저항을 다룬다.
-- [AI-Native Organizations](../../resources/technology-catalog.md#tech-ai-native-org): AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
+- [AI Adoption & Change Management](../../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-adoption-change): 도입, 훈련, 책임, 저항을 다룬다.
+- [AI-Native Organizations](../../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-ai-native-org): AI 역량을 중심으로 운영, 역할, 통제를 재설계한다.
 
 ## Stanford 참고 강의
 

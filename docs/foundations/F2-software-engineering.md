@@ -2,17 +2,19 @@
 
 요구사항을 테스트할 수 있는 조건으로 바꾸고 AI 도구와 함께 코드를 수정한다. 변경을 검토할 때는 같은 입력으로 결함을 다시 일으키고, 수정 후의 동작을 테스트와 배포 기록으로 확인한다.
 
+<a id="area-f2"></a>
+
 ## 세부 영역
 
-- <a id="study-area-f2-1"></a>[Programming & Software Fundamentals](../resources/technology-catalog.md#area-f2-1): 프로그래밍 언어와 실행 환경, 버전 관리와 협업의 기본을 다룬다.
-- <a id="study-area-f2-2"></a>[Software Architecture & Design](../resources/technology-catalog.md#area-f2-2): 소프트웨어의 책임과 인터페이스, 상태와 저장, 인증과 권한 연동을 설계한다.
-- <a id="study-area-f2-3"></a>[Requirements Engineering & Specification](../resources/technology-catalog.md#area-f2-3): 사용자 요구와 제약을 명세하고 수용 조건을 실행 가능한 검사로 연결한다.
-- <a id="study-area-f2-4"></a>[AI-Native Development](../resources/technology-catalog.md#area-f2-4): 사람과 AI의 역할을 나눠 개발 절차를 구성하고 반복 절차를 재사용 가능한 형태로 만든다.
-- <a id="study-area-f2-5"></a>[Agent-Assisted Coding](../resources/technology-catalog.md#area-f2-5): 기존 Coding Agent를 활용해 코드를 구현하고 프로젝트의 규약과 문맥을 제공한다.
-- <a id="study-area-f2-6"></a>[Testing & Verification](../resources/technology-catalog.md#area-f2-6): 테스트와 형식적 방법으로 결함, 회귀와 요구 충족 여부를 검증한다.
-- <a id="study-area-f2-7"></a>[Code Review & Quality Engineering](../resources/technology-catalog.md#area-f2-7): 코드 리뷰와 정적 분석으로 변경의 정확성, 유지보수성과 보안을 검토한다.
-- <a id="study-area-f2-8"></a>[DevOps, CI/CD & Delivery](../resources/technology-catalog.md#area-f2-8): 빌드와 검사, 배포를 자동화하고 릴리스와 서비스 환경을 관리한다.
-- <a id="study-area-f2-9"></a>[Software Factory & Engineering Loops](../resources/technology-catalog.md#area-f2-9): 명세와 구현, 검사와 피드백이 반복되는 개발 체계를 구성한다.
+- <a id="study-area-f2-1"></a>[Programming & Software Fundamentals](F2-software-engineering/F2.1-programming-software-fundamentals.md): 프로그래밍 언어와 실행 환경, 버전 관리와 협업의 기본을 다룬다.
+- <a id="study-area-f2-2"></a>[Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md): 소프트웨어의 책임과 인터페이스, 상태와 저장, 인증과 권한 연동을 설계한다.
+- <a id="study-area-f2-3"></a>[Requirements Engineering & Specification](F2-software-engineering/F2.3-requirements-engineering-specification.md): 사용자 요구와 제약을 명세하고 수용 조건을 실행 가능한 검사로 연결한다.
+- <a id="study-area-f2-4"></a>[AI-Native Development](F2-software-engineering/F2.4-ai-native-development.md): 사람과 AI의 역할을 나눠 개발 절차를 구성하고 반복 절차를 재사용 가능한 형태로 만든다.
+- <a id="study-area-f2-5"></a>[Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md): 기존 Coding Agent를 활용해 코드를 구현하고 프로젝트의 규약과 문맥을 제공한다.
+- <a id="study-area-f2-6"></a>[Testing & Verification](F2-software-engineering/F2.6-testing-verification.md): 테스트와 형식적 방법으로 결함, 회귀와 요구 충족 여부를 검증한다.
+- <a id="study-area-f2-7"></a>[Code Review & Quality Engineering](F2-software-engineering/F2.7-code-review-quality-engineering.md): 코드 리뷰와 정적 분석으로 변경의 정확성, 유지보수성과 보안을 검토한다.
+- <a id="study-area-f2-8"></a>[DevOps, CI/CD & Delivery](F2-software-engineering/F2.8-devops-ci-cd-delivery.md): 빌드와 검사, 배포를 자동화하고 릴리스와 서비스 환경을 관리한다.
+- <a id="study-area-f2-9"></a>[Software Factory & Engineering Loops](F2-software-engineering/F2.9-software-factory-engineering-loops.md): 명세와 구현, 검사와 피드백이 반복되는 개발 체계를 구성한다.
 
 ## 학습할 내용
 
@@ -28,12 +30,12 @@
 
 사용자의 요구를 구현과 검증에 사용할 명세로 바꾼다.
 
-- <a id="topic-f2-spec-needs"></a>[사용자 인터뷰와 요구사항 구체화](../resources/technology-catalog.md#tech-requirements)
-- <a id="topic-f2-spec-specs"></a>[Spec-driven Development와 실행 가능한 명세](../resources/technology-catalog.md#tech-executable-spec)
-- <a id="topic-f2-spec-reppit"></a>[Research, Propose, Plan, Implement, Test](../resources/technology-catalog.md#tech-requirements) / [AI-Native Development](../resources/technology-catalog.md#tech-ai-native-workflow)
-- <a id="topic-f2-spec-iteration"></a>[설계 초안과 반복 수정](../resources/technology-catalog.md#tech-requirements)
+- <a id="topic-f2-spec-needs"></a>[사용자 인터뷰와 요구사항 구체화](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements)
+- <a id="topic-f2-spec-specs"></a>[Spec-driven Development와 실행 가능한 명세](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec)
+- <a id="topic-f2-spec-reppit"></a>[Research, Propose, Plan, Implement, Test](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements) / [AI-Native Development](F2-software-engineering/F2.4-ai-native-development.md#tech-ai-native-workflow)
+- <a id="topic-f2-spec-iteration"></a>[설계 초안과 반복 수정](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements)
 
-**설명과 실습**: [요구사항과 AI 개발의 수용 조건](../resources/topics.md#content-specification)
+**설명과 실습**: [요구사항과 AI 개발의 수용 조건](F2-software-engineering/F2.3-requirements-engineering-specification.md#content-specification)
 
 **강의에서 볼 부분**
 
@@ -50,12 +52,12 @@
 
 개발자가 Coding Agent의 동작과 도구를 이해하고 활용한다.
 
-- <a id="topic-f2-coding-agent-loop"></a>[Coding Agent의 LLM 호출과 Agent Loop](../resources/technology-catalog.md#tech-coding-agent-use)
-- <a id="topic-f2-coding-agent-tools"></a>[Read, Write, Edit, Bash 도구](../resources/technology-catalog.md#tech-coding-agent-use)
-- <a id="topic-f2-coding-agent-prompts"></a>[System Prompt와 도구 정의 읽기](../resources/technology-catalog.md#tech-agent-context-dev)
-- <a id="topic-f2-coding-agent-cli"></a>[CLI와 Git를 사용하는 개발 흐름](../resources/technology-catalog.md#tech-programming) / [Version Control & Collaboration](../resources/technology-catalog.md#tech-version-control)
+- <a id="topic-f2-coding-agent-loop"></a>[Coding Agent의 LLM 호출과 Agent Loop](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use)
+- <a id="topic-f2-coding-agent-tools"></a>[Read, Write, Edit, Bash 도구](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use)
+- <a id="topic-f2-coding-agent-prompts"></a>[System Prompt와 도구 정의 읽기](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-agent-context-dev)
+- <a id="topic-f2-coding-agent-cli"></a>[CLI와 Git를 사용하는 개발 흐름](F2-software-engineering/F2.1-programming-software-fundamentals.md#tech-programming) / [Version Control & Collaboration](F2-software-engineering/F2.1-programming-software-fundamentals.md#tech-version-control)
 
-**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](../resources/topics.md#content-coding-context)
+**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](F2-software-engineering/F2.5-agent-assisted-coding.md#content-coding-context)
 
 **강의에서 볼 부분**
 
@@ -71,13 +73,13 @@
 
 저장소의 문서와 명세, Skills로 Agent에 전달할 문맥을 구성한다.
 
-- <a id="topic-f2-context-context"></a>[개발 작업을 위한 Prompt와 Context Engineering](../resources/technology-catalog.md#tech-agent-context-dev)
-- <a id="topic-f2-context-mcp"></a>[개발 환경에 MCP 도구 연결하기](../resources/technology-catalog.md#tech-coding-agent-use)
-- <a id="topic-f2-context-skills"></a>[SKILL.md와 Scripts로 절차 재사용하기](../resources/technology-catalog.md#tech-agent-skills)
-- <a id="topic-f2-context-rules"></a>[AGENTS.md, CLAUDE.md와 저장소 규칙](../resources/technology-catalog.md#tech-agent-context-dev)
-- <a id="topic-f2-context-hooks"></a>[Hooks로 Lint, Test와 Guardrail 연결하기](../resources/technology-catalog.md#tech-agent-context-dev)
+- <a id="topic-f2-context-context"></a>[개발 작업을 위한 Prompt와 Context Engineering](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-agent-context-dev)
+- <a id="topic-f2-context-mcp"></a>[개발 환경에 MCP 도구 연결하기](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use)
+- <a id="topic-f2-context-skills"></a>[SKILL.md와 Scripts로 절차 재사용하기](F2-software-engineering/F2.4-ai-native-development.md#tech-agent-skills)
+- <a id="topic-f2-context-rules"></a>[AGENTS.md, CLAUDE.md와 저장소 규칙](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-agent-context-dev)
+- <a id="topic-f2-context-hooks"></a>[Hooks로 Lint, Test와 Guardrail 연결하기](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-agent-context-dev)
 
-**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](../resources/topics.md#content-coding-context)
+**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](F2-software-engineering/F2.5-agent-assisted-coding.md#content-coding-context)
 
 **강의에서 볼 부분**
 
@@ -93,12 +95,12 @@
 
 코드 구조와 문서, 검사 및 리뷰 흐름을 정리한다.
 
-- <a id="topic-f2-readiness-readiness"></a>[저장소 구조와 문서, 테스트의 준비 상태](../resources/technology-catalog.md#tech-agent-context-dev)
-- <a id="topic-f2-readiness-audit"></a>[Agent Readiness 점검과 보완](../resources/technology-catalog.md#tech-agent-context-dev)
-- <a id="topic-f2-readiness-reviews"></a>[AI Code Review의 탐지 범위와 한계](../resources/technology-catalog.md#tech-code-review)
-- <a id="topic-f2-readiness-pr"></a>[팀의 Pull Request와 리뷰 규칙](../resources/technology-catalog.md#tech-code-review) / [Version Control & Collaboration](../resources/technology-catalog.md#tech-version-control)
+- <a id="topic-f2-readiness-readiness"></a>[저장소 구조와 문서, 테스트의 준비 상태](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-agent-context-dev)
+- <a id="topic-f2-readiness-audit"></a>[Agent Readiness 점검과 보완](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-agent-context-dev)
+- <a id="topic-f2-readiness-reviews"></a>[AI Code Review의 탐지 범위와 한계](F2-software-engineering/F2.7-code-review-quality-engineering.md#tech-code-review)
+- <a id="topic-f2-readiness-pr"></a>[팀의 Pull Request와 리뷰 규칙](F2-software-engineering/F2.7-code-review-quality-engineering.md#tech-code-review) / [Version Control & Collaboration](F2-software-engineering/F2.1-programming-software-fundamentals.md#tech-version-control)
 
-**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](../resources/topics.md#content-coding-context)
+**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](F2-software-engineering/F2.5-agent-assisted-coding.md#content-coding-context)
 
 **강의에서 볼 부분**
 
@@ -116,12 +118,12 @@
 
 앱의 상태와 데이터, 계정과 비밀정보를 관리한다.
 
-- <a id="topic-f2-state-security-storage"></a>[데이터 형식, 데이터베이스와 상태 저장](../resources/technology-catalog.md#tech-state-storage)
-- <a id="topic-f2-state-security-identity"></a>[사용자 인증과 계정 접근](../resources/technology-catalog.md#tech-oauth-identity)
-- <a id="topic-f2-state-security-secrets"></a>[API Key와 Secret 유출 방지](../resources/technology-catalog.md#tech-static-analysis)
-- <a id="topic-f2-state-security-triage"></a>[SAST, SCA와 취약점 분류 및 수정](../resources/technology-catalog.md#tech-static-analysis)
+- <a id="topic-f2-state-security-storage"></a>[데이터 형식, 데이터베이스와 상태 저장](F2-software-engineering/F2.2-software-architecture-design.md#tech-state-storage)
+- <a id="topic-f2-state-security-identity"></a>[사용자 인증과 계정 접근](F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity)
+- <a id="topic-f2-state-security-secrets"></a>[API Key와 Secret 유출 방지](F2-software-engineering/F2.7-code-review-quality-engineering.md#tech-static-analysis)
+- <a id="topic-f2-state-security-triage"></a>[SAST, SCA와 취약점 분류 및 수정](F2-software-engineering/F2.7-code-review-quality-engineering.md#tech-static-analysis)
 
-**설명과 실습**: [상태, 보안과 배포 결과 검증](../resources/topics.md#content-verification-delivery)
+**설명과 실습**: [상태, 보안과 배포 결과 검증](F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)
 
 **강의에서 볼 부분**
 
@@ -136,12 +138,12 @@
 
 실행 결과와 변경 내용을 확인하고 협업 및 배포에 연결한다.
 
-- <a id="topic-f2-testing-delivery-tests"></a>[Software Testing과 재현 가능한 버그 보고](../resources/technology-catalog.md#tech-software-testing)
-- <a id="topic-f2-testing-delivery-deploy"></a>[Client/Server, Network와 Website Deployment](../resources/technology-catalog.md#tech-delivery-operations)
-- <a id="topic-f2-testing-delivery-ci"></a>[Issue, Pull Request와 Continuous Integration](../resources/technology-catalog.md#tech-cicd) / [Version Control & Collaboration](../resources/technology-catalog.md#tech-version-control)
-- <a id="topic-f2-testing-delivery-isolation"></a>[Container와 VM을 통한 실행 격리](../resources/technology-catalog.md#tech-delivery-operations)
+- <a id="topic-f2-testing-delivery-tests"></a>[Software Testing과 재현 가능한 버그 보고](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing)
+- <a id="topic-f2-testing-delivery-deploy"></a>[Client/Server, Network와 Website Deployment](F2-software-engineering/F2.8-devops-ci-cd-delivery.md#tech-delivery-operations)
+- <a id="topic-f2-testing-delivery-ci"></a>[Issue, Pull Request와 Continuous Integration](F2-software-engineering/F2.8-devops-ci-cd-delivery.md#tech-cicd) / [Version Control & Collaboration](F2-software-engineering/F2.1-programming-software-fundamentals.md#tech-version-control)
+- <a id="topic-f2-testing-delivery-isolation"></a>[Container와 VM을 통한 실행 격리](F2-software-engineering/F2.8-devops-ci-cd-delivery.md#tech-delivery-operations)
 
-**설명과 실습**: [상태, 보안과 배포 결과 검증](../resources/topics.md#content-verification-delivery)
+**설명과 실습**: [상태, 보안과 배포 결과 검증](F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)
 
 [G02 결함 재현 실습](../resources/document_qa/README.md#reproduce-response)에서는 모의 API가 잘못된 형식으로 응답해도 앱이 성공을 기록하는 오류를 고친다. 같은 입력의 수정 전후 결과와 직접 작성한 회귀 테스트를 남긴다.
 
@@ -160,12 +162,12 @@
 
 개발 작업을 백그라운드 실행과 팀 운영으로 확장한다.
 
-- <a id="topic-f2-background-async"></a>[비동기 실행과 Cloud-delegated Agent](../resources/technology-catalog.md#tech-engineering-loops)
-- <a id="topic-f2-background-fleets"></a>[병렬 Agent와 Issue-to-PR Pipeline](../resources/technology-catalog.md#tech-engineering-loops)
-- <a id="topic-f2-background-factory"></a>[Software Factory의 작업 명세와 사람의 역할](../resources/technology-catalog.md#tech-engineering-loops)
-- <a id="topic-f2-background-team"></a>[MCP Portal, LLM Gateway와 AI-native Team](../resources/technology-catalog.md#tech-ai-native-workflow) (예정 강의 주제)
+- <a id="topic-f2-background-async"></a>[비동기 실행과 Cloud-delegated Agent](F2-software-engineering/F2.9-software-factory-engineering-loops.md#tech-engineering-loops)
+- <a id="topic-f2-background-fleets"></a>[병렬 Agent와 Issue-to-PR Pipeline](F2-software-engineering/F2.9-software-factory-engineering-loops.md#tech-engineering-loops)
+- <a id="topic-f2-background-factory"></a>[Software Factory의 작업 명세와 사람의 역할](F2-software-engineering/F2.9-software-factory-engineering-loops.md#tech-engineering-loops)
+- <a id="topic-f2-background-team"></a>[MCP Portal, LLM Gateway와 AI-native Team](F2-software-engineering/F2.4-ai-native-development.md#tech-ai-native-workflow) (예정 강의 주제)
 
-**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](../resources/topics.md#content-coding-context)
+**설명과 실습**: [Coding Agent의 문맥과 재사용 절차](F2-software-engineering/F2.5-agent-assisted-coding.md#content-coding-context)
 
 **강의에서 볼 부분**
 
@@ -181,9 +183,9 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ### 품질과 회귀 검사
 
-- [Testing & Verification](../resources/technology-catalog.md#tech-software-testing): 결함을 재현하고 요구 충족 여부와 회귀를 검증한다.
+- [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing): 결함을 재현하고 요구 충족 여부와 회귀를 검증한다.
 
-**설명과 실습**: [상태, 보안과 배포 결과 검증](../resources/topics.md#content-verification-delivery)
+**설명과 실습**: [상태, 보안과 배포 결과 검증](F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)
 
 **함께 볼 내용**: [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md#engineering-q1)
 
@@ -191,9 +193,9 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ### 보안과 권한
 
-- [Authentication & OAuth Integration](../resources/technology-catalog.md#tech-oauth-identity): 인증, 토큰, 권한 범위를 소프트웨어에 통합한다.
+- [Authentication & OAuth Integration](F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity): 인증, 토큰, 권한 범위를 소프트웨어에 통합한다.
 
-**설명과 실습**: [상태, 보안과 배포 결과 검증](../resources/topics.md#content-verification-delivery)
+**설명과 실습**: [상태, 보안과 배포 결과 검증](F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)
 
 **함께 볼 내용**: [T5 Evaluation & Trust](../tracks/T5-evaluation-trust.md#engineering-q2)
 
@@ -201,9 +203,9 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 ### 관측과 복구
 
-- [Release & Delivery Operations](../resources/technology-catalog.md#tech-delivery-operations): 환경, 설정, 버전, 서비스 상태를 관리한다.
+- [Release & Delivery Operations](F2-software-engineering/F2.8-devops-ci-cd-delivery.md#tech-delivery-operations): 환경, 설정, 버전, 서비스 상태를 관리한다.
 
-**설명과 실습**: [상태, 보안과 배포 결과 검증](../resources/topics.md#content-verification-delivery)
+**설명과 실습**: [상태, 보안과 배포 결과 검증](F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)
 
 **함께 볼 내용**: [T3 AI Systems & Inference](../tracks/T3-systems-inference.md#engineering-q3), [T4 Applications & Agents](../tracks/T4-applications-agents.md#engineering-q3)
 
@@ -223,8 +225,6 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 <a id="세부-영역-1"></a>
 <a id="세부-영역별-기술-목록"></a>
 
-[전체 기술과 구현 선수지식](../resources/technology-catalog.md#area-f2)
-
 ## 학습 흐름
 
 | 권장 순서 | 연습할 내용 |
@@ -237,8 +237,18 @@ Step 번호는 권장 정리 순서입니다. 직접 구현에 필요한 선수�
 
 <a id="개념과-실습"></a>
 
-**설명과 실습** [요구사항과 AI 개발의 수용 조건](../resources/topics.md#content-specification), [Coding Agent의 문맥과 재사용 절차](../resources/topics.md#content-coding-context), [상태, 보안과 배포 결과 검증](../resources/topics.md#content-verification-delivery)
+**설명과 실습** [요구사항과 AI 개발의 수용 조건](F2-software-engineering/F2.3-requirements-engineering-specification.md#content-specification), [Coding Agent의 문맥과 재사용 절차](F2-software-engineering/F2.5-agent-assisted-coding.md#content-coding-context), [상태, 보안과 배포 결과 검증](F2-software-engineering/F2.6-testing-verification.md#content-verification-delivery)
 
 <a id="통합-프로젝트"></a>
 
 **통합 프로젝트** 명세, 코드, 테스트와 배포 기록을 갖춘 소프트웨어
+
+<details>
+<summary>다른 분야에서 함께 쓰는 기술</summary>
+
+| 기술 | 소속 분야 |
+| --- | --- |
+| [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context) | [T4.1 AI Application Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#area-t4-1) |
+| [Model Context Protocol Integration](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-mcp) | [T4.3 Agent Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#area-t4-3) |
+
+</details>

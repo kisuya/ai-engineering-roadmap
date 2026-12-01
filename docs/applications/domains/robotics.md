@@ -22,10 +22,34 @@ Stanford CS223A 2026 겨울의 공개 학습 목표에서 모델링과 제어의
 
 센서의 관측 위치를 좌표계로 표현하는 방법은 [Spatial / Embodied](../modalities/spatial.md)에서 이어진다.
 
+<a id="area-d-robotics"></a>
+
 ## 추가 선수지식
 
-- [Control & Dynamics](../../resources/technology-catalog.md#tech-control-dynamics): 로봇 등 물리 시스템의 동역학과 제어를 모델링한다.
-- [Numerical Methods & Differential Equations](../../resources/technology-catalog.md#tech-numerical-methods): 연속 과정과 수치 오차를 계산한다.
+- [Numerical Methods & Differential Equations](../../foundations/F1-ai-computational/F1.4-numerical-methods.md#tech-numerical-methods): 연속 과정과 수치 오차를 계산한다.
+
+<a id="tech-control-dynamics"></a>
+
+### Control & Dynamics
+
+로봇 등 물리 시스템의 동역학과 제어를 모델링한다.
+
+**학습 자료** [Stanford CS223A의 모델링과 제어 학습 목표](#원문에서-읽을-부분)
+
+이 강의의 상세 자료는 수강생용 Canvas에서 제공한다.
+
+<details>
+<summary>연결되는 구현과 권장 학습 순서</summary>
+
+**다른 활용 분야**: [T2 Models & Training](../../tracks/T2-models-training.md#area-t2), [T4 Applications & Agents](../../tracks/T4-applications-agents.md#area-t4)
+
+**적용 태그**: [Spatial / Embodied](../modalities/spatial.md), [Robotics](robotics.md)
+
+</details>
+
+**로드맵 연습** 간단한 시스템의 상태 방정식과 제어기를 시뮬레이션한다.
+
+**결과물** 제어 시뮬레이션과 안정성 분석
 
 <details>
 <summary>관련 기술과 더 읽을 자료</summary>

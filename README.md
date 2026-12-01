@@ -26,7 +26,7 @@ AI 엔지니어링은 모델이 데이터에서 배우는 원리와 그 모델�
 ### [T1 Data & Knowledge](docs/tracks/T1-data-knowledge.md)
 
 학습 데이터를 정제하고 문서를 색인합니다. 같은 질문에도 검색 방법에 따라 어떤 문서가 먼저 나오는지 비교합니다.<br>
-[검색 인덱스와 순위화 실습](docs/resources/topics.md#content-retrieval-ranking)
+[검색 인덱스와 순위화 실습](docs/tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#content-retrieval-ranking)
 
 ### [T2 Models & Training](docs/tracks/T2-models-training.md)
 
@@ -46,7 +46,7 @@ RAG로 답변의 근거를 찾고, 도구를 호출해 여러 단계의 일을 �
 ### [T5 Evaluation & Trust](docs/tracks/T5-evaluation-trust.md)
 
 좋은 답의 조건을 정하고 평가 사례와 채점 기준을 설계합니다. 모델을 바꿀 때마다 품질과 안전성을 검사하고 실패 원인을 분석합니다.<br>
-[에이전트 평가와 실패 분석 실습](docs/resources/topics.md#content-agent-evaluation)
+[에이전트 평가와 실패 분석 실습](docs/tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-agent-evaluation)
 
 ### [T6 AI Product & Transformation](docs/tracks/T6-product-transformation.md)
 
@@ -96,6 +96,4 @@ RAG로 답변의 근거를 찾고, 도구를 호출해 여러 단계의 일을 �
 
 ## 학습 자료
 
-- [주제별 설명과 실습](docs/resources/topics.md)
-- [기술별 정의와 구현 선수지식](docs/resources/technology-catalog.md)
-- [Stanford 강의별 실러버스와 과제 원문](docs/resources/courses/README.md)
+각 분야에서 세부 영역을 열면 개념과 실습, 기술별 선수지식을 함께 볼 수 있습니다. 과목별로 읽으려면 [Stanford 강의별 실러버스와 과제 원문](docs/resources/courses/README.md)을 참고하세요.

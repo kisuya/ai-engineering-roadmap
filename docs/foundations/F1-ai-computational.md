@@ -4,12 +4,14 @@
 
 <a id="학습할-내용"></a>
 
+<a id="area-f1"></a>
+
 ## 세부 영역
 
-- [Mathematics & Statistics](#study-area-f1-1)에서 벡터 연산, 손실, 조건부확률을 계산한다.
-- [Algorithms & Artificial Intelligence](#study-area-f1-2)에서 그래프의 최단 경로를 찾고 관측에 따라 판단을 갱신한다.
-- [Machine Learning & Neural Foundations](#study-area-f1-3)에서 역전파를 검산하고 다음 토큰의 확률을 해석한다.
-- [Numerical Methods](#study-area-f1-4)에서 시간 간격을 줄여 근사 오차를 비교한다.
+- [Mathematics & Statistics](F1-ai-computational/F1.1-mathematics-statistics.md)에서 벡터 연산, 손실, 조건부확률을 계산한다.
+- [Algorithms & Artificial Intelligence](F1-ai-computational/F1.2-algorithms-artificial-intelligence.md)에서 그래프의 최단 경로를 찾고 관측에 따라 판단을 갱신한다.
+- [Machine Learning & Neural Foundations](F1-ai-computational/F1.3-machine-learning-neural-foundations.md)에서 역전파를 검산하고 다음 토큰의 확률을 해석한다.
+- [Numerical Methods](F1-ai-computational/F1.4-numerical-methods.md)에서 시간 간격을 줄여 근사 오차를 비교한다.
 
 <a id="study-area-f1-1"></a>
 
@@ -35,12 +37,12 @@
 
 **관련 기술**
 
-- <a id="topic-f1-neural-vectors"></a>[벡터와 행렬 연산, 벡터화](../resources/technology-catalog.md#tech-linear-algebra) / [Neural Networks & Backpropagation](../resources/technology-catalog.md#tech-neural-networks)
-- [Multivariable Calculus](../resources/technology-catalog.md#tech-calculus): 미분과 연쇄법칙으로 변화율을 계산한다.
-- [Probability](../resources/technology-catalog.md#tech-probability): 불확실성을 분포, 조건부 확률, 기댓값으로 표현한다.
-- [Statistics & Inference](../resources/technology-catalog.md#tech-statistics): 표본으로부터 모집단에 대한 불확실성을 추론한다.
-- [Optimization](../resources/technology-catalog.md#tech-optimization): 목적함수와 제약 아래 해를 탐색한다.
-- [Information Theory](../resources/technology-catalog.md#tech-information-theory): 엔트로피, 교차엔트로피, KL로 정보와 분포 차이를 표현한다.
+- <a id="topic-f1-neural-vectors"></a>[벡터와 행렬 연산, 벡터화](F1-ai-computational/F1.1-mathematics-statistics.md#tech-linear-algebra) / [Neural Networks & Backpropagation](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-neural-networks)
+- [Multivariable Calculus](F1-ai-computational/F1.1-mathematics-statistics.md#tech-calculus): 미분과 연쇄법칙으로 변화율을 계산한다.
+- [Probability](F1-ai-computational/F1.1-mathematics-statistics.md#tech-probability): 불확실성을 분포, 조건부 확률, 기댓값으로 표현한다.
+- [Statistics & Inference](F1-ai-computational/F1.1-mathematics-statistics.md#tech-statistics): 표본으로부터 모집단에 대한 불확실성을 추론한다.
+- [Optimization](F1-ai-computational/F1.1-mathematics-statistics.md#tech-optimization): 목적함수와 제약 아래 해를 탐색한다.
+- [Information Theory](F1-ai-computational/F1.1-mathematics-statistics.md#tech-information-theory): 엔트로피, 교차엔트로피, KL로 정보와 분포 차이를 표현한다.
 
 <a id="study-area-f1-2"></a>
 
@@ -66,9 +68,9 @@ BFS는 출발점에서 간선 하나로 닿는 정점부터 방문한다. 간선
 
 **관련 기술**
 
-- [Algorithms & Data Structures](../resources/technology-catalog.md#tech-algorithms): 효율적인 자료구조와 절차를 선택한다.
-- [Artificial Intelligence & Search](../resources/technology-catalog.md#tech-ai-search): 상태, 목표, 탐색, 의사결정으로 AI 문제를 정식화한다.
-- [Logic & Probabilistic Reasoning](../resources/technology-catalog.md#tech-knowledge-logic): 논리 제약과 확률적 추론의 기본을 이해한다.
+- [Algorithms & Data Structures](F1-ai-computational/F1.2-algorithms-artificial-intelligence.md#tech-algorithms): 효율적인 자료구조와 절차를 선택한다.
+- [Artificial Intelligence & Search](F1-ai-computational/F1.2-algorithms-artificial-intelligence.md#tech-ai-search): 상태, 목표, 탐색, 의사결정으로 AI 문제를 정식화한다.
+- [Logic & Probabilistic Reasoning](F1-ai-computational/F1.2-algorithms-artificial-intelligence.md#tech-knowledge-logic): 논리 제약과 확률적 추론의 기본을 이해한다.
 
 <a id="study-area-f1-3"></a>
 
@@ -84,13 +86,13 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 순전파 때 계산한 중간값을 이용해 손실의 기울기를 뒤에서부터 구한다. RNN에서는 같은 가중치를 여러 시점에 재사용하므로 먼 과거의 입력에서 온 기울기가 작아질 수 있다.
 
-**로드맵 실습** ReLU 하나의 손실을 손으로 미분한 뒤 수치미분이나 PyTorch 자동미분과 대조한다. 매 시점의 미분값이 0.5라면 이를 두 번 곱할 때와 열 번 곱할 때의 차이도 계산한다. [입력과 검산값](../resources/topics.md#lab-neural-foundations)
+**로드맵 실습** ReLU 하나의 손실을 손으로 미분한 뒤 수치미분이나 PyTorch 자동미분과 대조한다. 매 시점의 미분값이 0.5라면 이를 두 번 곱할 때와 열 번 곱할 때의 차이도 계산한다. [입력과 검산값](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#lab-neural-foundations)
 
 **원문에서 읽을 부분** 계산 그래프의 순전파와 역전파를 먼저 보고, 같은 연쇄법칙을 시간축에 적용한 그림을 읽는다. [CS224N 2026 겨울 Lecture 3, PDF 56~59쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture03-neuralnets.pdf#page=56), [Lecture 4, PDF 41~46쪽](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture04-rnnlm.pdf#page=41)
 
-- <a id="topic-f1-neural-backprop"></a>[계산 그래프와 Backpropagation](../resources/technology-catalog.md#tech-neural-networks) / [Multivariable Calculus](../resources/technology-catalog.md#tech-calculus)
-- <a id="topic-f1-neural-gradients"></a>[RNN과 기울기 소실 문제](../resources/technology-catalog.md#tech-deep-learning)
-- <a id="topic-f1-neural-torch"></a>[PyTorch로 신경망 계산하기](../resources/technology-catalog.md#tech-neural-networks)
+- <a id="topic-f1-neural-backprop"></a>[계산 그래프와 Backpropagation](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-neural-networks) / [Multivariable Calculus](F1-ai-computational/F1.1-mathematics-statistics.md#tech-calculus)
+- <a id="topic-f1-neural-gradients"></a>[RNN과 기울기 소실 문제](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-deep-learning)
+- <a id="topic-f1-neural-torch"></a>[PyTorch로 신경망 계산하기](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-neural-networks)
 
 <details>
 <summary>관련 강의 일정</summary>
@@ -109,14 +111,14 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 문맥이 달라지면 모델이 다음 토큰에 부여하는 확률도 달라진다. 사전훈련과 SFT는 파라미터를 갱신한다. 추론할 때 예시를 추가하거나 후보 답변을 여러 개 생성하는 방식은 입력이나 계산량을 바꾼다.
 
-**로드맵 실습** 같은 앞말 뒤에 나온 단어 세 개로 다음 단어의 확률표를 만든다. 가장 높은 확률의 단어를 고를 때와 분포에서 표본을 뽑을 때 가능한 결과를 비교한다. [예시 문장과 확인 질문](../resources/topics.md#lab-llm-foundations)
+**로드맵 실습** 같은 앞말 뒤에 나온 단어 세 개로 다음 단어의 확률표를 만든다. 가장 높은 확률의 단어를 고를 때와 분포에서 표본을 뽑을 때 가능한 결과를 비교한다. [예시 문장과 확인 질문](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#lab-llm-foundations)
 
 **원문에서 읽을 부분** 다음 토큰 예측을 사전훈련 목표로 쓰는 장면과 입력 및 모범 답변 쌍으로 SFT를 하는 장면을 비교한다. [CME295 2026 가을 Lecture 3, PDF 11~12쪽과 42~43쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=11)
 
-- <a id="topic-f1-language-models-next-token"></a>[Language Modeling과 다음 토큰 예측](../resources/technology-catalog.md#tech-llm-fundamentals)
-- <a id="topic-f1-language-models-pipeline"></a>[Pretraining과 Post-training의 역할](../resources/technology-catalog.md#tech-llm-fundamentals)
-- <a id="topic-f1-language-models-inference"></a>[추론 실행과 Test-time Compute](../resources/technology-catalog.md#tech-llm-fundamentals)
-- <a id="topic-f1-language-models-limits"></a>[Hallucination과 모델을 활용할 때의 한계](../resources/technology-catalog.md#tech-llm-fundamentals)
+- <a id="topic-f1-language-models-next-token"></a>[Language Modeling과 다음 토큰 예측](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals)
+- <a id="topic-f1-language-models-pipeline"></a>[Pretraining과 Post-training의 역할](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals)
+- <a id="topic-f1-language-models-inference"></a>[추론 실행과 Test-time Compute](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals)
+- <a id="topic-f1-language-models-limits"></a>[Hallucination과 모델을 활용할 때의 한계](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals)
 
 <details>
 <summary>관련 강의 일정</summary>
@@ -132,7 +134,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 #### 훈련 결과와 일반화
 
-훈련에 쓰지 않은 예제에서 예측을 평가한다. 검증 데이터로 모델을 선택하고, 선택이 끝나면 테스트 데이터에서 성능을 확인한다. [Machine Learning Fundamentals](../resources/technology-catalog.md#tech-machine-learning)
+훈련에 쓰지 않은 예제에서 예측을 평가한다. 검증 데이터로 모델을 선택하고, 선택이 끝나면 테스트 데이터에서 성능을 확인한다. [Machine Learning Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-machine-learning)
 
 **로드맵 실습** 같은 검증 사례 10개에서 모델 A는 8개, B는 7개를 맞혔다. 훈련 손실은 B가 더 낮다. 검증 정확도를 기준으로 모델을 선택하고, 최종 테스트셋을 언제 사용할지 한 줄로 적는다.
 
@@ -146,7 +148,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 #### 미분방정식의 수치 근사
 
-전진 오일러 방법은 현재 위치의 기울기로 한 걸음 뒤의 값을 예측한다. 걸음의 크기를 바꿔 오차를 비교한다. [Numerical Methods & Differential Equations](../resources/technology-catalog.md#tech-numerical-methods)
+전진 오일러 방법은 현재 위치의 기울기로 한 걸음 뒤의 값을 예측한다. 걸음의 크기를 바꿔 오차를 비교한다. [Numerical Methods & Differential Equations](F1-ai-computational/F1.4-numerical-methods.md#tech-numerical-methods)
 
 **로드맵 실습** 초기값 y(0)=1인 방정식 y′=−y를 전진 오일러 방법으로 푼다. 매번 현재 값에 (−y)×h를 더해 t=1까지 진행한다. 간격 h가 0.5와 0.25일 때 각각 0.25와 약 0.3164가 나온다. 정확한 값 exp(−1)과의 절대 오차가 어느 쪽에서 작은지 기록한다.
 
@@ -168,8 +170,6 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 <a id="세부-영역-1"></a>
 <a id="세부-영역별-기술-목록"></a>
 
-[전체 기술과 구현 선수지식](../resources/technology-catalog.md#area-f1)
-
 ## 학습 흐름
 
 | 권장 순서 | 연습할 내용 |
@@ -181,7 +181,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 <a id="개념과-실습"></a>
 
-**설명과 실습** [역전파와 신경망 실험](../resources/topics.md#content-neural-foundations), [LLM의 동작과 활용의 경계](../resources/topics.md#content-llm-foundations)
+**설명과 실습** [역전파와 신경망 실험](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#content-neural-foundations), [LLM의 동작과 활용의 경계](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#content-llm-foundations)
 
 <a id="통합-프로젝트"></a>
 

@@ -6,7 +6,7 @@
 
 | 트랙 | 이 분야에서 쓰는 기술 |
 | --- | --- |
-| [T2 Models & Training](../../tracks/T2-models-training.md#step-4) | [Speech & Audio Models](../../resources/technology-catalog.md#tech-speech-models)에서 시간 순서가 있는 음성 입력을 어떻게 표현하는지 살펴본다. |
+| [T2 Models & Training](../../tracks/T2-models-training.md#step-4) | [Speech & Audio Models](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-speech-models)에서 시간 순서가 있는 음성 입력을 어떻게 표현하는지 살펴본다. |
 | [T5 Evaluation & Trust](../../tracks/T5-evaluation-trust.md#study-t5-validity) | 단어 오류율과 사용자 요청의 의미가 보존됐는지를 각각 평가한다. |
 
 ## 원문에서 읽을 부분
@@ -27,6 +27,6 @@ Stanford CS224S 2024 봄 7강에서 기준 전사와 인식 결과를 정렬하�
 
 ## 기술 개요
 
-- [Speech & Audio Models](../../resources/technology-catalog.md#tech-speech-models): 음성과 오디오의 시간적 구조를 모델링한다.
+- [Speech & Audio Models](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-speech-models): 음성과 오디오의 시간적 구조를 모델링한다.
 
 </details>

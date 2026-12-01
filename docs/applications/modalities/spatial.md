@@ -27,6 +27,6 @@ Stanford CS231A 2025 봄 2강에서 닮은 삼각형으로 핀홀 카메라의 �
 
 ## 기술 개요
 
-- [Control & Dynamics](../../resources/technology-catalog.md#tech-control-dynamics): 로봇 등 물리 시스템의 동역학과 제어를 모델링한다.
+- [Control & Dynamics](../domains/robotics.md#tech-control-dynamics): 로봇 등 물리 시스템의 동역학과 제어를 모델링한다.
 
 </details>

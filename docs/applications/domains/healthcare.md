@@ -22,6 +22,27 @@ Stanford BIODS 220 / CS271 2021 가을 6강에서 한 환자의 기록에 메모
 
 진료 메모를 텍스트 입력으로 다룰 때는 [Language / NLP](../modalities/language.md)에서 입력의 단위와 길이를 살펴본다.
 
+<a id="area-d-healthcare"></a>
+
 ## 추가 선수지식
 
-- [Clinical Domain Reasoning](../../resources/technology-catalog.md#tech-clinical-context): 의료 적용의 임상 맥락과 작업상의 제약을 이해한다.
+<a id="tech-clinical-context"></a>
+
+### Clinical Domain Reasoning
+
+의료 적용의 임상 맥락과 작업상의 제약을 이해한다.
+
+**학습 자료** [환자와 시점별 임상 기록을 읽는 방법](#원문에서-읽을-부분)
+
+<details>
+<summary>연결되는 구현과 권장 학습 순서</summary>
+
+**다른 활용 분야**: [T6 AI Product & Transformation](../../tracks/T6-product-transformation.md#area-t6)
+
+**적용 태그**: [Healthcare](healthcare.md)
+
+</details>
+
+**로드맵 연습** 전문가와 함께 임상 워크플로와 오류 비용을 명세한다.
+
+**결과물** 도메인 전문가 검토를 받은 작업 명세

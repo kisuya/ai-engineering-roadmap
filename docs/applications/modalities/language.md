@@ -27,29 +27,29 @@ Stanford CS336 2026 봄 A1에서 Unicode와 UTF-8을 다룬 뒤, 자주 이웃�
 
 ## 기술 개요
 
-- [LLM Fundamentals](../../resources/technology-catalog.md#tech-llm-fundamentals): 토큰 예측, 문맥, 샘플링, 훈련과 활용의 차이를 이해한다.
-- [Tokenization](../../resources/technology-catalog.md#tech-tokenization): 원시 입력을 모델의 기호 시퀀스로 변환한다.
-- [Embeddings](../../resources/technology-catalog.md#tech-embeddings): 기호와 자료를 연속 벡터로 표현한다.
-- [Transformers & Attention](../../resources/technology-catalog.md#tech-transformers): attention 기반 시퀀스 모델을 구성한다.
-- [Pretraining](../../resources/technology-catalog.md#tech-pretraining): 대규모 일반 데이터로 모델의 기본 능력을 형성하는 사전훈련을 수행한다.
-- [Supervised Fine-Tuning](../../resources/technology-catalog.md#tech-sft): 정답 시연 데이터로 모델 출력을 학습한다.
-- [LoRA](../../resources/technology-catalog.md#tech-lora): 저랭크 갱신 행렬을 이용해 모델을 적응시킨다.
-- [RLHF](../../resources/technology-catalog.md#tech-rlhf): 선호와 보상 모델을 통해 모델 행동을 조정한다.
-- [Direct Preference Optimization](../../resources/technology-catalog.md#tech-dpo): 선호 쌍으로 정책을 직접 최적화한다.
-- [Reasoning RL & GRPO](../../resources/technology-catalog.md#tech-rlvr): 검증 가능한 보상을 사용해 추론 정책을 학습한다.
-- [Retrieval-Augmented Generation](../../resources/technology-catalog.md#tech-rag): 검색 근거와 생성을 결합한다.
-- [Agentic RAG](../../resources/technology-catalog.md#tech-agentic-rag): 질의, 검색, 검증을 반복하는 검색 작업을 설계한다.
+- [LLM Fundamentals](../../foundations/F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals): 토큰 예측, 문맥, 샘플링, 훈련과 활용의 차이를 이해한다.
+- [Tokenization](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-tokenization): 원시 입력을 모델의 기호 시퀀스로 변환한다.
+- [Embeddings](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-embeddings): 기호와 자료를 연속 벡터로 표현한다.
+- [Transformers & Attention](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-transformers): attention 기반 시퀀스 모델을 구성한다.
+- [Pretraining](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#tech-pretraining): 대규모 일반 데이터로 모델의 기본 능력을 형성하는 사전훈련을 수행한다.
+- [Supervised Fine-Tuning](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-sft): 정답 시연 데이터로 모델 출력을 학습한다.
+- [LoRA](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-lora): 저랭크 갱신 행렬을 이용해 모델을 적응시킨다.
+- [RLHF](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-rlhf): 선호와 보상 모델을 통해 모델 행동을 조정한다.
+- [Direct Preference Optimization](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-dpo): 선호 쌍으로 정책을 직접 최적화한다.
+- [Reasoning RL & GRPO](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-rlvr): 검증 가능한 보상을 사용해 추론 정책을 학습한다.
+- [Retrieval-Augmented Generation](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-rag): 검색 근거와 생성을 결합한다.
+- [Agentic RAG](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-agentic-rag): 질의, 검색, 검증을 반복하는 검색 작업을 설계한다.
 
 ## 설명과 실습
 
-- [LLM의 동작과 활용의 경계](../../resources/topics.md#content-llm-foundations): 토큰 예측과 문맥, 샘플링을 이해하고 모델 훈련과 API 활용을 구분한다.
-- [토큰화와 임베딩](../../resources/topics.md#content-representations): 입력을 모델의 기호와 벡터 표현으로 바꾸고 표현 선택의 영향을 확인한다.
-- [Attention, Transformer와 모델 구조](../../resources/topics.md#content-transformer): Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으로 연결한다.
-- [사전훈련과 최적화 실험](../../resources/topics.md#content-pretraining): 작은 언어 모델의 훈련을 재현하고 손실과 자원 사용, 안정성을 비교한다.
-- [미세조정, SFT와 PEFT](../../resources/topics.md#content-finetuning): 이미 훈련된 모델을 과업에 맞게 조정하고 전체 갱신과 파라미터 효율화 방법을 비교한다.
-- [선호 데이터와 모델 정렬](../../resources/topics.md#content-preference-alignment): 선호와 보상, 정책 최적화가 모델 행동을 바꾸는 방식을 비교한다.
-- [검증 가능한 보상과 GRPO](../../resources/topics.md#content-verifiable-rewards): 정답을 검사할 수 있는 과업에서 보상과 정책 갱신을 구현하고 실패를 분석한다.
-- [검색 근거와 RAG 응답](../../resources/topics.md#content-rag): 질의와 검색 근거, 생성과 검증을 연결하고 실패를 단계별로 구분한다.
+- [LLM의 동작과 활용의 경계](../../foundations/F1-ai-computational/F1.3-machine-learning-neural-foundations.md#content-llm-foundations): 토큰 예측과 문맥, 샘플링을 이해하고 모델 훈련과 API 활용을 구분한다.
+- [토큰화와 임베딩](../../tracks/T2-models-training/T2.1-model-architectures.md#content-representations): 입력을 모델의 기호와 벡터 표현으로 바꾸고 표현 선택의 영향을 확인한다.
+- [Attention, Transformer와 모델 구조](../../tracks/T2-models-training/T2.1-model-architectures.md#content-transformer): Attention과 Transformer의 계산 구조를 구현과 모델 구조 설명으로 연결한다.
+- [사전훈련과 최적화 실험](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#content-pretraining): 작은 언어 모델의 훈련을 재현하고 손실과 자원 사용, 안정성을 비교한다.
+- [미세조정, SFT와 PEFT](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-finetuning): 이미 훈련된 모델을 과업에 맞게 조정하고 전체 갱신과 파라미터 효율화 방법을 비교한다.
+- [선호 데이터와 모델 정렬](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-preference-alignment): 선호와 보상, 정책 최적화가 모델 행동을 바꾸는 방식을 비교한다.
+- [검증 가능한 보상과 GRPO](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-verifiable-rewards): 정답을 검사할 수 있는 과업에서 보상과 정책 갱신을 구현하고 실패를 분석한다.
+- [검색 근거와 RAG 응답](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag): 질의와 검색 근거, 생성과 검증을 연결하고 실패를 단계별로 구분한다.
 
 ## 기술별 원문 자료
 
