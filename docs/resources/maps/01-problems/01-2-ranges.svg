@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="274" viewBox="0 0 560 274" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">세 진행자가 제시한 토론 시간의 범위</title>
+  <desc id="desc">발표는 오후 4시 30분에 끝난다. 점선은 회의실을 쓸 수 있는 남은 시간 30분이다. 가는 10분부터 30분, 나는 20분부터 40분, 다는 40분부터 60분까지 걸린다.</desc>
+  <rect width="560" height="274" rx="14" fill="#f5f7fa"/>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" fill="#183249" text-anchor="middle">
+    <rect x="92" y="50" width="210" height="166" fill="#e0efed"/>
+    <rect x="302" y="50" width="210" height="166" fill="#fbeadc"/>
+    <text x="197" y="35" font-size="20" fill="#00655d" font-weight="700">남은 30분</text>
+    <text x="407" y="35" font-size="20" fill="#993c12" font-weight="700">예약 시간 초과</text>
+    <path d="M92 50V221M162 50V221M232 50V221M372 50V221M442 50V221M512 50V221" stroke="#b6c6d1" stroke-width="1.5"/>
+    <path d="M302 45V223" stroke="#9d431d" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <g font-size="22" font-weight="700">
+      <text x="47" y="89">가</text>
+      <text x="47" y="141">나</text>
+      <text x="47" y="193">다</text>
+    </g>
+    <g stroke="#214979" stroke-width="4" fill="white">
+      <path d="M162 81H302M232 133H372M372 185H512" stroke-width="9"/>
+      <circle cx="162" cy="81" r="7"/><circle cx="302" cy="81" r="7"/>
+      <circle cx="232" cy="133" r="7"/><circle cx="372" cy="133" r="7"/>
+      <circle cx="372" cy="185" r="7"/><circle cx="512" cy="185" r="7"/>
+    </g>
+    <g font-size="20">
+      <text x="92" y="248">0</text>
+      <text x="162" y="248">10</text>
+      <text x="232" y="248">20</text>
+      <text x="302" y="248" fill="#993c12" font-weight="700">30</text>
+      <text x="372" y="248">40</text>
+      <text x="442" y="248">50</text>
+      <text x="512" y="248">60분</text>
+    </g>
+  </g>
+</svg>

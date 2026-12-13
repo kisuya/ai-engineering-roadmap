@@ -18,9 +18,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-literacy-mechanism"></a>**AI의 동작 설명**<br>데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다. | 작동 과정 그림과 한계 설명 | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning) |
-| <a id="uc-literacy-limits"></a>**출력의 한계 식별**<br>그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다. | 오류 및 미확인 항목 목록 | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
-| <a id="uc-literacy-choice"></a>**AI 사용 선택**<br>같은 과업의 AI 사용과 직접 수행 방법을 비교하고 선택 이유를 설명한다. | 사용 여부와 대안 비교표 | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
+| <a id="uc-literacy-mechanism"></a>**[1.1 예측과 문장 생성](../book/01-problems/01-1-prediction-generation.md)**<br>기록에서 배운 패턴으로 인원과 다음 단어를 각각 예측하는 과정을 설명하고, 사람이 확인할 조건을 구분한다. | 작동 과정 그림과 한계 설명, [초대장 수정안](../book/01-problems/01-1-prediction-generation.md#연습-문제) | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning) |
+| <a id="uc-literacy-limits"></a>**[1.2 오류와 불확실성](../book/01-problems/01-2-errors-uncertainty.md)**<br>AI의 답을 주장별로 나눠 오류와 근거 부족을 구별하고, 설문 응답자가 한쪽에 치우쳤을 가능성을 살핀다. | [주장별 판정과 추천문 수정안](../book/01-problems/01-2-errors-uncertainty.md#연습-문제) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
+| <a id="uc-literacy-choice"></a>**[1.3 작업 위임](../book/01-problems/01-3-task-delegation.md)**<br>직접 쓴 글과 AI 초안을 검토하고 고치는 데 든 시간을 비교하고, 오류 비용을 고려해 맡길 일을 정한다. | [작업 시간 비교표와 예약 문의 메일](../book/01-problems/01-3-task-delegation.md#연습-문제) | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
 
 
 <a id="area-f0-2"></a>
@@ -44,8 +44,8 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-collab-context"></a>**맥락과 역할 전달**<br>목표, 자료, 제약, 원하는 출력과 사람이 결정할 부분을 AI에 전달할 지시문으로 작성한다. | 맥락과 역할을 포함한 협업 계획 | [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) |
-| <a id="uc-collab-compare"></a>**대안 비교와 수정**<br>두 제안을 같은 기준으로 비교하고 근거가 부족한 제안을 수정하거나 거절한다. | 대안 비교표와 수정 이력 | [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis), [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
+| <a id="uc-collab-context"></a>**[1.4 지시문 설계](../book/01-problems/01-4-prompt-design.md)**<br>누가 어떤 목적으로 읽을지에 따라 AI에 줄 자료와 답의 형식을 정한다. 지켜야 할 조건과 사람이 결정할 일을 지시문에 담는다. | [견적 비교표를 요청하는 지시문과 예상 답안](../book/01-problems/01-4-prompt-design.md#연습-문제) | [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) |
+| <a id="uc-collab-compare"></a>**[1.5 대안 비교](../book/01-problems/01-5-comparing-options.md)**<br>후보마다 같은 필수 조건을 확인하고 남은 후보를 비교한다. 새 근거를 받으면 추천을 유지하거나 바꾼 이유를 설명한다. | [후보별 판정과 추천을 바꾼 근거](../book/01-problems/01-5-comparing-options.md#연습-문제) | [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis), [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
 | <a id="uc-collab-delegate"></a>**위임과 중단 경계**<br>AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다. | 위임 범위와 중단 조건 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
 
 

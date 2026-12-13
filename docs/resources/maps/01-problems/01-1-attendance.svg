@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="244" viewBox="0 0 560 244" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">신청한 사람 네 명 중 세 명이 온다면</title>
+  <desc id="desc">가로축의 한 칸은 20명이다. 작년에는 신청자 80명 중 60명이 참석했다. 올해 신청자 100명에 같은 비율을 적용하면 예상 참석자는 75명이다.</desc>
+  <defs>
+    <pattern id="estimate" patternUnits="userSpaceOnUse" width="10" height="10">
+      <rect width="10" height="10" fill="#08736a"/>
+      <path d="M-1 1L1 -1M0 10L10 0M9 11L11 9" stroke="#fff" stroke-opacity=".2" stroke-width="2.5"/>
+    </pattern>
+  </defs>
+  <rect width="560" height="244" rx="14" fill="#f5f7fa"/>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" fill="#183249" font-size="21">
+    <g stroke="#c9d6e1" stroke-dasharray="4 5">
+      <path d="M130 14V202M230 14V202M330 14V202M430 14V202M530 14V202"/>
+    </g>
+    <g font-weight="700">
+      <text x="30" y="39">작년</text>
+      <text x="424" y="39" text-anchor="end">신청 80명</text>
+      <rect x="30" y="51" width="400" height="43" rx="6" fill="#dfe7ef"/>
+      <rect x="30" y="51" width="300" height="43" rx="6" fill="#24518c"/>
+      <text x="46" y="80" fill="#fff">실제 참석 60명</text>
+      <text x="30" y="138">올해</text>
+      <text x="524" y="138" text-anchor="end">신청 100명</text>
+      <rect x="30" y="150" width="500" height="43" rx="6" fill="#dfe7ef"/>
+      <rect x="30" y="150" width="375" height="43" rx="6" fill="url(#estimate)"/>
+      <text x="46" y="179" fill="#fff">예상 참석 75명</text>
+    </g>
+    <g font-size="19" fill="#455e74" text-anchor="middle">
+      <text x="30" y="224">0</text>
+      <text x="130" y="224">20</text>
+      <text x="230" y="224">40</text>
+      <text x="330" y="224">60</text>
+      <text x="430" y="224">80</text>
+      <text x="530" y="224">100명</text>
+    </g>
+  </g>
+</svg>
