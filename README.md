@@ -33,15 +33,15 @@ AI에 맡길 일을 정하는 데서 출발합니다. 모델 개발은 데이터
 초대장에 들어간 숫자의 근거를 확인하고, [워크숍을 준비하는 팀](docs/book/01-problems.md#ch01)이 AI와 일을 나눠 견적을 비교하는 과정을 따라갑니다.
 
 - **[1.1 예측과 문장 생성](docs/book/01-problems/01-1-prediction-generation.md)**　75명이 올 것 같다면 초대장에 ‘선착순 75명’이라고 써도 될까요?<br>
-  [독서 모임 참석 인원을 예상하고 초대장 고치기](docs/book/01-problems/01-1-prediction-generation.md#연습-문제)
-- **[1.2 오류와 불확실성](docs/book/01-problems/01-2-errors-uncertainty.md)**　행사 추천문에서 견적서와 어긋난 말과 자료만으로는 알 수 없는 말을 구별합니다.<br>
-  [시간표에서 ‘90분’의 근거를 찾아 추천문 고치기](docs/book/01-problems/01-2-errors-uncertainty.md#연습-문제)
+  [예상 인원과 입장 안내를 따로 쓰기](docs/book/01-problems/01-1-prediction-generation.md#연습-문제)
+- **[1.2 오류와 불확실성](docs/book/01-problems/01-2-errors-uncertainty.md)**　견적서에는 실습이 90분이라고 적혀 있습니다. 전체 일정과 녹화본 제공 여부도 알 수 있을까요?<br>
+  [세 가지 토론 시간으로 오후 5시까지 끝날지 판단하기](docs/book/01-problems/01-2-errors-uncertainty.md#연습-문제)
 - **[1.3 작업 위임](docs/book/01-problems/01-3-task-delegation.md)**　AI 초안은 3분 만에 나왔는데 왜 직접 쓴 사람이 먼저 끝났을까요?<br>
   [동료의 검토 시간까지 더해 AI에 맡길 일 고르기](docs/book/01-problems/01-3-task-delegation.md#연습-문제)
-- **[1.4 지시문 설계](docs/book/01-problems/01-4-prompt-design.md)**　같은 메모로 팀에 보낼 글과 업체에 보낼 문의를 각각 요청하고, 답이 빗나가면 지시문을 고칩니다.<br>
-  [8명, 24만 원, 3시간을 조건으로 견적 비교표 요청하기](docs/book/01-problems/01-4-prompt-design.md#연습-문제)
+- **[1.4 지시문 설계](docs/book/01-problems/01-4-prompt-design.md)**　가격과 정원을 물으려는데 AI가 예약을 신청하는 답장을 썼습니다. 지시문에 무엇이 빠졌을까요?<br>
+  [세 업체의 최초 견적을 비교할 지시문 쓰기](docs/book/01-problems/01-4-prompt-design.md#연습-문제)
 - **[1.5 대안 비교](docs/book/01-problems/01-5-comparing-options.md)**　14만 원짜리 행사 대신 21만 원짜리를 골랐습니다. 어떤 조건이 바뀌면 선택을 바꿀까요?<br>
-  [시간, 정원, 예산을 따져 가능한 후보 중 가장 저렴한 안 고르기](docs/book/01-problems/01-5-comparing-options.md#연습-문제)
+  [단축 일정과 새 견적을 차례로 반영해 후보 고르기](docs/book/01-problems/01-5-comparing-options.md#연습-문제)
 
 **1장 종합 실습**　[60명이 신청했는데 도시락은 45인분만 주문해도 될까?](docs/book/01-problems.md#q01)
 
@@ -49,39 +49,39 @@ AI에 맡길 일을 정하는 데서 출발합니다. 모델 개발은 데이터
 
 ### 2. Problem Definition
 
-“예약 챗봇이 필요해요.” 이 요청을 듣고 [문제를 정의하려면](docs/book/01-problems.md#ch02) 먼저 사용자가 어느 화면에서 왜 예약을 포기했는지 알아야 합니다.
+“예약 챗봇이 필요해요.” 이 요청을 들은 팀이 [회의실 예약에서 겪는 불편](docs/book/01-problems.md#ch02)을 조사합니다. 무엇이 달라지면 예약이 쉬워졌다고 말할 수 있을까요?
 
-- **[2.1 문제와 증상](docs/foundations/F0-ai-problem-solving.md#uc-problem-need)**　사용자가 겪은 일과 그 원인에 대한 추측을 구별합니다.<br>
-  [반납일을 찾는 대여자의 불편을 한 문장으로 쓰기](docs/tracks/T6-product-transformation/T6.1-opportunity-discovery.md#lab-discovery-brief)
-- **[2.2 사용자 인터뷰](docs/tracks/T6-product-transformation/T6.1-opportunity-discovery.md#interview-evidence)**　새 기능을 쓸 의향보다 최근에 겪은 일과 해결 방법을 먼저 묻습니다.<br>
-  [“챗봇을 쓰실 건가요?”를 열린 질문으로 바꾸기](docs/book/01-problems.md#s2-2)
-- **[2.3 제약과 가정](docs/foundations/F0-ai-problem-solving.md#uc-problem-constraints)**　예산과 납기처럼 확정된 조건, 판매자에게 더 물어봐야 할 내용<br>
-  [‘오늘 발송’이면 내일 도착한다고 봐도 될까?](docs/book/01-problems.md#s2-3)
-- **[2.4 AI 적용 판단](docs/tracks/T6-product-transformation/T6.1-opportunity-discovery.md#content-discovery)**　기존 방식과 AI의 정확도, 대기 시간, 오류 비용을 같은 업무에서 비교합니다.<br>
-  [반납일 조회에 생성형 AI가 필요할까?](docs/book/01-problems.md#s2-4)
-- **[2.5 성공 기준](docs/foundations/F0-ai-problem-solving.md#uc-problem-success)**　조건을 하나씩 바꿔 보면 성공과 실패가 갈리는 지점이 드러납니다.<br>
-  [재고와 배송일로 성공 한 건, 실패 두 건 만들기](docs/book/01-problems.md#s2-5)
-- **[2.6 성과 지표](docs/tracks/T6-product-transformation/T6.1-opportunity-discovery.md#lab-discovery-brief)**　같은 반납 기록이라도 분모를 누구로 잡느냐에 따라 반납률이 달라집니다.<br>
-  [답을 못 받은 대여자도 반납률 계산에 넣을까?](docs/book/01-problems.md#s2-6)
+- **[2.1 문제와 증상](docs/book/01-problems/02-1-problem-symptoms.md)**　회의실을 예약한 두 사람의 검색 기록이 똑같습니다. 둘 다 같은 불편을 겪었을까요?<br>
+  [반납일을 찾는 대여자의 불편을 한 문장으로 쓰기](docs/book/01-problems/02-1-problem-symptoms.md#연습-문제)
+- **[2.2 사용자 인터뷰](docs/book/01-problems/02-2-user-interviews.md)**　“사진을 캡처했어요.” 이 말을 듣고 무엇을 더 물어봐야 그날 겪은 일을 알 수 있을까요?<br>
+  [최근 대여 경험을 묻고 답에서 다음 질문 찾기](docs/book/01-problems/02-2-user-interviews.md#연습-문제)
+- **[2.3 제약과 가정](docs/book/01-problems/02-3-constraints-assumptions.md)**　여덟 명이 들어가야 한다는 조건은 분명합니다. 사진에 호실을 표시하면 방을 찾기 쉬워질까요?<br>
+  [‘오늘 발송’이면 내일 도착한다고 봐도 될까?](docs/book/01-problems/02-3-constraints-assumptions.md#연습-문제)
+- **[2.4 AI 적용 판단](docs/book/01-problems/02-4-ai-fit.md)**　예약이 빨라진 이유가 챗봇인지 인원 필터인지 알아보려면 어떤 화면과 비교해야 할까요?<br>
+  [반납일 조회에 생성형 AI가 필요할까?](docs/book/01-problems/02-4-ai-fit.md#연습-문제)
+- **[2.5 성공 기준](docs/book/01-problems/02-5-success-criteria.md)**　302호를 골랐는데 303호가 예약됐습니다. 완료 알림이 놓친 실패를 찾습니다.<br>
+  [재고와 배송일로 성공 한 건, 실패 두 건 만들기](docs/book/01-problems/02-5-success-criteria.md#연습-문제)
+- **[2.6 성과 지표](docs/book/01-problems/02-6-outcome-metrics.md)**　같은 기록에서 예약 완료율은 80%, 원하는 방을 예약한 비율은 70%로 나왔습니다. 두 수치가 왜 다를까요?<br>
+  [답을 못 받은 대여자도 반납률 계산에 넣을까?](docs/book/01-problems/02-6-outcome-metrics.md#연습-문제)
 
-**확인 문제**　[세 차례 재검색한 불편을 어떻게 측정할까?](docs/book/01-problems.md#q02)
+**2장 종합 실습**　[검색을 덜 했으니 예약이 쉬워진 걸까?](docs/book/01-problems.md#q02)
 
 <a id="f04-근거-검증과-판단"></a>
 
 ### 3. Evidence & Verification
 
-“모두 앉을 수 있고 예산도 충분합니다.” 좌석 수는 배치도에서 확인했습니다. 예산까지 충분하다고 판단하려면 [어떤 근거](docs/book/01-problems.md#ch03)가 더 필요할까요?
+“총 8만 원이니 예약하세요.” AI가 추천한 [회의실 견적](docs/book/01-problems.md#ch03)을 읽고, 계산이 맞아도 바로 예약하기 어려운 이유를 살펴봅니다.
 
-- **[3.1 주장 분해](docs/foundations/F0-ai-problem-solving.md#uc-verify-claims)**　제안서에서 원문에 적힌 사실, 계산 결과, 추천 이유를 따로 짚습니다.<br>
-  [물품 12개를 살 때의 총비용과 재고 검증](docs/foundations/F0-ai-problem-solving.md#지역-모임-제공품-비교)
-- **[3.2 원문 대조](docs/foundations/F0-ai-problem-solving.md#uc-verify-evidence)**　문서에 적힌 내용, 계산으로 얻은 값, 확인할 수 없는 주장의 차이<br>
-  [견적서로 ‘8명에 21만 원, 2시간 이용’ 검증하기](docs/book/01-problems.md#s3-2)
-- **[3.3 출처 충돌](docs/foundations/F0-ai-problem-solving.md#weigh-evidence)**　수치가 다를 땐 두 자료가 같은 시점과 대상을 가리키는지부터 봅니다.<br>
-  [건물 정원 40명, 회의실 정원 32명이라면 35명 행사를 열 수 있을까?](docs/book/01-problems.md#s3-3)
-- **[3.4 채택과 보류](docs/foundations/F0-ai-problem-solving.md#uc-verify-decision)**　모든 후보가 조건을 어길 때 구매를 보류할 근거<br>
-  [16명이 쓸 재료의 구매를 보류한 이유](docs/foundations/F0-ai-problem-solving.md#새-조건에서-판단-보류하기)
+- **[3.1 주장 분해](docs/book/01-problems/03-1-claim-decomposition.md)**　견적서에서 옮긴 숫자와 직접 더한 값, 추천에 깔린 가정을 구분합니다.<br>
+  [물품 12개의 가격과 재고를 따로 확인하기](docs/book/01-problems/03-1-claim-decomposition.md#연습-문제)
+- **[3.2 원문 대조](docs/book/01-problems/03-2-source-checking.md)**　견적서에도 8만 원이라고 적혀 있습니다. 비고란까지 읽으면 무엇이 달라질까요?<br>
+  [‘8명에 21만 원, 2시간 이용’ 중 견적으로 확인할 수 있는 내용 찾기](docs/book/01-problems/03-2-source-checking.md#연습-문제)
+- **[3.3 출처 충돌](docs/book/01-problems/03-3-conflicting-sources.md)**　두 담당자가 설치비를 다르게 알려 왔습니다. 나중에 온 메일을 따르면 될까요?<br>
+  [건물 정원 40명, 회의실 정원 32명이라면 35명이 모일 수 있을까?](docs/book/01-problems/03-3-conflicting-sources.md#연습-문제)
+- **[3.4 채택과 보류](docs/book/01-problems/03-4-accept-or-defer.md)**　확인한 금액만 보고하고 예약은 보류했습니다. 어떤 답이 오면 예약을 권할 수 있을까요?<br>
+  [16명이 쓸 재료의 구매를 보류할지 판단하기](docs/book/01-problems/03-4-accept-or-defer.md#연습-문제)
 
-**확인 문제**　[최대 20명인 장소에 좌석은 10개, 12명이 앉을 수 있을까?](docs/book/01-problems.md#q03)
+**3장 종합 실습**　[정원 20명, 좌석 10개인 행사장에 12명이 모두 앉을 수 있을까?](docs/book/01-problems.md#q03)
 
 <a id="f05-시스템-사고"></a><a id="f06-책임-있는-ai-활용"></a>
 

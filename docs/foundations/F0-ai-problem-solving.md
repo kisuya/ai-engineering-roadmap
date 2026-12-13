@@ -18,9 +18,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-literacy-mechanism"></a>**[1.1 예측과 문장 생성](../book/01-problems/01-1-prediction-generation.md)**<br>기록에서 배운 패턴으로 인원과 다음 단어를 각각 예측하는 과정을 설명하고, 사람이 확인할 조건을 구분한다. | 작동 과정 그림과 한계 설명, [초대장 수정안](../book/01-problems/01-1-prediction-generation.md#연습-문제) | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning) |
-| <a id="uc-literacy-limits"></a>**[1.2 오류와 불확실성](../book/01-problems/01-2-errors-uncertainty.md)**<br>AI의 답을 주장별로 나눠 오류와 근거 부족을 구별하고, 설문 응답자가 한쪽에 치우쳤을 가능성을 살핀다. | [주장별 판정과 추천문 수정안](../book/01-problems/01-2-errors-uncertainty.md#연습-문제) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
-| <a id="uc-literacy-choice"></a>**[1.3 작업 위임](../book/01-problems/01-3-task-delegation.md)**<br>직접 쓴 글과 AI 초안을 검토하고 고치는 데 든 시간을 비교하고, 오류 비용을 고려해 맡길 일을 정한다. | [작업 시간 비교표와 예약 문의 메일](../book/01-problems/01-3-task-delegation.md#연습-문제) | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
+| <a id="uc-literacy-mechanism"></a>**[1.1 예측과 문장 생성](../book/01-problems/01-1-prediction-generation.md)**<br>참석 인원과 다음 토큰을 예측하는 과정을 비교한다. 초대장에 쓸 입장 규칙은 주최 측에 확인한다. | [예상 인원과 입장 안내](../book/01-problems/01-1-prediction-generation.md#연습-문제) | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning) |
+| <a id="uc-literacy-limits"></a>**[1.2 오류와 불확실성](../book/01-problems/01-2-errors-uncertainty.md)**<br>추천문을 주장별로 나누고, 견적서와 모순되는 말과 자료만으로는 알 수 없는 말을 구별한다. | [토론 시간에 따른 종료 시각 판단](../book/01-problems/01-2-errors-uncertainty.md#연습-문제) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
+| <a id="uc-literacy-choice"></a>**[1.3 작업 위임](../book/01-problems/01-3-task-delegation.md)**<br>검토와 수정에 드는 시간, 잘못 신청했을 때 드는 비용을 고려해 AI에 맡길 일을 정한다. | [작업 방식별 소요 시간과 예약 승인자](../book/01-problems/01-3-task-delegation.md#연습-문제) | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
 
 
 <a id="area-f0-2"></a>
@@ -31,9 +31,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-problem-need"></a>**문제와 증상 구분**<br>누구에게 어떤 불편이 있는지 기술하고 도구 선택 전에 해결할 문제를 한 문장으로 정의한다. | 사용자, 문제와 범위를 적은 문제 정의서 | [Problem Definition](../tracks/T6-product-transformation/T6.1-opportunity-discovery.md#tech-problem-definition), [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements) |
-| <a id="uc-problem-constraints"></a>**제약조건 확인**<br>주어진 조건과 추가 확인이 필요한 조건을 나누고 대안의 실행 가능성을 검사한다. | 출처가 연결된 제약조건 표 | [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements), [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec) |
-| <a id="uc-problem-success"></a>**검증 가능한 성공 기준**<br>좋아 보인다는 표현을 관찰 가능한 결과와 검사 방법으로 바꾸고 우선순위를 정한다. | 성공 기준과 통과 및 실패 예시 | [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec), [Product Evaluation](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-product-evaluation) |
+| <a id="uc-problem-need"></a>**[2.1 문제와 증상](../book/01-problems/02-1-problem-symptoms.md)**<br>눈에 보이는 행동과 그 원인에 대한 추측을 구별하고, 사용자가 어디서 막혔는지 한 문장으로 쓴다. | [대여자가 겪은 문제 한 문장](../book/01-problems/02-1-problem-symptoms.md#연습-문제) | [Problem Definition](../tracks/T6-product-transformation/T6.1-opportunity-discovery.md#tech-problem-definition), [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements) |
+| <a id="uc-problem-constraints"></a>**[2.3 제약과 가정](../book/01-problems/02-3-constraints-assumptions.md)**<br>반드시 지킬 조건을 적고, 아직 확인하지 못한 가정을 질문으로 바꾼다. | [주문 조건과 판매자에게 물어볼 질문](../book/01-problems/02-3-constraints-assumptions.md#연습-문제) | [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements), [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec) |
+| <a id="uc-problem-success"></a>**[2.5 성공 기준](../book/01-problems/02-5-success-criteria.md)**<br>성공에 필요한 조건을 정하고 한 가지씩 바꿔 실패 사례를 만든다. | [재고와 배송일에 따른 성공 사례와 실패 사례](../book/01-problems/02-5-success-criteria.md#연습-문제) | [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec), [Product Evaluation](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-product-evaluation) |
 
 
 <a id="area-f0-3"></a>
@@ -44,8 +44,8 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-collab-context"></a>**[1.4 지시문 설계](../book/01-problems/01-4-prompt-design.md)**<br>누가 어떤 목적으로 읽을지에 따라 AI에 줄 자료와 답의 형식을 정한다. 지켜야 할 조건과 사람이 결정할 일을 지시문에 담는다. | [견적 비교표를 요청하는 지시문과 예상 답안](../book/01-problems/01-4-prompt-design.md#연습-문제) | [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) |
-| <a id="uc-collab-compare"></a>**[1.5 대안 비교](../book/01-problems/01-5-comparing-options.md)**<br>후보마다 같은 필수 조건을 확인하고 남은 후보를 비교한다. 새 근거를 받으면 추천을 유지하거나 바꾼 이유를 설명한다. | [후보별 판정과 추천을 바꾼 근거](../book/01-problems/01-5-comparing-options.md#연습-문제) | [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis), [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
+| <a id="uc-collab-context"></a>**[1.4 지시문 설계](../book/01-problems/01-4-prompt-design.md)**<br>AI에 어떤 자료로 무슨 일을 할지 요청하고, 자료에 없는 값을 어떻게 표시할지 정한다. | [견적 비교표를 요청하는 지시문](../book/01-problems/01-4-prompt-design.md#연습-문제) | [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) |
+| <a id="uc-collab-compare"></a>**[1.5 대안 비교](../book/01-problems/01-5-comparing-options.md)**<br>필수 조건을 충족한 후보끼리 가격을 비교한다. 새 견적이 오면 추천을 바꿀지 판단한다. | [답장별 추천과 그 근거](../book/01-problems/01-5-comparing-options.md#연습-문제) | [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis), [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
 | <a id="uc-collab-delegate"></a>**위임과 중단 경계**<br>AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다. | 위임 범위와 중단 조건 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
 
 
@@ -57,12 +57,10 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-verify-claims"></a>**주장 분해와 오류 발견**<br>응답의 사실, 계산, 추론과 제안을 분리하고 제공된 자료와 대조해 오류를 찾는다. | 주장별 판정과 계산 기록 | [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing), [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis) |
-| <a id="uc-verify-evidence"></a>**근거 확인**<br>주장과 출처의 위치를 연결하고 자료가 입증하지 못하는 범위를 명시한다. | 출처 ID와 위치가 있는 검증표 | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [Measurement Validity](../tracks/T5-evaluation-trust/T5.1-measurement-science.md#tech-measurement-validity) |
-| <a id="uc-verify-decision"></a>**판단과 재검사**<br>근거와 불확실성을 바탕으로 채택, 수정, 보류를 결정하고 바뀐 조건에서 다시 검사한다. | 판단 이유와 재검사 결과 | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Continuous Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-continuous-evaluation) |
-
-
-<a id="weigh-evidence"></a>
+| <a id="uc-verify-claims"></a>**[3.1 주장 분해](../book/01-problems/03-1-claim-decomposition.md)**<br>제안에 담긴 기록, 계산, 추론을 따로 확인한다. | [물품 12개의 가격과 재고 검토 결과](../book/01-problems/03-1-claim-decomposition.md#연습-문제) | [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing), [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis) |
+| <a id="uc-verify-evidence"></a>**[3.2 원문 대조](../book/01-problems/03-2-source-checking.md)**<br>주장마다 근거가 되는 구절을 찾아 문서로 확인할 수 있는 범위를 정한다. | [이용료 계산과 업체에 확인할 질문](../book/01-problems/03-2-source-checking.md#연습-문제) | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [Measurement Validity](../tracks/T5-evaluation-trust/T5.1-measurement-science.md#tech-measurement-validity) |
+| <a id="weigh-evidence"></a>**[3.3 출처 충돌](../book/01-problems/03-3-conflicting-sources.md)**<br>숫자가 다른 자료의 적용 대상과 시점을 대조한다. | [두 공간의 정원과 행사 가능 여부](../book/01-problems/03-3-conflicting-sources.md#연습-문제) | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [근거가 충돌할 때의 판단](#근거가-충돌할-때의-판단) |
+| <a id="uc-verify-decision"></a>**[3.4 채택과 보류](../book/01-problems/03-4-accept-or-defer.md)**<br>확인한 근거로 제안을 채택하거나 고치고, 결정을 보류할 때는 재검토할 조건을 정한다. | [구매 판단과 다시 검토할 조건](../book/01-problems/03-4-accept-or-defer.md#연습-문제) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Continuous Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-continuous-evaluation) |
 
 #### 근거가 충돌할 때의 판단
 
