@@ -18,8 +18,8 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-literacy-mechanism"></a>**AI의 동작 설명**<br>데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다. | 작동 과정 그림과 한계 설명 | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-machine-learning) |
-| <a id="uc-literacy-limits"></a>**출력의 한계 식별**<br>그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다. | 오류 및 미확인 항목 목록 | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-fairness) |
+| <a id="uc-literacy-mechanism"></a>**AI의 동작 설명**<br>데이터와 알고리즘을 이용한 예측 및 생성과 사람의 판단을 구분해 설명한다. | 작동 과정 그림과 한계 설명 | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning) |
+| <a id="uc-literacy-limits"></a>**출력의 한계 식별**<br>그럴듯한 출력에서 오류와 근거 부족, 편향 가능성을 찾아 확인이 필요한 항목을 표시한다. | 오류 및 미확인 항목 목록 | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
 | <a id="uc-literacy-choice"></a>**AI 사용 선택**<br>같은 과업의 AI 사용과 직접 수행 방법을 비교하고 선택 이유를 설명한다. | 사용 여부와 대안 비교표 | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
 
 
@@ -62,6 +62,12 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 | <a id="uc-verify-decision"></a>**판단과 재검사**<br>근거와 불확실성을 바탕으로 채택, 수정, 보류를 결정하고 바뀐 조건에서 다시 검사한다. | 판단 이유와 재검사 결과 | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Continuous Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-continuous-evaluation) |
 
 
+<a id="weigh-evidence"></a>
+
+#### 근거가 충돌할 때의 판단
+
+**로드맵 연습** 행사 공지에는 정원이 40명, 예약 확인서에는 32명이라고 적혀 있다. 두 문서의 작성일, 작성 주체, 정원이 가리키는 공간을 표시한다. 같은 공간의 최신 예약이 32명으로 확인된 경우와 공간 이름이 빠진 경우에 각각 어떤 답을 할지 쓴다. 제출할 내용은 두 문장의 판단과 근거 문서다. 날짜만 보고 다른 공간의 수치를 사용하지 않았는지 확인한다. 아래 [행사 자료와 독립 과제](#lesson-f0-adult)에서도 같은 방식으로 검토할 수 있다.
+
 <a id="area-f0-5"></a>
 
 ### F0.5 Systems Thinking
@@ -71,9 +77,15 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
 | <a id="uc-system-flow"></a>**구성요소와 정보 흐름**<br>문제를 입력, 처리, 출력으로 나누고 구성요소 사이의 의존관계를 표현한다. | 정보 흐름도 | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow Orchestration](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-workflow-orchestration) |
-| <a id="uc-system-failure"></a>**예외와 실패 조건**<br>누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다. | 예외 사례와 대응표 | [Agent State](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-state), [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing) |
+| <a id="uc-system-failure"></a>**예외와 실패 조건**<br>누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다. | 예외 사례와 대응표 | [Agent State](../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-state), [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing) |
 | <a id="uc-system-boundary"></a>**해결책 경계와 개선**<br>해결책이 책임질 범위와 다른 사람 또는 시스템에 맡길 부분을 구분해 수정한다. | 책임 경계와 개선안 | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
 
+
+<a id="feedback-effects"></a>
+
+#### 결정이 다음 데이터에 미치는 영향
+
+문의 자동 분류기가 쉬운 문의만 처리하고 어려운 문의는 상담원에게 보낸다고 하자. 자동 처리 건만 집계하면 성공률이 높아 보여도 전체 이용자의 대기 시간은 늘어날 수 있다. **로드맵 연습**으로 전체 접수 열 건 중 자동 처리 네 건, 상담원 인계 여섯 건을 그려 본다. 어느 집단의 결과를 놓쳤는지 표시하고, 다음 주의 분류 기준을 바꾸기 전에 수집할 값을 정한다.
 
 <a id="area-f0-6"></a>
 
@@ -84,7 +96,7 @@ AI 사용 여부와 정보 제공 범위를 결정하고 결과의 책임을 맡
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
 | <a id="uc-responsibility-data"></a>**정보와 권한 경계**<br>공개 자료와 개인정보 또는 비공개 자료를 구분하고 입력 전 삭제, 대체 또는 보류를 결정한다. | 정보 분류와 제공 범위 | [Privacy Engineering](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-privacy), [Authentication & OAuth Integration](F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity) |
-| <a id="uc-responsibility-decide"></a>**사용 공개와 판단 책임**<br>AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다. | AI 사용 내역과 책임 메모 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-fairness) |
+| <a id="uc-responsibility-decide"></a>**사용 공개와 판단 책임**<br>AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다. | AI 사용 내역과 책임 메모 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
 | <a id="uc-responsibility-impact"></a>**영향과 직접 판단**<br>영향을 받는 사람과 불이익 가능성을 검토하고 AI 없이 직접 판단하거나 전문가에게 넘길 상황을 구분한다. | 영향 검토와 사람에게 넘길 조건 | [AI Safety & Alignment Assurance](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-safety), [Human Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-human-evaluation) |
 
 

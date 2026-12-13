@@ -8,10 +8,11 @@
 
 ## 세부 영역
 
-- <a id="study-area-t3-1"></a>[Compute & Training Systems](T3-systems-inference/T3.1-compute-training-systems.md): GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 다룬다.
-- <a id="study-area-t3-2"></a>[Serving & Decoding](T3-systems-inference/T3.2-serving-decoding.md): 모델 요청 처리와 분산 추론, 토큰 생성과 캐시, 디코딩 실행을 다룬다.
-- <a id="study-area-t3-3"></a>[Kernels & Compression](T3-systems-inference/T3.3-kernels-compression.md): 모델과 연산의 압축, GPU 커널과 컴파일러, 성능 측정과 최적화를 다룬다.
-- <a id="study-area-t3-4"></a>[Infrastructure & Operations](T3-systems-inference/T3.4-infrastructure-operations.md): GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비용을 다룬다.
+- <a id="study-area-t3-1"></a>[T3.1 Compute & Training Systems](T3-systems-inference/T3.1-compute-training-systems.md): GPU 병렬 계산과 분산 시스템, 분산 훈련과 훈련 상태 복구를 다룬다.
+- <a id="study-area-t3-2"></a>[T3.2 Serving & Decoding](T3-systems-inference/T3.2-serving-decoding.md): 모델 요청 처리와 분산 추론, 토큰 생성과 캐시, 디코딩 실행을 다룬다.
+- <a id="study-area-t3-3"></a>[T3.3 GPU Kernels & Compilers](T3-systems-inference/T3.3-kernels-compression.md) 메모리 접근과 커널 실행을 측정하고 연산 배치와 융합을 바꾼다.
+- <a id="study-area-t3-4"></a>[T3.4 Infrastructure & Operations](T3-systems-inference/T3.4-infrastructure-operations.md): GPU 클러스터와 처리 용량을 관리하고 서비스 목표와 추론 비용을 다룬다.
+- <a id="study-area-t3-5"></a>[T3.5 Quantization & Model Compression](T3-systems-inference/T3.5-quantization-model-compression.md) 모델의 수치 정밀도와 희소성을 바꾸고 메모리 절감, 속도와 출력 오차를 비교한다.
 
 <a id="technology-map"></a>
 <a id="세부-기술-지도"></a>
@@ -190,19 +191,19 @@ Draft 모델이 여러 토큰을 제안하면 target 모델은 이를 한 번에
 
 양자화는 수를 표현하는 정밀도를 바꾼다. 컴파일러는 연산을 합치거나 실행 순서를 조정할 수 있다. 수치 오차, 중간 메모리와 실행 시간은 각각 확인해야 한다.
 
-**로드맵 실습** 가중치를 정수로 양자화했다가 복원해 최대 오차를 구한다. 이어 두 연산을 합쳐도 같은 입력에서 출력이 유지되는지 비교한다. [양자화 오차와 그래프 최적화 따로 확인하기](T3-systems-inference/T3.3-kernels-compression.md#lab-quantize-compile)
+**로드맵 실습** 가중치를 정수로 양자화했다가 복원해 최대 오차를 구한다. 이어 두 연산을 합쳐도 같은 입력에서 출력이 유지되는지 비교한다. [양자화 오차와 그래프 최적화 따로 확인하기](T3-systems-inference/T3.5-quantization-model-compression.md#lab-quantize-compile)
 
 **원문에서 읽을 부분** CS349E 2026 가을에는 양자화와 컴파일러가 각각 3강과 14~15강에 배정돼 있다. 지정 읽기의 혼합 정밀도 계산과 CS336의 실제 컴파일 비교 과제를 함께 본다. [CS349E 강의계획, Lectures 3, 14, 15](https://cs349e.github.io/), [Part 1, Question 2의 int8 가중치와 bf16 연산](https://jax-ml.github.io/scaling-book/roofline/), [CS336 2026 봄 A2, PDF 16~17쪽 torch_compile](https://github.com/stanford-cs336/assignment2-systems/blob/ca8bc81a59b70516f7ebb2da4808daade877c736/cs336_assignment2_systems.pdf)
 
-- <a id="topic-t3-compilers-quantization"></a>[Quantization의 정밀도와 정확도](T3-systems-inference/T3.3-kernels-compression.md#tech-quantization)
-- <a id="topic-t3-compilers-sparsity"></a>[Sparsity와 연산 절감](T3-systems-inference/T3.3-kernels-compression.md#tech-quantization)
+- <a id="topic-t3-compilers-quantization"></a>[Quantization의 정밀도와 정확도](T3-systems-inference/T3.5-quantization-model-compression.md#tech-quantization)
+- <a id="topic-t3-compilers-sparsity"></a>[Sparsity와 연산 절감](T3-systems-inference/T3.5-quantization-model-compression.md#tech-quantization)
 - <a id="topic-t3-compilers-frontends"></a>[PyTorch 2와 Graph Compilation](T3-systems-inference/T3.3-kernels-compression.md#tech-ai-compilers)
 - <a id="topic-t3-compilers-lowering"></a>[MLIR과 Kernel Generation](T3-systems-inference/T3.3-kernels-compression.md#tech-ai-compilers)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[양자화와 컴파일러](T3-systems-inference/T3.3-kernels-compression.md#content-quantization-compilers)
+[양자화와 컴파일러](T3-systems-inference/T3.5-quantization-model-compression.md#content-quantization-compilers)
 
 - [CS 349E 2026 가을: Lecture 3: Accuracy, Quantization, and Sparsity](https://cs349e.github.io/)
 - [CS 349E 2026 가을: Lectures 14–15: ML Compilers - Frontends and Kernel Generation](https://cs349e.github.io/)
@@ -249,7 +250,7 @@ Draft 모델이 여러 토큰을 제안하면 target 모델은 이를 한 번에
 
 **완료 기준** 다른 사람이 명령을 따라 정상, 장애, 복구 상태를 재현할 수 있다. 같은 품질 기준에서 처리량, 지연과 비용을 비교하고, 어느 조건에서 변경을 되돌릴지 측정값으로 설명한다.
 
-측정을 준비할 때는 [모델 서빙과 KV Cache](T3-systems-inference/T3.2-serving-decoding.md#content-serving-cache)를, 결과를 해석할 때는 [평가 기준](T5-evaluation-trust/T5.1-measurement-science.md#content-validity)과 [신뢰도와 지속 평가](T5-evaluation-trust/T5.1-measurement-science.md#content-reliability)를 참고한다. 병목에 따라 [GPU 커널 측정](T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels), [Speculative Decoding](T3-systems-inference/T3.2-serving-decoding.md#content-speculative-decoding), [양자화](T3-systems-inference/T3.3-kernels-compression.md#content-quantization-compilers)로 이어진다.
+측정을 준비할 때는 [모델 서빙과 KV Cache](T3-systems-inference/T3.2-serving-decoding.md#content-serving-cache)를, 결과를 해석할 때는 [평가 기준](T5-evaluation-trust/T5.1-measurement-science.md#content-validity)과 [신뢰도와 지속 평가](T5-evaluation-trust/T5.1-measurement-science.md#content-reliability)를 참고한다. 병목에 따라 [GPU 커널 측정](T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels), [Speculative Decoding](T3-systems-inference/T3.2-serving-decoding.md#content-speculative-decoding), [양자화](T3-systems-inference/T3.5-quantization-model-compression.md#content-quantization-compilers)로 이어진다.
 
 <a id="project-assessment"></a>
 
@@ -282,7 +283,7 @@ Draft 모델이 여러 토큰을 제안하면 target 모델은 이를 한 번에
 | --- | --- | --- |
 | <a id="step-1"></a><a id="1-계산과-실행-구조"></a>1. 계산과 실행 구조 | 연산과 메모리, 통신이 실행에 미치는 영향을 측정한다. | [GPU 계산, 커널과 성능 측정](T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels), [분산 훈련과 체크포인트](T3-systems-inference/T3.1-compute-training-systems.md#content-distributed-training) |
 | <a id="step-2"></a><a id="2-serving과-측정"></a>2. serving과 측정 | 요청을 처리하는 경로를 구성하고 병목을 찾는다. | [GPU 계산, 커널과 성능 측정](T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels), [모델 서빙, Prefill/Decode와 KV Cache](T3-systems-inference/T3.2-serving-decoding.md#content-serving-cache) |
-| <a id="step-3"></a><a id="3-추론-최적화"></a>3. 추론 최적화 | 품질을 확인하며 실행 전략을 바꾸고 성능을 비교한다. | [GPU 계산, 커널과 성능 측정](T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels), [Speculative Decoding의 후보와 검증](T3-systems-inference/T3.2-serving-decoding.md#content-speculative-decoding), [양자화와 컴파일러](T3-systems-inference/T3.3-kernels-compression.md#content-quantization-compilers) |
+| <a id="step-3"></a><a id="3-추론-최적화"></a>3. 추론 최적화 | 품질을 확인하며 실행 전략을 바꾸고 성능을 비교한다. | [GPU 계산, 커널과 성능 측정](T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels), [Speculative Decoding의 후보와 검증](T3-systems-inference/T3.2-serving-decoding.md#content-speculative-decoding), [양자화와 컴파일러](T3-systems-inference/T3.5-quantization-model-compression.md#content-quantization-compilers) |
 | <a id="step-4"></a><a id="4-확장과-운영"></a>4. 확장과 운영 | 부하와 자원 조건에 맞춰 용량과 비용을 계획한다. | [모델 서빙, Prefill/Decode와 KV Cache](T3-systems-inference/T3.2-serving-decoding.md#content-serving-cache) |
 
 <a id="필요한-기초"></a>
@@ -299,6 +300,6 @@ Draft 모델이 여러 토큰을 제안하면 target 모델은 이를 한 번에
 
 | 기술 | 소속 분야 |
 | --- | --- |
-| [Knowledge Distillation](T2-models-training/T2.3-adaptation-alignment.md#tech-distillation) | [T2.3 Adaptation & Alignment](T2-models-training/T2.3-adaptation-alignment.md#area-t2-3) |
+| [Knowledge Distillation](T2-models-training/T2.3-adaptation-alignment.md#tech-distillation) | [T2.3 Fine-Tuning & Distillation](T2-models-training/T2.3-adaptation-alignment.md#area-t2-3) |
 
 </details>

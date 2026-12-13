@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="252" viewBox="0 0 660 252" role="img" aria-labelledby="title">
+<title id="title">기억의 역할과 승인 대상</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="252" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="16" y="16" width="194" height="76" rx="10" fill="#e8eef6"/>
+<text x="113" y="46.8" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">일화</text>
+<text x="113" y="74.8" fill="#253957" font-size="20" font-weight="500" text-anchor="middle">M3 오전 발송</text>
+<rect x="232" y="16" width="196" height="76" rx="10" fill="#e7e9ff"/>
+<text x="330" y="46.8" fill="#3a409c" font-size="20" font-weight="700" text-anchor="middle">의미</text>
+<text x="330" y="74.8" fill="#3a409c" font-size="20" font-weight="500" text-anchor="middle">서울 시간대</text>
+<rect x="450" y="16" width="194" height="76" rx="10" fill="#dcf3ee"/>
+<text x="547" y="46.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">절차</text>
+<text x="547" y="74.8" fill="#006454" font-size="20" font-weight="500" text-anchor="middle">수신자 대조</text>
+<path d="M113 94 V119 H547 V94" fill="none" stroke="#5e7591" stroke-width="2.3"/>
+<path d="M330 94 V146" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="35" y="150" width="590" height="82" rx="10" fill="#ffefda"/>
+<text x="330" y="183.8" fill="#8c4609" font-size="20" font-weight="700" text-anchor="middle">작업 기억     초안 M8</text>
+<text x="330" y="211.8" fill="#8c4609" font-size="20" font-weight="500" text-anchor="middle">이번 초안의 발송 승인 대기</text>
+</g>
+</svg>

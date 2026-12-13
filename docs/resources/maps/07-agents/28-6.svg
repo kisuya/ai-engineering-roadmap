@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="246" viewBox="0 0 660 246" role="img" aria-labelledby="title">
+<title id="title">검증 사례를 추가할 때 남는 후보</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="246" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="16" y="60" width="192" height="80" rx="10" fill="#e8eef6"/>
+<text x="112" y="108.5" fill="#253957" font-size="25" font-weight="700" text-anchor="middle">A    B    C</text>
+<rect x="234" y="60" width="192" height="80" rx="10" fill="#e7e9ff"/>
+<text x="330" y="108.5" fill="#3a409c" font-size="25" font-weight="700" text-anchor="middle">B    C</text>
+<path d="M211 100 H228" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="452" y="60" width="192" height="80" rx="10" fill="#dcf3ee"/>
+<text x="548" y="108.5" fill="#006454" font-size="25" font-weight="700" text-anchor="middle">B</text>
+<path d="M429 100 H446" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="112" y="38" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">합계 150분</text>
+<text x="112" y="173" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">모두 허용</text>
+<text x="330" y="38" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">합계 180분</text>
+<text x="330" y="173" fill="#982c39" font-size="20" font-weight="600" text-anchor="middle">A는 거절</text>
+<text x="548" y="38" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">합계 181분</text>
+<text x="548" y="173" fill="#982c39" font-size="20" font-weight="600" text-anchor="middle">C는 허용</text>
+<text x="330" y="222" fill="#006454" font-size="22" font-weight="600" text-anchor="middle">세 조건을 모두 만족한 후보는 B</text>
+</g>
+</svg>

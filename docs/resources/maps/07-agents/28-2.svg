@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="248" viewBox="0 0 660 248" role="img" aria-labelledby="title">
+<title id="title">층 조회를 결정한 시점</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="248" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="18" y="35" fill="#3a409c" font-size="21" font-weight="700" text-anchor="start">ReAct</text>
+<rect x="16" y="49" width="192" height="58" rx="10" fill="#e8eef6"/>
+<text x="112" y="84.8" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">빈방 조회</text>
+<rect x="234" y="49" width="192" height="58" rx="10" fill="#e7e9ff"/>
+<text x="330" y="84.46000000000001" fill="#3a409c" font-size="19" font-weight="700" text-anchor="middle">층 정보 누락 확인</text>
+<path d="M211 78 H228" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="452" y="49" width="192" height="58" rx="10" fill="#dcf3ee"/>
+<text x="548" y="84.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">층 조회 결정</text>
+<path d="M429 78 H446" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="18" y="155" fill="#3a409c" font-size="21" font-weight="700" text-anchor="start">ReWOO</text>
+<rect x="16" y="171" width="192" height="58" rx="10" fill="#dcf3ee"/>
+<text x="112" y="206.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">두 단계 계획</text>
+<rect x="234" y="171" width="192" height="58" rx="10" fill="#e8eef6"/>
+<text x="330" y="206.8" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">빈방 조회</text>
+<path d="M211 200 H228" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="452" y="171" width="192" height="58" rx="10" fill="#e7e9ff"/>
+<text x="548" y="206.46" fill="#3a409c" font-size="19" font-weight="700" text-anchor="middle">방 ID로 층 조회</text>
+<path d="M429 200 H446" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+</g>
+</svg>

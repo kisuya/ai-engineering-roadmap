@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="237" viewBox="0 0 660 237" role="img" aria-labelledby="title">
+<title id="title">추가 조회를 허용하는 조건</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="237" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="16" y="18" width="192" height="58" rx="10" fill="#e7e9ff"/>
+<text x="112" y="53.8" fill="#3a409c" font-size="20" font-weight="700" text-anchor="middle">조건과 남은 횟수</text>
+<rect x="234" y="18" width="192" height="58" rx="10" fill="#e8eef6"/>
+<text x="330" y="53.8" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">빈방 조회</text>
+<path d="M211 47 H228" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="452" y="18" width="192" height="58" rx="10" fill="#dcf3ee"/>
+<text x="548" y="53.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">응답 판독</text>
+<path d="M429 47 H446" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<path d="M548 77 V160" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="452" y="165" width="192" height="54" rx="10" fill="#dcf3ee"/>
+<text x="548" y="198.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">답변 또는 보류</text>
+<path d="M480 77 V110 H111 V81" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="277" y="146" fill="#8c4609" font-size="19" font-weight="600" text-anchor="middle">시간 초과, 조회 기회 있음</text>
+<text x="439" y="201" fill="#253957" font-size="20" font-weight="700" text-anchor="end">정상 응답 또는 한도 소진 시 종료</text>
+</g>
+</svg>

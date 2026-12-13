@@ -8,10 +8,11 @@
 
 ## 세부 영역
 
-- [Mathematics & Statistics](F1-ai-computational/F1.1-mathematics-statistics.md)에서 벡터 연산, 손실, 조건부확률을 계산한다.
-- [Algorithms & Artificial Intelligence](F1-ai-computational/F1.2-algorithms-artificial-intelligence.md)에서 그래프의 최단 경로를 찾고 관측에 따라 판단을 갱신한다.
-- [Machine Learning & Neural Foundations](F1-ai-computational/F1.3-machine-learning-neural-foundations.md)에서 역전파를 검산하고 다음 토큰의 확률을 해석한다.
-- [Numerical Methods](F1-ai-computational/F1.4-numerical-methods.md)에서 시간 간격을 줄여 근사 오차를 비교한다.
+- [F1.1 Mathematics & Statistics](F1-ai-computational/F1.1-mathematics-statistics.md)에서 벡터 연산, 손실, 조건부확률을 계산한다.
+- [F1.2 Algorithms & Artificial Intelligence](F1-ai-computational/F1.2-algorithms-artificial-intelligence.md)에서 그래프의 최단 경로를 찾고 관측에 따라 판단을 갱신한다.
+- [F1.3 Neural Networks & Language Models](F1-ai-computational/F1.3-machine-learning-neural-foundations.md)에서 역전파를 검산하고 언어 모델의 예측을 해석한다.
+- [F1.4 Numerical Methods](F1-ai-computational/F1.4-numerical-methods.md)에서 시간 간격을 줄여 근사 오차를 비교한다.
+- [F1.5 Statistical Learning](F1-ai-computational/F1.5-statistical-learning.md)에서 회귀, 분류, 군집화와 모델 선택을 연습한다.
 
 <a id="study-area-f1-1"></a>
 
@@ -74,7 +75,9 @@ BFS는 출발점에서 간선 하나로 닿는 정점부터 방문한다. 간선
 
 <a id="study-area-f1-3"></a>
 
-### Machine Learning & Neural Foundations
+<a id="machine-learning--neural-foundations"></a>
+
+### F1.3 Neural Networks & Language Models
 
 Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작을 다룬다.
 
@@ -83,6 +86,8 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 <a id="study-content-neural-foundations"></a>
 
 #### 신경망과 역전파
+
+여러 문장을 함께 처리할 때는 배치와 토큰의 위치를 구분한다. [문장 두 개로 텐서의 축 읽기](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tensor-axes)
 
 순전파 때 계산한 중간값을 이용해 손실의 기울기를 뒤에서부터 구한다. RNN에서는 같은 가중치를 여러 시점에 재사용하므로 먼 과거의 입력에서 온 기울기가 작아질 수 있다.
 
@@ -134,7 +139,7 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 
 #### 훈련 결과와 일반화
 
-훈련에 쓰지 않은 예제에서 예측을 평가한다. 검증 데이터로 모델을 선택하고, 선택이 끝나면 테스트 데이터에서 성능을 확인한다. [Machine Learning Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-machine-learning)
+훈련에 쓰지 않은 예제에서 예측을 평가한다. 검증 데이터로 모델을 선택하고, 선택이 끝나면 테스트 데이터에서 성능을 확인한다. [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning)
 
 **로드맵 실습** 같은 검증 사례 10개에서 모델 A는 8개, B는 7개를 맞혔다. 훈련 손실은 B가 더 낮다. 검증 정확도를 기준으로 모델을 선택하고, 최종 테스트셋을 언제 사용할지 한 줄로 적는다.
 
@@ -153,6 +158,12 @@ Machine Learning과 신경망, 역전파와 Deep Learning, LLM의 기본 동작�
 **로드맵 실습** 초기값 y(0)=1인 방정식 y′=−y를 전진 오일러 방법으로 푼다. 매번 현재 값에 (−y)×h를 더해 t=1까지 진행한다. 간격 h가 0.5와 0.25일 때 각각 0.25와 약 0.3164가 나온다. 정확한 값 exp(−1)과의 절대 오차가 어느 쪽에서 작은지 기록한다.
 
 **원문에서 읽을 부분** 접선 기울기로 다음 지점의 값을 추정하는 그림과 반복 계산식을 읽는다. [MIT 18.03SC 2011 가을 보충 노트, Euler’s Method PDF 1~3쪽](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/28e86f0df95d073b990667eb2aae49bc_MIT18_03SCF11_s3_1text.pdf#page=1)
+
+<a id="study-area-f1-5"></a>
+
+### F1.5 Statistical Learning
+
+회귀와 분류의 기준선을 세우고 검증 자료로 모델을 고른다. 정답이 없는 자료에서는 군집과 저차원 표현을 찾는다. [학습 주제와 CS229 강의 노트](F1-ai-computational/F1.5-statistical-learning.md)
 
 <a id="project-assessment"></a>
 

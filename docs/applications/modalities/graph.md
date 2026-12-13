@@ -27,13 +27,13 @@ Stanford CS224V 2026 가을 6강에서 관계형 표와 그래프의 차이를 �
 
 ## 기술 개요
 
-- [Knowledge Representation](../../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-representation): 개체, 관계, 규칙으로 지식을 표현한다.
-- [Knowledge Graphs](../../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-graphs): 관계형 지식 그래프를 구축하고 질의한다.
+- [Knowledge Representation](../../tracks/T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-representation): 개체, 관계, 규칙으로 지식을 표현한다.
+- [Knowledge Graphs](../../tracks/T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-graphs): 관계형 지식 그래프를 구축하고 질의한다.
 - [Graph Neural Networks](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-graph-neural-networks): 그래프 구조 위에서 메시지 전달을 학습한다.
 
 ## 설명과 실습
 
-- [구조 지식과 지식 그래프](../../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#content-knowledge-graphs): 개체와 관계를 명시적으로 표현하고 지식 애플리케이션에서 사용하는 방식을 살펴본다.
+- [구조 지식과 지식 그래프](../../tracks/T1-data-knowledge/T1.4-knowledge-representation-querying.md#content-knowledge-graphs): 개체와 관계를 명시적으로 표현하고 지식 애플리케이션에서 사용하는 방식을 살펴본다.
 
 ## 기술별 원문 자료
 

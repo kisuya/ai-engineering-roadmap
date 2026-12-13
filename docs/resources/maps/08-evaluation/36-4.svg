@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="246" viewBox="0 0 660 246" role="img" aria-labelledby="title">
+<title id="title">36.4 검토 인건비를 포함한 건당 처리 비용</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5b7190"/></marker></defs>
+<rect width="660" height="246" rx="12" fill="#f7f9fc"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="330" y="36" fill="#233853" font-size="22" font-weight="650" text-anchor="middle">월 100건을 처리할 때 한 건의 비용</text>
+<rect x="16" y="56" width="628" height="49" rx="9" fill="#e8eef7"/>
+<text x="330" y="87.5" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">기존 3,000원</text>
+<rect x="16" y="126" width="436" height="52" rx="9" fill="#e6e8ff"/>
+<text x="234" y="159" fill="#394497" font-size="20" font-weight="650" text-anchor="middle">도입 후 변동비 2,100원</text>
+<rect x="456" y="126" width="42" height="52" rx="9" fill="#ffecd4"/>
+<text x="477" y="159" fill="#844308" font-size="20" font-weight="650" text-anchor="middle">①</text>
+<rect x="502" y="126" width="142" height="52" rx="9" fill="#d9f4eb"/>
+<text x="573" y="159" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">절감 700원</text>
+<text x="330" y="221" fill="#844308" font-size="20" font-weight="650" text-anchor="middle">① 고정비 20,000원 ÷ 100건 = 200원</text>
+</g>
+</svg>

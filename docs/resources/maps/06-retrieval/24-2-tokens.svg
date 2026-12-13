@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="242" viewBox="0 0 660 242" role="img" aria-labelledby="title desc">
+  <title id="title">‘환불’이 있는 자리와 문서 길이</title>
+  <desc id="desc">P는 2토큰에 1회, Q는 6토큰에 2회, R은 4토큰에 0회 일치한다. 세 문서의 평균 길이는 4토큰이다.</desc>
+  <rect width="660" height="242" rx="14" fill="#f5f7fa"/>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="21" fill="#1b3146">
+    <rect x="23" y="22" width="20" height="20" fill="#ffda81" rx="4"/>
+    <text x="52" y="39" font-weight="700">일치한 단어</text>
+    <text x="410" y="39" font-weight="700" text-anchor="middle">평균 4토큰</text>
+    <path d="M410 51V222" stroke="#465d70" stroke-width="2" stroke-dasharray="5 4"/>
+    <g fill="#dfe7ef">
+      <rect x="168" y="62" width="74" height="42" rx="6"/>
+      <rect x="168" y="118" width="74" height="42" rx="6"/>
+      <rect x="250" y="118" width="74" height="42" rx="6"/>
+      <rect x="414" y="118" width="74" height="42" rx="6"/>
+      <rect x="496" y="118" width="74" height="42" rx="6"/>
+      <rect x="86" y="174" width="74" height="42" rx="6"/>
+      <rect x="168" y="174" width="74" height="42" rx="6"/>
+      <rect x="250" y="174" width="74" height="42" rx="6"/>
+      <rect x="332" y="174" width="74" height="42" rx="6"/>
+    </g>
+    <g fill="#ffda81">
+      <rect x="86" y="62" width="74" height="42" rx="6"/>
+      <rect x="86" y="118" width="74" height="42" rx="6"/>
+      <rect x="332" y="118" width="74" height="42" rx="6"/>
+    </g>
+    <g text-anchor="middle">
+      <g font-size="24" font-weight="700">
+        <text x="43" y="91" fill="#2054ae">P</text>
+        <text x="43" y="147" fill="#ad411d">Q</text>
+        <text x="43" y="203" fill="#526475">R</text>
+      </g>
+      <text y="90"><tspan x="123" font-weight="700">환불</tspan><tspan x="205">기한</tspan></text>
+      <text y="146"><tspan x="123" font-weight="700">환불</tspan><tspan x="205">신청</tspan><tspan x="287">후</tspan><tspan x="369" font-weight="700">환불</tspan><tspan x="451">처리</tspan><tspan x="533">기간</tspan></text>
+      <text y="202"><tspan x="123">주소</tspan><tspan x="205">변경</tspan><tspan x="287">신청</tspan><tspan x="369">방법</tspan></text>
+      <g font-weight="700">
+        <text x="617" y="90" fill="#2054ae">1회</text>
+        <text x="617" y="146" fill="#ad411d">2회</text>
+        <text x="617" y="202" fill="#526475">0회</text>
+      </g>
+    </g>
+  </g>
+</svg>

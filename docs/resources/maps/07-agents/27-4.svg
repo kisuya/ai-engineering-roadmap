@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="338" viewBox="0 0 660 338" role="img" aria-labelledby="title">
+<title id="title">두 기록을 이어 주는 요청 번호 K7</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="338" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="110" y="36" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">실행기</text>
+<text x="550" y="36" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">예약 서비스</text>
+<path d="M110 47 V324" fill="none" stroke="#5e7591" stroke-width="2.3" stroke-dasharray="6 5"/>
+<path d="M550 47 V324" fill="none" stroke="#5e7591" stroke-width="2.3" stroke-dasharray="6 5"/>
+<path d="M112 82 H545" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="330" y="72" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">K7 전송</text>
+<path d="M548 134 H217" fill="none" stroke="#5e7591" stroke-width="2.3" stroke-dasharray="6 5"/>
+<text x="330" y="124" fill="#982c39" font-size="20" font-weight="600" text-anchor="middle">K7 접수 후 응답 끊김</text>
+<path d="M112 181 H545" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="330" y="171" fill="#3a409c" font-size="20" font-weight="600" text-anchor="middle">13시 03분　K7 조회</text>
+<path d="M549 226 H115" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="330" y="216" fill="#8c4609" font-size="20" font-weight="600" text-anchor="middle">처리 중</text>
+<path d="M112 271 H545" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="330" y="261" fill="#3a409c" font-size="20" font-weight="600" text-anchor="middle">13시 04분　K7 재조회</text>
+<path d="M549 316 H115" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="330" y="306" fill="#006454" font-size="20" font-weight="600" text-anchor="middle">B3 한 건 확정</text>
+<text x="201" y="142" fill="#982c39" font-size="26" font-weight="600" text-anchor="middle">×</text>
+</g>
+</svg>

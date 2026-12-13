@@ -10,9 +10,10 @@
 
 | 세부 영역 | 배우는 내용 | 학습 주제 |
 | --- | --- | --- |
-| <a id="study-area-t5-1"></a>[Measurement Science](T5-evaluation-trust/T5.1-measurement-science.md) | 평가 대상과 기준, 벤치마크와 측정 모델을 설계하고 타당성과 통계적 신뢰도를 검토한다. | [측정 타당성](#study-t5-validity), [Benchmark 설계](#study-t5-benchmarks), [예측 기반 평가](#study-t5-predictive), [통계적 신뢰도](#study-t5-reliability) |
-| <a id="study-area-t5-2"></a>[Evaluation Engineering](T5-evaluation-trust/T5.2-evaluation-engineering.md) | 모델과 에이전트의 평가를 구현하고 사람 및 모델 기반 판정, 오류 분석과 지속 평가를 다룬다. | [LLM Judge](#study-t5-judging), [Agent 평가](#study-t5-agent-eval) |
-| <a id="study-area-t5-3"></a>[Safety, Security & Trust](T5-evaluation-trust/T5.3-safety-security-trust.md) | 분포 변화와 설명 가능성, 안전과 보안, 개인정보와 공정성을 검토한다. | [분포 변화](#study-t5-reliability), [보안과 개인정보](#study-t5-safety), [해석가능성과 사회적 영향](#study-t5-interpretability) |
+| <a id="study-area-t5-1"></a>[T5.1 Measurement Science](T5-evaluation-trust/T5.1-measurement-science.md) | 평가 대상과 기준, 벤치마크와 측정 모델을 설계하고 타당성과 통계적 신뢰도를 검토한다. | [측정 타당성](#study-t5-validity), [Benchmark 설계](#study-t5-benchmarks), [예측 기반 평가](#study-t5-predictive), [통계적 신뢰도](#study-t5-reliability) |
+| <a id="study-area-t5-2"></a>[T5.2 Evaluation Engineering](T5-evaluation-trust/T5.2-evaluation-engineering.md) | 모델과 에이전트의 평가를 구현하고 사람 및 모델 기반 판정, 오류 분석과 지속 평가를 다룬다. | [LLM Judge](#study-t5-judging), [Agent 평가](#study-t5-agent-eval) |
+| <a id="study-area-t5-3"></a>[T5.3 Safety, Security & Robustness](T5-evaluation-trust/T5.3-safety-security-trust.md) | 입력 분포의 변화, 도구 사용의 권한 경계와 개인정보 노출을 검사한다. | [분포 변화](#study-t5-reliability), [보안과 개인정보](#study-t5-safety) |
+| <a id="study-area-t5-4"></a>[T5.4 Interpretability & Fairness](T5-evaluation-trust/T5.4-interpretability-fairness.md) | 모델 행동에 대한 설명을 관측과 대조하고, 평균에 가려진 집단별 오류와 영향을 조사한다. | [해석 가능성과 사회적 영향](#study-t5-interpretability) |
 
 <a id="technology-map"></a>
 <a id="세부-기술-지도"></a>
@@ -259,19 +260,19 @@ Pairwise judge는 두 답 중 하나를 고른다. 사람과의 전체 일치율
 
 제안 하나가 쓸 만한지와 여러 사용자가 서로 다른 제안을 받는지는 평가 단위가 다르다. 입력을 바꿔 관측한 행동과 모델 내부에서 그 행동이 생긴 원인도 따로 설명해야 한다.
 
-**로드맵 실습** 가상의 아이디어 목록에서 개별 품질과 주제 다양성을 채점하고, 결과를 근거로 추천 기능의 사용 범위를 정한다. [개별 답의 품질과 제안의 다양성 비교하기](T5-evaluation-trust/T5.3-safety-security-trust.md#lab-impact-diversity)
+**로드맵 실습** 가상의 아이디어 목록에서 개별 품질과 주제 다양성을 채점하고, 결과를 근거로 추천 기능의 사용 범위를 정한다. [개별 답의 품질과 제안의 다양성 비교하기](T5-evaluation-trust/T5.4-interpretability-fairness.md#lab-impact-diversity)
 
 **원문에서 읽을 부분** CS224N 2026 겨울 2월 24일 권장 논문에서 대화를 통해 모델을 이해하는 방법과 그 한계를 읽는다. 2월 26일 강의에서는 글 한 편의 품질과 여러 글 사이의 유사도를 비교한다. [CS224N Lecture 16, PDF 22~26쪽 AI-assisted creativity](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture16-impact-on-humanity.pdf#page=22), [2월 24일 권장 논문, Agentic Interpretability 초록](https://arxiv.org/abs/2506.12152v1)
 
-- <a id="topic-t5-interpretability-interpret"></a>[Interpretability와 Human-centered AI](T5-evaluation-trust/T5.3-safety-security-trust.md#tech-interpretability)
-- <a id="topic-t5-interpretability-impacts"></a>[NLP의 사회적 영향과 위험](T5-evaluation-trust/T5.3-safety-security-trust.md#tech-fairness)
-- <a id="topic-t5-interpretability-governance"></a>[AI Measurement와 Governance](T5-evaluation-trust/T5.3-safety-security-trust.md#tech-fairness)
+- <a id="topic-t5-interpretability-interpret"></a>[Interpretability와 Human-centered AI](T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-interpretability)
+- <a id="topic-t5-interpretability-impacts"></a>[NLP의 사회적 영향과 위험](T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness)
+- <a id="topic-t5-interpretability-governance"></a>[AI Measurement와 Governance](T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness)
 - <a id="topic-t5-interpretability-boundaries"></a>[Responsible AI와 사용 경계](T5-evaluation-trust/T5.3-safety-security-trust.md#tech-safety)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[모델 행동의 해석과 사회적 영향](T5-evaluation-trust/T5.3-safety-security-trust.md#content-impact-review)
+[모델 행동의 해석과 사회적 영향](T5-evaluation-trust/T5.4-interpretability-fairness.md#content-impact-review)
 
 - [CS 224N 2026 겨울: Feb 24: Interpretability](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
 - [CS 224N 2026 겨울: Feb 26: Social and Broader Impacts of NLP (Risks)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
@@ -384,8 +385,8 @@ Pairwise judge는 두 답 중 하나를 고른다. 사람과의 전체 일치율
 | [Authentication & OAuth Integration](../foundations/F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity) | [F2.2 Software Architecture & Design](../foundations/F2-software-engineering/F2.2-software-architecture-design.md#area-f2-2) |
 | [Testing & Verification](../foundations/F2-software-engineering/F2.6-testing-verification.md#tech-software-testing) | [F2.6 Testing & Verification](../foundations/F2-software-engineering/F2.6-testing-verification.md#area-f2-6) |
 | [Data Lineage & Provenance](T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage) | [T1.2 Storage & Pipelines](T1-data-knowledge/T1.2-storage-pipelines.md#area-t1-2) |
-| [Model Alignment](T2-models-training/T2.3-adaptation-alignment.md#tech-model-alignment) | [T2.3 Adaptation & Alignment](T2-models-training/T2.3-adaptation-alignment.md#area-t2-3) |
+| [Model Alignment](T2-models-training/T2.5-alignment-reasoning.md#tech-model-alignment) | [T2.5 Alignment & Reasoning](T2-models-training/T2.5-alignment-reasoning.md#area-t2-5) |
 | [Retrieval-Augmented Generation](T4-applications-agents/T4.2-knowledge-applications.md#tech-rag) | [T4.2 Knowledge Applications](T4-applications-agents/T4.2-knowledge-applications.md#area-t4-2) |
-| [Agent Memory](T4-applications-agents/T4.3-agent-systems.md#tech-agent-memory) | [T4.3 Agent Systems](T4-applications-agents/T4.3-agent-systems.md#area-t4-3) |
+| [Agent Memory](T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-memory) | [T4.5 Agent State & Memory](T4-applications-agents/T4.5-agent-state-memory.md#area-t4-5) |
 
 </details>

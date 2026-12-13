@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="222" viewBox="0 0 660 222" role="img" aria-labelledby="title">
+<title id="title">같은 60분, 다른 잔여 한도</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="222" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="78" y="89" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">승인 시점</text>
+<g transform="translate(30 0) scale(0.85 1)"><rect x="146" y="57" width="267" height="48" rx="4" fill="#e8eef6"/>
+<rect x="416" y="57" width="177" height="48" rx="4" fill="#dcf3ee"/>
+<text x="281" y="89" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">90분</text>
+<text x="506" y="89" fill="#006454" font-size="20" font-weight="600" text-anchor="middle">+ 60분</text>
+</g><text x="78" y="173" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">실행 직전</text>
+<g transform="translate(30 0) scale(0.85 1)"><rect x="146" y="141" width="402" height="48" rx="4" fill="#e8eef6"/>
+<rect x="551" y="141" width="177" height="48" rx="4" fill="#ffefda"/>
+<text x="348.5" y="173" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">135분</text>
+<text x="619" y="173" fill="#8c4609" font-size="20" font-weight="600" text-anchor="middle">+ 60분</text>
+<path d="M686 44 V203" fill="none" stroke="#5e7591" stroke-width="2.3" stroke-dasharray="6 5"/>
+</g><text x="559" y="33" fill="#982c39" font-size="20" font-weight="600" text-anchor="middle">한도 180분</text>
+</g>
+</svg>

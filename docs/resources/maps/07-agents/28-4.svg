@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="247" viewBox="0 0 660 247" role="img" aria-labelledby="title">
+<title id="title">질문별 근거 충족 여부</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="247" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="16" y="18" width="186" height="78" rx="10" fill="#ffefda"/>
+<text x="109" y="49.8" fill="#8c4609" font-size="20" font-weight="700" text-anchor="middle">P1 소회의실</text>
+<text x="109" y="77.8" fill="#8c4609" font-size="20" font-weight="500" text-anchor="middle">8월까지</text>
+<rect x="16" y="151" width="186" height="78" rx="10" fill="#ffefda"/>
+<text x="109" y="182.8" fill="#8c4609" font-size="20" font-weight="700" text-anchor="middle">P3 9월부터</text>
+<text x="109" y="210.8" fill="#8c4609" font-size="20" font-weight="500" text-anchor="middle">대회의실</text>
+<rect x="236" y="80" width="186" height="87" rx="10" fill="#dcf3ee"/>
+<text x="329" y="116.30000000000001" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">P2 소회의실</text>
+<text x="329" y="144.3" fill="#006454" font-size="20" font-weight="500" text-anchor="middle">9월부터</text>
+<path d="M205 57 H219 V104 H232" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<path d="M205 190 H219 V143 H232" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="456" y="18" width="188" height="78" rx="10" fill="#dcf3ee"/>
+<text x="550" y="49.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">잔여 한도</text>
+<text x="550" y="77.8" fill="#006454" font-size="20" font-weight="500" text-anchor="middle">90분</text>
+<rect x="456" y="151" width="188" height="78" rx="10" fill="#e8eef6"/>
+<text x="550" y="182.8" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">취소 수수료</text>
+<text x="550" y="210.8" fill="#253957" font-size="20" font-weight="500" text-anchor="middle">미확인</text>
+<path d="M424 104 H438 V57 H452" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<path d="M424 143 H438 V190 H452" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)" stroke-dasharray="6 5"/>
+<text x="330" y="49" fill="#3a409c" font-size="19" font-weight="600" text-anchor="middle">조건을 넣어 재검색</text>
+</g>
+</svg>

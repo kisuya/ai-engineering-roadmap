@@ -1,6 +1,6 @@
 # T1 Data & Knowledge
 
-문서를 수집하고 버전과 출처를 기록한 뒤, 질문에 맞는 문서를 찾는 검색 인덱스를 만든다. 검색 결과가 빗나가면 원문 수집, 색인, 순위 계산 중 어디에서 필요한 문서가 빠졌는지 살핀다.
+문서를 수집하고 버전과 출처를 기록한 뒤, 질문에 맞는 문서를 찾는 검색 인덱스를 만든다. 검색 결과가 빗나가면 수집, 색인, 순위 계산 중 어디에서 문서가 빠졌는지 살핀다. 표나 그래프로 표현한 자료에서는 개체 사이의 관계를 따라 답을 찾는다.
 
 <a id="학습-목표"></a>
 
@@ -8,9 +8,10 @@
 
 ## 세부 영역
 
-- <a id="study-area-t1-1"></a>[Data Lifecycle & Quality](T1-data-knowledge/T1.1-data-lifecycle-quality.md): 데이터를 수집하고 품질을 점검하며, 정제와 중복 제거, 합성 데이터 생성을 다룬다.
-- <a id="study-area-t1-2"></a>[Storage & Pipelines](T1-data-knowledge/T1.2-storage-pipelines.md): 데이터의 변환과 저장을 연결하고 저장 구조와 원천 및 변환 이력을 관리한다.
-- <a id="study-area-t1-3"></a>[Retrieval & Knowledge](T1-data-knowledge/T1.3-retrieval-knowledge.md): 관련 자료의 검색과 순위화, 벡터 검색과 지식 표현, 지식 그래프를 다룬다.
+- <a id="study-area-t1-1"></a>[T1.1 Data Lifecycle & Quality](T1-data-knowledge/T1.1-data-lifecycle-quality.md): 데이터를 수집하고 품질을 점검하며, 정제와 중복 제거, 합성 데이터 생성을 다룬다.
+- <a id="study-area-t1-2"></a>[T1.2 Storage & Pipelines](T1-data-knowledge/T1.2-storage-pipelines.md): 데이터의 변환과 저장을 연결하고 저장 구조와 원천 및 변환 이력을 관리한다.
+- <a id="study-area-t1-3"></a>[T1.3 Information Retrieval](T1-data-knowledge/T1.3-retrieval-knowledge.md) 질문과 관련된 문서를 색인하고 후보의 순위를 매긴다.
+- <a id="study-area-t1-4"></a>[T1.4 Knowledge Representation & Querying](T1-data-knowledge/T1.4-knowledge-representation-querying.md) 표와 그래프로 관계를 표현하고, 구조화된 조건과 원문의 서술을 함께 질의한다.
 
 <a id="technology-map"></a>
 <a id="세부-기술-지도"></a>
@@ -72,7 +73,7 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 - <a id="topic-t1-quality-filter"></a>[데이터 필터링과 품질 기준](T1-data-knowledge/T1.1-data-lifecycle-quality.md#tech-data-curation) / [Data Quality](T1-data-knowledge/T1.1-data-lifecycle-quality.md#tech-data-quality)
 - <a id="topic-t1-quality-dedup"></a>[문서 중복 제거](T1-data-knowledge/T1.1-data-lifecycle-quality.md#tech-deduplication)
-- <a id="topic-t1-quality-mix"></a>[데이터 혼합과 Synthetic Data](T1-data-knowledge/T1.1-data-lifecycle-quality.md#tech-synthetic-data)
+- <a id="topic-t1-quality-mix"></a>[출처별 혼합 비율 계산](T1-data-knowledge/T1.1-data-lifecycle-quality.md#corpus-composition), [합성 데이터의 생성과 품질 검사](T1-data-knowledge/T1.1-data-lifecycle-quality.md#tech-synthetic-data)
 - <a id="topic-t1-quality-selection"></a>[정보량에 따른 데이터 선택과 Annotation](T1-data-knowledge/T1.1-data-lifecycle-quality.md#tech-data-quality)
 
 [빈 본문과 중복 문서 판별하기](T1-data-knowledge/T1.1-data-lifecycle-quality.md#lab-t1-quality)
@@ -157,13 +158,13 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 
 **원문에서 읽을 부분** CS224V 2026 가을 10월 26일 강의에서 그래프와 표를 비교하고, 11월 2일 강의의 식당 예시에서 표의 속성과 후기 본문이 각각 어느 조건에 답하는지 본다. [그래프와 표, PDF 2~5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf#page=2), [혼합 데이터 질의, PDF 2~4쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-new-suql.pdf#page=2)
 
-- <a id="topic-t1-structured-graphs"></a>[Knowledge Base와 Graph Query](T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-graphs)
-- <a id="topic-t1-structured-semantics"></a>[Semantic Parsing과 ReAct 기반 검색](T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-representation)
-- <a id="topic-t1-structured-constraints"></a>[SMT와 제약조건을 만족하는 검색](T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-representation)
-- <a id="topic-t1-structured-hybrid"></a>[자연어 검색과 SQL을 결합하는 SUQL](T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-representation)
-- <a id="topic-t1-structured-schema"></a>[자동 Schema 구성과 데이터 정합](T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-representation)
+- <a id="topic-t1-structured-graphs"></a>[Knowledge Base와 Graph Query](T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-graphs)
+- <a id="topic-t1-structured-semantics"></a>[Semantic Parsing과 ReAct 기반 검색](T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-representation)
+- <a id="topic-t1-structured-constraints"></a>[SMT와 제약조건을 만족하는 검색](T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-representation)
+- <a id="topic-t1-structured-hybrid"></a>[자연어 검색과 SQL을 결합하는 SUQL](T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-representation)
+- <a id="topic-t1-structured-schema"></a>[자동 Schema 구성과 데이터 정합](T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-representation)
 
-[두 질의의 근거 경로 확인하기](T1-data-knowledge/T1.3-retrieval-knowledge.md#lab-knowledge-graphs)
+[두 질의의 근거 경로 확인하기](T1-data-knowledge/T1.4-knowledge-representation-querying.md#lab-knowledge-graphs)
 
 <details>
 <summary>관련 강의 일정</summary>
@@ -217,7 +218,7 @@ HTML에서 본문을 추출할 때 원본 ID와 출처를 함께 남긴다. 그�
 | <a id="step-1"></a><a id="1-데이터-수집과-품질"></a>1. 데이터 수집과 품질 | 수집과 정제 기준을 정하고 품질을 검사한다. | [훈련 데이터의 수집과 파이프라인](T1-data-knowledge/T1.1-data-lifecycle-quality.md#content-training-data) |
 | <a id="step-2"></a><a id="2-저장과-pipeline"></a>2. 저장과 pipeline | 변환과 저장을 재현하고 원천부터 사용까지 추적한다. | [훈련 데이터의 수집과 파이프라인](T1-data-knowledge/T1.1-data-lifecycle-quality.md#content-training-data) |
 | <a id="step-3"></a><a id="3-검색과-ranking"></a>3. 검색과 ranking | 검색 후보와 순위를 구현하고 관련성을 비교한다. | [검색 인덱스와 순위화](T1-data-knowledge/T1.3-retrieval-knowledge.md#content-retrieval-ranking) |
-| <a id="step-4"></a><a id="4-지식-구조와-활용"></a>4. 지식 구조와 활용 | 문서와 구조화 지식을 질의 가능한 형태로 연결한다. | [구조 지식과 지식 그래프](T1-data-knowledge/T1.3-retrieval-knowledge.md#content-knowledge-graphs), [검색 근거와 RAG 응답](T4-applications-agents/T4.2-knowledge-applications.md#content-rag) |
+| <a id="step-4"></a><a id="4-지식-구조와-활용"></a>4. 지식 구조와 활용 | 문서와 구조화 지식을 질의 가능한 형태로 연결한다. | [구조 지식과 지식 그래프](T1-data-knowledge/T1.4-knowledge-representation-querying.md#content-knowledge-graphs), [검색 근거와 RAG 응답](T4-applications-agents/T4.2-knowledge-applications.md#content-rag) |
 
 <a id="필요한-기초"></a>
 
@@ -236,6 +237,6 @@ CS329Z에서는 [HW1에서 이메일 검색기](../resources/courses/CS329Z-2026
 | 기술 | 소속 분야 |
 | --- | --- |
 | [Retrieval-Augmented Generation](T4-applications-agents/T4.2-knowledge-applications.md#tech-rag) | [T4.2 Knowledge Applications](T4-applications-agents/T4.2-knowledge-applications.md#area-t4-2) |
-| [Agent Memory](T4-applications-agents/T4.3-agent-systems.md#tech-agent-memory) | [T4.3 Agent Systems](T4-applications-agents/T4.3-agent-systems.md#area-t4-3) |
+| [Agent Memory](T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-memory) | [T4.5 Agent State & Memory](T4-applications-agents/T4.5-agent-state-memory.md#area-t4-5) |
 
 </details>

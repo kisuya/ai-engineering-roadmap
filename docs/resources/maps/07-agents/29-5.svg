@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="245" viewBox="0 0 660 245" role="img" aria-labelledby="title">
+<title id="title">검토 후의 답변 담당자</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="245" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="18" y="36" fill="#253957" font-size="21" font-weight="700" text-anchor="start">도구로 호출</text>
+<rect x="16" y="50" width="192" height="58" rx="10" fill="#e8eef6"/>
+<text x="112" y="85.8" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">A가 검토 요청</text>
+<rect x="234" y="50" width="192" height="58" rx="10" fill="#e7e9ff"/>
+<text x="330" y="85.8" fill="#3a409c" font-size="20" font-weight="700" text-anchor="middle">B가 결과 반환</text>
+<path d="M211 79 H228" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="452" y="50" width="192" height="58" rx="10" fill="#dcf3ee"/>
+<text x="548" y="85.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">A가 답변</text>
+<path d="M429 79 H446" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="18" y="155" fill="#253957" font-size="21" font-weight="700" text-anchor="start">제어권 전달</text>
+<rect x="16" y="170" width="192" height="58" rx="10" fill="#e8eef6"/>
+<text x="112" y="205.8" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">A가 인계 요청</text>
+<rect x="234" y="170" width="192" height="58" rx="10" fill="#e7e9ff"/>
+<text x="330" y="205.8" fill="#3a409c" font-size="20" font-weight="700" text-anchor="middle">B가 인수</text>
+<path d="M211 199 H228" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="452" y="170" width="192" height="58" rx="10" fill="#dcf3ee"/>
+<text x="548" y="205.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">B가 답변</text>
+<path d="M429 199 H446" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+</g>
+</svg>

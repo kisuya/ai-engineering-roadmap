@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="235" viewBox="0 0 660 235" role="img" aria-labelledby="title">
+<title id="title">같은 업체를 찾은 뒤 시행일로 금액 대조</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="235" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="16" y="16" width="167" height="49" rx="10" fill="#e8eef6"/>
+<text x="99.5" y="47.3" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">17번   300</text>
+<rect x="16" y="92" width="167" height="49" rx="10" fill="#e8eef6"/>
+<text x="99.5" y="123.3" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">17번   350</text>
+<rect x="16" y="168" width="167" height="49" rx="10" fill="#e8eef6"/>
+<text x="99.5" y="199.3" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">23번   200</text>
+<path d="M185 40 H210 V67 H233" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<path d="M185 116 H210 V89 H233" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="238" y="38" width="184" height="80" rx="10" fill="#ffefda"/>
+<text x="330" y="70.8" fill="#8c4609" font-size="20" font-weight="700" text-anchor="middle">17번</text>
+<text x="330" y="98.8" fill="#8c4609" font-size="20" font-weight="500" text-anchor="middle">시행일 확인</text>
+<path d="M423 78 H455" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="460" y="38" width="184" height="80" rx="10" fill="#dcf3ee"/>
+<text x="552" y="70.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">9월 1일</text>
+<text x="552" y="98.8" fill="#006454" font-size="20" font-weight="500" text-anchor="middle">17번   300</text>
+<path d="M185 192 H455" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<rect x="460" y="168" width="184" height="49" rx="10" fill="#dcf3ee"/>
+<text x="552" y="199.3" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">23번   200</text>
+<text x="320" y="179" fill="#253957" font-size="18" font-weight="600" text-anchor="middle">충돌 없음</text>
+</g>
+</svg>

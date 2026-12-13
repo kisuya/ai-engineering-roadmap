@@ -12,7 +12,7 @@
 
 ## 주차별 강의와 제출 일정
 
-연결된 강의 제목은 슬라이드나 영상으로 열린다. 자료 공개 여부는 11월 29일 기준이며, 마감일은 Stanford 현지 날짜다. [강의 일정과 읽을 자료](https://cs329z.stanford.edu/#schedule), [공식 마감표](https://cs329z.stanford.edu/#deadlines)
+슬라이드와 영상은 해당 강의에서 바로 열 수 있다. 11주차는 12월 2일 기준으로 강의계획과 지정 읽기를 제공한다. 마감일은 Stanford 현지 날짜다. [강의 일정과 읽을 자료](https://cs329z.stanford.edu/#schedule), [공식 마감표](https://cs329z.stanford.edu/#deadlines)
 
 | 주차 | 강의 | 과제와 동료 검토 | [학기 프로젝트](#project) |
 | --- | --- | --- | --- |
@@ -24,9 +24,9 @@
 | 6주 | 10/26 [터미널 과업 평가와 Terminal-Bench](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf)<br>10/28 [실행 기록, 시연과 피드백 데이터](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | 10/30 HW1 제출<br>11/1 [HW2 시작](#hw2) | |
 | 7주 | <a id="week-7"></a>11/2 [평가 데이터 선별과 품질](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf)<br>11/4 [평가 과업, 환경, 종료 조건과 채점 설계](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | | 11/6 중간 데모 영상과 보고서 제출 |
 | 8주 | <a id="week-8"></a>11/9 [Andrew Ng와의 대담 영상](https://youtu.be/aDHf1r6ZZRA)<br>11/11 [LLM을 이용한 채점과 평가 인프라](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | 11/13 [논문 발표 영상 제출](https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf) | |
-| 9주 | <a id="week-9"></a>11/16 SWE-bench 초청 강연 (일정에 슬라이드나 영상 링크 없음)<br>11/18 [에이전트의 권한과 안전장치](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | | |
+| 9주 | <a id="week-9"></a>11/16 [SWE-bench 초청 강연 영상](https://youtu.be/heiGKFgvJvk)<br>11/18 [에이전트의 권한과 안전장치](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | | |
 | 10주 | 11/23, 11/25 추수감사절 휴강 | 11/23 HW2 평가 과제 제출 | |
-| 11주 | <a id="week-11"></a>11/30 코딩 에이전트, 12/2 개인 에이전트 [강의 예정](https://cs329z.stanford.edu/#schedule) | 11/30 논문 영상 2편 검토<br>12/2 HW2 동료 과제 3개 검토 | |
+| 11주 | <a id="week-11"></a>11/30 코딩 에이전트 [SWE-agent 논문 3절](https://arxiv.org/html/2405.15793v3#S3)<br>12/2 개인 에이전트 [사용자 모델 지정 읽기](https://arxiv.org/abs/2505.10831) | 11/30 논문 영상 2편 검토<br>12/5 HW2 동료 과제 3개 검토 | |
 | 기말 | 정규 강의 종료 | | 12/9 최종 시연<br>12/11 최종 보고서 제출 |
 
 <a id="module-agent-harness"></a>
@@ -47,7 +47,7 @@
 
 1. Harbor에서 기존 평가 과제를 실행해 문제 설명, Docker 환경, 채점기가 어떻게 맞물리는지 살펴본다.
 2. 측정할 능력 하나를 고르고 에이전트가 여러 차례 행동해야 풀 수 있는 과제를 만든다. 기준 풀이가 만점을 받는지 확인한 뒤, 지정된 mini-SWE-agent로 같은 과제를 독립적으로 다섯 번 실행한다.
-3. 11월 23일에 과제 저장소를 제출한다. 여기에는 기초 문항 답안, 기준 풀이와 다섯 번의 실행 기록, 성공과 실패를 분석한 한 쪽 보고서가 들어간다. 12월 2일에는 동료 과제 세 개의 문제와 채점 방식, 실행 기록을 검토해 별도 PDF를 제출한다.
+3. 11월 23일에 과제 저장소를 제출한다. 여기에는 기초 문항 답안, 기준 풀이와 다섯 번의 실행 기록, 성공과 실패를 분석한 한 쪽 보고서가 들어간다. 동료 과제 세 개의 문제와 채점 방식, 실행 기록을 검토해 별도 PDF를 제출한다. 배포된 과제 PDF에는 12월 2일로 적혀 있고 [강의 공식 마감표](https://cs329z.stanford.edu/#deadlines)에는 12월 5일로 올라와 있다.
 
 [HW2 과제 원문 2~5절](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf), [시작 코드, 예제 과제와 보고서 양식](https://github.com/cs329z/assignment2-evals/tree/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db)
 

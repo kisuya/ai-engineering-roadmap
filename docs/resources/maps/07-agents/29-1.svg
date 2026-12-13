@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="243" viewBox="0 0 660 243" role="img" aria-labelledby="title">
+<title id="title">보관한 문장을 다시 가져오는 경로</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="243" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="16" y="16" width="233" height="85" rx="10" fill="#e7e9ff"/>
+<text x="132.5" y="51.3" fill="#3a409c" font-size="20" font-weight="700" text-anchor="middle">현재 문맥</text>
+<text x="132.5" y="79.3" fill="#3a409c" font-size="20" font-weight="500" text-anchor="middle">요약과 M1 위치</text>
+<rect x="411" y="16" width="233" height="85" rx="10" fill="#e8eef6"/>
+<text x="527.5" y="51.3" fill="#253957" font-size="20" font-weight="700" text-anchor="middle">저장소</text>
+<text x="527.5" y="79.3" fill="#253957" font-size="20" font-weight="500" text-anchor="middle">M1 원문</text>
+<path d="M251 60 H407" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="330" y="49" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">보관</text>
+<rect x="16" y="143" width="233" height="85" rx="10" fill="#ffefda"/>
+<text x="132.5" y="178.3" fill="#8c4609" font-size="20" font-weight="700" text-anchor="middle">새 질문</text>
+<text x="132.5" y="206.3" fill="#8c4609" font-size="20" font-weight="500" text-anchor="middle">제주 납기는?</text>
+<rect x="411" y="143" width="233" height="85" rx="10" fill="#dcf3ee"/>
+<text x="527.5" y="178.3" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">원문 대조</text>
+<text x="527.5" y="206.3" fill="#006454" font-size="20" font-weight="500" text-anchor="middle">제주는 월요일</text>
+<path d="M251 186 H407" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<text x="330" y="175" fill="#253957" font-size="20" font-weight="600" text-anchor="middle">M1 검색</text>
+<path d="M527 104 V139" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)"/>
+<path d="M132 104 V139" fill="none" stroke="#5e7591" stroke-width="2.3" marker-end="url(#tip)" stroke-dasharray="6 5"/>
+</g>
+</svg>

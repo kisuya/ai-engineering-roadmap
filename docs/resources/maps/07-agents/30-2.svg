@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="247" viewBox="0 0 660 247" role="img" aria-labelledby="title">
+<title id="title">같은 금액의 행까지 대조하는 숫자 정렬</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="247" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="16" y="39" fill="#253957" font-size="21" font-weight="700" text-anchor="start">문자열 비교</text>
+<rect x="16" y="53" width="150" height="64" rx="10" fill="#ffe6e6"/>
+<text x="91" y="92.14" fill="#982c39" font-size="21" font-weight="700" text-anchor="middle">R1     10</text>
+<rect x="175" y="53" width="150" height="64" rx="10" fill="#e7e9ff"/>
+<text x="250" y="92.14" fill="#3a409c" font-size="21" font-weight="700" text-anchor="middle">R2     2</text>
+<rect x="334" y="53" width="150" height="64" rx="10" fill="#e7e9ff"/>
+<text x="409" y="92.14" fill="#3a409c" font-size="21" font-weight="700" text-anchor="middle">R3     2</text>
+<rect x="493" y="53" width="150" height="64" rx="10" fill="#e8eef6"/>
+<text x="568" y="92.14" fill="#253957" font-size="21" font-weight="700" text-anchor="middle">R4     30</text>
+<text x="16" y="156" fill="#253957" font-size="21" font-weight="700" text-anchor="start">숫자 비교와 동점 순서 유지</text>
+<rect x="16" y="170" width="150" height="64" rx="10" fill="#e7e9ff"/>
+<text x="91" y="209.14" fill="#3a409c" font-size="21" font-weight="700" text-anchor="middle">R2     2</text>
+<rect x="175" y="170" width="150" height="64" rx="10" fill="#e7e9ff"/>
+<text x="250" y="209.14" fill="#3a409c" font-size="21" font-weight="700" text-anchor="middle">R3     2</text>
+<rect x="334" y="170" width="150" height="64" rx="10" fill="#dcf3ee"/>
+<text x="409" y="209.14" fill="#006454" font-size="21" font-weight="700" text-anchor="middle">R1     10</text>
+<rect x="493" y="170" width="150" height="64" rx="10" fill="#e8eef6"/>
+<text x="568" y="209.14" fill="#253957" font-size="21" font-weight="700" text-anchor="middle">R4     30</text>
+</g>
+</svg>

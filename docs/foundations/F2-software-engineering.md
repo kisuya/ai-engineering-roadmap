@@ -6,15 +6,15 @@
 
 ## 세부 영역
 
-- <a id="study-area-f2-1"></a>[Programming & Software Fundamentals](F2-software-engineering/F2.1-programming-software-fundamentals.md): 프로그래밍 언어와 실행 환경, 버전 관리와 협업의 기본을 다룬다.
-- <a id="study-area-f2-2"></a>[Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md): 소프트웨어의 책임과 인터페이스, 상태와 저장, 인증과 권한 연동을 설계한다.
-- <a id="study-area-f2-3"></a>[Requirements Engineering & Specification](F2-software-engineering/F2.3-requirements-engineering-specification.md): 사용자 요구와 제약을 명세하고 수용 조건을 실행 가능한 검사로 연결한다.
-- <a id="study-area-f2-4"></a>[AI-Native Development](F2-software-engineering/F2.4-ai-native-development.md): 사람과 AI의 역할을 나눠 개발 절차를 구성하고 반복 절차를 재사용 가능한 형태로 만든다.
-- <a id="study-area-f2-5"></a>[Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md): 기존 Coding Agent를 활용해 코드를 구현하고 프로젝트의 규약과 문맥을 제공한다.
-- <a id="study-area-f2-6"></a>[Testing & Verification](F2-software-engineering/F2.6-testing-verification.md): 테스트와 형식적 방법으로 결함, 회귀와 요구 충족 여부를 검증한다.
-- <a id="study-area-f2-7"></a>[Code Review & Quality Engineering](F2-software-engineering/F2.7-code-review-quality-engineering.md): 코드 리뷰와 정적 분석으로 변경의 정확성, 유지보수성과 보안을 검토한다.
-- <a id="study-area-f2-8"></a>[DevOps, CI/CD & Delivery](F2-software-engineering/F2.8-devops-ci-cd-delivery.md): 빌드와 검사, 배포를 자동화하고 릴리스와 서비스 환경을 관리한다.
-- <a id="study-area-f2-9"></a>[Software Factory & Engineering Loops](F2-software-engineering/F2.9-software-factory-engineering-loops.md): 명세와 구현, 검사와 피드백이 반복되는 개발 체계를 구성한다.
+- <a id="study-area-f2-1"></a>[F2.1 Programming & Software Fundamentals](F2-software-engineering/F2.1-programming-software-fundamentals.md): 프로그래밍 언어와 실행 환경, 버전 관리와 협업의 기본을 다룬다.
+- <a id="study-area-f2-2"></a>[F2.2 Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md): 소프트웨어의 책임과 인터페이스, 상태와 저장, 인증과 권한 연동을 설계한다.
+- <a id="study-area-f2-3"></a>[F2.3 Requirements Engineering & Specification](F2-software-engineering/F2.3-requirements-engineering-specification.md): 사용자 요구와 제약을 명세하고 수용 조건을 실행 가능한 검사로 연결한다.
+- <a id="study-area-f2-4"></a>[F2.4 AI-Native Development](F2-software-engineering/F2.4-ai-native-development.md): 사람과 AI의 역할을 나눠 개발 절차를 구성하고 반복 절차를 재사용 가능한 형태로 만든다.
+- <a id="study-area-f2-5"></a>[F2.5 Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md): 기존 Coding Agent를 활용해 코드를 구현하고 프로젝트의 규약과 문맥을 제공한다.
+- <a id="study-area-f2-6"></a>[F2.6 Testing & Verification](F2-software-engineering/F2.6-testing-verification.md): 테스트와 형식적 방법으로 결함, 회귀와 요구 충족 여부를 검증한다.
+- <a id="study-area-f2-7"></a>[F2.7 Code Review & Quality Engineering](F2-software-engineering/F2.7-code-review-quality-engineering.md): 코드 리뷰와 정적 분석으로 변경의 정확성, 유지보수성과 보안을 검토한다.
+- <a id="study-area-f2-8"></a>[F2.8 DevOps, CI/CD & Delivery](F2-software-engineering/F2.8-devops-ci-cd-delivery.md): 빌드와 검사, 배포를 자동화하고 릴리스와 서비스 환경을 관리한다.
+- <a id="study-area-f2-9"></a>[F2.9 Software Factory & Engineering Loops](F2-software-engineering/F2.9-software-factory-engineering-loops.md): 명세와 구현, 검사와 피드백이 반복되는 개발 체계를 구성한다.
 
 ## 학습할 내용
 

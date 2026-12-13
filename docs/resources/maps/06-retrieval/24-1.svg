@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="227" viewBox="0 0 660 227" role="img" aria-labelledby="title">
+<title id="title">검색 단위에 남아야 할 조건</title>
+<rect x="0" y="0" width="660" height="227" rx="14" fill="#f4f7fa"/>
+<text x="24" y="34.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">문장을 따로 저장</text>
+<rect x="18" y="51" width="189" height="52" rx="9" fill="#ffffff"/>
+<text x="112.5" y="84.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">국내 교통비</text>
+<rect x="220" y="51" width="197" height="52" rx="9" fill="#ffffff"/>
+<text x="318.5" y="84.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">6월 1일부터</text>
+<rect x="430" y="51" width="211" height="52" rx="9" fill="#ffeadb"/>
+<text x="535.5" y="84.1" fill="#a23c1d" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">하루 7만 원</text>
+<text x="24" y="138.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">한 조각에 적용 조건까지 보존</text>
+<rect x="18" y="156" width="623" height="53" rx="9" fill="#d0f4e9"/>
+<text x="329.5" y="189.6" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">국내 교통비     /     6월 1일부터     /     하루 7만 원</text>
+</svg>

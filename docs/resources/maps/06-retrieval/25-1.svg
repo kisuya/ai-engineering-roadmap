@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="243" viewBox="0 0 660 243" role="img" aria-labelledby="title">
+<title id="title">처음으로 근거가 사라진 단계</title>
+<rect x="0" y="0" width="660" height="243" rx="14" fill="#f4f7fa"/>
+<text x="50" y="31.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">기록</text>
+<text x="179" y="31.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">후보</text>
+<text x="362" y="31.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">모델 입력</text>
+<text x="546" y="31.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">최종 답</text>
+<text x="50" y="81.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">A</text>
+<rect x="104" y="50" width="150" height="48" rx="9" fill="#ffeadb"/>
+<text x="179.0" y="81.1" fill="#a23c1d" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D1  D3</text>
+<path d="M260 74L280 74" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M271.37 79.06L280 74L271.37 68.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="286" y="50" width="150" height="48" rx="9" fill="#ffffff"/>
+<text x="361.0" y="81.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D1</text>
+<path d="M442 74L462 74" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M453.37 79.06L462 74L453.37 68.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="469" y="50" width="150" height="48" rx="9" fill="#ffffff"/>
+<text x="544.0" y="81.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">5만 원</text>
+<text x="50" y="146.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">B</text>
+<rect x="104" y="115" width="150" height="48" rx="9" fill="#d0f4e9"/>
+<text x="179.0" y="146.1" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D1  D3  D2</text>
+<path d="M260 139L280 139" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M271.37 144.06L280 139L271.37 133.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="286" y="115" width="150" height="48" rx="9" fill="#ffeadb"/>
+<text x="361.0" y="146.1" fill="#a23c1d" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D1</text>
+<path d="M442 139L462 139" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M453.37 144.06L462 139L453.37 133.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="469" y="115" width="150" height="48" rx="9" fill="#ffffff"/>
+<text x="544.0" y="146.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">5만 원</text>
+<text x="50" y="211.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">C</text>
+<rect x="104" y="180" width="150" height="48" rx="9" fill="#d0f4e9"/>
+<text x="179.0" y="211.1" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D1  D3  D2</text>
+<path d="M260 204L280 204" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M271.37 209.06L280 204L271.37 198.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="286" y="180" width="150" height="48" rx="9" fill="#d0f4e9"/>
+<text x="361.0" y="211.1" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D2</text>
+<path d="M442 204L462 204" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M453.37 209.06L462 204L453.37 198.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="469" y="180" width="150" height="48" rx="9" fill="#ffeadb"/>
+<text x="544.0" y="211.1" fill="#a23c1d" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">5만 원</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="333" viewBox="0 0 660 333" role="img" aria-labelledby="title desc">
+  <title id="title">길이 보정에 따라 뒤집히는 검색 순위</title>
+  <desc id="desc">b가 0이면 Q가 앞선다. 3분의 2일 때 두 점수는 0.5875로 같아진다. b가 0.75이면 P는 0.6065점, Q는 0.5785점이다.</desc>
+  <rect width="660" height="333" rx="14" fill="#f5f7fa"/>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="20" fill="#1b3146">
+    <text x="23" y="39" font-weight="700">BM25 점수</text>
+    <circle cx="206" cy="32" r="7" fill="#2054ae"/>
+    <text x="222" y="39">P　2토큰에 1회</text>
+    <rect x="423" y="25" width="14" height="14" fill="#ad411d"/>
+    <text x="448" y="39">Q　6토큰에 2회</text>
+    <path stroke="#c8d1dc" d="M60 92H540 M60 148H540 M60 204H540 M60 260H540"/>
+    <g text-anchor="end"><text x="50" y="99">0.7</text><text x="50" y="155">0.6</text><text x="50" y="211">0.5</text><text x="50" y="267">0.4</text></g>
+    <path stroke="#40596e" stroke-dasharray="5 5" stroke-width="1.7" d="M380 84V260"/>
+    <path stroke="#8190a1" stroke-width="1.5" d="M420 92V260"/>
+    <g text-anchor="middle">
+      <text x="380" y="75" font-weight="700">동점 ⅔</text>
+      <text x="60" y="287">0</text><text x="180" y="287">0.25</text><text x="300" y="287">0.5</text><text x="420" y="287" font-weight="700">0.75</text><text x="540" y="287">1</text>
+      <text x="300" y="318">길이 보정 b</text>
+    </g>
+    <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <polyline stroke="#2054ae" points="60,220.8 84,216.8 108,212.7 132,208.4 156,204.0 180,199.5 204,194.8 228,189.9 252,184.9 276,179.7 300,174.4 324,168.8 348,163.0 372,157.0 380,155.0 396,150.8 420,144.4 444,137.7 468,130.7 492,123.4 516,115.9 540,108.0"/>
+      <polyline stroke="#ad411d" points="60,108.0 84,112.0 108,115.9 132,119.7 156,123.4 180,127.1 204,130.7 228,134.2 252,137.7 276,141.1 300,144.4 324,147.6 348,150.8 372,154.0 380,155.0 396,157.0 420,160.1 444,163.0 468,165.9 492,168.8 516,171.6 540,174.4"/>
+    </g>
+    <circle cx="380" cy="155" r="5.5" fill="#1b3146"/>
+    <circle cx="420" cy="144.4" r="6.8" fill="#2054ae" stroke="#fff" stroke-width="1.5"/>
+    <rect x="413.5" y="153.6" width="13" height="13" fill="#ad411d" stroke="#fff" stroke-width="1.5"/>
+    <text x="557" y="115" font-weight="700" fill="#2054ae">P 1위</text>
+    <text x="557" y="181" font-weight="700" fill="#ad411d">Q 2위</text>
+  </g>
+</svg>

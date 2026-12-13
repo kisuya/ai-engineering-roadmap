@@ -27,8 +27,8 @@
   <a id="lab-training-data"></a>[훈련 데이터 구성](../tracks/T1-data-knowledge/T1.1-data-lifecycle-quality.md#lab-training-data), <a id="lab-t1-quality"></a>[빈 문서와 중복 제거](../tracks/T1-data-knowledge/T1.1-data-lifecycle-quality.md#lab-t1-quality), <a id="lab-t1-traces"></a>[실행 기록과 피드백 구분](../tracks/T1-data-knowledge/T1.1-data-lifecycle-quality.md#lab-t1-traces)
 - <a id="content-retrieval-ranking"></a><a id="검색-인덱스와-순위화"></a>[검색 인덱스와 순위화](../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#content-retrieval-ranking)<br>
   <a id="lab-retrieval-ranking"></a>[검색 인덱스와 순위 비교](../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#lab-retrieval-ranking)
-- <a id="content-knowledge-graphs"></a><a id="구조-지식과-지식-그래프"></a>[구조 지식과 지식 그래프](../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#content-knowledge-graphs)<br>
-  <a id="lab-knowledge-graphs"></a>[지식 그래프의 관계 검사](../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#lab-knowledge-graphs)
+- <a id="content-knowledge-graphs"></a><a id="구조-지식과-지식-그래프"></a>[구조 지식과 지식 그래프](../tracks/T1-data-knowledge/T1.4-knowledge-representation-querying.md#content-knowledge-graphs)<br>
+  <a id="lab-knowledge-graphs"></a>[지식 그래프의 관계 검사](../tracks/T1-data-knowledge/T1.4-knowledge-representation-querying.md#lab-knowledge-graphs)
 
 <a id="content-area-t2"></a>
 
@@ -44,14 +44,14 @@
   <a id="lab-isoflops"></a><a id="같은-연산-예산에서-모델-크기-고르기"></a>[같은 연산 예산에서 모델 크기 고르기](../tracks/T2-models-training/T2.2-pretraining-optimization.md#lab-isoflops)
 - <a id="content-finetuning"></a><a id="미세조정-sft와-peft"></a>[미세조정, SFT와 PEFT](../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-finetuning)<br>
   <a id="lab-lora"></a><a id="sft-예제와-lora-행렬-설계"></a>[SFT 예제와 LoRA 행렬 설계](../tracks/T2-models-training/T2.3-adaptation-alignment.md#lab-lora)
-- <a id="content-preference-alignment"></a><a id="선호-데이터와-모델-정렬"></a>[선호 데이터와 모델 정렬](../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-preference-alignment)<br>
-  <a id="lab-preference"></a><a id="선호-쌍과-dpo-손실"></a>[선호 쌍과 DPO 손실](../tracks/T2-models-training/T2.3-adaptation-alignment.md#lab-preference)
-- <a id="content-verifiable-rewards"></a><a id="검증-가능한-보상과-grpo"></a>[검증 가능한 보상과 GRPO](../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-verifiable-rewards)<br>
-  <a id="lab-group-reward"></a><a id="같은-요청-안에서-보상-비교하기"></a>[같은 요청 안에서 보상 비교하기](../tracks/T2-models-training/T2.3-adaptation-alignment.md#lab-group-reward)
+- <a id="content-preference-alignment"></a><a id="선호-데이터와-모델-정렬"></a>[선호 데이터와 모델 정렬](../tracks/T2-models-training/T2.5-alignment-reasoning.md#content-preference-alignment)<br>
+  <a id="lab-preference"></a><a id="선호-쌍과-dpo-손실"></a>[선호 쌍과 DPO 손실](../tracks/T2-models-training/T2.5-alignment-reasoning.md#lab-preference)
+- <a id="content-verifiable-rewards"></a><a id="검증-가능한-보상과-grpo"></a>[검증 가능한 보상과 GRPO](../tracks/T2-models-training/T2.5-alignment-reasoning.md#content-verifiable-rewards)<br>
+  <a id="lab-group-reward"></a><a id="같은-요청-안에서-보상-비교하기"></a>[같은 요청 안에서 보상 비교하기](../tracks/T2-models-training/T2.5-alignment-reasoning.md#lab-group-reward)
 - <a id="content-distillation"></a><a id="지식-증류와-학생-모델-평가"></a>[지식 증류와 학생 모델 평가](../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-distillation)<br>
   <a id="lab-teacher-signal"></a><a id="학생의-예측을-교사-분포와-비교하기"></a>[학생의 예측을 교사 분포와 비교하기](../tracks/T2-models-training/T2.3-adaptation-alignment.md#lab-teacher-signal)
-- <a id="content-diffusion-flow"></a><a id="diffusion과-flow-matching"></a>[Diffusion과 Flow Matching](../tracks/T2-models-training/T2.4-modality-specific-models.md#content-diffusion-flow)<br>
-  <a id="lab-noise-flow"></a><a id="잡음과-속도장을-한-차원에서-비교하기"></a>[잡음과 속도장을 한 차원에서 비교하기](../tracks/T2-models-training/T2.4-modality-specific-models.md#lab-noise-flow)
+- <a id="content-diffusion-flow"></a><a id="diffusion과-flow-matching"></a>[Diffusion과 Flow Matching](../tracks/T2-models-training/T2.6-generative-modeling.md#content-diffusion-flow)<br>
+  <a id="lab-noise-flow"></a><a id="잡음과-속도장을-한-차원에서-비교하기"></a>[잡음과 속도장을 한 차원에서 비교하기](../tracks/T2-models-training/T2.6-generative-modeling.md#lab-noise-flow)
 - <a id="content-vision-multimodal"></a><a id="vision과-멀티모달-모델"></a>[Vision과 멀티모달 모델](../tracks/T2-models-training/T2.4-modality-specific-models.md#content-vision-multimodal)<br>
   <a id="lab-image-text"></a><a id="이미지와-설명의-짝-찾기"></a>[이미지와 설명의 짝 찾기](../tracks/T2-models-training/T2.4-modality-specific-models.md#lab-image-text)
 
@@ -67,8 +67,8 @@
   <a id="lab-draft-verify"></a><a id="후보-접두사와-검증-비용-비교"></a>[후보 접두사와 검증 비용 비교](../tracks/T3-systems-inference/T3.2-serving-decoding.md#lab-draft-verify)
 - <a id="content-gpu-kernels"></a><a id="gpu-계산-커널과-성능-측정"></a>[GPU 계산, 커널과 성능 측정](../tracks/T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels)<br>
   <a id="lab-roofline"></a><a id="계산-시간과-메모리-전송-시간-비교"></a>[계산 시간과 메모리 전송 시간 비교](../tracks/T3-systems-inference/T3.3-kernels-compression.md#lab-roofline), <a id="lab-attention-tiles"></a><a id="attention을-나눠-계산하고-기준값과-대조하기"></a>[Attention을 나눠 계산하고 기준값과 대조하기](../tracks/T3-systems-inference/T3.3-kernels-compression.md#lab-attention-tiles)
-- <a id="content-quantization-compilers"></a><a id="양자화와-컴파일러"></a>[양자화와 컴파일러](../tracks/T3-systems-inference/T3.3-kernels-compression.md#content-quantization-compilers)<br>
-  <a id="lab-quantize-compile"></a><a id="양자화-오차와-그래프-최적화-따로-확인하기"></a>[양자화 오차와 그래프 최적화 따로 확인하기](../tracks/T3-systems-inference/T3.3-kernels-compression.md#lab-quantize-compile)
+- <a id="content-quantization-compilers"></a><a id="양자화와-컴파일러"></a>[양자화와 컴파일러](../tracks/T3-systems-inference/T3.5-quantization-model-compression.md#content-quantization-compilers)<br>
+  <a id="lab-quantize-compile"></a><a id="양자화-오차와-그래프-최적화-따로-확인하기"></a>[양자화 오차와 그래프 최적화 따로 확인하기](../tracks/T3-systems-inference/T3.5-quantization-model-compression.md#lab-quantize-compile)
 
 <a id="content-area-t4"></a>
 
@@ -78,10 +78,10 @@
 - <a id="content-rag"></a><a id="검색-근거와-rag-응답"></a>[검색 근거와 RAG 응답](../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)
 - <a id="content-tools-mcp"></a><a id="tool-use와-mcp-연동"></a>[Tool Use와 MCP 연동](../tracks/T4-applications-agents/T4.3-agent-systems.md#content-tools-mcp)
 - <a id="content-harness"></a><a id="agent-harness와-사람의-승인"></a>[Agent Harness와 사람의 승인](../tracks/T4-applications-agents/T4.3-agent-systems.md#content-harness)
-- <a id="content-memory"></a><a id="에이전트-상태와-장기-메모리"></a>[에이전트 상태와 장기 메모리](../tracks/T4-applications-agents/T4.3-agent-systems.md#content-memory)
-- <a id="content-agent-frontiers"></a><a id="multi-agent와-agent-optimization"></a>[Multi-agent와 Agent Optimization](../tracks/T4-applications-agents/T4.3-agent-systems.md#content-agent-frontiers)
+- <a id="content-memory"></a><a id="에이전트-상태와-장기-메모리"></a>[에이전트 상태와 장기 메모리](../tracks/T4-applications-agents/T4.5-agent-state-memory.md#content-memory)
+- <a id="content-agent-frontiers"></a><a id="multi-agent와-agent-optimization"></a>[단일 실행과 협업 실행 비교](../tracks/T4-applications-agents/T4.6-multi-agent-systems.md#content-agent-frontiers)
 - <a id="content-planning"></a><a id="planning과-장기-과업"></a>[Planning과 장기 과업](../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-planning)
-- <a id="content-self-improving"></a><a id="coding-agent-구현과-자기-개선"></a>[Coding Agent 구현과 자기 개선](../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-self-improving)
+- <a id="content-self-improving"></a><a id="coding-agent-구현과-자기-개선"></a>[Coding Agent 구현과 자기 개선](../tracks/T4-applications-agents/T4.8-agent-optimization.md#content-self-improving)
 
 <a id="content-area-t5"></a>
 
@@ -99,8 +99,8 @@
   <a id="lab-agent-outcome"></a><a id="완료-메시지와-실제-상태-대조하기"></a>[완료 메시지와 실제 상태 대조하기](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#lab-agent-outcome)
 - <a id="content-security"></a><a id="보안-평가-prompt-injection과-개인정보"></a>[보안 평가, Prompt Injection과 개인정보](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#content-security)<br>
   <a id="lab-permission-review"></a><a id="사용-목적에-따라-공개-가능한-필드-고르기"></a>[사용 목적에 따라 공개 가능한 필드 고르기](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#lab-permission-review)
-- <a id="content-impact-review"></a><a id="모델-행동의-해석과-사회적-영향"></a>[모델 행동의 해석과 사회적 영향](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#content-impact-review)<br>
-  <a id="lab-impact-diversity"></a><a id="개별-답의-품질과-제안의-다양성-비교하기"></a>[개별 답의 품질과 제안의 다양성 비교하기](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#lab-impact-diversity)
+- <a id="content-impact-review"></a><a id="모델-행동의-해석과-사회적-영향"></a>[모델 행동의 해석과 사회적 영향](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#content-impact-review)<br>
+  <a id="lab-impact-diversity"></a><a id="개별-답의-품질과-제안의-다양성-비교하기"></a>[개별 답의 품질과 제안의 다양성 비교하기](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#lab-impact-diversity)
 
 <a id="content-area-t6"></a>
 

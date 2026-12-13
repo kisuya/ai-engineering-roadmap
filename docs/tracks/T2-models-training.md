@@ -10,10 +10,12 @@
 
 ## 세부 영역
 
-- <a id="study-area-t2-1"></a>[Model Architectures](T2-models-training/T2.1-model-architectures.md): 입력의 토큰화와 임베딩, Attention과 Transformer, 신경망 구조를 다룬다.
-- <a id="study-area-t2-2"></a>[Pretraining & Optimization](T2-models-training/T2.2-pretraining-optimization.md): 모델의 사전훈련과 최적화, 데이터와 연산 규모에 따른 성능 변화를 다룬다.
-- <a id="study-area-t2-3"></a>[Adaptation & Alignment](T2-models-training/T2.3-adaptation-alignment.md): 미세조정과 파라미터 효율화, 강화학습과 선호 최적화, 증류와 모델 정렬을 다룬다.
-- <a id="study-area-t2-4"></a>[Modality-Specific Models](T2-models-training/T2.4-modality-specific-models.md): 이미지와 음성, 그래프와 복합 입력을 다루는 모델 및 생성 모델군을 다룬다.
+- <a id="study-area-t2-1"></a>[T2.1 Model Architectures](T2-models-training/T2.1-model-architectures.md): 입력의 토큰화와 임베딩, Attention과 Transformer, 신경망 구조를 다룬다.
+- <a id="study-area-t2-2"></a>[T2.2 Pretraining & Optimization](T2-models-training/T2.2-pretraining-optimization.md): 모델의 사전훈련과 최적화, 데이터와 연산 규모에 따른 성능 변화를 다룬다.
+- <a id="study-area-t2-3"></a>[T2.3 Fine-Tuning & Distillation](T2-models-training/T2.3-adaptation-alignment.md) 시연으로 모델을 미세조정하고 교사의 출력으로 학생 모델을 훈련한다.
+- <a id="study-area-t2-4"></a>[T2.4 Modality-Specific Models](T2-models-training/T2.4-modality-specific-models.md) 이미지, 음성, 그래프의 구조에 따라 입력을 표현하고 여러 모달리티의 표현을 정렬한다.
+- <a id="study-area-t2-5"></a>[T2.5 Alignment & Reasoning](T2-models-training/T2.5-alignment-reasoning.md) 선호 응답 쌍과 검증 가능한 보상을 사용해 모델의 행동을 바꾸고 보상의 허점을 검사한다.
+- <a id="study-area-t2-6"></a>[T2.6 Generative Modeling](T2-models-training/T2.6-generative-modeling.md) VAE, Normalizing Flow, GAN, 에너지 기반 모델과 확산 모델의 훈련 목표를 비교하고 Flow Matching의 속도장을 따라 새 표본을 만든다.
 
 <a id="technology-map"></a>
 <a id="세부-기술-지도"></a>
@@ -81,9 +83,9 @@ Causal self-attention은 각 위치에서 자신과 앞선 토큰의 value를 �
 
 - <a id="topic-t2-transformer-attention"></a>[Attention Mechanism과 Transformer Architecture](T2-models-training/T2.1-model-architectures.md#tech-transformers)
 - <a id="topic-t2-transformer-families"></a>[Transformer Model Family와 구조 선택](T2-models-training/T2.1-model-architectures.md#tech-model-architectures)
-- <a id="topic-t2-transformer-heads"></a>[MHA, MQA와 GQA](T2-models-training/T2.1-model-architectures.md#tech-transformers)
+- <a id="topic-t2-transformer-heads"></a>[MHA, GQA, MQA의 KV 캐시 크기 비교](T2-models-training/T2.1-model-architectures.md#tech-model-architectures)
 - <a id="topic-t2-transformer-positions"></a>[Position Embedding과 RoPE](T2-models-training/T2.1-model-architectures.md#tech-transformers)
-- <a id="topic-t2-transformer-moe"></a>[Mixture of Experts와 Attention 대안](T2-models-training/T2.1-model-architectures.md#tech-model-architectures)
+- <a id="topic-t2-transformer-moe"></a>[Mixture of Experts의 전체 가중치와 토큰당 연산량](T2-models-training/T2.1-model-architectures.md#sparse-experts)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
@@ -205,7 +207,7 @@ SFT에서는 입력과 모범 답변으로 훈련 목표를 정한다. LoRA를 �
 - <a id="topic-t2-finetuning-sft"></a>[Supervised Fine-Tuning과 Instruction Data](T2-models-training/T2.3-adaptation-alignment.md#tech-sft)
 - <a id="topic-t2-finetuning-peft"></a>[Parameter-efficient Fine-Tuning](T2-models-training/T2.3-adaptation-alignment.md#tech-peft)
 - <a id="topic-t2-finetuning-lora"></a>[LoRA와 효율적인 모델 적응](T2-models-training/T2.3-adaptation-alignment.md#tech-lora)
-- <a id="topic-t2-finetuning-vision"></a>[DreamBooth와 이미지 모델의 미세조정](T2-models-training/T2.3-adaptation-alignment.md#tech-finetuning)
+- <a id="topic-t2-finetuning-vision"></a>[DreamBooth와 이미지 모델의 미세조정](T2-models-training/T2.3-adaptation-alignment.md#dreambooth)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
@@ -229,19 +231,19 @@ SFT에서는 입력과 모범 답변으로 훈련 목표를 정한다. LoRA를 �
 
 선호 데이터에는 같은 요청에 대한 두 답과 어느 쪽을 택했는지가 담긴다. DPO는 선택된 답의 상대적인 확률이 기준 모델에 비해 얼마나 높아졌는지를 훈련에 쓴다.
 
-**로드맵 실습** 근거 문서에 맞는 답을 선택하고, 모델이 두 답에 부여하는 상대 확률이 바뀔 때 DPO 손실을 계산한다. [선호 쌍과 DPO 손실](T2-models-training/T2.3-adaptation-alignment.md#lab-preference)
+**로드맵 실습** 근거 문서에 맞는 답을 선택하고, 모델이 두 답에 부여하는 상대 확률이 바뀔 때 DPO 손실을 계산한다. [선호 쌍과 DPO 손실](T2-models-training/T2.5-alignment-reasoning.md#lab-preference)
 
 **원문에서 읽을 부분** CME295 2026 가을 Lecture 3에서 선호 쌍을 만드는 예와 RLHF 절차, DPO 비교를 읽는다. CS336의 DPO 구현은 선택 보충 과제다. [Lecture 3, PDF 68~71쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=68), [DPO 비교, PDF 87~88쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=87), [CS336 2026 봄 A5 Supplement, PDF 16~17쪽 look_at_hh와 dpo_loss](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)
 
-- <a id="topic-t2-alignment-rlhf"></a>[RLHF, Reward와 PPO](T2-models-training/T2.3-adaptation-alignment.md#tech-rlhf)
-- <a id="topic-t2-alignment-dpo"></a>[선호 비교와 Direct Preference Optimization](T2-models-training/T2.3-adaptation-alignment.md#tech-dpo)
-- <a id="topic-t2-alignment-constitution"></a>[Constitutional AI와 피드백 기반 정렬](T2-models-training/T2.3-adaptation-alignment.md#tech-model-alignment)
-- <a id="topic-t2-alignment-hacking"></a>[Reward Hacking과 보상 최적화의 한계](T2-models-training/T2.3-adaptation-alignment.md#tech-model-alignment)
+- <a id="topic-t2-alignment-rlhf"></a>[RLHF, Reward와 PPO](T2-models-training/T2.5-alignment-reasoning.md#tech-rlhf)
+- <a id="topic-t2-alignment-dpo"></a>[선호 비교와 Direct Preference Optimization](T2-models-training/T2.5-alignment-reasoning.md#tech-dpo)
+- <a id="topic-t2-alignment-constitution"></a>[Constitutional AI와 피드백 기반 정렬](T2-models-training/T2.5-alignment-reasoning.md#tech-model-alignment)
+- <a id="topic-t2-alignment-hacking"></a>[Reward Hacking과 보상 최적화의 한계](T2-models-training/T2.5-alignment-reasoning.md#tech-model-alignment)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[선호 데이터와 모델 정렬](T2-models-training/T2.3-adaptation-alignment.md#content-preference-alignment)
+[선호 데이터와 모델 정렬](T2-models-training/T2.5-alignment-reasoning.md#content-preference-alignment)
 
 - [CME 295 2026 가을: Lecture 4: Reinforcement learning with LLMs](https://cme295.stanford.edu/syllabus/)
 - [CS 224N 2026 겨울: Jan 29: Post-training (RLHF, SFT, DPO)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)
@@ -263,20 +265,20 @@ SFT에서는 입력과 모범 답변으로 훈련 목표를 정한다. LoRA를 �
 
 RLVR에서는 답을 검사할 수 있는 규칙으로 보상을 만든다. GRPO는 한 요청에 대한 여러 응답의 보상을 비교한다. 증류에서는 교사가 제시한 출력이나 확률 분포가 학생의 훈련 신호가 된다.
 
-**로드맵 실습** 같은 산술 문제의 응답 네 개에 보상을 매긴 뒤, 같은 정답을 교사에게서 배울 때에는 어떤 신호를 받을지 비교한다. [같은 요청 안에서 보상 비교하기](T2-models-training/T2.3-adaptation-alignment.md#lab-group-reward), [학생의 예측을 교사 분포와 비교하기](T2-models-training/T2.3-adaptation-alignment.md#lab-teacher-signal)
+**로드맵 실습** 같은 산술 문제의 응답 네 개에 보상을 매긴 뒤, 같은 정답을 교사에게서 배울 때에는 어떤 신호를 받을지 비교한다. [같은 요청 안에서 보상 비교하기](T2-models-training/T2.5-alignment-reasoning.md#lab-group-reward), [학생의 예측을 교사 분포와 비교하기](T2-models-training/T2.3-adaptation-alignment.md#lab-teacher-signal)
 
 **원문에서 읽을 부분** CS336 2026 봄 A5에서 응답별 보상과 그룹 정규화를 읽는다. CME295에서는 학생이 생성한 문맥에 교사 분포를 붙이는 과정을 본다. [A5 PDF 16~18쪽, compute_rollout_rewards와 compute_group_normalized_rewards_grpo](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf), [CME295 2026 가을 Lecture 3, PDF 126~129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=126)
 
-- <a id="topic-t2-reasoning-distillation-reward"></a>[검증 가능한 Reward와 Policy Gradient](T2-models-training/T2.3-adaptation-alignment.md#tech-rlvr)
-- <a id="topic-t2-reasoning-distillation-grpo"></a>[GRPO와 RLVR 기반 Reasoning](T2-models-training/T2.3-adaptation-alignment.md#tech-rlvr)
-- <a id="topic-t2-reasoning-distillation-scaling-rl"></a>[Train-time Scaling과 Reasoning RL](T2-models-training/T2.3-adaptation-alignment.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-reward"></a>[검증 가능한 Reward와 Policy Gradient](T2-models-training/T2.5-alignment-reasoning.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-grpo"></a>[GRPO와 RLVR 기반 Reasoning](T2-models-training/T2.5-alignment-reasoning.md#tech-rlvr)
+- <a id="topic-t2-reasoning-distillation-scaling-rl"></a>[Train-time Scaling과 Reasoning RL](T2-models-training/T2.5-alignment-reasoning.md#tech-rlvr)
 - <a id="topic-t2-reasoning-distillation-distill"></a>[Teacher와 Student Model의 지식 증류](T2-models-training/T2.3-adaptation-alignment.md#tech-distillation)
 - <a id="topic-t2-reasoning-distillation-opd"></a>[On-policy Distillation](T2-models-training/T2.3-adaptation-alignment.md#tech-distillation)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[검증 가능한 보상과 GRPO](T2-models-training/T2.3-adaptation-alignment.md#content-verifiable-rewards), [지식 증류와 학생 모델 평가](T2-models-training/T2.3-adaptation-alignment.md#content-distillation)
+[검증 가능한 보상과 GRPO](T2-models-training/T2.5-alignment-reasoning.md#content-verifiable-rewards), [지식 증류와 학생 모델 평가](T2-models-training/T2.3-adaptation-alignment.md#content-distillation)
 
 - [CS 336 2026 봄: Lecture 16: Post-training - RLVR](https://cs336.stanford.edu/)
 - [CME 295 2026 가을: Lecture 4: Reinforcement learning with LLMs](https://cme295.stanford.edu/syllabus/)
@@ -296,20 +298,20 @@ RLVR에서는 답을 검사할 수 있는 규칙으로 보상을 만든다. GRPO
 
 Diffusion 모델은 잡음이 섞인 표본에서 역방향 생성에 필요한 정보를 추정한다. Flow Matching에서는 시간과 위치에 따른 속도장을 학습하고, 생성할 때 이 속도장을 따라 이동한다.
 
-**로드맵 실습** 숫자 하나에 정해 둔 잡음을 섞고, 같은 두 끝점을 직선으로 이을 때의 중간 위치와 속도를 계산한다. [잡음과 속도장을 한 차원에서 비교하기](T2-models-training/T2.4-modality-specific-models.md#lab-noise-flow)
+**로드맵 실습** 숫자 하나에 정해 둔 잡음을 섞고, 같은 두 끝점을 직선으로 이을 때의 중간 위치와 속도를 계산한다. [잡음과 속도장을 한 차원에서 비교하기](T2-models-training/T2.6-generative-modeling.md#lab-noise-flow)
 
 **원문에서 읽을 부분** CME296 2026 봄에는 전방 잡음 과정과 속도장 그림이 있다. 텍스트로 확장하는 예는 CME295의 마스킹 과정에서 본다. [CME296 Lecture 1, PDF 49~53쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf#page=49), [Lecture 3, PDF 19~20쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf#page=19), [CME295 2026 가을 Lecture 8, PDF 43~52쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture8.pdf#page=43)
 
-- <a id="topic-t2-diffusion-ddpm"></a>[DDPM, ELBO와 DDIM Sampling](T2-models-training/T2.4-modality-specific-models.md#tech-diffusion)
-- <a id="topic-t2-diffusion-score"></a>[Score Matching, Denoising과 SDE](T2-models-training/T2.4-modality-specific-models.md#tech-diffusion)
-- <a id="topic-t2-diffusion-flow"></a>[Conditional Flow Matching과 Rectified Flow](T2-models-training/T2.4-modality-specific-models.md#tech-flow-matching)
-- <a id="topic-t2-diffusion-guidance"></a>[Latent Diffusion과 Classifier-free Guidance](T2-models-training/T2.4-modality-specific-models.md#tech-diffusion)
-- <a id="topic-t2-diffusion-language"></a>[Continuous, Discrete와 Masked Diffusion LLM](T2-models-training/T2.4-modality-specific-models.md#tech-diffusion)
+- <a id="topic-t2-diffusion-ddpm"></a>[DDPM, ELBO와 DDIM Sampling](T2-models-training/T2.6-generative-modeling.md#tech-diffusion)
+- <a id="topic-t2-diffusion-score"></a>[Score Matching, Denoising과 SDE](T2-models-training/T2.6-generative-modeling.md#tech-diffusion)
+- <a id="topic-t2-diffusion-flow"></a>[Conditional Flow Matching과 Rectified Flow](T2-models-training/T2.6-generative-modeling.md#tech-flow-matching)
+- <a id="topic-t2-diffusion-guidance"></a>[Latent Diffusion과 Classifier-free Guidance](T2-models-training/T2.6-generative-modeling.md#tech-diffusion)
+- <a id="topic-t2-diffusion-language"></a>[Continuous, Discrete와 Masked Diffusion LLM](T2-models-training/T2.6-generative-modeling.md#tech-diffusion)
 
 <details>
 <summary>개념 설명과 관련 강의 일정</summary>
 
-[Diffusion과 Flow Matching](T2-models-training/T2.4-modality-specific-models.md#content-diffusion-flow)
+[Diffusion과 Flow Matching](T2-models-training/T2.6-generative-modeling.md#content-diffusion-flow)
 
 - [CME 296 2026 봄: Lecture 1: Diffusion](https://cme296.stanford.edu/syllabus/)
 - [CME 296 2026 봄: Lecture 2: Score matching](https://cme296.stanford.edu/syllabus/)
@@ -331,7 +333,7 @@ CLIP은 이미지와 텍스트를 같은 표현 공간에 놓고 서로 맞는 �
 
 **로드맵 실습** 작은 유사도 행렬에서 이미지와 설명을 양방향으로 짝짓고, 설명 하나를 바꾸면 어느 쪽 검색에서 오류가 나는지 기록한다. [이미지와 설명의 짝 찾기](T2-models-training/T2.4-modality-specific-models.md#lab-image-text)
 
-**원문에서 읽을 부분** CME296 2026 봄 Lecture 4에서 두 인코더의 투영과 CLIP 손실을 읽는다. Lecture 5에서는 이미지 생성 모델 DiT에 조건을 주입하는 구조를 비교한다. [Lecture 4, PDF 104~108쪽과 116~118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104), [Lecture 5, PDF 51쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf#page=51)
+**원문에서 읽을 부분** CME296 2026 봄 Lecture 4에서 두 인코더의 투영과 CLIP 손실을 읽는다. Lecture 5에서는 이미지 생성 모델 DiT에 조건을 주입하는 구조를 비교한다. [Lecture 4, PDF 104~108쪽과 116\~118쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104), [Lecture 5, PDF 51쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf#page=51)
 
 - <a id="topic-t2-vision-contrastive"></a>[Contrastive Learning, CLIP과 SigLIP](T2-models-training/T2.4-modality-specific-models.md#tech-vision-models)
 - <a id="topic-t2-vision-architectures"></a>[U-Net, DiT와 Multimodal DiT](T2-models-training/T2.4-modality-specific-models.md#tech-vision-models)
@@ -386,13 +388,13 @@ CLIP은 이미지와 텍스트를 같은 표현 공간에 놓고 서로 맞는 �
 | --- | --- | --- |
 | <a id="step-1"></a><a id="1-표현과-모델-구조"></a>1. 표현과 모델 구조 | 입력 표현과 모델 구조를 구현해 동작을 확인한다. | [토큰화와 임베딩](T2-models-training/T2.1-model-architectures.md#content-representations), [Attention, Transformer와 모델 구조](T2-models-training/T2.1-model-architectures.md#content-transformer) |
 | <a id="step-2"></a><a id="2-훈련과-최적화"></a>2. 훈련과 최적화 | 소규모 훈련을 재현하고 손실과 자원 사용을 분석한다. | [사전훈련과 최적화 실험](T2-models-training/T2.2-pretraining-optimization.md#content-pretraining), [Scaling Laws와 자원 배분 실험](T2-models-training/T2.2-pretraining-optimization.md#content-scaling) |
-| <a id="step-3"></a><a id="3-적응과-alignment"></a>3. 적응과 alignment | 목표에 맞는 적응 방법을 선택하고 대조 실험한다. | [미세조정, SFT와 PEFT](T2-models-training/T2.3-adaptation-alignment.md#content-finetuning), [선호 데이터와 모델 정렬](T2-models-training/T2.3-adaptation-alignment.md#content-preference-alignment) |
-| <a id="step-4"></a><a id="4-모달리티별-모델"></a>4. 모달리티별 모델 | 입력 유형과 과업에 맞는 모델군을 선택해 구조와 훈련 방법을 실험한다. | [Diffusion과 Flow Matching](T2-models-training/T2.4-modality-specific-models.md#content-diffusion-flow), [Vision과 멀티모달 모델](T2-models-training/T2.4-modality-specific-models.md#content-vision-multimodal) |
+| <a id="step-3"></a><a id="3-적응과-alignment"></a>3. 적응과 alignment | 목표에 맞는 적응 방법을 선택하고 대조 실험한다. | [미세조정, SFT와 PEFT](T2-models-training/T2.3-adaptation-alignment.md#content-finetuning), [선호 데이터와 모델 정렬](T2-models-training/T2.5-alignment-reasoning.md#content-preference-alignment) |
+| <a id="step-4"></a><a id="4-모달리티별-모델"></a>4. 모달리티별 모델 | 입력 유형과 과업에 맞는 모델군을 선택해 구조와 훈련 방법을 실험한다. | [Diffusion과 Flow Matching](T2-models-training/T2.6-generative-modeling.md#content-diffusion-flow), [Vision과 멀티모달 모델](T2-models-training/T2.4-modality-specific-models.md#content-vision-multimodal) |
 | <a id="step-5"></a><a id="5-평가와-개선"></a>5. 평가와 개선 | baseline과 비교해 개선 효과와 한계를 설명한다. | [지식 증류와 학생 모델 평가](T2-models-training/T2.3-adaptation-alignment.md#content-distillation), [모델 평가, LLM Judge와 사람의 판정](T5-evaluation-trust/T5.2-evaluation-engineering.md#content-judging), [에이전트 평가와 실패 분석](T5-evaluation-trust/T5.2-evaluation-engineering.md#content-agent-evaluation) |
 
 <a id="이어서-공부할-주제"></a>
 
-**선택 심화** [검증 가능한 보상과 GRPO](T2-models-training/T2.3-adaptation-alignment.md#content-verifiable-rewards)
+**선택 심화** [검증 가능한 보상과 GRPO](T2-models-training/T2.5-alignment-reasoning.md#content-verifiable-rewards)
 
 <a id="필요한-기초"></a>
 

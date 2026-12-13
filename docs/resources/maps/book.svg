@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="944" height="444" viewBox="0 0 944 444" role="img" aria-labelledby="title desc">
+  <title id="title">AI Engineering 교과서의 두 학습 경로</title>
+  <desc id="desc">1부에서 문제를 정하고 모델을 훈련하는 길과 서비스를 개발하는 길로 나뉜다. 8부에서는 두 과정의 결과를 검증한다.</desc>
+  <style>
+    text {font-family: -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; fill:#142b44; font-weight:650; font-size:20px; letter-spacing:-.45px}
+    .num {font-size:17px; fill:#203b67; font-weight:700}
+    .range {font-size:15px; font-weight:500;fill:#495e79;text-anchor:end}
+    .light {fill:#fff}
+    .muted {fill:#c6d8f1;font-size:16px;font-weight:500}
+    .left {fill:#f0f5ff;stroke:#cbdaf6}
+    .right {fill:#edf9f6;stroke:#b9e1d7}
+    .blue {fill:#2451af}
+    .green {fill:#086858}
+    .label {font-weight:700;font-size:16px}
+  </style>
+  <rect width="944" height="444" rx="16" fill="#ffffff"/>
+  <g fill="#162f4d">
+    <rect width="944" height="68" rx="12"/>
+    <rect y="376" width="944" height="68" rx="12"/>
+  </g>
+  <text x="26" y="41" class="light num">1부</text><text x="87" y="41" class="light">AI로 풀 문제와 판단</text>
+  <text x="399" y="40" class="muted">어떤 일을 맡기고, 무엇으로 결과를 확인할까?</text>
+  <text x="916" y="40" class="muted range">1~4장</text>
+  <path d="M472 68v21H230v24m242-24h242v24" fill="none" stroke="#92a6bd" stroke-width="2"/>
+  <rect x="146" y="75" width="168" height="28" fill="white"/>
+  <rect x="618" y="75" width="192" height="28" fill="white"/>
+  <text x="230" y="95" text-anchor="middle" class="label blue">모델을 훈련하는 길</text>
+  <text x="714" y="95" text-anchor="middle" class="label green">서비스를 만드는 길</text>
+  <path d="M230 113V355H714V113M472 355v19" stroke="#92a6bd" stroke-width="2" fill="none"/>
+  <path d="M466 369l6 6 6-6" stroke="#607995" stroke-width="2" fill="none"/>
+  <g class="left">
+    <rect x="1" y="113" width="458" height="61" rx="9"/>
+    <rect x="1" y="193" width="458" height="61" rx="9"/>
+    <rect x="1" y="273" width="458" height="61" rx="9"/>
+  </g>
+  <g class="right">
+    <rect x="485" y="113" width="458" height="61" rx="9"/>
+    <rect x="485" y="193" width="458" height="61" rx="9"/>
+    <rect x="485" y="273" width="458" height="61" rx="9"/>
+  </g>
+  <text x="26" y="150" class="num blue">2부</text><text x="87" y="150">모델이 배우는 원리</text><text x="432" y="149" class="range">5~8장</text>
+  <text x="26" y="230" class="num blue">3부</text><text x="87" y="230">모델 설계와 훈련</text><text x="432" y="229" class="range">9~13장</text>
+  <text x="26" y="310" class="num blue">4부</text><text x="87" y="310">AI 시스템과 추론</text><text x="432" y="309" class="range">14~17장</text>
+  <text x="510" y="150" class="num green">5부</text><text x="571" y="150">소프트웨어와 데이터</text><text x="916" y="149" class="range">18~22장</text>
+  <text x="510" y="230" class="num green">6부</text><text x="571" y="230">검색과 근거 기반 응답</text><text x="916" y="229" class="range">23~26장</text>
+  <text x="510" y="310" class="num green">7부</text><text x="571" y="310">에이전트 설계와 실행</text><text x="916" y="309" class="range">27~30장</text>
+  <text x="26" y="417" class="light num">8부</text><text x="87" y="417" class="light">평가와 제품 검증</text>
+  <text x="399" y="416" class="muted">모델의 성능이 좋아지면 사용자의 일도 쉬워질까?</text>
+  <text x="916" y="416" class="muted range">31~36장</text>
+</svg>

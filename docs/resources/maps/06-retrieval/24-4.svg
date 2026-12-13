@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="215" viewBox="0 0 660 215" role="img" aria-labelledby="title">
+<title id="title">재순위화 전후 상위 두 문서의 변화</title>
+<rect x="0" y="0" width="660" height="215" rx="14" fill="#f4f7fa"/>
+<text x="20" y="53.8" fill="#142e48" font-size="20" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">초기 순위</text>
+<rect x="196" y="23" width="75" height="49" rx="9" fill="#ffffff"/>
+<text x="233.5" y="54.6" fill="#465c70" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">A</text>
+<rect x="282" y="23" width="75" height="49" rx="9" fill="#d0f4e9"/>
+<text x="319.5" y="54.6" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">B</text>
+<rect x="368" y="23" width="75" height="49" rx="9" fill="#ffffff"/>
+<text x="405.5" y="54.6" fill="#465c70" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">C</text>
+<rect x="454" y="23" width="75" height="49" rx="9" fill="#d0f4e9"/>
+<text x="491.5" y="54.6" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D</text>
+<rect x="540" y="23" width="75" height="49" rx="9" fill="#ffffff"/>
+<text x="577.5" y="54.6" fill="#465c70" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">E</text>
+<rect x="190" y="18" width="173" height="59" rx="11" stroke="#234fa2" stroke-width="2.5" fill="none"/>
+<text x="20" y="133.8" fill="#142e48" font-size="20" font-weight="700" text-anchor="start" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">재순위화</text>
+<rect x="196" y="103" width="75" height="49" rx="9" fill="#d0f4e9"/>
+<text x="233.5" y="134.6" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">B</text>
+<rect x="282" y="103" width="75" height="49" rx="9" fill="#d0f4e9"/>
+<text x="319.5" y="134.6" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D</text>
+<rect x="368" y="103" width="75" height="49" rx="9" fill="#ffffff"/>
+<text x="405.5" y="134.6" fill="#465c70" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">A</text>
+<rect x="454" y="103" width="75" height="49" rx="9" fill="#ffffff"/>
+<text x="491.5" y="134.6" fill="#465c70" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">E</text>
+<rect x="540" y="103" width="75" height="49" rx="9" fill="#ffffff"/>
+<text x="577.5" y="134.6" fill="#465c70" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">C</text>
+<rect x="190" y="98" width="173" height="59" rx="11" stroke="#234fa2" stroke-width="2.5" fill="none"/>
+<text x="329" y="194.5" fill="#234fa2" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">파란 테두리는 상위 2건, 초록색은 관련 문서</text>
+</svg>

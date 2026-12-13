@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="264" viewBox="0 0 660 264" role="img" aria-labelledby="title">
+<title id="title">36.1 업무 재설계와 책임</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5b7190"/></marker></defs>
+<rect width="660" height="264" rx="12" fill="#f7f9fc"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="16" y="16" width="192" height="62" rx="9" fill="#e8eef7"/>
+<text x="112" y="53.65" fill="#233853" font-size="19" font-weight="650" text-anchor="middle">첫 신청</text>
+<rect x="234" y="16" width="192" height="62" rx="9" fill="#e6e8ff"/>
+<text x="330" y="53.65" fill="#394497" font-size="19" font-weight="650" text-anchor="middle">접수 번호 R8</text>
+<path d="M211 47 h17" stroke="#5b7190" stroke-width="2.1" fill="none" marker-end="url(#tip)"/>
+<rect x="452" y="16" width="192" height="62" rx="9" fill="#ffecd4"/>
+<text x="548" y="53.65" fill="#844308" font-size="19" font-weight="650" text-anchor="middle">담당자 배정 대기</text>
+<path d="M429 47 h17" stroke="#5b7190" stroke-width="2.1" fill="none" marker-end="url(#tip)"/>
+<rect x="16" y="101" width="192" height="62" rx="9" fill="#e8eef7"/>
+<text x="112" y="138.65" fill="#233853" font-size="19" font-weight="650" text-anchor="middle">같은 건 재문의</text>
+<rect x="234" y="101" width="192" height="62" rx="9" fill="#e6e8ff"/>
+<text x="330" y="138.65" fill="#394497" font-size="19" font-weight="650" text-anchor="middle">기존 R8 조회</text>
+<path d="M211 132 h17" stroke="#5b7190" stroke-width="2.1" fill="none" marker-end="url(#tip)"/>
+<rect x="452" y="101" width="192" height="62" rx="9" fill="#d9f4eb"/>
+<text x="548" y="138.65" fill="#00644e" font-size="19" font-weight="650" text-anchor="middle">진행 상태 안내</text>
+<path d="M429 132 h17" stroke="#5b7190" stroke-width="2.1" fill="none" marker-end="url(#tip)"/>
+<rect x="16" y="186" width="192" height="62" rx="9" fill="#e8eef7"/>
+<text x="112" y="223.65" fill="#233853" font-size="19" font-weight="650" text-anchor="middle">담당자 승인</text>
+<rect x="234" y="186" width="192" height="62" rx="9" fill="#e6e8ff"/>
+<text x="330" y="223.65" fill="#394497" font-size="19" font-weight="650" text-anchor="middle">새 기한 저장 확인</text>
+<path d="M211 217 h17" stroke="#5b7190" stroke-width="2.1" fill="none" marker-end="url(#tip)"/>
+<rect x="452" y="186" width="192" height="62" rx="9" fill="#d9f4eb"/>
+<text x="548" y="223.65" fill="#00644e" font-size="19" font-weight="650" text-anchor="middle">확정 안내</text>
+<path d="M429 217 h17" stroke="#5b7190" stroke-width="2.1" fill="none" marker-end="url(#tip)"/>
+</g>
+</svg>

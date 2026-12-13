@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="221" viewBox="0 0 660 221" role="img" aria-labelledby="title">
+<title id="title">직원은 같아도 기준일이 다르면 읽을 규정이 바뀐다</title>
+<rect x="0" y="0" width="660" height="221" rx="14" fill="#f4f7fa"/>
+<text x="100" y="33.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">기준일</text>
+<text x="316" y="33.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">소속과 문서</text>
+<text x="551" y="33.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">야간 택시</text>
+<rect x="16" y="53" width="164" height="60" rx="9" fill="#ffffff"/>
+<text x="98.0" y="90.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">7월 8일</text>
+<path d="M185 83.0L207 83.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M198.37 88.06L207 83.0L198.37 77.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="213" y="53" width="216" height="60" rx="9" fill="#deebff"/>
+<text x="321.0" y="90.1" fill="#234fa2" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">T1 운영팀  /  D7</text>
+<path d="M434 83.0L456 83.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M447.37 88.06L456 83.0L447.37 77.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="462" y="53" width="182" height="60" rx="9" fill="#d0f4e9"/>
+<text x="553.0" y="90.1" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">영수증 필수</text>
+<rect x="16" y="140" width="164" height="60" rx="9" fill="#ffffff"/>
+<text x="98.0" y="177.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">7월 10일</text>
+<path d="M185 170.0L207 170.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M198.37 175.06L207 170.0L198.37 164.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="213" y="140" width="216" height="60" rx="9" fill="#e4eaf1"/>
+<text x="321.0" y="177.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">T2 지원팀  /  D8</text>
+<path d="M434 170.0L456 170.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M447.37 175.06L456 170.0L447.37 164.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="462" y="140" width="182" height="60" rx="9" fill="#e4eaf1"/>
+<text x="553.0" y="177.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">운행 기록 허용</text>
+</svg>

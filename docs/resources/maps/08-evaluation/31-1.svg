@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="222" viewBox="0 0 660 222" role="img" aria-labelledby="title">
+<title id="title">31.1 측정 대상과 타당성</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5b7190"/></marker></defs>
+<rect width="660" height="222" rx="12" fill="#f7f9fc"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="284" y="36" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">A</text>
+<text x="426" y="36" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">B</text>
+<text x="568" y="36" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">C</text>
+<text x="20" y="80" fill="#233853" font-size="20" font-weight="650" text-anchor="start">사후 예약 확인</text>
+<rect x="218" y="51" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="284" y="80.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+<rect x="360" y="51" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="426" y="80.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+<rect x="502" y="51" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="568" y="80.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+<text x="20" y="134" fill="#233853" font-size="20" font-weight="650" text-anchor="start">실행 중 확정 안내</text>
+<rect x="218" y="105" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="284" y="134.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+<rect x="360" y="105" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="426" y="134.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+<rect x="502" y="105" width="132" height="45" rx="9" fill="#ffecd4"/>
+<text x="568" y="134.5" fill="#844308" font-size="20" font-weight="650" text-anchor="middle">보류</text>
+<text x="20" y="188" fill="#233853" font-size="20" font-weight="650" text-anchor="start">증거에 맞는 안내</text>
+<rect x="218" y="159" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="284" y="188.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+<rect x="360" y="159" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="426" y="188.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+<rect x="502" y="159" width="132" height="45" rx="9" fill="#d9f4eb"/>
+<text x="568" y="188.5" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">충족</text>
+</g>
+</svg>

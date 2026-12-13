@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="606" viewBox="0 0 380 606" role="img" aria-labelledby="title desc">
+  <title id="title">AI Engineering Roadmap</title>
+  <desc id="desc">F0는 모든 분야의 공통 역량이다. F1과 F2의 두 기반 위에 여섯 개의 독립적인 전문 트랙이 있다. 도메인과 모달리티는 함께 적용하는 두 축이다.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; fill: #12263c }
+    .name { font-size: 18px; font-weight: 700; letter-spacing: -.35px }
+    .scope { font-size: 15.5px; fill: #3f5569 }
+    .id { font: bold 17px ui-monospace, "SFMono-Regular", Consolas, monospace; text-anchor: middle; fill: #fff }
+    .label { font-size: 15px; font-weight: 700; text-anchor: middle; fill: #fff }
+    .route { fill: none; stroke: #8396aa; stroke-width: 1.75; stroke-linejoin: round }
+    .pair { font-size: 16.5px; font-weight: 700; letter-spacing: -.4px }
+  </style>
+  <rect x=".5" y=".5" width="379" height="605" rx="14" fill="#f3f7fb" stroke="#ccd9e4"/>
+  <path d="M0 14 Q0 0 14 0 H366 Q380 0 380 14 V66 H0 Z" fill="#10253e"/>
+  <g fill="none" stroke="#82dedb" stroke-width="1.3">
+    <path d="M260 9 C308 9 316 61 380 61 M260 15 C310 15 323 50 380 50 M260 21 C316 21 324 39 380 39 M260 27 C318 27 324 28 380 28"/>
+    <path stroke="#98b2ff" d="M260 33 C318 33 324 17 380 17 M260 39 C318 39 324 6 380 6"/>
+  </g>
+  <rect x="14" y="16" width="36" height="34" rx="8" fill="#85eee0"/>
+  <text class="id" x="32" y="39" style="fill:#10253e">F0</text>
+  <text class="name" x="62" y="28" style="fill:white">AI 문제 해결과 판단</text>
+  <text class="scope" x="62" y="51" style="fill:#d7e7f3">AI에 맡길 일과 결과 검증</text>
+
+  <path class="route" d="M95 66 V77 M285 66 V77 M95 132 V145 H285 V132 M95 145 H11 V469 M11 199 H24 M11 253 H24 M11 307 H24 M11 361 H24 M11 415 H24 M11 469 H24"/>
+  <g text-anchor="middle">
+    <text class="pair" x="95" y="97">F1 AI와 계산의 기반</text>
+    <text class="scope" x="95" y="120">수학과 통계, 신경망</text>
+    <text class="pair" x="285" y="97">F2 소프트웨어 엔지니어링</text>
+    <text class="scope" x="285" y="120">설계, AI 코딩과 테스트</text>
+  </g>
+  <rect x="145" y="132" width="90" height="26" rx="13" fill="#193552"/>
+  <text class="label" x="190" y="150">전문 트랙</text>
+
+  <g transform="translate(21 182)">
+    <rect width="36" height="34" rx="8" fill="#087969"/>
+    <text class="id" x="18" y="23">T1</text>
+    <text class="name" x="48" y="13">Data &amp; Knowledge</text>
+    <text class="scope" x="48" y="34">데이터 정제, 문서 검색, 지식 그래프</text>
+  </g>
+  <g transform="translate(21 236)">
+    <rect width="36" height="34" rx="8" fill="#6248b8"/>
+    <text class="id" x="18" y="23">T2</text>
+    <text class="name" x="48" y="13">Models &amp; Training</text>
+    <text class="scope" x="48" y="34">모델 구조, 사전훈련, 미세조정과 정렬</text>
+  </g>
+  <g transform="translate(21 290)">
+    <rect width="36" height="34" rx="8" fill="#2562b9"/>
+    <text class="id" x="18" y="23">T3</text>
+    <text class="name" x="48" y="13">AI Systems &amp; Inference</text>
+    <text class="scope" x="48" y="34">분산 훈련, 추론 최적화, 서비스 운영</text>
+  </g>
+  <g transform="translate(21 344)">
+    <rect width="36" height="34" rx="8" fill="#b54d0f"/>
+    <text class="id" x="18" y="23">T4</text>
+    <text class="name" x="48" y="13">Applications &amp; Agents</text>
+    <text class="scope" x="48" y="34">모델 API, RAG, 도구 호출과 메모리</text>
+  </g>
+  <g transform="translate(21 398)">
+    <rect width="36" height="34" rx="8" fill="#ac3660"/>
+    <text class="id" x="18" y="23">T5</text>
+    <text class="name" x="48" y="13">Evaluation &amp; Trust</text>
+    <text class="scope" x="48" y="34">평가 설계, 품질보증, 안전성과 보안</text>
+  </g>
+  <g transform="translate(21 452)">
+    <rect width="36" height="34" rx="8" fill="#465971"/>
+    <text class="id" x="18" y="23">T6</text>
+    <text class="name" x="48" y="13">AI Product &amp; Transformation</text>
+    <text class="scope" x="48" y="34">사용자 조사, 제품 설계, 도입 효과와 비용</text>
+  </g>
+
+  <path class="route" d="M11 469 V514 H285 V528 M95 514 V528"/>
+  <rect x="145" y="501" width="90" height="26" rx="13" fill="#193552"/>
+  <text class="label" x="190" y="519">적용 분야</text>
+  <g text-anchor="middle">
+    <text class="name" x="95" y="548">도메인</text>
+    <text class="scope" x="95" y="569">제조, 의료, 금융 등</text>
+    <text class="name" x="285" y="548">모달리티</text>
+    <text class="scope" x="285" y="569">언어, 이미지, 음성 등</text>
+    <text x="190" y="594" font-size="13" style="fill:#476178">github.com/kisuya/ai-engineering-roadmap</text>
+  </g>
+</svg>

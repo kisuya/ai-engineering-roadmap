@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="232" viewBox="0 0 660 232" role="img" aria-labelledby="title">
+<title id="title">35.4 사용자 관찰과 모의 실험의 차이</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5b7190"/></marker></defs>
+<rect width="660" height="232" rx="12" fill="#f7f9fc"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="328" y="34" fill="#233853" font-size="22" font-weight="650" text-anchor="middle">상담을 시작한 열 명 중 몇 명이 남았나</text>
+<text x="181" y="77" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">시작</text>
+<rect x="122" y="102" width="117" height="45" rx="9" fill="#d9f4eb"/>
+<text x="153" y="132" fill="#00644e" font-size="18" font-weight="650" text-anchor="middle">10명</text>
+<rect x="122" y="163" width="117" height="45" rx="9" fill="#e6e8ff"/>
+<text x="153" y="193" fill="#394497" font-size="18" font-weight="650" text-anchor="middle">10명</text>
+<text x="318" y="77" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">번호 찾기</text>
+<rect x="259" y="102" width="117" height="45" rx="9" fill="#d9f4eb"/>
+<text x="290" y="132" fill="#00644e" font-size="18" font-weight="650" text-anchor="middle">10명</text>
+<rect x="259" y="163" width="81.9" height="45" rx="9" fill="#e6e8ff"/>
+<text x="290" y="193" fill="#394497" font-size="18" font-weight="650" text-anchor="middle">7명</text>
+<text x="455" y="77" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">상담 복귀</text>
+<rect x="396" y="102" width="117" height="45" rx="9" fill="#d9f4eb"/>
+<text x="427" y="132" fill="#00644e" font-size="18" font-weight="650" text-anchor="middle">10명</text>
+<rect x="396" y="163" width="70.2" height="45" rx="9" fill="#e6e8ff"/>
+<text x="427" y="193" fill="#394497" font-size="18" font-weight="650" text-anchor="middle">6명</text>
+<text x="592" y="77" fill="#233853" font-size="20" font-weight="650" text-anchor="middle">저장</text>
+<rect x="533" y="102" width="117" height="45" rx="9" fill="#d9f4eb"/>
+<text x="564" y="132" fill="#00644e" font-size="18" font-weight="650" text-anchor="middle">10명</text>
+<rect x="533" y="163" width="70.2" height="45" rx="9" fill="#e6e8ff"/>
+<text x="564" y="193" fill="#394497" font-size="18" font-weight="650" text-anchor="middle">6명</text>
+<text x="60" y="132" fill="#00644e" font-size="20" font-weight="650" text-anchor="middle">모의</text>
+<text x="60" y="193" fill="#394497" font-size="20" font-weight="650" text-anchor="middle">참가자</text>
+</g>
+</svg>

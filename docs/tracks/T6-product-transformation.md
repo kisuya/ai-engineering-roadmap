@@ -10,9 +10,9 @@
 
 | 세부 영역 | 배우는 내용 | 학습 주제 |
 | --- | --- | --- |
-| <a id="study-area-t6-1"></a>[Opportunity & Discovery](T6-product-transformation/T6.1-opportunity-discovery.md) | AI 적용 기회를 찾고 사용자 조사로 문제의 범위와 성공 기준을 구체화한다. | [문제 발견과 AI 적합성](#study-t6-discovery) |
-| <a id="study-area-t6-2"></a>[AI Product Development](T6-product-transformation/T6.2-ai-product-development.md) | AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의 평가를 다룬다. | [프로토타입](#study-t6-prototype), [제품 효과와 실패](#study-t6-product-eval), [출시 판단](#study-t6-release) |
-| <a id="study-area-t6-3"></a>[Transformation & Economics](T6-product-transformation/T6.3-transformation-economics.md) | 업무 흐름과 조직을 재설계하고 AI 도입과 변화 관리, 비용과 효과를 다룬다. | [업무 도입과 조직](#study-t6-adoption) |
+| <a id="study-area-t6-1"></a>[T6.1 Opportunity & Discovery](T6-product-transformation/T6.1-opportunity-discovery.md) | AI 적용 기회를 찾고 사용자 조사로 문제의 범위와 성공 기준을 구체화한다. | [문제 발견과 AI 적합성](#study-t6-discovery) |
+| <a id="study-area-t6-2"></a>[T6.2 AI Product Development](T6-product-transformation/T6.2-ai-product-development.md) | AI 제품의 설계와 구현, 사람과 AI의 상호작용, 사용자 결과의 평가를 다룬다. | [프로토타입](#study-t6-prototype), [제품 효과와 실패](#study-t6-product-eval), [출시 판단](#study-t6-release) |
+| <a id="study-area-t6-3"></a>[T6.3 Transformation & Economics](T6-product-transformation/T6.3-transformation-economics.md) | 업무 흐름과 조직을 재설계하고 AI 도입과 변화 관리, 비용과 효과를 다룬다. | [업무 도입과 조직](#study-t6-adoption) |
 
 <a id="technology-map"></a>
 <a id="세부-기술-지도"></a>

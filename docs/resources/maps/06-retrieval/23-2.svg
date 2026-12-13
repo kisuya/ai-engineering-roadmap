@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="209" viewBox="0 0 660 209" role="img" aria-labelledby="title">
+<title id="title">질문에 따라 달라지는 최소 근거</title>
+<rect x="0" y="0" width="660" height="209" rx="14" fill="#f4f7fa"/>
+<text x="95" y="33.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">질문</text>
+<text x="319" y="33.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">필요한 자료</text>
+<text x="551" y="33.5" fill="#465c70" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">답</text>
+<rect x="16" y="51" width="164" height="60" rx="9" fill="#ffffff"/>
+<text x="98.0" y="88.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">하루 한도</text>
+<path d="M185 81.0L207 81.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M198.37 86.06L207 81.0L198.37 75.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="213" y="51" width="216" height="60" rx="9" fill="#deebff"/>
+<text x="321.0" y="88.1" fill="#234fa2" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">규정 D2</text>
+<path d="M434 81.0L456 81.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M447.37 86.06L456 81.0L447.37 75.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="462" y="51" width="182" height="60" rx="9" fill="#d0f4e9"/>
+<text x="553.0" y="88.1" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">70,000원</text>
+<rect x="16" y="128" width="164" height="60" rx="9" fill="#ffffff"/>
+<text x="98.0" y="165.1" fill="#142e48" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">하루 초과액</text>
+<path d="M185 158.0L207 158.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M198.37 163.06L207 158.0L198.37 152.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="213" y="128" width="216" height="60" rx="9" fill="#deebff"/>
+<text x="321.0" y="165.1" fill="#234fa2" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">합계 S1 + 규정 D2</text>
+<path d="M434 158.0L456 158.0" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<path d="M447.37 163.06L456 158.0L447.37 152.94" stroke="#465c70" stroke-width="2.5" fill="none"/>
+<rect x="462" y="128" width="182" height="60" rx="9" fill="#d0f4e9"/>
+<text x="553.0" y="165.1" fill="#006d58" font-size="21" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">7,000원</text>
+</svg>

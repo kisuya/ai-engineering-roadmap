@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="233" viewBox="0 0 660 233" role="img" aria-labelledby="title">
+<title id="title">목록별 순위와 합산 점수, 적용 조건</title>
+<rect x="0" y="0" width="660" height="233" rx="14" fill="#f4f7fa"/>
+<text x="65" y="33.1" fill="#465c70" font-size="18" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">문서</text>
+<text x="186" y="33.1" fill="#465c70" font-size="18" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">키워드</text>
+<text x="308" y="33.1" fill="#465c70" font-size="18" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">임베딩</text>
+<text x="441" y="33.1" fill="#465c70" font-size="18" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">RRF</text>
+<text x="578" y="33.1" fill="#465c70" font-size="18" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">7월 교통비</text>
+<rect x="12" y="52" width="636" height="50" rx="9" fill="#ffffff"/>
+<text x="65" y="83.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D1</text>
+<text x="186" y="83.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">1위</text>
+<text x="308" y="83.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">2위</text>
+<text x="441" y="83.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">0.03252</text>
+<text x="578" y="83.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">기간 불일치</text>
+<rect x="12" y="110" width="636" height="50" rx="9" fill="#ffffff"/>
+<text x="65" y="141.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D3</text>
+<text x="186" y="141.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">없음</text>
+<text x="308" y="141.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">1위</text>
+<text x="441" y="141.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">0.01639</text>
+<text x="578" y="141.5" fill="#142e48" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">항목 불일치</text>
+<rect x="12" y="168" width="636" height="50" rx="9" fill="#d0f4e9"/>
+<text x="65" y="199.5" fill="#006d58" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">D2</text>
+<text x="186" y="199.5" fill="#006d58" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">2위</text>
+<text x="308" y="199.5" fill="#006d58" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">없음</text>
+<text x="441" y="199.5" fill="#006d58" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">0.01613</text>
+<text x="578" y="199.5" fill="#006d58" font-size="19" font-weight="700" text-anchor="middle" font-family="Apple SD Gothic Neo, NanumGothic, Noto Sans KR, Malgun Gothic, sans-serif">적용</text>
+</svg>

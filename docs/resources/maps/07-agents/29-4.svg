@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="269" viewBox="0 0 660 269" role="img" aria-labelledby="title">
+<title id="title">한 건에 4분 걸리는 두 문서를 함께 검토하는 시간</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5e7591"/></marker></defs>
+<rect width="660" height="269" fill="#f7f9fc" rx="14"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<text x="14" y="36" fill="#253957" font-size="20" font-weight="700" text-anchor="start">한 명이 순서대로 검토</text>
+<rect x="16" y="49" width="274" height="50" rx="10" fill="#e7e9ff"/>
+<text x="153" y="80.8" fill="#3a409c" font-size="20" font-weight="700" text-anchor="middle">계약 A</text>
+<rect x="294" y="49" width="274" height="50" rx="10" fill="#dcf3ee"/>
+<text x="431" y="80.8" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">계약 B</text>
+<rect x="572" y="49" width="72" height="50" rx="10" fill="#e8eef6"/>
+<text x="608" y="80.12" fill="#253957" font-size="18" font-weight="700" text-anchor="middle">대조</text>
+<text x="640" y="36" fill="#253957" font-size="21" font-weight="700" text-anchor="end">9분</text>
+<text x="14" y="140" fill="#253957" font-size="20" font-weight="700" text-anchor="start">두 명이 나누어 검토</text>
+<rect x="16" y="153" width="66" height="98" rx="10" fill="#ffefda"/>
+<text x="49" y="208.12" fill="#8c4609" font-size="18" font-weight="700" text-anchor="middle">배분</text>
+<rect x="86" y="153" width="274" height="47" rx="10" fill="#e7e9ff"/>
+<text x="223" y="183.3" fill="#3a409c" font-size="20" font-weight="700" text-anchor="middle">계약 A</text>
+<rect x="86" y="204" width="274" height="47" rx="10" fill="#dcf3ee"/>
+<text x="223" y="234.3" fill="#006454" font-size="20" font-weight="700" text-anchor="middle">계약 B</text>
+<rect x="364" y="153" width="68" height="98" rx="10" fill="#e8eef6"/>
+<text x="398" y="208.12" fill="#253957" font-size="18" font-weight="700" text-anchor="middle">대조</text>
+<text x="447" y="210" fill="#006454" font-size="21" font-weight="700" text-anchor="start">6분</text>
+<path d="M438 147 V253" fill="none" stroke="#5e7591" stroke-width="2.3" stroke-dasharray="6 5"/>
+</g>
+</svg>

@@ -2,9 +2,9 @@
 
 # Stanford 강의와 학습 자료
 
-각 강의의 자료 학기, 선수지식과 과제, Syllabus 및 주제별 읽을 부분을 모았습니다. 강의는 여러 분야에 걸쳐 연결되며, 각 트랙에서는 그 분야에 해당하는 부분을 찾아볼 수 있습니다.
+[CS336 2026년 봄](CS336-2026-spring.md#schedule)에서는 언어 모델을 구현하고 훈련합니다. [CS329Z 2026년 가을](CS329Z-2026-autumn.md#schedule)에서는 에이전트를 만들고 실행 결과를 평가합니다.
 
-아래 표는 공개 자료에서 확인한 부분입니다. 전체 Syllabus는 원문에서 읽을 수 있으며, 같은 강의라도 학기가 달라지면 내용과 과제도 달라질 수 있습니다. 선수지식과 필수 및 선택 표시는 원 강의를 기준으로 합니다. [L1~L4](../../foundations/F0-ai-problem-solving.md#depth)는 강의 자료에서 확인한 교육의 깊이입니다.
+아래에는 각 학기의 공개 자료에서 확인한 선수지식과 필수 과제, 선택 읽기를 정리했습니다. [L1~L4](../../foundations/F0-ai-problem-solving.md#depth)는 원 자료에서 확인할 수 있는 교육의 깊이입니다. 교과서에서 몇 개의 절을 골라 묶은 [주제별 수업 예시](reading-plans.md)는 별도로 볼 수 있습니다.
 
 | 강의 | 자료 학기 | Syllabus와 강의계획 |
 | --- | --- | --- |
@@ -73,7 +73,7 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Retrieval-Augmented Generation](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-rag), [Tool Use & Function Calling](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-tool-use), [Planning & Reasoning](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-planning), [Agent Memory](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-memory) | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) | L2 원리 설명, 필수 |
+| [Retrieval-Augmented Generation](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-rag), [Tool Use & Function Calling](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-tool-use), [Planning & Reasoning](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-planning), [Agent Memory](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-memory) | [Lecture 10 outline and agent architecture, PDF 1, 2, 30, 32, 44, 53쪽](https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf) | L2 원리 설명, 필수 |
 
 ### 설명과 실습으로 이어가기
 
@@ -84,12 +84,12 @@
 - [미세조정, SFT와 PEFT](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-finetuning)
 - [검색 근거와 RAG 응답](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)
 - [Tool Use와 MCP 연동](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-tools-mcp)
-- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-memory)
+- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#content-memory)
 - [Planning과 장기 과업](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-planning)
 - [모델 평가, LLM Judge와 사람의 판정](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-judging)
 - [에이전트 평가와 실패 분석](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-agent-evaluation)
 - [보안 평가, Prompt Injection과 개인정보](../../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#content-security)
-- [모델 행동의 해석과 사회적 영향](../../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#content-impact-review)
+- [모델 행동의 해석과 사회적 영향](../../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#content-impact-review)
 
 <a id="offering-stanford-cs336-2026-spring"></a>
 
@@ -118,9 +118,9 @@
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Tokenization](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-tokenization), [Transformers & Attention](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-transformers), [Training Optimization](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#tech-training-optimization), [Pretraining](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#tech-pretraining) | [Assignment 1 v26.0.3, overview, PDF 1쪽](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf) | L3 구현 요구, 필수 |
-| [Reasoning RL & GRPO](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-rlvr) | [Assignment 5 v26.0.0, overview / introduction, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) | L3 구현 요구, 필수 |
+| [Reasoning RL & GRPO](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#tech-rlvr) | [Assignment 5 v26.0.0, overview / introduction, PDF 1, 2쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_alignment.pdf) | L3 구현 요구, 필수 |
 | [Scaling Laws](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#tech-scaling-laws) | [A3 v26.0.5, overview / Scaling Laws Review, PDF 1, 2, 3쪽](https://github.com/stanford-cs336/assignment3-scaling/blob/03e9372992e913061b9e78b5cfcb62ad8a87de35/cs336_assignment3_scaling.pdf) | L3 구현 요구, 필수 |
-| [Supervised Fine-Tuning](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-sft), [Direct Preference Optimization](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-dpo), [Fine-Tuning & Model Adaptation](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-finetuning), [Model Alignment](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-model-alignment) | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) | L3 구현 요구, 선택 |
+| [Supervised Fine-Tuning](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-sft), [Direct Preference Optimization](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#tech-dpo), [Fine-Tuning & Model Adaptation](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-finetuning), [Model Alignment](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#tech-model-alignment) | [A5 supplement v26.0.0 overview; entirely optional; SFT and DPO sections, PDF 1, 2, 4, 5, 6쪽](https://github.com/stanford-cs336/assignment5-alignment/blob/c2734a26308710949fe13226960a1e8cece94b7e/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf) | L3 구현 요구, 선택 |
 
 **[T3 AI Systems & Inference](../../tracks/T3-systems-inference.md)**
 
@@ -154,8 +154,8 @@
 - [사전훈련과 최적화 실험](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#content-pretraining)
 - [Scaling Laws와 자원 배분 실험](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#content-scaling)
 - [미세조정, SFT와 PEFT](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-finetuning)
-- [선호 데이터와 모델 정렬](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-preference-alignment)
-- [검증 가능한 보상과 GRPO](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-verifiable-rewards)
+- [선호 데이터와 모델 정렬](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#content-preference-alignment)
+- [검증 가능한 보상과 GRPO](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#content-verifiable-rewards)
 - [GPU 계산, 커널과 성능 측정](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels)
 - [분산 훈련과 체크포인트](../../tracks/T3-systems-inference/T3.1-compute-training-systems.md#content-distributed-training)
 - [모델 API, 문맥과 구조화 출력](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#content-api-context)
@@ -187,7 +187,7 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Pretraining](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#tech-pretraining), [Supervised Fine-Tuning](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-sft), [LoRA](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-lora), [RLHF](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-rlhf), [Direct Preference Optimization](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-dpo), [Knowledge Distillation](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-distillation) | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) | L2 원리 설명, 필수 |
+| [Pretraining](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#tech-pretraining), [Supervised Fine-Tuning](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-sft), [LoRA](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-lora), [RLHF](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#tech-rlhf), [Direct Preference Optimization](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#tech-dpo), [Knowledge Distillation](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-distillation) | [Lecture 3: training and adaptation, PDF 11, 12, 42, 43, 53, 54, 55, 70, 71, 87, 88, 128, 129쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf) | L2 원리 설명, 필수 |
 | [Tokenization](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-tokenization), [Embeddings](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-embeddings), [Transformers & Attention](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-transformers) | [Fall 2026 Lecture 1, PDF 24, 33, 56, 61, 66, 75쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf) | L2 원리 설명, 필수 |
 | [Neural Architectures & Mixture of Experts](../../tracks/T2-models-training/T2.1-model-architectures.md#tech-model-architectures) | [Fall 2026 Lecture 2, PDF 32, 42, 57, 74, 107, 121쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf) | L2 원리 설명, 필수 |
 
@@ -195,7 +195,7 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Tool Use & Function Calling](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-tool-use), [Model Context Protocol Integration](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-mcp), [Agent Memory](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-memory), [Retrieval-Augmented Generation](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-rag), [Agent Harness](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-harness), [Prompt & Context Engineering](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Planning & Reasoning](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-planning), [Coding Agent Engineering](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#tech-coding-agents) | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) | L2 원리 설명, 필수 |
+| [Tool Use & Function Calling](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-tool-use), [Model Context Protocol Integration](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-mcp), [Agent Memory](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-memory), [Retrieval-Augmented Generation](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-rag), [Agent Harness](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-harness), [Prompt & Context Engineering](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Planning & Reasoning](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-planning), [Coding Agent Engineering](../../tracks/T4-applications-agents/T4.7-coding-computer-use-agents.md#tech-coding-agents) | [Fall 2026 Lecture 6, PDF 16, 55, 69, 88, 89, 100, 115, 133쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf) | L2 원리 설명, 필수 |
 | [Structured Output](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-structured-output) | [Fall 2026 Lecture 2, PDF 32, 42, 57, 74, 107, 121쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf) | L2 원리 설명, 필수 |
 
 **[T5 Evaluation & Trust](../../tracks/T5-evaluation-trust.md)**
@@ -223,7 +223,7 @@
 - [Attention, Transformer와 모델 구조](../../tracks/T2-models-training/T2.1-model-architectures.md#content-transformer)
 - [사전훈련과 최적화 실험](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#content-pretraining)
 - [미세조정, SFT와 PEFT](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-finetuning)
-- [선호 데이터와 모델 정렬](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-preference-alignment)
+- [선호 데이터와 모델 정렬](../../tracks/T2-models-training/T2.5-alignment-reasoning.md#content-preference-alignment)
 - [지식 증류와 학생 모델 평가](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-distillation)
 - [GPU 계산, 커널과 성능 측정](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels)
 - [분산 훈련과 체크포인트](../../tracks/T3-systems-inference/T3.1-compute-training-systems.md#content-distributed-training)
@@ -233,9 +233,9 @@
 - [검색 근거와 RAG 응답](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)
 - [Tool Use와 MCP 연동](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-tools-mcp)
 - [Agent Harness와 사람의 승인](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-harness)
-- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-memory)
+- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#content-memory)
 - [Planning과 장기 과업](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-planning)
-- [Coding Agent 구현과 자기 개선](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-self-improving)
+- [Coding Agent 구현과 자기 개선](../../tracks/T4-applications-agents/T4.8-agent-optimization.md#content-self-improving)
 - [모델 평가, LLM Judge와 사람의 판정](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-judging)
 - [에이전트 평가와 실패 분석](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-agent-evaluation)
 
@@ -265,8 +265,8 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Diffusion & Score-Based Models](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-diffusion) | [Lecture 1: DDPM derivation, PDF 78, 82, 111쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf) | L2 원리 설명, 필수 |
-| [Flow Matching](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-flow-matching) | [Lecture 3: Flow matching, PDF 19, 20, 32, 44쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf) | L2 원리 설명, 필수 |
+| [Diffusion & Score-Based Models](../../tracks/T2-models-training/T2.6-generative-modeling.md#tech-diffusion) | [Lecture 1: DDPM derivation, PDF 78, 82, 111쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf) | L2 원리 설명, 필수 |
+| [Flow Matching](../../tracks/T2-models-training/T2.6-generative-modeling.md#tech-flow-matching) | [Lecture 3: Flow matching, PDF 19, 20, 32, 44쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf) | L2 원리 설명, 필수 |
 | [Vision Models](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-vision-models), [Multimodal Models](../../tracks/T2-models-training/T2.4-modality-specific-models.md#tech-multimodal-models) | [Spring 2026 Lecture 4, PDF 55, 66, 72, 79, 104, 116쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf)<br>[Spring 2026 Lecture 5, PDF 25, 43, 51, 80, 85, 115쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture5.pdf) | L2 원리 설명, 필수 |
 | [Fine-Tuning & Model Adaptation](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-finetuning), [Supervised Fine-Tuning](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-sft), [LoRA](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-lora), [Knowledge Distillation](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#tech-distillation), [Training Optimization](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#tech-training-optimization) | [Spring 2026 Lecture 6, PDF 14, 40, 49, 58, 63, 72, 80, 89, 113쪽](https://cme296.stanford.edu/slides/spring26-cme296-lecture6.pdf) | L2 원리 설명, 필수 |
 
@@ -281,7 +281,7 @@
 - [사전훈련과 최적화 실험](../../tracks/T2-models-training/T2.2-pretraining-optimization.md#content-pretraining)
 - [미세조정, SFT와 PEFT](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-finetuning)
 - [지식 증류와 학생 모델 평가](../../tracks/T2-models-training/T2.3-adaptation-alignment.md#content-distillation)
-- [Diffusion과 Flow Matching](../../tracks/T2-models-training/T2.4-modality-specific-models.md#content-diffusion-flow)
+- [Diffusion과 Flow Matching](../../tracks/T2-models-training/T2.6-generative-modeling.md#content-diffusion-flow)
 - [Vision과 멀티모달 모델](../../tracks/T2-models-training/T2.4-modality-specific-models.md#content-vision-multimodal)
 - [모델 평가, LLM Judge와 사람의 판정](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-judging)
 
@@ -311,7 +311,7 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Quantization](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#tech-quantization), [GPU Kernels](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#tech-gpu-kernels), [AI Compilers](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#tech-ai-compilers) | [Lectures 3–15](https://cs349e.github.io/) | L1 소개, 필수 |
+| [Quantization](../../tracks/T3-systems-inference/T3.5-quantization-model-compression.md#tech-quantization), [GPU Kernels](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#tech-gpu-kernels), [AI Compilers](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#tech-ai-compilers) | [Lectures 3–15](https://cs349e.github.io/) | L1 소개, 필수 |
 | [Distributed Inference](../../tracks/T3-systems-inference/T3.2-serving-decoding.md#tech-distributed-inference), [Prefill, Decode & Disaggregation](../../tracks/T3-systems-inference/T3.2-serving-decoding.md#tech-prefill-decode), [Speculative Decoding](../../tracks/T3-systems-inference/T3.2-serving-decoding.md#tech-speculative-decoding), [KV Cache Management](../../tracks/T3-systems-inference/T3.2-serving-decoding.md#tech-kv-cache), [Model Serving](../../tracks/T3-systems-inference/T3.2-serving-decoding.md#tech-model-serving) | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Prefill / Generation / Sharding KV cache / Inference engine / Appendix D](https://jax-ml.github.io/scaling-book/inference/)<br>[Sharded matmul cases / tensor-parallel worked problems](https://jax-ml.github.io/scaling-book/sharding/) | L2 원리 설명, 필수 |
 | [GPU & Parallel Computing](../../tracks/T3-systems-inference/T3.1-compute-training-systems.md#tech-gpu-computing) | [Lectures 3–15](https://cs349e.github.io/) (이 자료는 L1 소개)<br>[Arithmetic intensity / matmul worked problems](https://jax-ml.github.io/scaling-book/roofline/) | L2 원리 설명, 필수 |
 
@@ -320,7 +320,7 @@
 - [GPU 계산, 커널과 성능 측정](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#content-gpu-kernels)
 - [모델 서빙, Prefill/Decode와 KV Cache](../../tracks/T3-systems-inference/T3.2-serving-decoding.md#content-serving-cache)
 - [Speculative Decoding의 후보와 검증](../../tracks/T3-systems-inference/T3.2-serving-decoding.md#content-speculative-decoding)
-- [양자화와 컴파일러](../../tracks/T3-systems-inference/T3.3-kernels-compression.md#content-quantization-compilers)
+- [양자화와 컴파일러](../../tracks/T3-systems-inference/T3.5-quantization-model-compression.md#content-quantization-compilers)
 
 <a id="offering-stanford-cs329z-2026-autumn"></a>
 
@@ -349,10 +349,12 @@
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
 | [Retrieval-Augmented Generation](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-rag) | [HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
-| [Tool Use & Function Calling](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-tool-use), [Agent Harness](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-harness), [Structured Output](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-structured-output), [Agent State](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-state) | [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
-| [Agent Memory](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-memory), [Prompt & Context Engineering](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context) | [HW1 problems 11–12, PDF 19, 20쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
+| [Tool Use & Function Calling](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-tool-use), [Agent Harness](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-harness), [Structured Output](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-structured-output), [Agent State](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-state) | [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
+| [Agent Memory](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-memory), [Prompt & Context Engineering](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context) | [HW1 problems 11–12, PDF 19, 20쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
 | [Human-in-the-Loop Systems](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop) | [HW1 problems 13–14, PDF 20, 21, 22쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
-| [Model Context Protocol Integration](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-mcp), [Multi-Agent Systems](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-multi-agent), [Agent Optimization](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#tech-agent-optimization) | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) | L1 소개, 필수 |
+| [Model Context Protocol Integration](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-mcp) | [Schedule, 2026-10-05 through 2026-10-21](https://cs329z.stanford.edu/) | L1 소개, 필수 |
+| [Multi-Agent Systems](../../tracks/T4-applications-agents/T4.6-multi-agent-systems.md#tech-multi-agent) | [CS329Z 8강 16~24쪽, 조정 구조와 비용 비교](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=16) | L2 원리 설명, 강의 슬라이드 |
+| [Agent Optimization](../../tracks/T4-applications-agents/T4.8-agent-optimization.md#tech-agent-optimization) | [CS329Z 9강 65~104쪽, 지시문 최적화와 가중치 훈련](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=65) | L2 원리 설명, 강의 슬라이드 |
 | [Agentic RAG](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-agentic-rag) | [HW1 problems 5–7, PDF 11, 12, 13, 14쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)<br>[HW1 problems 3–4, PDF 8, 9, 10쪽](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf) | L3 구현 요구, 필수 |
 
 **[T5 Evaluation & Trust](../../tracks/T5-evaluation-trust.md)**
@@ -376,8 +378,8 @@
 - [검색 근거와 RAG 응답](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)
 - [Tool Use와 MCP 연동](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-tools-mcp)
 - [Agent Harness와 사람의 승인](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-harness)
-- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-memory)
-- [Multi-agent와 Agent Optimization](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-agent-frontiers)
+- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#content-memory)
+- [단일 실행과 협업 실행 비교](../../tracks/T4-applications-agents/T4.6-multi-agent-systems.md#content-agent-frontiers)
 - [모델 평가, LLM Judge와 사람의 판정](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-judging)
 - [에이전트 평가와 실패 분석](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-agent-evaluation)
 - [보안 평가, Prompt Injection과 개인정보](../../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#content-security)
@@ -411,22 +413,22 @@
 | [Knowledge Applications](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-knowledge-apps), [Tool Use & Function Calling](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-tool-use) | [Lecture 6: Graphs and Tables, PDF 2, 3, 4, 5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) | L2 원리 설명, 필수 |
 | [Long-Horizon Agents](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#tech-long-horizon) | [Lecture 10: SLIDERS, PDF 1, 2, 4, 40, 45, 47, 48쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-sliders.pdf) | L2 원리 설명, 필수 |
 | [Retrieval-Augmented Generation](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#tech-rag) | [Lecture 5: WikiChat, PDF 4, 20, 21, 33쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf) | L2 원리 설명, 필수 |
-| [Agent State](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-state), [Structured Output](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-structured-output) | [Lecture 9: Task-Oriented Agents, PDF 4, 23, 40쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf) | L2 원리 설명, 필수 |
-| [Agent Memory](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-memory) | [11월 16일 Agent Context Management, PDF 50~54쪽과 62~66쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-context.pdf#page=50) | L2 원리 설명 (강의 슬라이드) |
+| [Agent State](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-state), [Structured Output](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-structured-output) | [Lecture 9: Task-Oriented Agents, PDF 4, 23, 40쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-newWorksheet.pdf) | L2 원리 설명, 필수 |
+| [Agent Memory](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-memory) | [11월 16일 Agent Context Management, PDF 50~54쪽과 62~66쪽](https://web.stanford.edu/class/cs224v/lectures_2026/I-context.pdf#page=50) | L2 원리 설명 (강의 슬라이드) |
 
 **[T1 Data & Knowledge](../../tracks/T1-data-knowledge.md)**
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Knowledge Graphs](../../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#tech-knowledge-graphs) | [Lecture 6: Graphs and Tables, PDF 2, 3, 4, 5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) | L2 원리 설명, 필수 |
+| [Knowledge Graphs](../../tracks/T1-data-knowledge/T1.4-knowledge-representation-querying.md#tech-knowledge-graphs) | [Lecture 6: Graphs and Tables, PDF 2, 3, 4, 5쪽](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf) | L2 원리 설명, 필수 |
 
 ### 설명과 실습으로 이어가기
 
-- [구조 지식과 지식 그래프](../../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#content-knowledge-graphs)
+- [구조 지식과 지식 그래프](../../tracks/T1-data-knowledge/T1.4-knowledge-representation-querying.md#content-knowledge-graphs)
 - [모델 API, 문맥과 구조화 출력](../../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#content-api-context)
 - [검색 근거와 RAG 응답](../../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)
 - [Tool Use와 MCP 연동](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-tools-mcp)
-- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-memory)
+- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#content-memory)
 - [Planning과 장기 과업](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-planning)
 
 <a id="offering-stanford-cs329a-2025-autumn"></a>
@@ -455,10 +457,10 @@
 
 | 공부할 내용 | 강의자료와 읽을 부분 | 원 강의의 수준과 참여 |
 | --- | --- | --- |
-| [Self-Improving Agents](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#tech-self-improving-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) | L2 원리 설명, 필수 |
+| [Self-Improving Agents](../../tracks/T4-applications-agents/T4.8-agent-optimization.md#tech-self-improving-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[AI Scientist workflow; 2025-10-13 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2408.06292v1) | L2 원리 설명, 필수 |
 | [Planning & Reasoning](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-planning) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[LATS method and Algorithm 1; 2025-10-06 reading, PDF 2, 4, 15쪽](https://arxiv.org/pdf/2310.04406) | L2 원리 설명, 필수 |
-| [Coding Agent Engineering](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#tech-coding-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) | L1 소개, 필수 |
-| [Agent Memory](../../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-agent-memory) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) | L2 원리 설명, 필수 |
+| [Coding Agent Engineering](../../tracks/T4-applications-agents/T4.7-coding-computer-use-agents.md#tech-coding-agents) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) | L1 소개, 필수 |
+| [Agent Memory](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-memory) | [Schedule / Homework Assignments / Research Projects](https://cs329a.stanford.edu/) (이 자료는 L1 소개)<br>[MemGPT architecture; 2025-11-07 reading, PDF 1, 2, 3, 4쪽](https://arxiv.org/pdf/2310.08560) | L2 원리 설명, 필수 |
 
 **[T5 Evaluation & Trust](../../tracks/T5-evaluation-trust.md)**
 
@@ -468,9 +470,9 @@
 
 ### 설명과 실습으로 이어가기
 
-- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.3-agent-systems.md#content-memory)
+- [에이전트 상태와 장기 메모리](../../tracks/T4-applications-agents/T4.5-agent-state-memory.md#content-memory)
 - [Planning과 장기 과업](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-planning)
-- [Coding Agent 구현과 자기 개선](../../tracks/T4-applications-agents/T4.4-advanced-self-improving-agents.md#content-self-improving)
+- [Coding Agent 구현과 자기 개선](../../tracks/T4-applications-agents/T4.8-agent-optimization.md#content-self-improving)
 - [에이전트 평가와 실패 분석](../../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#content-agent-evaluation)
 
 <a id="offering-stanford-cs321m-2026-spring"></a>
@@ -681,8 +683,9 @@ AI 도구로 소프트웨어를 만들고 버그 보고서와 검증 결과를 �
 | [Agent-Assisted Coding](../../foundations/F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) | [Steps 2–3](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/) | L3 구현 요구, 필수 |
 | [Requirements Engineering](../../foundations/F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements) | [Steps 2–3](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a2/)<br>[A4 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/)<br>[A5 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/) | L3 구현 요구, 필수 |
 | [Testing & Verification](../../foundations/F2-software-engineering/F2.6-testing-verification.md#tech-software-testing) | [Steps 3–7](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a3/) | L3 구현 요구, 필수 |
-| [Release & Delivery Operations](../../foundations/F2-software-engineering/F2.8-devops-ci-cd-delivery.md#tech-delivery-operations), [Static Analysis & Secure Coding](../../foundations/F2-software-engineering/F2.7-code-review-quality-engineering.md#tech-static-analysis) | [A8 Steps 2–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)<br>[A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) | L3 구현 요구, 필수 |
-| [State, Storage & Transactions](../../foundations/F2-software-engineering/F2.2-software-architecture-design.md#tech-state-storage) | [A9 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/) | L3 구현 요구, 필수 |
+| [웹 배포와 환경별 설정](../../foundations/F2-software-engineering/F2.8-devops-ci-cd-delivery.md#tech-delivery-operations) | [A8 Steps 2~6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/) | L3 구현 요구, 필수 |
+| [비밀값 검사](../../foundations/F2-software-engineering/F2.7-code-review-quality-engineering.md#tech-static-analysis) | [A9 Step 3, Gitleaks 훅 설치와 가상 자격 증명으로 검사](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/#step-three-set-up-gitleaks) | L3 구현 요구, 필수 |
+| [영속 저장소를 쓰는 웹 기능](../../foundations/F2-software-engineering/F2.2-software-architecture-design.md#tech-state-storage) | [A9 Steps 4~6, Neon 연결과 데이터베이스를 쓰는 기능](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/#step-four-sign-up-for-neon) | L3 구현 요구, 필수 |
 | [Authentication & OAuth Integration](../../foundations/F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity) | [A10 Steps 3–6](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a10/) | L2 원리 설명, 필수 |
 
 **[T6 AI Product & Transformation](../../tracks/T6-product-transformation.md)**
