@@ -63,7 +63,7 @@
 - <a id="s32-5"></a>**[32.5 반복 실행과 회귀 평가](08-evaluation/32-5-repeatability.md)**<br>
   한 번이라도 성공하는 비율(`pass@k`)과 매번 성공하는 비율(`pass^k`)을 구분합니다. 담당자가 비어 있는데도 이관을 완료했다고 답한 사례로 [회귀 검사](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-continuous-evaluation)를 설계합니다.
 
-**Stanford 과제**　[CS329Z 2026년 가을 HW2](../resources/courses/CS329Z-2026-autumn.md#hw2)에서는 평가 과제와 채점기를 만듭니다. 아래 계산은 이 책의 연습 문제입니다.
+**Stanford 과제**　[CS329Z 2026년 가을 HW2](../resources/courses/CS329Z-2026-autumn.md#hw2)에서는 평가 과제와 채점기를 만듭니다. 아래 계산은 로드맵에서 별도로 만든 연습 문제입니다.
 
 <a id="q32"></a>
 

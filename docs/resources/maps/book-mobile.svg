@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="393" viewBox="0 0 360 393" role="img" aria-labelledby="title desc">
-  <title id="title">AI Engineering 교과서의 두 학습 경로</title>
-  <desc id="desc">1부의 문제 정의, 2~4부의 모델 훈련과 5~7부의 서비스 개발, 8부의 평가와 제품 검증</desc>
+  <title id="title">AI Engineering Roadmap 학습 흐름</title>
+  <desc id="desc">문제 정의와 판단에서 시작해 모델 개발과 서비스 개발로 나뉜다. 두 분야 모두 평가와 개선으로 이어진다.</desc>
   <style>
     text {font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;fill:#142b44;font-weight:650;font-size:15px;letter-spacing:-.4px;text-anchor:middle}
     .base {fill:white;font-size:16px}
@@ -11,9 +11,9 @@
   <path d="M180 49v15H87v256h186V64h-93m0 256v24" stroke="#92a6bd" stroke-width="1.5" fill="none"/>
   <path d="M175 337l5 5 5-5" stroke="#607995" stroke-width="1.5" fill="none"/>
   <rect width="360" height="49" rx="9" fill="#162f4d"/>
-  <text x="180" y="30" class="base">1부　AI로 풀 문제와 판단</text>
+  <text x="180" y="30" class="base">01~04　문제 정의와 판단</text>
   <rect y="51" width="153" height="25" fill="#fff"/><rect x="207" y="51" width="153" height="25" fill="#fff"/>
-  <text x="87" y="69" class="a">모델 훈련</text>
+  <text x="87" y="69" class="a">모델 개발</text>
   <text x="273" y="69" class="b">서비스 개발</text>
   <g fill="#f0f5ff" stroke="#cbdaf6">
     <rect x="1" y="85" width="172" height="62" rx="8"/><rect x="1" y="163" width="172" height="62" rx="8"/><rect x="1" y="241" width="172" height="62" rx="8"/>
@@ -21,12 +21,12 @@
   <g fill="#edf9f6" stroke="#b9e1d7">
     <rect x="187" y="85" width="172" height="62" rx="8"/><rect x="187" y="163" width="172" height="62" rx="8"/><rect x="187" y="241" width="172" height="62" rx="8"/>
   </g>
-  <text x="87" y="109" class="a">2부　5~8장</text><text x="87" y="131">모델이 배우는 원리</text>
-  <text x="87" y="187" class="a">3부　9~13장</text><text x="87" y="209">모델 설계와 훈련</text>
-  <text x="87" y="265" class="a">4부　14~17장</text><text x="87" y="287">AI 시스템과 추론</text>
-  <text x="273" y="109" class="b">5부　18~22장</text><text x="273" y="131">소프트웨어와 데이터</text>
-  <text x="273" y="187" class="b">6부　23~26장</text><text x="273" y="209">검색과 근거 기반 응답</text>
-  <text x="273" y="265" class="b">7부　27~30장</text><text x="273" y="287">에이전트 설계와 실행</text>
+  <text x="87" y="109" class="a">05~08</text><text x="87" y="131">모델이 배우는 원리</text>
+  <text x="87" y="187" class="a">09~13</text><text x="87" y="209">모델 설계와 훈련</text>
+  <text x="87" y="265" class="a">14~17</text><text x="87" y="287">AI 시스템과 추론</text>
+  <text x="273" y="109" class="b">18~22</text><text x="273" y="131">소프트웨어와 데이터</text>
+  <text x="273" y="187" class="b">23~26</text><text x="273" y="209">검색과 근거 기반 응답</text>
+  <text x="273" y="265" class="b">27~30</text><text x="273" y="287">에이전트 설계와 실행</text>
   <rect y="344" width="360" height="49" rx="9" fill="#162f4d"/>
-  <text x="180" y="374" class="base">8부　평가와 제품 검증</text>
+  <text x="180" y="374" class="base">31~36　평가와 개선</text>
 </svg>
