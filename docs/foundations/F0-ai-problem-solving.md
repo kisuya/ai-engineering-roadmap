@@ -18,9 +18,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-literacy-mechanism"></a>**[1.1 예측과 문장 생성](../book/01-problems/01-1-prediction-generation.md)**<br>참석 인원과 다음 토큰을 예측하는 과정을 비교한다. 초대장에 쓸 입장 규칙은 주최 측에 확인한다. | [예상 인원과 입장 안내](../book/01-problems/01-1-prediction-generation.md#연습-문제) | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning) |
-| <a id="uc-literacy-limits"></a>**[1.2 오류와 불확실성](../book/01-problems/01-2-errors-uncertainty.md)**<br>추천문을 주장별로 나누고, 견적서와 모순되는 말과 자료만으로는 알 수 없는 말을 구별한다. | [토론 시간에 따른 종료 시각 판단](../book/01-problems/01-2-errors-uncertainty.md#연습-문제) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
-| <a id="uc-literacy-choice"></a>**[1.3 작업 위임](../book/01-problems/01-3-task-delegation.md)**<br>검토와 수정에 드는 시간, 잘못 신청했을 때 드는 비용을 고려해 AI에 맡길 일을 정한다. | [작업 방식별 소요 시간과 예약 승인자](../book/01-problems/01-3-task-delegation.md#연습-문제) | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
+| <a id="uc-literacy-mechanism"></a>**[1.1 예측과 문장 생성](../book/01-prediction-generation.md#s1-1)**<br>참석 인원과 다음 토큰을 예측하는 과정을 비교한다. 초대장에 쓸 입장 규칙은 주최 측에 확인한다. | [예상 인원과 입장 안내](../book/01-prediction-generation.md#ex1-1) | [LLM Fundamentals](F1-ai-computational/F1.3-machine-learning-neural-foundations.md#tech-llm-fundamentals), [Machine Learning Fundamentals](F1-ai-computational/F1.5-statistical-learning.md#tech-machine-learning) |
+| <a id="uc-literacy-limits"></a>**[1.2 오류와 불확실성](../book/01-prediction-generation.md#s1-2)**<br>추천문을 주장별로 나누고, 견적서와 모순되는 말과 자료만으로는 알 수 없는 말을 구별한다. | [토론 시간에 따른 종료 시각 판단](../book/01-prediction-generation.md#ex1-2) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
+| <a id="uc-literacy-choice"></a>**[1.3 작업 위임](../book/01-prediction-generation.md#s1-3)**<br>검토와 수정에 드는 시간, 잘못 신청했을 때 드는 비용을 고려해 AI에 맡길 일을 정한다. | [작업 방식별 소요 시간과 예약 승인자](../book/01-prediction-generation.md#ex1-3) | [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
 
 
 <a id="area-f0-2"></a>
@@ -31,9 +31,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-problem-need"></a>**[2.1 문제와 증상](../book/01-problems/02-1-problem-symptoms.md)**<br>눈에 보이는 행동과 그 원인에 대한 추측을 구별하고, 사용자가 어디서 막혔는지 한 문장으로 쓴다. | [대여자가 겪은 문제 한 문장](../book/01-problems/02-1-problem-symptoms.md#연습-문제) | [Problem Definition](../tracks/T6-product-transformation/T6.1-opportunity-discovery.md#tech-problem-definition), [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements) |
-| <a id="uc-problem-constraints"></a>**[2.3 제약과 가정](../book/01-problems/02-3-constraints-assumptions.md)**<br>반드시 지킬 조건을 적고, 아직 확인하지 못한 가정을 질문으로 바꾼다. | [주문 조건과 판매자에게 물어볼 질문](../book/01-problems/02-3-constraints-assumptions.md#연습-문제) | [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements), [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec) |
-| <a id="uc-problem-success"></a>**[2.5 성공 기준](../book/01-problems/02-5-success-criteria.md)**<br>성공에 필요한 조건을 정하고 한 가지씩 바꿔 실패 사례를 만든다. | [재고와 배송일에 따른 성공 사례와 실패 사례](../book/01-problems/02-5-success-criteria.md#연습-문제) | [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec), [Product Evaluation](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-product-evaluation) |
+| <a id="uc-problem-need"></a>**[2.1 문제와 증상](../book/02-problem-definition.md#s2-1)**<br>눈에 보이는 행동과 그 원인에 대한 추측을 구별하고, 사용자가 어디서 막혔는지 한 문장으로 쓴다. | [대여자가 겪은 문제 한 문장](../book/02-problem-definition.md#ex2-1) | [Problem Definition](../tracks/T6-product-transformation/T6.1-opportunity-discovery.md#tech-problem-definition), [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements) |
+| <a id="uc-problem-constraints"></a>**[2.3 제약과 가정](../book/02-problem-definition.md#s2-3)**<br>반드시 지킬 조건을 적고, 아직 확인하지 못한 가정을 질문으로 바꾼다. | [주문 조건과 판매자에게 물어볼 질문](../book/02-problem-definition.md#ex2-3) | [Requirements Engineering](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-requirements), [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec) |
+| <a id="uc-problem-success"></a>**[2.5 성공 기준](../book/02-problem-definition.md#s2-5)**<br>성공에 필요한 조건을 정하고 한 가지씩 바꿔 실패 사례를 만든다. | [재고와 배송일에 따른 성공 사례와 실패 사례](../book/02-problem-definition.md#ex2-5) | [Executable Specifications](F2-software-engineering/F2.3-requirements-engineering-specification.md#tech-executable-spec), [Product Evaluation](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-product-evaluation) |
 
 
 <a id="area-f0-3"></a>
@@ -44,9 +44,9 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-collab-context"></a>**[1.4 지시문 설계](../book/01-problems/01-4-prompt-design.md)**<br>AI에 어떤 자료로 무슨 일을 할지 요청하고, 자료에 없는 값을 어떻게 표시할지 정한다. | [견적 비교표를 요청하는 지시문](../book/01-problems/01-4-prompt-design.md#연습-문제) | [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) |
-| <a id="uc-collab-compare"></a>**[1.5 대안 비교](../book/01-problems/01-5-comparing-options.md)**<br>필수 조건을 충족한 후보끼리 가격을 비교한다. 새 견적이 오면 추천을 바꿀지 판단한다. | [답장별 추천과 그 근거](../book/01-problems/01-5-comparing-options.md#연습-문제) | [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis), [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
-| <a id="uc-collab-delegate"></a>**위임과 중단 경계**<br>AI에 맡길 작업과 직접 수행할 검사를 구분하고 중단 또는 사람에게 넘길 조건을 정한다. | 위임 범위와 중단 조건 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
+| <a id="uc-collab-context"></a>**[1.4 지시문 설계](../book/01-prediction-generation.md#s1-4)**<br>AI에 어떤 자료로 무슨 일을 할지 요청하고, 자료에 없는 값을 어떻게 표시할지 정한다. | [견적 비교표를 요청하는 지시문](../book/01-prediction-generation.md#ex1-4) | [Prompt & Context Engineering](../tracks/T4-applications-agents/T4.1-ai-application-engineering.md#tech-prompt-context), [Agent-Assisted Coding](F2-software-engineering/F2.5-agent-assisted-coding.md#tech-coding-agent-use) |
+| <a id="uc-collab-compare"></a>**[1.5 대안 비교](../book/01-prediction-generation.md#s1-5)**<br>필수 조건을 충족한 후보끼리 가격을 비교한다. 새 견적이 오면 추천을 바꿀지 판단한다. | [답장별 추천과 그 근거](../book/01-prediction-generation.md#ex1-5) | [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis), [Human-AI Interaction](../tracks/T6-product-transformation/T6.2-ai-product-development.md#tech-human-ai-interaction) |
+| <a id="uc-collab-delegate"></a>**[4.3 승인 시점](../book/04-human-oversight.md#s4-3)**<br>실행할 조건과 승인받은 조건을 대조하고 재승인이 필요한 시점을 정한다. | [변경된 총액과 승인 요청](../book/04-human-oversight.md#ex4-3) | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
 
 
 <a id="area-f0-4"></a>
@@ -57,10 +57,10 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-verify-claims"></a>**[3.1 주장 분해](../book/01-problems/03-1-claim-decomposition.md)**<br>제안에 담긴 기록, 계산, 추론을 따로 확인한다. | [물품 12개의 가격과 재고 검토 결과](../book/01-problems/03-1-claim-decomposition.md#연습-문제) | [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing), [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis) |
-| <a id="uc-verify-evidence"></a>**[3.2 원문 대조](../book/01-problems/03-2-source-checking.md)**<br>주장마다 근거가 되는 구절을 찾아 문서로 확인할 수 있는 범위를 정한다. | [이용료 계산과 업체에 확인할 질문](../book/01-problems/03-2-source-checking.md#연습-문제) | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [Measurement Validity](../tracks/T5-evaluation-trust/T5.1-measurement-science.md#tech-measurement-validity) |
-| <a id="weigh-evidence"></a>**[3.3 출처 충돌](../book/01-problems/03-3-conflicting-sources.md)**<br>숫자가 다른 자료의 적용 대상과 시점을 대조한다. | [두 공간의 정원과 행사 가능 여부](../book/01-problems/03-3-conflicting-sources.md#연습-문제) | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [근거가 충돌할 때의 판단](#근거가-충돌할-때의-판단) |
-| <a id="uc-verify-decision"></a>**[3.4 채택과 보류](../book/01-problems/03-4-accept-or-defer.md)**<br>확인한 근거로 제안을 채택하거나 고치고, 결정을 보류할 때는 재검토할 조건을 정한다. | [구매 판단과 다시 검토할 조건](../book/01-problems/03-4-accept-or-defer.md#연습-문제) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Continuous Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-continuous-evaluation) |
+| <a id="uc-verify-claims"></a>**[3.1 주장 분해](../book/03-evidence-verification.md#s3-1)**<br>제안에 담긴 기록, 계산, 추론을 따로 확인한다. | [물품 12개의 가격과 재고 검토 결과](../book/03-evidence-verification.md#ex3-1) | [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing), [Error Analysis](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-error-analysis) |
+| <a id="uc-verify-evidence"></a>**[3.2 원문 대조](../book/03-evidence-verification.md#s3-2)**<br>주장마다 근거가 되는 구절을 찾아 문서로 확인할 수 있는 범위를 정한다. | [이용료 계산과 업체에 확인할 질문](../book/03-evidence-verification.md#ex3-2) | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [Measurement Validity](../tracks/T5-evaluation-trust/T5.1-measurement-science.md#tech-measurement-validity) |
+| <a id="weigh-evidence"></a>**[3.3 출처 충돌](../book/03-evidence-verification.md#s3-3)**<br>숫자가 다른 자료의 적용 대상과 시점을 대조한다. | [두 공간의 정원과 행사 가능 여부](../book/03-evidence-verification.md#ex3-3) | [Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage), [근거가 충돌할 때의 판단](#근거가-충돌할-때의-판단) |
+| <a id="uc-verify-decision"></a>**[3.4 채택과 보류](../book/03-evidence-verification.md#s3-4)**<br>확인한 근거로 제안을 채택하거나 고치고, 결정을 보류할 때는 재검토할 조건을 정한다. | [구매 판단과 다시 검토할 조건](../book/03-evidence-verification.md#ex3-4) | [Model Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-model-evaluation), [Continuous Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-continuous-evaluation) |
 
 #### 근거가 충돌할 때의 판단
 
@@ -74,16 +74,16 @@ AI의 작동과 한계를 이해하고 활용의 적절성을 판단한다.
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-system-flow"></a>**구성요소와 정보 흐름**<br>문제를 입력, 처리, 출력으로 나누고 구성요소 사이의 의존관계를 표현한다. | 정보 흐름도 | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow Orchestration](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-workflow-orchestration) |
-| <a id="uc-system-failure"></a>**예외와 실패 조건**<br>누락된 입력, 잘못된 출력과 외부 서비스 실패에 대한 대응을 제안한다. | 예외 사례와 대응표 | [Agent State](../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-state), [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing) |
-| <a id="uc-system-boundary"></a>**해결책 경계와 개선**<br>해결책이 책임질 범위와 다른 사람 또는 시스템에 맡길 부분을 구분해 수정한다. | 책임 경계와 개선안 | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
+| <a id="uc-system-flow"></a>**[4.1 정보 흐름](../book/04-human-oversight.md#s4-1)**<br>요청 번호와 예약 번호가 각각 언제 생기는지 추적한다. | [승인과 예약의 정보 흐름도](../book/04-human-oversight.md#ex4-1) | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow Orchestration](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-workflow-orchestration) |
+| <a id="uc-system-failure"></a>**[4.2 실패 조건](../book/04-human-oversight.md#s4-2)**<br>입력 누락과 조회 결과, 응답이 오지 않은 상태를 구분한다. | [재고 조회와 주문 화면의 안내 문구](../book/04-human-oversight.md#ex4-2) | [Agent State](../tracks/T4-applications-agents/T4.5-agent-state-memory.md#tech-agent-state), [Testing & Verification](F2-software-engineering/F2.6-testing-verification.md#tech-software-testing) |
+| <a id="uc-system-boundary"></a>**[4.4 예외 처리](../book/04-human-oversight.md#s4-4)**<br>도우미가 처리를 멈춘 이유를 밝히고, 조건을 바꿀 권한이 있는 담당자에게 결정을 요청한다. | [부족 수량과 구매 담당자에게 할 질문](../book/04-human-oversight.md#ex4-4) | [Software Architecture & Design](F2-software-engineering/F2.2-software-architecture-design.md#tech-architecture), [Workflow & Business Process Redesign](../tracks/T6-product-transformation/T6.3-transformation-economics.md#tech-workflow-redesign) |
 
 
 <a id="feedback-effects"></a>
 
 #### 결정이 다음 데이터에 미치는 영향
 
-문의 자동 분류기가 쉬운 문의만 처리하고 어려운 문의는 상담원에게 보낸다고 하자. 자동 처리 건만 집계하면 성공률이 높아 보여도 전체 이용자의 대기 시간은 늘어날 수 있다. **로드맵 연습**으로 전체 접수 열 건 중 자동 처리 네 건, 상담원 인계 여섯 건을 그려 본다. 어느 집단의 결과를 놓쳤는지 표시하고, 다음 주의 분류 기준을 바꾸기 전에 수집할 값을 정한다.
+[4.8 피드백 편향](../book/04-human-oversight.md#s4-8)에서 출석부에 잡히지 않는 대기자가 다음 예약에 어떤 영향을 미치는지 살펴본다. [예약 문의 100건](../book/04-human-oversight.md#ex4-8)으로 자동 처리 성공률과 전체 해결률을 구하고, 다음 결정에 필요한 인계 기록을 정한다.
 
 <a id="area-f0-6"></a>
 
@@ -93,9 +93,9 @@ AI 사용 여부와 정보 제공 범위를 결정하고 결과의 책임을 맡
 
 | 연습할 일 | 남길 결과물 | 관련 기술 |
 | --- | --- | --- |
-| <a id="uc-responsibility-data"></a>**정보와 권한 경계**<br>공개 자료와 개인정보 또는 비공개 자료를 구분하고 입력 전 삭제, 대체 또는 보류를 결정한다. | 정보 분류와 제공 범위 | [Privacy Engineering](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-privacy), [Authentication & OAuth Integration](F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity) |
-| <a id="uc-responsibility-decide"></a>**사용 공개와 판단 책임**<br>AI가 한 일과 본인이 확인한 일을 밝히고 출처와 저작권, 사용 허용 범위를 확인해 최종 결정의 책임자를 정한다. | AI 사용 내역과 책임 메모 | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
-| <a id="uc-responsibility-impact"></a>**영향과 직접 판단**<br>영향을 받는 사람과 불이익 가능성을 검토하고 AI 없이 직접 판단하거나 전문가에게 넘길 상황을 구분한다. | 영향 검토와 사람에게 넘길 조건 | [AI Safety & Alignment Assurance](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-safety), [Human Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-human-evaluation) |
+| <a id="uc-responsibility-data"></a>**[4.5 개인정보 최소화](../book/04-human-oversight.md#s4-5)**<br>조회와 예약에 필요한 정보만 골라 각 단계에서 받을 사람을 정한다. | [참가자 명단 없이 정원을 비교하는 질문](../book/04-human-oversight.md#ex4-5) | [Privacy Engineering](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-privacy), [Authentication & OAuth Integration](F2-software-engineering/F2.2-software-architecture-design.md#tech-oauth-identity) |
+| <a id="uc-responsibility-decide"></a>**[4.6 AI 사용 공개와 책임](../book/04-human-oversight.md#s4-6)**<br>AI의 기여와 직접 확인한 근거를 구분하고 자료의 사용 범위와 결정권자를 밝힌다. | [판매처 확인 결과와 주문 여부를 담은 메모](../book/04-human-oversight.md#ex4-6) | [Human-in-the-Loop Systems](../tracks/T4-applications-agents/T4.3-agent-systems.md#tech-human-in-loop), [Fairness & Responsible AI](../tracks/T5-evaluation-trust/T5.4-interpretability-fairness.md#tech-fairness) |
+| <a id="uc-responsibility-impact"></a>**[4.7 결정의 영향](../book/04-human-oversight.md#s4-7)**<br>배정 기준에 따라 누가 불이익을 받는지, 기준을 누가 정할지 검토한다. | [수량 부족에 대처할 대안과 지급 기준](../book/04-human-oversight.md#ex4-7) | [AI Safety & Alignment Assurance](../tracks/T5-evaluation-trust/T5.3-safety-security-trust.md#tech-safety), [Human Evaluation](../tracks/T5-evaluation-trust/T5.2-evaluation-engineering.md#tech-human-evaluation) |
 
 
 <a id="depth"></a>
