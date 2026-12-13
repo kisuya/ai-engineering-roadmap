@@ -1,32 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="393" viewBox="0 0 360 393" role="img" aria-labelledby="title desc">
-  <title id="title">AI Engineering Roadmap 학습 흐름</title>
-  <desc id="desc">문제 정의와 판단에서 시작해 모델 개발과 서비스 개발로 나뉜다. 두 분야 모두 평가와 개선으로 이어진다.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="538" viewBox="0 0 360 538" role="img" aria-labelledby="title desc">
+  <title id="title">AI Engineering Roadmap 학습 지도</title>
+  <desc id="desc">공통 기초에서 모델 개발, 소프트웨어 개발, AI 서비스 개발로 갈라집니다. 세 분야는 평가와 개선, 제품과 업무 적용으로 이어집니다.</desc>
   <style>
-    text {font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;fill:#142b44;font-weight:650;font-size:15px;letter-spacing:-.4px;text-anchor:middle}
-    .base {fill:white;font-size:16px}
-    .a {fill:#2451af;font-size:13px}
-    .b {fill:#086858;font-size:13px}
+    text {font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; font-size:15px; font-weight:700; fill:#152f4c; letter-spacing:-.28px}
+    .range {font-size:13px; font-weight:650}
+    .topic {font-size:14px; font-weight:500; fill:#38516d}
+    .blue {fill:#2655ad}
+    .wire {stroke:#839ab3; stroke-width:1.5; fill:none}
   </style>
-  <rect width="360" height="393" rx="10" fill="#ffffff"/>
-  <path d="M180 49v15H87v256h186V64h-93m0 256v24" stroke="#92a6bd" stroke-width="1.5" fill="none"/>
-  <path d="M175 337l5 5 5-5" stroke="#607995" stroke-width="1.5" fill="none"/>
-  <rect width="360" height="49" rx="9" fill="#162f4d"/>
-  <text x="180" y="30" class="base">01~04　문제 정의와 판단</text>
-  <rect y="51" width="153" height="25" fill="#fff"/><rect x="207" y="51" width="153" height="25" fill="#fff"/>
-  <text x="87" y="69" class="a">모델 개발</text>
-  <text x="273" y="69" class="b">서비스 개발</text>
-  <g fill="#f0f5ff" stroke="#cbdaf6">
-    <rect x="1" y="85" width="172" height="62" rx="8"/><rect x="1" y="163" width="172" height="62" rx="8"/><rect x="1" y="241" width="172" height="62" rx="8"/>
+  <rect width="360" height="538" rx="9" fill="white"/>
+  <path class="wire" d="M9 65V323Q9 331 17 331H26 M9 143H26 M9 247H26 M334 143H343Q351 143 351 151V394 M334 247H351 M334 331H351 M180 459V472"/>
+  <rect width="360" height="65" rx="9" fill="#152f4c"/>
+  <text x="13" y="26" class="range" style="fill:#d6e7ff">1~8장</text>
+  <text x="77" y="26" style="fill:#fff">AI Foundations</text>
+  <text x="77" y="49" class="topic" style="fill:#eff6ff">문제 정의, 확률과 모델의 학습 원리</text>
+  <rect x="26" y="81" width="308" height="124" rx="9" fill="#eff5ff" stroke="#c4d7f6"/>
+  <text x="37" y="106" class="range blue">9~13장</text>
+  <text x="98" y="106">AI Models &amp; Training</text>
+  <text x="98" y="128" class="topic">훈련 데이터와 모델 구조</text>
+  <path d="M38 143H322" stroke="#cadbf3"/>
+  <text x="37" y="168" class="range blue">14~17장</text>
+  <text x="98" y="168">AI Systems &amp; Inference</text>
+  <text x="98" y="190" class="topic">분산 훈련과 추론 서버</text>
+  <rect x="26" y="215" width="308" height="65" rx="9" fill="#f7f3fc" stroke="#ded1ef"/>
+  <text x="37" y="241" class="range" style="fill:#724393">18~21장</text>
+  <text x="98" y="241">Agentic Software Engineering</text>
+  <text x="98" y="264" class="topic">작업 명세, 테스트와 코드 리뷰</text>
+  <rect x="26" y="291" width="308" height="80" rx="9" fill="#edf9f6" stroke="#b9e1d7"/>
+  <text x="37" y="316" class="range" style="fill:#096859">22~30장</text>
+  <text x="98" y="316">AI Applications &amp; Agents</text>
+  <text x="98" y="338" class="topic">문서 검색, RAG, 도구 호출과</text>
+  <text x="98" y="357" class="topic">에이전트의 권한과 상태 관리</text>
+  <g fill="#f3f6fa" stroke="#d6e1ec">
+    <rect x="1" y="394" width="358" height="65" rx="9"/>
+    <rect x="1" y="472" width="358" height="65" rx="9"/>
   </g>
-  <g fill="#edf9f6" stroke="#b9e1d7">
-    <rect x="187" y="85" width="172" height="62" rx="8"/><rect x="187" y="163" width="172" height="62" rx="8"/><rect x="187" y="241" width="172" height="62" rx="8"/>
-  </g>
-  <text x="87" y="109" class="a">05~08</text><text x="87" y="131">모델이 배우는 원리</text>
-  <text x="87" y="187" class="a">09~13</text><text x="87" y="209">모델 설계와 훈련</text>
-  <text x="87" y="265" class="a">14~17</text><text x="87" y="287">AI 시스템과 추론</text>
-  <text x="273" y="109" class="b">18~22</text><text x="273" y="131">소프트웨어와 데이터</text>
-  <text x="273" y="187" class="b">23~26</text><text x="273" y="209">검색과 근거 기반 응답</text>
-  <text x="273" y="265" class="b">27~30</text><text x="273" y="287">에이전트 설계와 실행</text>
-  <rect y="344" width="360" height="49" rx="9" fill="#162f4d"/>
-  <text x="180" y="374" class="base">31~36　평가와 개선</text>
+  <text x="13" y="420" class="range">31~34장</text>
+  <text x="77" y="420">AI Evaluation &amp; Improvement</text>
+  <text x="77" y="443" class="topic">성능 측정, 채점 기준 검증과 실패 분석</text>
+  <text x="13" y="498" class="range">35~36장</text>
+  <text x="77" y="498">AI Product &amp; Transformation</text>
+  <text x="77" y="521" class="topic">사용자 경험, 도입 비용과 업무 성과</text>
 </svg>

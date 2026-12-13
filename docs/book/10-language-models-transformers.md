@@ -66,8 +66,10 @@ Unicode 문자열을 UTF-8 바이트로 바꾸고 자주 이웃하는 쌍을 병
 
 임베딩에서 시작해 causal self-attention, RoPE, 피드포워드 층을 거쳐 다음 토큰의 점수를 계산합니다. CS336 A1은 토크나이저와 모델을 직접 구현하고 작은 말뭉치에서 훈련하는 과제입니다.
 
+[Hands-On Large Language Models 3장 공개 노트북](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter03/Chapter%203%20-%20Looking%20Inside%20LLMs.ipynb)에서 이미 훈련된 모델의 내부를 살펴본 뒤 [CS336 A1 26쪽](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=26)으로 넘어가세요. 이번에는 한 위치가 어느 토큰까지 볼 수 있는지 직접 구현합니다.
+
 - [Attention, Transformer와 모델 구조](../tracks/T2-models-training/T2.1-model-architectures.md#content-transformer)
-- [CS336 A1](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
+- [CS336 A1 전체 과제](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)
 
 <a id="ex10-4"></a>
 

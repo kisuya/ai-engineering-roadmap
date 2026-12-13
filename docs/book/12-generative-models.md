@@ -128,6 +128,8 @@
 
 두 점을 연결하는 경로에서 훈련할 속도를 구하고, 학습한 속도장을 적분해 새 표본을 만듭니다.
 
+[Stanford CME296 2026년 봄 강의자료](https://cme296.stanford.edu/syllabus/)에서 1강의 DDPM과 3강의 Flow Matching을 나란히 보세요. 잡음을 섞은 입력과 시각을 주었을 때 12.5절의 모델은 더한 잡음을, 이 절의 모델은 경로 위에서 이동할 속도를 예측합니다.
+
 **더 읽기**　[Flow Matching의 목표 속도와 샘플링](../tracks/T2-models-training/T2.6-generative-modeling.md#flow-objective)
 
 <a id="ex12-7"></a>

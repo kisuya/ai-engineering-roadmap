@@ -52,7 +52,9 @@ A와 B를 수집했고 B만 본문 추출에 실패했습니다. A를 중복 저
 
 ## 22.3 원문 버전에서 가공 결과까지의 계보
 
-수집 시점, 출처, 필터 버전을 기록하고 같은 입력과 규칙으로 데이터셋을 복원할 수 있는지 확인합니다.
+같은 수집 프로그램을 월요일과 목요일에 돌렸습니다. 수요일에 규정이 개정됐다면 두 실행이 만든 검색 색인도 다를 수 있습니다. 어떤 원문을 읽었고 어느 필터를 거쳐 어떤 색인을 만들었는지 연결한 기록이 **데이터 계보**입니다.
+
+[OpenLineage의 객체 모델](https://openlineage.io/docs/spec/object-model/)에서 Job은 작업 정의, Run은 한 번의 실행, Dataset은 입력이나 출력입니다. 프로그램 이름만 남겼을 때 목요일 색인의 출처를 복원할 수 있는지 생각해 보세요.
 
 **더 읽기**　[Data Lineage & Provenance](../tracks/T1-data-knowledge/T1.2-storage-pipelines.md#tech-data-lineage)
 

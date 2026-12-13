@@ -524,6 +524,8 @@ HNSW는 벡터들을 여러 층의 그래프로 연결합니다. 위층에서 �
 
 [CS329Z 2026년 가을 3강 45~46쪽](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=45)에서 순위 지표를, [50쪽](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=50)에서 질문과 문서를 함께 채점하는 재순위화 방식을 비교하세요.
 
+[Hands-On Large Language Models 8장 공개 노트북](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter08/Chapter%208%20-%20Semantic%20Search.ipynb)에서는 Dense Retrieval Example의 마지막 검색 결과와 Reranking Example을 대조하세요. 정답 문서가 아예 후보에 없을 때 재순위화로 해결할 수 있을지 생각해 보세요. 뒤의 생성 예제를 실행하려면 모델이나 API를 별도로 준비해야 합니다.
+
 **더 연습하기**　[장비 반납과 출장 규정 검색 실습](../tracks/T1-data-knowledge/T1.3-retrieval-knowledge.md#lab-retrieval-ranking)
 
 <a id="q24"></a>

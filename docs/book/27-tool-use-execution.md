@@ -4,11 +4,9 @@
 
 “예약 요청이 시간 초과로 끝났습니다. 다시 시도할까요?”
 
-버튼을 한 번 더 누르면 같은 예약이 두 건 생길 수 있습니다. 7부에서는 도우미가 무엇을 관찰했고 어떤 행동을 했는지 기록을 따라갑니다. 작업이 중단되거나 다른 에이전트에게 넘어가도 예약이 한 건만 남아야 합니다.
+서버가 예약을 저장한 뒤 응답만 사라졌을 수도 있습니다. 이때 버튼을 한 번 더 누르면 같은 예약이 두 건 생길 수 있습니다.
 
-[회의실 이용 가능 시간](../tracks/T4-applications-agents/T4.2-knowledge-applications.md#lab-rag-room)을 계산한 다음 [예약 양식과 에이전트](../tracks/T4-applications-agents/T4.3-agent-systems.md#workflow-or-agent)가 각각 어떤 요청에 적합한지 비교합니다. 도구 호출을 구현할 때는 [19장](19-software-design-access-control.md)의 권한 검사와 [23장](23-model-apis.md)의 JSON 검증을 사용합니다.
-
-[23장](23-model-apis.md)에서 검사한 모델의 출력이 이제 도구의 입력이 됩니다. 조회 결과를 읽고 다음 행동을 고르는 과정과 그 행동을 실제로 허용하는 결정을 나눕니다.
+[회의실 이용 가능 시간](../tracks/T4-applications-agents/T4.2-knowledge-applications.md#lab-rag-room)을 계산한 다음 [예약 양식과 에이전트](../tracks/T4-applications-agents/T4.3-agent-systems.md#workflow-or-agent)가 각각 어떤 요청에 적합한지 비교합니다. 모델이 제안한 도구 호출은 [23장의 JSON 검증](23-model-apis.md)을 거칩니다. 형식이 맞더라도 실행하기 전에 [19장의 권한 검사](19-software-design-access-control.md)가 필요합니다.
 
 아래 그림에서 예약을 다시 요청하지 않고도 결과를 확인할 수 있는 단서를 찾아보세요.
 
@@ -101,6 +99,8 @@
 [CS329Z 2026년 가을 4강 49~56쪽](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf#page=49)에서 인터페이스를 비교하고 MCP 명세의 [목록 조회](https://modelcontextprotocol.io/specification/2025-11-25/server/tools#listing-tools)와 [호출](https://modelcontextprotocol.io/specification/2025-11-25/server/tools#calling-tools) 예시에서 메서드와 인자를 찾으세요. [HW1 문제 5](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=11)는 이메일 도구의 오류 처리를 다룹니다.
 
 **더 연습하기**　[예약 도구의 입력 조건](../tracks/T4-applications-agents/T4.3-agent-systems.md#content-tools-mcp)을 읽고 [호출 제안 다섯 건](../tracks/T4-applications-agents/T4.3-agent-systems.md#lab-tool-calls)을 판정해 보세요.
+
+빈방만 물었는데 예약을 시도했다면 도구 선택을, 두 시에 예약해 달라고 했는데 네 시의 슬롯을 넘겼다면 인자를 검사해야 합니다. [Building Applications with AI Agents 4장](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch04.html)에서는 도구의 기능과 입력을 설명하는 방법을 살펴봅니다. [Evals for AI Engineers 8장](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch08.html)에서는 도구 선택, 인자 생성, 실행, 결과 처리를 각각 어떻게 평가하는지 읽어 보세요.
 
 <a id="s27-2"></a>
 

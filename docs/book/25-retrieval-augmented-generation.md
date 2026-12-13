@@ -101,6 +101,8 @@ D2는 이미 세 번째 후보입니다. 모델에는 첫 번째 후보인 D1만
 
 [CS329Z 2026년 가을 3강 16~19쪽](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=16)에서 검색기와 생성기의 역할을, [63쪽](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=63)에서 실패 유형을 읽습니다. [실행 기록 다섯 건](../tracks/T4-applications-agents/T4.2-knowledge-applications.md#lab-rag-traces)으로 판정을 더 연습할 수 있습니다.
 
+[Evals for AI Engineers 7장](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch07.html)에서 검색 품질과 생성 품질을 평가하는 부분을 나란히 읽어 보세요. 위 다섯 건에서 개정판을 찾은 횟수와 인용까지 맞힌 횟수가 다릅니다. 두 수치 중 문서 분할 방식을 바꾼 효과를 더 직접적으로 보여 주는 쪽은 어느 쪽일까요?
+
 **더 연습하기**　[출장비 응답의 근거 추적](../tracks/T4-applications-agents/T4.2-knowledge-applications.md#content-rag)
 
 <a id="s25-2"></a>

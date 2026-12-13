@@ -31,7 +31,9 @@
 
 ## 17.2 가용성 목표와 오류 예산
 
-전체 요청에서 허용할 실패 건수를 구하고, 지연 기준까지 포함하면 운영 판단이 어떻게 바뀌는지 봅니다.
+성공률 목표가 99.9%라면 요청 1만 건 중 10건까지 실패할 수 있습니다. 이 한도가 **오류 예산**입니다. 성공 조건에 ‘2초 안에 응답’을 넣으면 답은 맞았지만 늦은 요청도 예산을 씁니다. 한 요청이 여러 조건을 어겨도 실패한 요청은 한 건입니다.
+
+[Google SRE Workbook의 Implementing SLOs](https://sre.google/workbook/implementing-slos/)에서 Reliability Targets and Error Budgets를 읽고, 성공의 정의가 달라지면 어떤 기록을 다시 세야 할지 확인하세요.
 
 **더 읽기**　[가용성 목표와 오류 예산](../tracks/T3-systems-inference/T3.4-infrastructure-operations.md#error-budget)
 

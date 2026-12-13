@@ -52,7 +52,9 @@
 
 ## 6.3 정규화와 모델 선택
 
-훈련 오차와 검증 오차를 비교해 특성 수와 정규화 강도를 고릅니다.
+특성을 더 넣거나 정규화 강도를 낮추면 훈련 오차는 줄어도 새 주문의 도착 시간을 더 크게 틀릴 수 있습니다. 훈련 데이터로 후보 모델을 만들고, 검증 오차로 후보를 고른 뒤, 선택에 쓰지 않은 테스트셋에서 마지막으로 성능을 잽니다.
+
+[scikit-learn 교차 검증 3.1절](https://scikit-learn.org/stable/modules/cross_validation.html)에서 처음 두 분할 그림을 비교해 보세요. 검증용 묶음이 바뀌어도 끝까지 따로 두는 데이터는 어느 쪽인가요?
 
 **더 읽기**　[정규화와 모델 선택](../foundations/F1-ai-computational/F1.5-statistical-learning.md#model-selection)
 

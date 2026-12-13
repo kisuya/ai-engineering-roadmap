@@ -31,7 +31,9 @@ A에서 B와 C로, B와 C에서 각각 D로 가는 간선이 있습니다. 큐�
 
 ## 8.2 상태 공간과 최단 경로
 
-시작 상태, 행동, 목표를 정의합니다. 간선 비용이 같을 때 BFS가 처음 찾은 경로의 길이를 검산합니다.
+너비 우선 탐색(BFS)은 출발점에서 한 번에 갈 수 있는 곳을 먼저 살핀 뒤 두 번, 세 번 이동하는 경로로 넓혀 갑니다. 모든 간선의 비용이 같으면 이동 횟수가 가장 적은 경로가 비용도 가장 낮습니다. 버스 노선에서 환승 횟수와 이동 시간을 각각 최소화할 때 같은 경로가 나올까요?
+
+[UC Berkeley CS188 교재 1.3.2절](https://inst.eecs.berkeley.edu/~cs188/textbook/search/uninformed.html)에서 큐에 남는 노드 수와 최적 경로를 보장하는 조건을 확인하세요.
 
 **더 읽기**　[Artificial Intelligence & Search](../foundations/F1-ai-computational/F1.2-algorithms-artificial-intelligence.md#tech-ai-search)
 
