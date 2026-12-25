@@ -2,38 +2,44 @@
 
 <a id="ai-engineering"></a><a id="ai-education-roadmap"></a>
 
-AI가 “예약했습니다”라고 답했는데 예약 대장은 비어 있습니다. 모델이 문장을 만드는 원리부터 에이전트가 예약을 실행하고 결과를 확인하는 과정까지, AI 엔지니어링의 36개 주제를 살펴봅니다.
+AI가 “예약했습니다”라고 답했는데 예약 대장은 비어 있습니다. 모델이 답을 만드는 원리부터 프로그램이 예약을 실행하고 결과를 확인하는 과정까지 살펴봅니다.
 
 <a id="fields"></a><a id="전체-지도"></a><a id="pathways"></a><a id="역할별-과정"></a><a id="connections"></a><a id="트랙-사이의-연결"></a>
 
 **공통 기초**
 
-- [01~08　AI Foundations](#ai-foundations)<br>
-  문제 정의, 확률과 통계, 신경망의 학습 원리
+- [01~04　AI Literacy & Judgment](#ai-literacy--judgment)　문제 정의와 성공 기준, 근거 확인, 사람의 결정권
+- [05~07　Programming Foundations](#programming-foundations)　Python과 Git, 실행 환경, 데이터 정제와 집계
+- [08~16　Mathematics & Machine Learning](#mathematics--machine-learning)　선형대수와 확률, 예측과 검증, 신경망과 강화학습
 
-**전문 분야**
+**모델 훈련과 추론 시스템**
 
-- [09~13　AI Models & Training](#ai-models--training)<br>
-  훈련 데이터, Transformer, 사전훈련과 정렬
-- [14~17　AI Systems & Inference](#ai-systems--inference)<br>
-  분산 훈련, 모델 압축, 추론 서버의 성능과 비용
-- [18~21　Agentic Software Engineering](#agentic-software-engineering)<br>
-  작업 명세, 코딩 에이전트, 테스트와 코드 리뷰
-- [22~30　AI Applications & Agents](#ai-applications--agents)<br>
-  검색과 RAG, 도구 호출, 실행 권한과 상태 복구
+- [17~28　AI Models & Training](#ai-models--training)　신경망과 훈련 루프 → Transformer → 사전훈련과 미세조정
+- [29~34　AI Systems & Inference](#ai-systems--inference)　훈련 루프 → GPU와 분산 훈련, 토큰 생성 → 추론 서버 최적화
+
+**소프트웨어 개발과 AI 응용**
+
+- [35~38　Agentic Software Engineering](#agentic-software-engineering)　Git과 테스트 → 코딩 에이전트에 작업 위임 → 코드 리뷰
+- [39~53　AI Applications & Agents](#ai-applications--agents)　Python → 모델 API → 문서 검색과 RAG 또는 도구를 쓰는 에이전트
 
 **평가와 업무 적용**
 
-- [31~34　AI Evaluation & Improvement](#ai-evaluation--improvement)<br>
-  평가 설계, 채점기 검증, 실패 분석과 안전성 개선
-- [35~36　AI Product & Transformation](#ai-product--transformation)<br>
-  사용자 관찰, 도입 비용과 업무 성과 비교
+- [54~60　AI Evaluation & Improvement](#ai-evaluation--improvement)　성공 기준 → 평가셋과 채점기 → 실패 분석과 개선
+- [61~65　AI Product & Transformation](#ai-product--transformation)　사용자 조사 → 시제품 검증 → 업무 재설계와 비용 분석
 
-[적용 분야](#적용-분야)에서 도메인과 모달리티별 사례를 살펴보세요. 강좌와 도서, 논문, 공개 실습은 [참고 자료](#참고-자료)에 모았습니다.
+화살표는 분야별 권장 순서입니다. 이미 훈련된 모델로 앱을 만들 때는 5~6절에서 39절로 바로 넘어갈 수 있습니다.
 
-## AI Foundations
+[도메인과 모달리티별 사례](#적용-분야)　[강좌, 도서, 논문과 공개 실습](#참고-자료)
 
-워크숍 초대장에 쓸 숫자를 검토하고, 예약과 결제에서 사람이 결정할 일을 구분합니다. 이어서 예측의 불확실성을 숫자로 나타내고 모델이 오차를 줄이는 원리를 살펴봅니다.
+<a id="ai-foundations"></a>
+
+## AI Literacy & Judgment
+
+워크숍 안내문에 AI가 적은 예상 인원을 그대로 예약 인원으로 써도 될까요?
+
+[예측과 생성 구별](#1-prediction--generation) → [문제와 성공 기준 정의](#2-problem-definition) → [근거 대조](#3-evidence--verification) → [사람이 승인할 범위 결정](#4-human-oversight)
+
+이 기준으로 [사용자 조사와 제품 검증](#ai-product--transformation)을 시작할 수 있습니다. 직접 구현할 때는 [프로그래밍 기초](#programming-foundations)가 필요합니다.
 
 <a id="parts"></a><a id="분야별-학습"></a><a id="foundations"></a><a id="f-공통-역량과-기반"></a><a id="1부-ai로-풀-문제와-판단"></a><a id="문제-정의와-판단"></a><a id="1부-문제-정의와-판단"></a><a id="f0-ai-문제-해결과-판단"></a><a id="f01-ai-이해"></a><a id="f03-ai와의-협업"></a><a id="1장prediction--generation"></a>
 
@@ -47,8 +53,7 @@ AI가 “예약했습니다”라고 답했는데 예약 대장은 비어 있습
 - **작업 위임과 지시문**　“예상 인원은 내부 메모에만 쓰고, 초대장에는 확정된 조건만 넣어 주세요.” 이렇게 요청한 뒤 초안 검토와 수정까지 걸린 시간을 직접 쓸 때와 비교합니다.
 
 > 강의　Stanford [CS229 집값 예측과 회귀](https://cs229.stanford.edu/summer2019/cs229-notes1.pdf#page=1), [CME295 다음 토큰 예측](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=12)<br>
-> 실습　Hands-On Large Language Models [문장을 토큰으로 나누고 이어 쓰기](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter01/Chapter%201%20-%20Introduction%20to%20Language%20Models.ipynb)<br>
-> 코드가 낯설다면 [Python 반복문과 함수](https://docs.python.org/ko/3/tutorial/controlflow.html), [18절의 자료구조와 실행 환경](#18-reproducible-programs)부터 살펴보세요.
+> 예제　Hugging Face [문장을 토큰으로 나누고 ID로 바꾸는 과정](https://huggingface.co/learn/llm-course/en/chapter2/4#encoding). 예시 문장과 변환 결과를 나란히 볼 수 있습니다.
 
 <a id="f02-문제-정의"></a><a id="t61-opportunity--discovery"></a><a id="2장problem-definition"></a>
 
@@ -93,82 +98,185 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 > 사례　[τ-bench 항공 예약의 확인 절차](https://arxiv.org/pdf/2406.12045v1#page=17), Google PAIR [잘못된 결정을 되돌리는 방법](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20Errors%20%2B%20Graceful%20Failure.pdf#page=15)<br>
 > 논문　[추천 순서가 다음 추천에 미치는 영향](https://arxiv.org/pdf/1710.11214v2#page=1)<br>
-> 심화 과제　[27절의 도구 호출](#27-tool-use--execution)을 익힌 뒤 Stanford CS329Z HW1에서 [승인 절차와 실행 제한 구현하기](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=20)
+> 심화 과제　[48절의 도구 호출](#48-tool-use--execution)을 익힌 뒤 Stanford CS329Z HW1에서 [승인 절차와 실행 제한 구현하기](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=20)
 
-<a id="tracks"></a><a id="t-전문-트랙"></a><a id="t1t6-분야별-자료"></a><a id="모델-개발"></a><a id="모델이-배우는-원리"></a><a id="2부-모델이-배우는-원리"></a><a id="f1-ai와-계산의-기반"></a><a id="f11-수학과-통계"></a><a id="5장probability--uncertainty"></a>
+## Programming Foundations
 
-### 5. Probability & Uncertainty
+대여 기록을 [Python으로 읽고](#5-python--data-structures), 팀원이 같은 결과를 얻도록 [실행 환경을 맞춘 뒤](#6-reproducible-programs), [중복과 결측을 처리](#7-tabular-data--data-quality)해 대여 건수를 셉니다.
 
-참석률을 구할 때는 신청자 전체를 기준으로 삼았습니다. 불량품 검사에서는 기준을 뒤집어 봅니다. 불량품의 90%를 찾아내는 검사기가 있다면 **경보가 울린 제품이 불량일 확률**도 90%일까요?
+### 5. Python & Data Structures
 
-- **조건부확률**　제품 1,000개 중 불량품이 10개이고 그중 9개에서 경보가 울렸습니다. 정상 제품에서도 11개가 경보를 냈다면 전체 경보는 20건입니다.
-- **베이즈 규칙**　검사 전 불량률은 1%입니다. 경보가 울렸다는 정보를 반영하면 불량일 확률은 9/20, 즉 **45%입니다.** 경보를 얼마나 믿을지는 원래 불량률과 오탐률에도 달려 있습니다.
+대여 기록 101행에 요청 번호는 100개입니다. 어떤 요청이 두 번 나타났을까요?
+
+- **자료형과 조건문**　문자열 `"50000"`을 금액으로 비교하려면 숫자로 변환해야 합니다. 값이 없는 경우와 금액이 0원인 경우도 구별합니다.
+- **반복문과 자료구조**　리스트에는 순서대로 기록을 쌓고, 딕셔너리에는 요청 번호별 등장 횟수를 셉니다. 집합을 쓰면 고유한 번호의 개수를 바로 셀 수 있습니다.
+- **함수**　입력 검사와 금액 합산을 나눕니다. 잘못된 행을 발견했을 때 함수가 어떤 값을 돌려줄지 정하고 정상 입력과 비교합니다.
+
+> 기초　Python 자습서 [조건문, 반복문과 함수](https://docs.python.org/ko/3/tutorial/controlflow.html), [리스트, 집합과 딕셔너리](https://docs.python.org/ko/3/tutorial/datastructures.html)
+
+<a id="서비스-개발"></a><a id="소프트웨어와-데이터"></a><a id="5부-소프트웨어와-데이터"></a><a id="f2-소프트웨어-엔지니어링"></a><a id="f21-프로그래밍-기초"></a><a id="18장reproducible-programs"></a><a id="18-reproducible-programs"></a>
+
+### 6. Reproducible Programs
+
+같은 파일을 읽었다는데 두 사람의 집계 결과가 다릅니다. 코드를 고치기 전에 서로의 실행 조건을 비교합니다.
+
+- **환경과 패키지**　프로젝트마다 가상 환경을 만들고 Python과 라이브러리 버전을 기록합니다. 실행한 명령과 설정도 일치해야 차이의 원인을 좁힐 수 있습니다.
+- **Git**　작업 중인 변경, 다음 커밋에 넣은 변경, 마지막 커밋을 구별합니다. 집계 규칙을 바꾼 커밋을 찾고 그 전후에 같은 입력을 넣어 봅니다.
+- **데이터 버전**　파일 이름이 같아도 내용이 달라질 수 있습니다. 입력의 버전이나 해시와 코드의 커밋을 함께 남깁니다.
+
+> 기초　Python [가상 환경과 패키지](https://docs.python.org/ko/3/tutorial/venv.html), Pro Git [변경 내역 확인하기](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)<br>
+> 실습　Software Carpentry [작업 파일, 스테이징 영역, 커밋 비교하기](https://swcarpentry.github.io/git-novice/04-changes.html)<br>
+> 논문　[Good Enough Practices in Scientific Computing](https://arxiv.org/abs/1609.00037)에서 데이터와 분석 코드 관리하기
+
+### 7. Tabular Data & Data Quality
+
+같은 요청 번호로 ‘신청’과 ‘반납’이 한 행씩 있습니다. 두 행 중 하나를 지우면 대여 기간을 계산할 수 없습니다.
+
+- **행의 단위**　요청 한 건을 기록하는 표와 상태 변경 한 번을 기록하는 표는 키가 다릅니다. 어느 열이 행을 구별하는지 먼저 정합니다.
+- **결측과 중복**　반납일이 비어 있으면 아직 대여 중인지, 기록이 빠졌는지 확인합니다. 중복 여부는 요청 번호와 상태, 발생 시각을 함께 비교해 판단합니다.
+- **집계**　팀별 대여 건수는 고유한 요청 수로, 처리 작업량은 상태 변경 횟수로 셉니다. 같은 표라도 질문에 따라 분모가 달라집니다.
+
+> 실습　pandas [특정 열을 기준으로 중복 판별하기](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html), [그룹별 건수와 평균 비교하기](https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html#aggregating-statistics-grouped-by-category)
+
+[코딩 에이전트로 개발](#agentic-software-engineering)하거나 [모델 API를 호출](#39-model-apis)할 때는 5절과 6절로 시작할 수 있습니다. 표에서 모델의 입력을 만들려면 7절의 집계 결과를 [벡터와 행렬](#8-linear-algebra--numpy)로 바꿉니다.
+
+## Mathematics & Machine Learning
+
+주문 기록으로 배송 지연을 예측합니다. Python 예제를 실행하려면 [함수](#5-python--data-structures)를 작성하고 [패키지](#6-reproducible-programs)를 설치할 수 있어야 합니다.
+
+- **예측과 검증**　[벡터와 행렬](#8-linear-algebra--numpy) → [확률](#9-probability--uncertainty) → [회귀와 분류](#10-statistical-learning) → [검증](#11-model-validation)
+- **신경망 구현**　[미분](#12-derivatives--optimization) → [역전파](#13-neural-networks--backpropagation) → [PyTorch 훈련 루프](#14-pytorch-training-loops)
+- **행동 선택**　경로를 찾는 [탐색](#15-state-space-search)은 자료구조에서, 경험을 바탕으로 경로를 고르는 [강화학습](#16-reinforcement-learning)은 확률과 기댓값에서 출발합니다.
+
+<a id="tracks"></a><a id="t-전문-트랙"></a><a id="t1t6-분야별-자료"></a><a id="모델-개발"></a><a id="모델이-배우는-원리"></a><a id="2부-모델이-배우는-원리"></a><a id="f1-ai와-계산의-기반"></a><a id="f11-수학과-통계"></a>
+
+### 8. Linear Algebra & NumPy
+
+주문 32건에 거리와 물량이 하나씩 있습니다. 두 특성에 서로 다른 가중치를 주고 한 번의 연산으로 주문별 점수를 계산합니다.
+
+- **벡터와 내적**　한 주문을 `[거리, 물량]`으로 나타냅니다. 각 성분에 가중치를 곱하고 합하면 점수 하나가 됩니다.
+- **행렬 곱**　입력 행렬의 크기가 `(32, 2)`, 가중치의 크기가 `(2, 1)`이면 결과는 `(32, 1)`입니다. 두 행렬의 어느 축이 특성 수에 해당하는지 확인합니다.
+- **배열과 브로드캐스팅**　NumPy에서 `(32, 1)`인 예측값과 `(32,)`인 정답을 빼면 결과가 `(32, 32)`로 커집니다. 주문별 오차를 구하려면 두 배열의 모양을 맞춥니다.
+
+> 교재　Dive into Deep Learning [벡터의 내적과 행렬 곱](https://d2l.ai/chapter_preliminaries/linear-algebra.html)<br>
+> 실습　NumPy [배열의 차원과 모양 확인하기](https://numpy.org/doc/stable/user/absolute_beginners.html#array-attributes), PyTorch [텐서의 원소별 곱과 행렬 곱 비교하기](https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html#operations-on-tensors)
+
+<a id="5장probability--uncertainty"></a><a id="5-probability--uncertainty"></a>
+
+### 9. Probability & Uncertainty
+
+배송 지연의 90%를 찾아내는 경보가 있습니다. **경보를 받은 주문 중 90%가 늦는다는 뜻일까요?**
+
+- **조건부확률**　주문 1,000건 중 10건이 늦었고 그중 9건에 경보가 울렸습니다. 제때 도착한 주문에서도 경보가 11번 울렸습니다.
+- **베이즈 규칙**　늦은 주문을 기준으로 보면 9/10을 잡았습니다. 경보가 울린 주문을 기준으로 보면 9/20, 즉 45%가 늦었습니다. 지연이 드문 서비스에서는 오경보가 이 비율을 크게 바꿉니다.
 - **표본과 신뢰구간**　경보 20건 중 9건과 2,000건 중 900건은 비율이 같습니다. 독립 표본이라면 후자의 신뢰구간이 더 좁습니다.
-- **확률 보정**　모델이 불량 확률을 80%라고 예측한 제품만 모아 실제로도 80%가 불량인지 확인합니다.
-- **교차엔트로피와 KL 발산**　불량품에 불량 확률 0.1을 주면 0.9를 줄 때보다 로그 손실이 큽니다. 실제 분포에 따라 이 손실을 평균 낸 값이 교차엔트로피입니다. 실제 분포를 정확히 알 때보다 늘어난 평균 손실이 KL 발산입니다.
+- **기댓값과 분산**　지연 시간이 0분과 20분일 확률이 각각 절반이면 기댓값은 10분입니다. 항상 10분 늦는 경우와 평균은 같아도 지연 시간의 분산은 다릅니다.
+- **확률 보정**　모델이 지연 확률을 80%로 예측한 주문만 모아 실제로 80%가 늦었는지 확인합니다.
 
 > 강의　Stanford CS229 [조건부 분포와 베이즈 규칙](https://cs229.stanford.edu/section/cs229-prob.pdf#page=8)<br>
-> 교재　Dive into Deep Learning [확률을 손실로 바꾸는 과정](https://d2l.ai/chapter_linear-classification/softmax-regression.html)<br>
 > 실험　Seeing Theory에서 [사전분포 바꾸기](https://seeing-theory.brown.edu/bayesian-inference/index.html), [표본 크기와 신뢰구간 비교하기](https://seeing-theory.brown.edu/frequentist-inference/index.html)<br>
 > 실습　scikit-learn [예측 확률과 실제 비율을 보정 곡선으로 비교하기](https://scikit-learn.org/stable/auto_examples/calibration/plot_compare_calibration.html)
 
-<a id="f15-통계적-학습과-모델-선택"></a><a id="6장statistical-learning"></a>
+<a id="f15-통계적-학습과-모델-선택"></a><a id="6장statistical-learning"></a><a id="6-statistical-learning"></a>
 
-### 6. Statistical Learning
+### 10. Statistical Learning
 
 배송팀은 **지연 시간**을, 고객센터는 **30분 초과 여부**를 예측하려고 합니다. 같은 배송 기록으로도 정답과 평가 기준이 달라집니다.
 
-- **입력과 목표값**　주문 한 건의 거리와 물량을 `[거리, 물량]`이라는 벡터로 묶고, 실제 지연 시간을 목표값으로 둡니다. 주문을 한 행씩 쌓은 행렬에 가중치 벡터를 곱하면 주문별 점수가 나옵니다.
+- **입력과 목표값**　주문 시점에 아는 거리와 물량을 입력으로 쓰고 실제 지연 시간을 정답으로 둡니다. 배송이 끝난 뒤에야 알 수 있는 정보가 입력에 들어가면 평가가 왜곡됩니다.
 - **회귀와 분류**　회귀에서는 지연 시간을 분 단위로 예측합니다. 분류에서는 30분 초과 확률을 구해 알림 여부를 정합니다.
 - **결정 트리와 앙상블**　트리는 거리나 물량에 따라 주문을 나눕니다. 여러 트리의 예측을 평균 내거나 앞선 모델이 남긴 오차를 다음 트리가 줄이게 할 수 있습니다.
-- **훈련과 검증**　4월 기록으로 모델을 훈련하고 5월 기록으로 모델의 복잡도를 고릅니다. 훈련 오차만 줄어드는 과적합이 보이면 가중치 크기에 페널티를 주는 정규화를 시도합니다. 마지막까지 따로 둔 6월 기록으로 최종 성능을 잽니다.
 - **비지도학습**　지연 기록이 없어도 군집화로 비슷한 주문을 묶거나 PCA로 변동을 많이 보존하는 축을 찾을 수 있습니다.
 
-> 기초　Dive into Deep Learning [벡터의 내적과 행렬 곱](https://d2l.ai/chapter_preliminaries/linear-algebra.html)<br>
-> 도서　[An Introduction to Statistical Learning](https://www.statlearning.com/resources-python) 3~5장 회귀와 검증, 8장 트리, 12장 비지도학습<br>
-> 실습　[ISLP 교차 검증 노트북](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb), scikit-learn [모델 복잡도에 따른 과적합 관찰하기](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)
+> 교재　[An Introduction to Statistical Learning](https://www.statlearning.com/resources-python) 3~4장 회귀와 분류, 8장 트리, 12장 비지도학습<br>
+> 실습　scikit-learn [특성 행렬과 정답으로 모델을 훈련하고 새 입력 예측하기](https://scikit-learn.org/stable/getting_started.html#fitting-and-predicting-estimator-basics)
 
-<a id="f13-머신러닝과-신경망-기초"></a><a id="f13-신경망과-언어-모델"></a><a id="7장neural-networks--optimization"></a>
+### 11. Model Validation
 
-### 7. Neural Networks & Optimization
+전체 주문의 1%만 늦는다면 항상 ‘정시 도착’이라고 해도 정확도는 99%입니다. 이 모델은 늦는 주문을 한 건도 찾아내지 못합니다.
+
+- **기준선과 지표**　지연 시간은 분 단위 평균 절대 오차로 비교합니다. 경보의 정밀도는 경보 중 실제 지연 비율, 재현율은 지연 중 경보로 잡은 비율입니다.
+- **데이터 분할**　4월 자료로 훈련하고 5월 자료로 설정을 고릅니다. 6월 자료는 최종 평가에만 씁니다. 미래 주문을 예측하는 상황이라면 검증할 때도 시간 순서를 지킵니다.
+- **과적합과 정규화**　훈련 오차만 줄어들면 모델 복잡도를 낮추거나 가중치 크기에 페널티를 줍니다. 같은 검증 표본에서 기준선과 비교합니다.
+- **교차 검증**　표본을 여러 번 나눠 결과가 얼마나 흔들리는지 봅니다. 같은 고객의 기록을 묶어야 하는지, 시점별로 나눠야 하는지는 실제 예측 시나리오에 달려 있습니다.
+
+> 실습　scikit-learn [정밀도와 재현율 계산하기](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html), [모델 복잡도와 과적합 관찰하기](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)<br>
+> 교재　ISLP [교차 검증 노트북](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)
+
+### 12. Derivatives & Optimization
 
 배송 지연을 20분으로 예측했지만 실제로는 35분 늦었습니다. **15분의 오차를 줄이려면 어느 가중치를 얼마나 바꿔야 할까요?**
 
-- **텐서와 순전파**　주문 32건에 특성이 각각 8개라면 입력 텐서의 크기는 32 × 8입니다. 각 층에서 가중치를 곱하고 활성화 함수를 거쳐 주문별 지연 시간을 구합니다.
-- **손실과 역전파**　예측과 실제 지연 시간의 차이를 제곱해 평균을 냅니다. 연쇄법칙으로 출력에서 입력 방향으로 거슬러 올라가며 각 가중치에 대한 손실의 기울기를 구합니다.
-- **분류와 softmax**　지연 시간이 30분을 넘을지 분류할 때는 softmax로 두 범주의 점수를 확률로 바꾸고 교차엔트로피를 계산합니다. 점수에서 최댓값을 빼도 확률은 같아서 지수 계산의 넘침을 피할 수 있습니다.
+- **손실 함수**　오차를 제곱하면 큰 오차에 더 많은 비용을 부과합니다. 여러 주문의 손실을 평균 내면 모델이 줄여야 할 값 하나가 됩니다.
+- **미분과 기울기**　예측이 `2w`, 정답이 1이면 손실을 `(2w − 1)² / 2`로 둘 수 있습니다. 미분하면 `2(2w − 1)`입니다. `w = 1.5`에서 기울기는 4이므로 가중치를 조금 줄이면 손실이 내려갑니다.
+- **연쇄법칙**　가중치가 예측을 바꾸고 예측이 손실을 바꿉니다. 위 식에서 예측에 대한 손실의 미분은 `2w − 1`, 가중치에 대한 예측의 미분은 2입니다. 두 값을 곱하면 가중치에 대한 손실의 미분이 됩니다.
 - **기울기 검산**　가중치 하나를 기준값에서 조금 늘렸다가 줄입니다. 두 손실의 차이를 두 가중치 값의 차이로 나누면 자동 미분과 비교할 근삿값이 나옵니다.
-- **경사하강법과 Adam**　기울기의 반대 방향으로 학습률에 따라 가중치를 갱신합니다. Adam은 기울기와 그 제곱의 이동평균으로 파라미터마다 갱신 폭을 조절합니다.
-- **일반화**　훈련 손실이 계속 줄어도 검증 손실이 커지면 중단 시점을 검토합니다.
+- **경사하강법**　학습률이 0.1이면 가중치는 `1.5 − 0.1 × 4 = 1.1`이 됩니다. 한 번에 너무 멀리 움직이면 손실이 오히려 커질 수 있습니다.
+
+> 교재　Dive into Deep Learning [기울기와 연쇄법칙](https://d2l.ai/chapter_preliminaries/calculus.html)<br>
+> 실습　PyTorch [자동 미분으로 기울기 확인하기](https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html)
+
+<a id="f13-머신러닝과-신경망-기초"></a><a id="f13-신경망과-언어-모델"></a><a id="7장neural-networks--optimization"></a><a id="7-neural-networks--optimization"></a>
+
+### 13. Neural Networks & Backpropagation
+
+거리가 똑같아도 물량이 일정 수준을 넘으면 배송이 급격히 늦어집니다. 신경망은 이런 비선형 관계를 여러 층에 걸쳐 표현합니다.
+
+- **순전파**　선형층이 입력을 가중합으로 바꾸고 ReLU 같은 활성화 함수가 비선형성을 더합니다. 선형 연산만 여러 번 적용하면 하나의 선형 연산으로 합칠 수 있습니다.
+- **분류와 손실**　softmax로 지연 여부에 대한 점수를 확률로 바꿉니다. 교차엔트로피 손실은 실제로 늦은 주문에 낮은 지연 확률을 줄수록 커집니다. 실제 분포를 알 때와 비교해 늘어난 평균 로그 손실이 KL 발산입니다.
+- **역전파**　[연쇄법칙](#12-derivatives--optimization)으로 출력에서 입력 방향으로 거슬러 올라가며 손실을 각 가중치로 미분합니다. 한 층의 출력이 다음 층의 입력이므로 둘의 차원이 맞아야 합니다.
 
 > 강의　Stanford CS224N [계산 그래프와 역전파](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture03-neuralnets.pdf#page=56)<br>
-> 도서　Dive into Deep Learning [기울기와 연쇄법칙](https://d2l.ai/chapter_preliminaries/calculus.html), [다층 퍼셉트론의 행렬 미분](https://d2l.ai/chapter_multilayer-perceptrons/backprop.html)<br>
-> 실습　CS224N 과제 2의 [softmax 손실 기울기](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf#page=2)를 손으로 구하고 [PyTorch 자동 미분](https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html)으로 검산하기
+> 교재　Dive into Deep Learning [확률과 교차엔트로피](https://d2l.ai/chapter_linear-classification/softmax-regression.html), [다층 퍼셉트론의 행렬 미분](https://d2l.ai/chapter_multilayer-perceptrons/backprop.html)<br>
+> 실습　PyTorch [선형층과 활성화 함수 연결하기](https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html#model-layers), CS224N 과제 2 [softmax 손실 기울기 검산하기](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf#page=2)
 
-<a id="f12-알고리즘과-인공지능"></a><a id="8장search--decision-making"></a>
+### 14. PyTorch Training Loops
 
-### 8. Search & Decision Making
+첫 배치의 손실은 줄었는데 두 번째 배치부터 값이 크게 흔들립니다. 한 번의 갱신에서 어떤 값이 남고 사라지는지 추적합니다.
+
+- **배치**　데이터를 묶어 읽고, 모델 출력과 정답의 차원을 확인합니다. [배열의 모양](#8-linear-algebra--numpy)을 잘못 맞추면 다른 주문의 정답과 비교할 수 있습니다.
+- **파라미터 갱신**　매 배치마다 한 번 갱신한다면 이전 기울기를 지우고 손실을 계산한 뒤 `backward()`와 `step()`을 차례로 호출합니다. Adam은 기울기와 그 제곱의 이동평균을 사용해 갱신 폭을 조절합니다.
+- **검증**　평가 모드에서 기울기 계산을 끄고 검증 손실을 잽니다. 훈련 손실이 계속 내려가도 검증 손실이 올라가면 과적합을 의심합니다.
+
+> 실습　PyTorch [훈련 루프와 검증 루프를 나란히 읽기](https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html#optimization-loop). 이미지 분류 예제에서 옵티마이저를 호출하는 위치를 비교합니다.
+
+<a id="f12-알고리즘과-인공지능"></a><a id="8장search--decision-making"></a><a id="8-search--decision-making"></a>
+
+### 15. State-Space Search
 
 배송 시간을 예측했다면 이제 경로를 고를 차례입니다. 경로 A는 두 구간에 12분, B는 세 구간에 9분이 걸립니다. **구간이 가장 적은 길과 가장 빨리 도착하는 길**이 다릅니다.
 
 - **상태 공간**　교차로를 상태로, 도로를 따라 이동하는 일을 행동으로 둡니다. 여러 곳에 배송한다면 같은 교차로에서도 남은 배송지에 따라 다음 선택이 달라집니다.
 - **너비 우선 탐색**　큐에 넣은 순서로 탐색하면 구간이 적은 A를 먼저 찾습니다. 구간별 비용이 같다면 비용도 최소입니다.
 - **균일 비용 탐색과 A\***　누적 시간 순으로 탐색하면 B를 찾습니다. A*는 남은 시간의 추정치까지 더해 총비용이 작을 것으로 예상되는 경로부터 살핍니다.
-- **마르코프 결정 과정**　도로가 막힐 수 있다면 행동별로 다음 상태의 확률과 보상을 정합니다. 정체를 관찰한 뒤 우회할지 결정하는 규칙이 정책입니다.
-- **가치와 강화학습**　정책을 따를 때 앞으로 받을 보상의 할인 합을 평균적으로 얼마나 기대할 수 있는지가 상태 가치입니다. 전이 확률을 모르면 배송 경험에서 가치나 정책을 학습할 수 있습니다.
 
-> 교재　UC Berkeley CS188 [기본 탐색](https://inst.eecs.berkeley.edu/~cs188/textbook/search/uninformed.html), [A*와 휴리스틱](https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html), [마르코프 결정 과정](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html), [강화학습](https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html)<br>
+> 교재　UC Berkeley CS188 [기본 탐색](https://inst.eecs.berkeley.edu/~cs188/textbook/search/uninformed.html), [A*와 휴리스틱](https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html)<br>
 > 실습　[CS188 Pacman 프로젝트](https://inst.eecs.berkeley.edu/~cs188/sp25/projects/proj1/)에서 같은 미로에 너비 우선 탐색, 균일 비용 탐색, A* 적용하기
+
+### 16. Reinforcement Learning
+
+같은 길도 교통 상황에 따라 소요 시간이 달라집니다. 지금 우회하면 다음 배송에 어떤 영향이 있을까요?
+
+- **마르코프 결정 과정**　도로가 막힐 수 있다면 행동별로 다음 상태의 확률과 보상을 정합니다. 정체를 관찰한 뒤 우회할지 결정하는 규칙이 정책입니다.
+- **보상과 가치**　이동 시간에 음수 부호를 붙여 보상으로 쓰면 오래 걸릴수록 불리합니다. 한 상태의 가치는 정책을 따를 때 받을 누적 보상의 기댓값입니다.
+- **경험에서 학습하기**　도로별 정체 확률을 모르면 실제 이동 결과로 추정치를 갱신합니다. 아직 덜 가 본 경로를 탐색할지 이미 빠른 길을 이용할지 결정해야 합니다.
+
+> 교재　UC Berkeley CS188 [마르코프 결정 과정](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html), [강화학습](https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html)
 
 ## AI Models & Training
 
-훈련할 문장을 고르고 토큰으로 나눈 뒤 Transformer가 다음 토큰을 예측하는 원리를 배웁니다. 11절까지 익히면 [14절의 GPU와 분산 처리](#14-gpu-systems--distributed-training)로 넘어갈 수 있습니다. 12절과 13절에서는 이미지와 음성, 그래프로 범위를 넓힙니다.
+작은 언어 모델을 직접 훈련하려면 [PyTorch로 가중치를 갱신](#14-pytorch-training-loops)하고 [검증 손실](#11-model-validation)을 해석할 수 있어야 합니다.
 
-[Stanford CS336 2026년 봄 강의](https://cs336.stanford.edu/#schedule)는 [작은 Transformer 구현](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)으로 시작합니다. 한 스텝에 걸리는 시간을 줄이고, 연산 예산에 맞춰 모델 크기와 훈련 토큰 수를 정합니다. 9절에서 다루는 데이터 정제는 과제 4에서 실험합니다. 모델과 훈련 조건을 고정해야 데이터만 바꾼 효과를 볼 수 있기 때문입니다.
+- **언어 모델 구현**　[말뭉치](#17-training-data) → [토큰과 벡터](#18-tokenization--embeddings) → [Transformer](#19-transformers--decoding) → [사전훈련](#20-pretraining--scaling-laws)
+- **기존 모델 개선**　[미세조정](#21-fine-tuning--lora) 뒤에는 자료에 따라 [선호 비교](#22-preference-alignment)나 [정답 검증](#23-reinforcement-learning-with-verifiable-rewards)을 씁니다.
+- **이미지 생성**　[신경망](#13-neural-networks--backpropagation) → [생성 모델의 학습 목표](#24-generative-models) → [확산 모델과 Flow Matching](#25-diffusion--flow-matching)
+- **입력 형태별 모델**　[시각과 언어](#26-vision--multimodal-learning), [음성 인식](#27-speech-recognition), [그래프 신경망](#28-graph-neural-networks)은 입력의 위치, 시간, 연결 관계를 각각 어떻게 표현하는지 다룹니다.
 
-<a id="모델-설계와-훈련"></a><a id="3부-모델-설계와-훈련"></a><a id="t11-data-lifecycle--quality"></a><a id="9장training-data"></a>
+[Stanford CS336 2026년 봄 강의](https://cs336.stanford.edu/#schedule)는 [작은 Transformer 구현](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)부터 시작합니다. 여기서 먼저 살펴볼 데이터 정제는 모델과 훈련 조건을 고정하고 비교할 수 있는 과제 4에서 다룹니다.
 
-### 9. Training Data
+<a id="모델-설계와-훈련"></a><a id="3부-모델-설계와-훈련"></a><a id="t11-data-lifecycle--quality"></a><a id="9장training-data"></a><a id="9-training-data"></a>
+
+### 17. Training Data
 
 ‘장비 반납은 금요일’과 ‘장비 반납은 월요일’은 한 단어만 다릅니다. **중복을 제거하다 개정판까지 지울 수 있습니다.**
 
@@ -183,85 +291,151 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > 실습　Hugging Face [대규모 데이터셋 읽기](https://huggingface.co/learn/llm-course/en/chapter5/4)<br>
 > 과제　CS336 과제 4에서는 [중복 문서](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=10)를 걸러냅니다. 정제 전후의 데이터로 같은 모델을 각각 훈련하고 C4 검증셋에서 손실을 비교합니다.
 
-<a id="t2-models--training"></a><a id="t21-model-architectures"></a><a id="10장language-models--transformers"></a>
+<a id="t2-models--training"></a><a id="t21-model-architectures"></a><a id="10장language-models--transformers"></a><a id="10-language-models--transformers"></a>
 
-### 10. Language Models & Transformers
+### 18. Tokenization & Embeddings
+
+‘금요일’은 한 단어입니다. 모델에 입력할 때도 한 칸만 차지할까요?
+
+- **토큰화와 BPE**　자주 이웃하는 기호 쌍을 차례로 합쳐 어휘를 만듭니다. ‘금요일’이 토큰 하나인지 여러 개인지는 어휘와 병합 규칙에 달려 있습니다.
+- **토큰 ID와 벡터**　토큰 ID는 어휘 목록의 번호입니다. ID가 비슷하다고 뜻이 가깝지는 않습니다. 번호에 해당하는 임베딩 행렬의 행을 읽어 각 토큰을 벡터로 바꿉니다.
+- **입력 길이**　토큰 20개를 각각 128차원 벡터로 나타내면 문장 하나의 입력 크기는 `(20, 128)`입니다. 길이가 다른 문장을 묶을 때는 패딩을 채우고 계산에서 무시할 위치를 표시합니다.
+
+> 강의　Stanford CS336 [바이트와 토큰화](https://cs336.stanford.edu/lectures/?trace=lecture_01)<br>
+> 실습　Hugging Face [텍스트를 토큰과 ID로 변환하기](https://huggingface.co/learn/llm-course/en/chapter2/4#encoding)<br>
+> 과제　CS336 과제 1의 [문자와 바이트 실습](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=4)와 [토크나이저 구현](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=9)
+
+### 19. Transformers & Decoding
 
 “장비 반납은” 뒤에 “금요일”이 이어지기까지, **문자열이 토큰으로 바뀌고 토큰마다 점수가 매겨지는 과정**을 따라갑니다.
 
-- **토큰화와 BPE**　자주 이웃하는 기호 쌍을 차례로 합쳐 어휘를 만듭니다. ‘금요일’이 토큰 하나인지 여러 개인지는 어휘와 병합 규칙에 달려 있습니다.
-- **임베딩과 위치**　토큰 ID로 임베딩 행렬에서 벡터를 가져옵니다. RoPE는 위치에 따라 쿼리와 키를 회전시켜 두 토큰의 상대적 거리를 점수에 반영합니다.
+- **위치 정보**　RoPE는 토큰 위치에 따라 쿼리와 키를 회전시켜 두 토큰의 상대적 거리를 점수에 반영합니다.
 - **Self-Attention**　각 토큰의 벡터에서 쿼리(Q), 키(K), 값(V)을 만듭니다. 현재 쿼리와 각 키의 내적을 키 차원의 제곱근으로 나누고 미래 위치를 가립니다. softmax로 구한 가중치에 따라 값 벡터를 더합니다.
 - **Transformer 블록**　Attention이 위치 사이의 정보를 섞고 피드포워드 층이 각 위치의 표현을 바꿉니다. 잔차 연결과 정규화를 거치며 이 계산을 반복합니다.
 - **디코딩**　마지막 위치의 표현을 어휘별 점수로 바꿉니다. 온도로 확률이 한곳에 몰리는 정도를 조절하고 top-p로 누적 확률에 따라 후보를 좁혀 다음 토큰을 뽑습니다.
-- **구조와 비용**　이전 토큰의 키와 값을 저장해 다시 쓰는 공간이 KV 캐시입니다. MHA는 쿼리 헤드마다 별도의 키와 값 헤드를 둡니다. GQA에서는 같은 그룹의 쿼리 헤드끼리 키와 값을 공유하고, MQA에서는 모든 쿼리 헤드가 공유합니다. MoE는 토큰마다 일부 전문가를 골라 피드포워드 계산을 맡깁니다.
 
-> 강의　Stanford CS336 [바이트와 토큰화](https://cs336.stanford.edu/lectures/?trace=lecture_01), [Transformer 구조](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_03.pdf)<br>
+> 강의　Stanford CS336 [Transformer 구조](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_03.pdf)<br>
 > 논문　[Attention Is All You Need](https://arxiv.org/abs/1706.03762)에서 멀티헤드 Attention과 인코더, 디코더 비교하기<br>
 > 도서　[Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/) 개정판 3장 (구독)<br>
-> 실습　Hands-On Large Language Models [층별로 토큰 표현 관찰하기](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter03/Chapter%203%20-%20Looking%20Inside%20LLMs.ipynb)<br>
-> 과제　CS336 과제 1에서 [BPE 토크나이저](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=9)와 [인과적 멀티헤드 Attention](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=26)을 구현합니다. [테스트](https://github.com/stanford-cs336/assignment1-basics/tree/a158843b20107949f1a8d7df1b05cd33b9166712)로 각 모듈을 확인한 뒤 TinyStories로 모델을 훈련해 생성 문장과 perplexity를 살펴봅니다.
+> 실습　Hands-On Large Language Models [문장 생성](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter01/Chapter%201%20-%20Introduction%20to%20Language%20Models.ipynb)과 [층별 토큰 표현 관찰](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter03/Chapter%203%20-%20Looking%20Inside%20LLMs.ipynb) (GPU 권장), Transformers [디코딩 전략 비교](https://huggingface.co/docs/transformers/en/generation_strategies#basic-decoding-methods)<br>
+> 과제　CS336 과제 1에서 [인과적 멀티헤드 Attention 구현하기](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=26)
 
-<a id="t22-pretraining--optimization"></a><a id="t23-adaptation--alignment"></a><a id="t23-fine-tuning--distillation"></a><a id="t25-alignment--reasoning"></a><a id="11장pretraining--alignment"></a>
+<a id="t22-pretraining--optimization"></a><a id="11장pretraining--alignment"></a><a id="11-pretraining--alignment"></a>
 
-### 11. Pretraining & Alignment
+### 20. Pretraining & Scaling Laws
+
+연산 예산이 정해져 있다면 모델을 더 크게 할까요, 작은 모델에 더 많은 문장을 보여 줄까요?
+
+- **사전훈련**　토큰 열을 한 칸 밀어 입력과 정답을 만듭니다. 입력이 `[소회의실, 한도는, 세]`라면 정답은 `[한도는, 세, 시간]`입니다. [인과 마스크](#19-transformers--decoding)는 각 위치에서 정답을 미리 보지 못하게 합니다.
+- **손실과 perplexity**　해당 위치에서 정답에 부여한 확률이 낮을수록 손실이 큽니다. 같은 토크나이저와 검증셋에서 토큰당 평균 음의 로그 확률에 지수 함수를 적용한 perplexity를 비교합니다.
+- **훈련 예산**　한 스텝에 8,192토큰씩 100번 훈련해도, 16,384토큰씩 50번 훈련해도 총 819,200토큰을 봅니다. 두 번째 설정에서는 가중치를 갱신할 기회가 절반으로 줄어듭니다.
+- **Scaling Laws**　연산량이 같으면 큰 모델이 볼 수 있는 토큰 수가 줄어듭니다. CS336 과제의 합성 데이터에서 연산량을 6 × 10¹⁸ FLOPs로 고정하면 파라미터 7억 6천만 개일 때 훈련 손실은 5.900, 12억 개일 때는 5.978입니다.
+
+> 논문　[연산 예산에 따른 모델 크기와 훈련량](https://arxiv.org/abs/2203.15556)<br>
+> 과제　CS336 과제 1의 [모듈 테스트](https://github.com/stanford-cs336/assignment1-basics/tree/a158843b20107949f1a8d7df1b05cd33b9166712) 후 TinyStories로 훈련해 생성 문장과 perplexity를 비교합니다. 전체 훈련에는 GPU를 권장합니다.<br>
+> 실습　CS336 과제 3의 [IsoFLOPs 곡선](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf#page=2)에서 연산 예산에 맞는 모델 크기를 찾습니다. [공개 데이터](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/data/isoflops_curves.json)와 [외부 학습자용 안내](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/README.md#for-non-students)가 있어 수강생용 API 없이도 실습할 수 있습니다.
+
+<a id="t23-adaptation--alignment"></a><a id="t23-fine-tuning--distillation"></a>
+
+### 21. Fine-Tuning & LoRA
 
 “반납 기한이 언제인가요?” 뒤에 비슷한 질문을 하나 더 쓰는 모델도 다음 토큰을 잘 예측할 수 있습니다. **문장을 이어 쓰는 능력과 지시에 답하는 능력**은 훈련에서 어떻게 연결될까요?
 
-- **사전훈련**　토큰 열을 한 칸 밀어 입력과 정답을 만듭니다. 예를 들어 `[소회의실, 한도는, 세]`의 각 위치에서 예측할 다음 토큰은 차례로 `[한도는, 세, 시간]`입니다. [10절의 인과 마스크](#10-language-models--transformers)가 첫 위치에서 정답인 ‘한도는’을 미리 보지 못하게 합니다.
-- **훈련 예산**　한 스텝에 8,192토큰씩 100번 훈련해도, 16,384토큰씩 50번 훈련해도 총 819,200토큰을 봅니다. 두 번째 설정에서는 가중치를 갱신할 기회가 절반으로 줄어듭니다.
-- **Scaling Laws**　연산량이 같으면 큰 모델이 볼 수 있는 토큰 수가 줄어듭니다. CS336 과제의 합성 데이터에서 연산량을 6 × 10¹⁸ FLOPs로 고정하면 파라미터 7억 6천만 개일 때 훈련 손실은 5.900, 12억 개일 때는 5.978입니다.
 - **지도 미세조정(SFT)**　질문과 모범 답변을 짝지어 답하는 방식을 훈련합니다. 답변 부분에만 손실을 계산하면 질문을 재현하는 데에는 직접 점수를 주지 않습니다.
-- **LoRA와 지식 증류**　LoRA는 기존 가중치를 고정하고 두 저랭크 행렬의 곱으로 가중치의 변화량을 학습합니다. 증류는 작은 모델이 교사 모델의 출력 분포나 시연을 배우도록 합니다.
-- **선호 정렬**　RLHF에서는 사람의 비교를 바탕으로 보상 모델을 훈련해 정책을 개선할 수 있습니다. DPO는 선택한 답과 거절한 답의 쌍으로 정책을 직접 갱신합니다.
-- **보상과 GRPO**　같은 질문에 대한 여러 답을 채점해 그룹 안에서 상대적으로 좋은 답을 강화합니다. 채점기가 요일만 보고 적용 날짜를 무시하면 모델도 그 허점을 이용할 수 있습니다.
+- **LoRA**　기존 가중치를 고정하고 두 저랭크 행렬의 곱으로 변화량을 표현합니다. 크기가 1,024 × 1,024인 행렬에 랭크 8을 쓰면 훈련할 파라미터는 두 행렬을 합해 16,384개입니다.
+- **비교 기준**　같은 질문에 대해 원래 모델과 미세조정한 모델의 형식 준수율과 정답률을 따로 비교합니다.
 
 > 강의　Stanford CME295 [LoRA의 행렬 분해와 파라미터 수](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=53)<br>
-> 논문　[연산 예산에 따른 모델 크기와 훈련량](https://arxiv.org/abs/2203.15556), [Direct Preference Optimization](https://arxiv.org/abs/2305.18290)<br>
-> 실습　CS336 과제 3의 [IsoFLOPs 곡선](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf#page=2)에서 연산 예산에 맞는 모델 크기를 찾습니다. [공개 데이터](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/data/isoflops_curves.json)와 [외부 학습자용 안내](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/README.md#for-non-students)가 있어 수강생용 API 없이도 실습할 수 있습니다.<br>
+> 실습　Hugging Face [SFT용 대화 데이터 형식](https://huggingface.co/docs/trl/en/sft_trainer#expected-dataset-type-and-format), [LoRA 적용 전후 훈련 파라미터 수 확인하기](https://huggingface.co/docs/peft/en/quicktour#peft-configuration-and-model) (대형 모델 훈련은 GPU 권장)
+
+<a id="t25-alignment--reasoning"></a>
+
+### 22. Preference Alignment
+
+반납 기한을 맞힌 두 답 중 하나만 예외 규정을 설명했습니다. 검토자가 이 답을 선호한다면 두 답의 차이를 훈련에 어떻게 반영할까요?
+
+- **선호 데이터**　같은 질문에 대해 선택한 답과 거절한 답을 기록합니다. 긴 답이 항상 선택됐다면 설명의 정확성과 길이 중 무엇을 배웠는지 따로 확인합니다.
+- **RLHF와 DPO**　RLHF에서는 선호 쌍으로 보상 모델을 훈련해 정책을 개선할 수 있습니다. DPO는 기준 모델과 비교해 선택한 답이 거절한 답보다 상대적으로 더 유리해지도록 정책을 직접 갱신합니다.
+
+> 강의　Stanford CS336 [SFT와 RLHF](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_15.pdf), [안전성과 RLHF 보충 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)<br>
+> 논문과 실습　[Direct Preference Optimization](https://arxiv.org/abs/2305.18290), TRL [선호 쌍 구성하기](https://huggingface.co/docs/trl/en/dpo_trainer#expected-dataset-type-and-format)
+
+### 23. Reinforcement Learning with Verifiable Rewards
+
+수학 문제는 답을 대조할 수 있습니다. 같은 문제에 답을 여덟 번 생성했다면 어떤 답을 더 자주 내도록 훈련할까요?
+
+- **정책과 보상**　[강화학습](#16-reinforcement-learning)에서 배운 정책이 여기서는 다음 토큰을 고르는 확률 분포입니다. 완성한 답을 채점해 훈련에 씁니다.
+- **보상과 GRPO**　같은 질문에 대한 여러 답을 채점해 그룹 안에서 상대적으로 좋은 답을 강화합니다. 채점기가 요일만 보고 적용 날짜를 무시하면 모델도 그 허점을 이용할 수 있습니다.
+- **그룹 내 차이**　여덟 답의 점수가 모두 같으면 평균을 뺀 값은 전부 0입니다. 이 그룹의 점수로는 어느 답의 생성 확률을 높여야 할지 알 수 없습니다.
+
+> 강의　Stanford CS336 [검증 가능한 보상](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_16.pdf), TRL [GRPO의 상대적 이점 계산](https://huggingface.co/docs/trl/en/grpo_trainer#computing-the-advantage)<br>
 > 과제　CS336 과제 5에서는 수학 문제 모음 GSM8K로 [GRPO 훈련](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf#page=22) 전후의 정답률을 비교합니다. 훈련에는 GPU가 필요합니다.
 
-<a id="f14-수치해석"></a><a id="t26-generative-modeling"></a><a id="12장generative-models"></a>
+<a id="f14-수치해석"></a><a id="t26-generative-modeling"></a><a id="12장generative-models"></a><a id="12-generative-models"></a>
 
-### 12. Generative Models
+### 24. Generative Models
 
 ‘파란 의자가 놓인 회의실’을 그릴 때 모델마다 **훈련 중 예측하는 값과 새 이미지를 만드는 방법**이 다릅니다.
 
 - **VAE**　이미지를 잠재변수의 분포로 압축하고, 그 분포에서 뽑은 값으로 이미지를 복원합니다. 복원 오차와 잠재분포가 사전분포에서 벗어난 정도를 함께 줄입니다.
 - **GAN**　생성자는 이미지를 만들고 판별자는 이를 실제 사진과 구분합니다. 비슷한 결과만 나오는 현상이 모드 붕괴입니다.
 - **밀도와 에너지**　Normalizing Flow는 가역 변환이 공간의 부피를 바꾸는 정도로 확률 밀도를 계산합니다. 에너지 기반 모델은 그럴듯한 입력에 낮은 에너지를 주고, 확률을 구할 때 전체 입력 공간에 걸쳐 정규화합니다.
+
+> 강의 노트　Stanford CS236 [VAE의 잠재변수](https://deepgenerativemodels.github.io/notes/vae/), [GAN의 목적함수](https://deepgenerativemodels.github.io/notes/gan/), [Normalizing Flow와 변수 변환](https://deepgenerativemodels.github.io/notes/flow/)
+
+### 25. Diffusion & Flow Matching
+
+무작위 잡음뿐이던 화면에 ‘파란 의자’가 나타납니다. 모델은 각 단계에서 무엇을 예측할까요?
+
 - **확산 모델과 Flow Matching**　DDPM은 이미지에 섞은 잡음을 예측하고 생성할 때 이를 단계별로 줄입니다. Flow Matching은 잡음에서 데이터로 이동하는 속도장을 배워 그 경로를 수치 적분합니다.
 - **조건부 생성**　잠재 공간에서 계산하면 처리할 차원을 줄일 수 있습니다. Classifier-free guidance는 문장을 주었을 때와 주지 않았을 때의 예측 차이로 ‘파란 의자’ 같은 조건의 영향력을 조절합니다.
 
-> 강의 노트　Stanford CS236 [VAE의 잠재변수](https://deepgenerativemodels.github.io/notes/vae/), [GAN의 목적함수](https://deepgenerativemodels.github.io/notes/gan/), [Normalizing Flow와 변수 변환](https://deepgenerativemodels.github.io/notes/flow/)<br>
 > 강의　Stanford CME296 [확산 모델의 훈련](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf#page=75), [확률 분포의 이동](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf#page=10)<br>
 > 논문　[DDPM의 훈련과 샘플링 알고리즘](https://arxiv.org/abs/2006.11239)<br>
 > 실습　Hugging Face Diffusers [작은 이미지 데이터셋으로 U-Net 훈련하기](https://huggingface.co/docs/diffusers/en/tutorials/basic_training). GPU 사용을 권장합니다.
 
-<a id="t24-modality-specific-models"></a><a id="13장vision-speech--graphs"></a>
+<a id="t24-modality-specific-models"></a><a id="13장vision-speech--graphs"></a><a id="13-vision-speech--graphs"></a>
 
-### 13. Vision, Speech & Graphs
+### 26. Vision & Multimodal Learning
 
-회의실 사진으로 좌석을 세고, 영상으로 출입 방향을 파악하고, 음성으로 예약을 받습니다. 입력을 벡터로 바꿀 때 **위치, 시간, 연결 관계** 중 어떤 정보를 남겨야 할까요?
+회의실 사진에서 ‘창가에 의자가 있는 방’을 찾습니다. [Transformer](#19-transformers--decoding)에 문장 대신 사진을 넣으려면 무엇을 토큰으로 삼아야 할까요?
 
 - **Vision Transformer**　이미지를 패치로 나누고 위치 정보를 더해 토큰으로 처리합니다. 패치의 가로와 세로 길이를 각각 절반으로 줄이면 같은 사진에서 패치 수는 네 배가 됩니다.
 - **대조 학습과 CLIP**　사진과 알맞은 설명이 다른 쌍보다 가까워지도록 훈련합니다. ‘창가에 의자가 있는 방’이라는 문장으로 사진을 검색할 수 있습니다.
 - **전이 학습**　좌석 유형을 분류할 때 특성 추출기를 고정하고 분류기만 훈련한 결과와 전체 모델을 미세조정한 결과를 비교합니다.
-- **영상과 음성**　프레임 순서를 뒤집으면 입실이 퇴실로 보입니다. 음성 인식은 시간에 따라 변하는 소리를 단어에 대응시키며, 삽입과 삭제, 대치 횟수의 합을 정답 단어 수로 나눠 단어 오류율을 구합니다.
-- **그래프 신경망**　방을 노드로, 방 사이의 통로를 간선으로 둡니다. 각 노드가 이웃의 정보를 모아 표현을 갱신하면 여러 층을 거쳐 멀리 있는 방의 정보도 전달됩니다.
+- **비디오**　프레임 순서를 뒤집으면 입실이 퇴실로 보입니다. 같은 장면이라도 움직임을 구별하려면 시간 순서를 보존해야 합니다.
 
-> 강의　Stanford CME296 [이미지와 텍스트의 공동 표현](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104), CS224S [음성 인식의 단어 오류율](https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec7.pdf#page=19)<br>
+> 강의　Stanford CME296 [이미지와 텍스트의 공동 표현](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104)<br>
 > 논문　[CLIP의 이미지와 텍스트 대조 학습](https://arxiv.org/abs/2103.00020)<br>
 > 도서　[Transformers: The Definitive Guide](https://www.oreilly.com/library/view/transformers-the-definitive/9781098167004/) 3~6장 (구독)<br>
-> 실습　PyTorch [전이 학습 방식 비교하기](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html), PyTorch Geometric [노드와 간선으로 그래프 구성하기](https://pytorch-geometric.readthedocs.io/en/latest/get_started/introduction.html)
+> 실습　PyTorch [전이 학습 방식 비교하기](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)
+
+### 27. Speech Recognition
+
+“내일 세 시 예약”을 “내일 네 시 예약”으로 받아썼습니다. 단어 하나의 오류가 예약 시간을 바꿉니다.
+
+- **음향 특징과 전사**　오디오를 짧은 구간으로 잘라 시간에 따른 주파수 성분을 구합니다. 말하는 속도에 따라 같은 단어가 차지하는 구간 수가 달라집니다.
+- **단어 오류율(WER)**　삽입, 삭제, 대치 횟수의 합을 정답 단어 수로 나눕니다. 띄어쓰기 기준으로 위 전사는 네 단어 중 한 단어가 바뀌어 25%입니다. 날짜와 시각이 정확히 맞는 비율도 따로 봅니다.
+
+> 강의와 실습　Stanford CS224S [단어 오류율](https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec7.pdf#page=19), Hugging Face [전사 결과를 정렬하고 WER 계산하기](https://huggingface.co/learn/audio-course/en/chapter5/evaluation#word-error-rate)
+
+### 28. Graph Neural Networks
+
+방 두 개의 수용 인원은 같습니다. 복도와 출입구까지 고려하면 어느 방에서 이동하기 더 쉬울까요?
+
+- **그래프 신경망**　방을 노드로, 방 사이의 통로를 간선으로 둡니다. 각 노드가 이웃의 정보를 모아 표현을 갱신하면 여러 층을 거쳐 멀리 있는 방의 정보도 전달됩니다.
+- **이웃 집계**　이웃의 특성을 합하면 연결 수의 영향이 남고 평균을 내면 줄어듭니다. 모든 이웃의 값이 1일 때 두 방식이 각각 무엇을 보존하는지 비교합니다.
+
+> 실습　PyTorch Geometric [노드와 간선으로 그래프 구성하기](https://pytorch-geometric.readthedocs.io/en/latest/get_started/introduction.html)
 
 ## AI Systems & Inference
 
-모델을 훈련할 때는 한 스텝에 걸린 시간을, 서비스할 때는 사용자가 첫 토큰을 받기까지의 시간을 잽니다. 연산과 메모리, 장치 간 통신 중 어디서 시간이 걸리는지 찾고, 속도를 높인 뒤에도 품질과 비용이 목표에 맞는지 확인합니다.
+- **훈련 가속**　[훈련 루프](#14-pytorch-training-loops)에서 한 스텝을 정하고 [GPU 병목](#29-gpu-performance)을 측정한 뒤 [분산 훈련](#30-distributed-training)의 통신 비용을 비교합니다.
+- **추론 서비스**　[토큰 생성](#19-transformers--decoding)을 알면 [서빙](#32-inference--serving)부터 시작할 수 있습니다. 메모리가 부족하면 [압축](#31-quantization--compression)을, 요청이 밀리면 [배치 처리](#33-inference-optimization)와 [용량 계획](#34-reliability--cost)을 살핍니다.
 
-<a id="ai-시스템과-추론"></a><a id="4부-ai-시스템과-추론"></a><a id="t3-ai-systems--inference"></a><a id="t31-compute--training-systems"></a><a id="t33-kernels--compression"></a><a id="t33-gpu-kernels--compilers"></a><a id="14장gpu-systems--distributed-training"></a>
+<a id="ai-시스템과-추론"></a><a id="4부-ai-시스템과-추론"></a><a id="t3-ai-systems--inference"></a><a id="t31-compute--training-systems"></a><a id="t33-kernels--compression"></a><a id="t33-gpu-kernels--compilers"></a><a id="14장gpu-systems--distributed-training"></a><a id="14-gpu-systems--distributed-training"></a>
 
-### 14. GPU Systems & Distributed Training
+### 29. GPU Performance
 
 한 스텝에 연산 60ms와 통신 대기 40ms가 걸립니다. GPU를 늘려 연산만 두 배 빨라지면 **한 스텝은 70ms**입니다.
 
@@ -269,17 +443,26 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **Roofline 모델**　연산량을 최대 연산 성능으로, 전송량을 메모리 대역폭으로 나눕니다. 큰 값이 실행 시간의 하한입니다.
 - **메모리 접근과 커널 융합**　연속된 주소를 함께 읽도록 텐서를 배치합니다. 여러 연산을 한 커널로 합치면 중간 결과를 쓰고 다시 읽는 비용이 줄어듭니다.
 - **FlashAttention**　Attention을 블록별로 계산하며 softmax에 필요한 통계량을 갱신합니다. 전체 점수 행렬을 GPU 고대역폭 메모리에 저장할 필요가 없습니다.
-- **병렬 훈련**　데이터 병렬은 배치를, 텐서 병렬은 층 내부의 연산을, 파이프라인 병렬은 층을 장치별로 나눕니다. 데이터 병렬에서는 준비된 기울기부터 전송해 나머지 역전파와 통신을 동시에 진행할 수 있습니다.
-- **중단 후 복구**　체크포인트에 모델 가중치와 옵티마이저 상태, 마지막으로 읽은 데이터 위치를 함께 저장합니다.
 
-> 강의　Stanford CS336 [GPU 커널과 Triton](https://cs336.stanford.edu/lectures/?trace=lecture_06), [병렬 훈련 구현](https://cs336.stanford.edu/lectures/?trace=lecture_07)<br>
+> 강의　Stanford CS336 [GPU 커널과 Triton](https://cs336.stanford.edu/lectures/?trace=lecture_06)<br>
 > 교재　How to Scale Your Model [연산 집약도와 대역폭으로 병목 찾기](https://jax-ml.github.io/scaling-book/roofline/)<br>
 > 논문　[FlashAttention의 블록 단위 계산](https://arxiv.org/abs/2205.14135)<br>
-> 과제　CS336 과제 2에서는 [FlashAttention 커널](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=26)을 구현하고 [DDP 통신과 역전파](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=35)를 겹쳐 실행합니다. 각 최적화 전후에 스텝 시간과 메모리 사용량을 측정합니다. 분산 실험에는 여러 GPU가 필요합니다.
+> 과제　CS336 과제 2의 [FlashAttention 커널 구현과 실행 시간 측정](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=26) (GPU 필요)
 
-<a id="t35-quantization--model-compression"></a><a id="15장quantization--compression"></a>
+### 30. Distributed Training
 
-### 15. Quantization & Compression
+GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각자 계산한 기울기를 어떻게 합쳐야 두 모델이 같은 방향으로 바뀔까요?
+
+- **데이터 병렬 처리**　각 GPU가 같은 수의 샘플을 처리하고 평균 손실을 쓴다면 두 기울기의 평균이 전체 배치의 기울기입니다. DDP는 역전파 도중 준비된 기울기부터 통신해 대기 시간을 줄입니다.
+- **모델 병렬 처리**　모델을 한 장치에 올릴 수 없다면 한 층 안의 연산을 여러 장치로 나누거나(텐서 병렬), 연속된 층을 묶어 장치마다 다른 구간을 맡깁니다(파이프라인 병렬).
+- **중단 후 복구**　체크포인트에 모델 가중치와 옵티마이저 상태, 마지막으로 읽은 데이터 위치를 함께 저장합니다.
+
+> 강의　Stanford CS336 [병렬 훈련 구현](https://cs336.stanford.edu/lectures/?trace=lecture_07)<br>
+> 실습　PyTorch [DDP 프로세스와 모델 초기화](https://docs.pytorch.org/tutorials/intermediate/ddp_tutorial.html#basic-use-case), CS336 과제 2 [통신과 역전파를 겹쳐 실행하기](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=35) (여러 GPU 필요)
+
+<a id="t35-quantization--model-compression"></a><a id="15장quantization--compression"></a><a id="15-quantization--compression"></a>
+
+### 31. Quantization & Compression
 
 70억 개의 가중치를 16비트로 저장하면 14GB, 4비트로 저장하면 3.5GB입니다. **서버 메모리 사용량**에는 변환 계수와 실행 중인 요청의 캐시도 포함됩니다.
 
@@ -287,33 +470,42 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **그룹 크기와 이상치**　큰 값 하나가 전체 범위를 넓히면 가중치를 여러 그룹으로 나눠 범위를 따로 정합니다. 그룹이 많아지면 저장할 계수도 늘어납니다.
 - **혼합 정밀도**　오차에 민감한 채널이나 연산에는 높은 정밀도를 유지합니다. 낮은 정밀도에서 속도가 얼마나 빨라지는지는 장치와 커널에 따라 달라집니다.
 - **희소성**　0인 가중치를 생략하면 남은 값의 위치를 기록해야 합니다. 커널이 해당 패턴을 활용해야 계산량도 줄어듭니다.
+- **지식 증류**　교사 모델의 출력 분포나 시연을 작은 모델의 훈련에 씁니다. 같은 크기의 학생 모델을 정답만으로 훈련했을 때와 비교해 증류의 효과를 확인합니다.
 - **압축 효과**　같은 입력과 동시 요청 수에서 원본과 압축 모델의 답변 품질, 최대 메모리 사용량, 첫 토큰 지연을 비교합니다.
 
 > 강의　Stanford CS349E [저정밀 연산과 희소 모델 읽을거리](https://cs349e.github.io/)<br>
 > 논문　[QLoRA](https://arxiv.org/abs/2305.14314)에서 양자화한 모델과 훈련할 어댑터를 결합하는 방법<br>
-> 실습　Hugging Face [양자화 가이드](https://huggingface.co/docs/transformers/quantization/concept_guide), [bitsandbytes로 8비트와 4비트 모델 불러오기](https://huggingface.co/docs/transformers/en/quantization/bitsandbytes)
+> 실습　Hugging Face [양자화 가이드](https://huggingface.co/docs/transformers/quantization/concept_guide), [8비트와 4비트 모델 불러오기](https://huggingface.co/docs/transformers/en/quantization/bitsandbytes) (bitsandbytes 지원 환경 필요), PyTorch [지식 증류 전후 정확도 비교](https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html#knowledge-distillation-run)
 
-<a id="t32-serving--decoding"></a><a id="16장inference--serving"></a>
+<a id="t32-serving--decoding"></a><a id="16장inference--serving"></a><a id="16-inference--serving"></a>
 
-### 16. Inference & Serving
+### 32. Inference & Serving
 
 서버의 초당 생성량은 늘었는데 첫 답변은 늦어졌습니다. 요청 한 건을 따라가면 **처리량과 지연**이 엇갈린 이유가 보입니다.
 
 - **대기와 Prefill**　서버는 대기열에서 요청을 꺼내 입력 토큰을 한꺼번에 처리합니다. 첫 토큰 지연에는 대기 시간도 포함됩니다.
 - **Decode와 KV 캐시**　다음 토큰을 생성할 때 앞 토큰의 키와 값을 재사용합니다. 대화가 길고 동시에 처리하는 요청이 많을수록 캐시에 필요한 메모리가 늘어납니다.
-- **연속 배치**　먼저 끝난 요청의 자리에 새 요청을 넣습니다. 긴 답변이 끝날 때까지 다른 요청이 기다리는 시간을 줄일 수 있습니다.
-- **분산 추론**　모델을 여러 벌 복제하면 요청을 나눠 받습니다. 모델 하나를 여러 장치에 나누면 더 큰 모델을 실행할 수 있지만 장치 간 통신이 필요합니다.
-- **Speculative Decoding**　작은 모델이 여러 토큰을 제안하고 큰 모델이 한 번에 검증합니다. 수락률이 낮으면 제안 비용이 절약한 시간을 넘어섭니다.
+- **모델 구조와 비용**　MHA에서는 쿼리 헤드마다 키와 값 헤드를 따로 둡니다. GQA는 그룹 안에서, MQA는 모든 헤드가 키와 값을 공유해 캐시를 줄입니다. MoE는 토큰마다 일부 전문가만 골라 피드포워드 계산을 맡깁니다.
 - **성능 측정**　입력 길이와 동시 요청 수를 따로 바꿔 첫 토큰 지연, 이후 토큰 사이의 간격, 서버 전체의 초당 토큰 수를 기록합니다.
 
 > 강의　Stanford CS336 [언어 모델 추론](https://cs336.stanford.edu/lectures/?trace=lecture_10)<br>
-> 교재　How to Scale Your Model [입력 처리와 생성 비용 계산](https://jax-ml.github.io/scaling-book/inference/), [AI Systems Performance Engineering](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/ch15.html) 15장 (구독)<br>
-> 논문　[PagedAttention의 KV 캐시 할당 방식](https://arxiv.org/abs/2309.06180)<br>
-> 실습　[vLLM 벤치마크](https://docs.vllm.ai/en/latest/cli/bench/serve/)로 실행 중인 추론 서버의 지연과 처리량 측정하기
+> 교재　How to Scale Your Model [입력 처리와 생성 비용 계산](https://jax-ml.github.io/scaling-book/inference/)<br>
+> 실습　vLLM [추론 서버 시작하기](https://docs.vllm.ai/en/latest/getting_started/quickstart/#online-serving), [지연과 처리량 측정하기](https://docs.vllm.ai/en/latest/cli/bench/serve/) (모델을 구동할 하드웨어 필요)
 
-<a id="t34-infrastructure--operations"></a><a id="17장reliability--cost"></a>
+### 33. Inference Optimization
 
-### 17. Reliability & Cost
+첫 번째 요청은 토큰 10개를, 두 번째 요청은 1,000개를 생성합니다. 먼저 끝난 요청의 자리에 대기 중인 요청을 넣으면 어떤 시간이 줄어들까요?
+
+- **연속 배치**　먼저 끝난 요청의 자리에 새 요청을 넣습니다. 긴 답변이 끝날 때까지 다른 요청이 기다리는 시간을 줄일 수 있습니다.
+- **분산 추론**　모델을 여러 벌 복제하면 요청을 나눠 받습니다. 모델 하나를 여러 장치에 나누면 더 큰 모델을 실행할 수 있지만 장치 간 통신이 필요합니다.
+- **Speculative Decoding**　작은 모델이 여러 토큰을 제안하고 큰 모델이 한 번에 검증합니다. 수락률이 낮으면 제안 비용이 절약한 시간을 넘어섭니다.
+
+> 교재　[AI Systems Performance Engineering](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/ch15.html) 15장 (구독)<br>
+> 논문　[PagedAttention의 KV 캐시 할당 방식](https://arxiv.org/abs/2309.06180)
+
+<a id="t34-infrastructure--operations"></a><a id="17장reliability--cost"></a><a id="17-reliability--cost"></a>
+
+### 34. Reliability & Cost
 
 서버 세 대가 각각 초당 12건을 처리합니다. 초당 30건이 들어올 때 한 대가 멈추면 **1분에 360건이 밀립니다.**
 
@@ -330,26 +522,13 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 ## Agentic Software Engineering
 
-장비 대여 서비스에서 중복 예약과 승인 오류를 고칩니다. 같은 입력으로 결함을 재현하고, 올바른 동작을 테스트로 남깁니다. 이 테스트로 코딩 에이전트가 작성한 수정안을 검증합니다.
+[같은 버전과 입력으로 오류를 재현](#6-reproducible-programs)할 수 있으면 시작할 수 있습니다. 장비 대여 서비스의 승인 오류를 고치면서 에이전트가 수정한 코드의 동작을 직접 검증합니다.
 
-<a id="서비스-개발"></a><a id="소프트웨어와-데이터"></a><a id="5부-소프트웨어와-데이터"></a><a id="f2-소프트웨어-엔지니어링"></a><a id="f21-프로그래밍-기초"></a><a id="18장reproducible-programs"></a>
+[동작과 권한 정의](#35-software-design--access-control) → [실패를 재현하는 테스트](#36-testing--delivery) → [에이전트에 작업 위임](#37-agent-context--specifications) → [실행 통제와 리뷰](#38-coding-agent-harnesses)
 
-### 18. Reproducible Programs
+<a id="f22-소프트웨어-아키텍처와-설계"></a><a id="f23-요구사항과-명세"></a><a id="19장software-design--access-control"></a><a id="19-software-design--access-control"></a>
 
-대여 기록을 집계했더니 한 사람은 101건, 다른 사람은 100건이 나왔습니다. **어느 요청이 한 번 더 집계됐는지** 찾으려면 입력과 실행 조건부터 맞춰야 합니다.
-
-- **자료구조와 중복**　같은 요청 ID가 두 번 나타나면 리스트에는 두 행이 남습니다. ID를 키로 쓰는 딕셔너리에 새 값을 대입하면 이전 기록을 덮어씁니다.
-- **함수와 입력 검사**　같은 대여 건의 상태 변경과 단순 중복을 구별합니다. ID가 빠진 행을 처리하는 규칙과 금액을 합산하는 계산을 별도 함수로 나눕니다.
-- **버전 관리**　Git으로 집계 규칙이 바뀐 커밋을 찾습니다. 당시에 쓴 입력 파일도 버전이나 해시로 식별합니다.
-- **실행 환경**　Python과 라이브러리 버전, 설정과 명령을 맞춥니다. 필요한 경우 난수 시드와 실행 장치도 기록합니다.
-
-> 기초　Python [자료구조](https://docs.python.org/ko/3/tutorial/datastructures.html), [가상 환경과 패키지](https://docs.python.org/ko/3/tutorial/venv.html), Pro Git [변경 내역 확인하기](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)<br>
-> 논문　[Good Enough Practices in Scientific Computing](https://arxiv.org/abs/1609.00037)에서 데이터와 분석 코드 관리하기<br>
-> 실습　Software Carpentry [작업 파일, 스테이징 영역, 커밋 비교하기](https://swcarpentry.github.io/git-novice/04-changes.html)
-
-<a id="f22-소프트웨어-아키텍처와-설계"></a><a id="f23-요구사항과-명세"></a><a id="19장software-design--access-control"></a>
-
-### 19. Software Design & Access Control
+### 35. Software Design & Access Control
 
 남은 장비 한 대를 두 사람이 동시에 빌리려 합니다. 두 화면에 모두 ‘재고 있음’이 표시돼도 **대여에 성공하는 사람은 한 명**이어야 합니다.
 
@@ -363,9 +542,9 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > 예제　PostgreSQL [여러 변경을 함께 확정하거나 취소하기](https://www.postgresql.org/docs/current/tutorial-transactions.html)<br>
 > 실습　Stanford CS193V 과제 9 [웹 앱에 데이터베이스 연결하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/#step-four-sign-up-for-neon). Neon 계정이 필요합니다.
 
-<a id="f26-테스트와-검증"></a><a id="f27-코드-리뷰와-품질"></a><a id="f28-devops와-cicd"></a><a id="20장testing--delivery"></a>
+<a id="f26-테스트와-검증"></a><a id="f27-코드-리뷰와-품질"></a><a id="f28-devops와-cicd"></a><a id="20장testing--delivery"></a><a id="20-testing--delivery"></a>
 
-### 20. Testing & Delivery
+### 36. Testing & Delivery
 
 대여료가 **5만 원 이하**면 자동 승인하는데 50,000원짜리 요청이 거절됐습니다. 코드에 ‘미만’으로 적힌 결함은 49,999원과 50,001원만 시험하면 드러나지 않습니다.
 
@@ -379,31 +558,133 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > 실습　[pytest로 경계값 검사하기](https://docs.pytest.org/en/stable/how-to/parametrize.html), [GitHub Actions에서 자동 실행하기](https://docs.github.com/en/actions/tutorials/build-and-test-code/python)<br>
 > 과제　Stanford CS193V 과제 8 [배포한 주소에서 앱 검증하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/). Vercel 계정이 필요합니다.
 
-<a id="f24-ai-기반-개발"></a><a id="f25-코딩-에이전트-활용"></a><a id="f29-개발-자동화와-피드백"></a><a id="21장ai-assisted-development"></a>
+<a id="f24-ai-기반-개발"></a><a id="f25-코딩-에이전트-활용"></a><a id="f29-개발-자동화와-피드백"></a><a id="21장ai-assisted-development"></a><a id="21-ai-assisted-development"></a>
 
-### 21. AI-Assisted Development
+### 37. Agent Context & Specifications
 
-코딩 에이전트가 50,000원의 기대값을 ‘담당자 검토’로 바꿨습니다. **테스트는 통과했지만 승인 오류는 남았습니다.**
+“자동 승인 오류를 고쳐 줘.” 이 요청만으로 에이전트가 5만 원을 승인해야 할지 거절해야 할지 알 수 있을까요?
 
 - **위임 범위**　재현과 원인 조사, 구현을 나눕니다. 승인 정책과 기존 테스트의 기대값을 바꾸려면 사람이 먼저 검토하도록 정합니다.
 - **저장소 문맥**　빌드 명령과 공통 규칙은 AGENTS.md에 둡니다. 요청에는 ‘5만 원 이하’라는 명세와 실패한 입력을 붙입니다.
+- **완료 조건**　수정 전에는 50,000원 테스트가 실패하고 수정 후에는 통과해야 합니다. 승인 정책과 기존 테스트의 기대값은 변경 범위에서 제외합니다.
+
+> 도서　Agentic Engineering [작업 문맥 설정](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch04.html) (출간 전 구독판)<br>
+> 과제　Stanford CS146S [저장소 지침 작성하기](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md), [세 저장소의 준비 상태 비교하기](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md). 비교 과제는 Factory를 사용합니다.
+
+### 38. Coding Agent Harnesses
+
+코딩 에이전트가 50,000원의 기대값을 ‘담당자 검토’로 바꿨습니다. **테스트는 통과했지만 승인 오류는 남았습니다.**
+
 - **실행 루프와 훅**　테스트 결과가 다음 행동의 입력이 됩니다. 매번 필요한 검사는 도구 실행 전후에 훅으로 연결합니다.
 - **권한과 병렬 작업**　수정과 병합 권한을 분리합니다. 동시에 맡긴 변경은 별도 공간에서 작업하고 합친 뒤 다시 검사합니다.
 - **코드 리뷰**　명세와 코드, 테스트의 변경 내역을 대조합니다. 원래의 50,000원 검사를 수정된 코드에 실행하면 결함이 실제로 해결됐는지 알 수 있습니다.
 
-> 도서　Agentic Engineering [작업 문맥 설정](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch04.html), [코드 리뷰와 품질 검사](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch13.html) (출간 전 구독판)<br>
+> 사례　Anthropic [다음 세션에서 이어서 작업할 수 있도록 변경과 검증 내역 남기기](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents#incremental-progress)<br>
+> 도서　Agentic Engineering [코드 리뷰와 품질 검사](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch13.html) (출간 전 구독판)<br>
 > 논문　[AI 도구가 개발 시간에 미친 영향을 측정한 통제 실험](https://arxiv.org/abs/2302.06590)<br>
-> 과제　Stanford CS146S [저장소 지침 작성하기](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md), [세 저장소의 준비 상태 비교하기](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md). 비교 과제는 Factory를 사용합니다.
 
 ## AI Applications & Agents
 
-교통비 도우미는 지출일에 맞는 규정을 찾아 답해야 합니다. 예약 도우미는 사용자가 승인한 방을 한 번만 예약해야 합니다.
+[Python 함수와 딕셔너리](#5-python--data-structures)로 요청을 만들고 [실행 환경](#6-reproducible-programs)을 준비합니다. 기존 모델을 API로 호출합니다.
+
+- **공통**　[모델 API](#39-model-apis) → [지시문과 문맥](#40-prompt--context-engineering) → [응답 검증](#41-structured-outputs)
+- **규정을 찾아 답하기**　[벡터 검색](#42-embeddings--vector-indexes)이나 [키워드 검색](#43-information-retrieval) → [RAG](#44-retrieval-augmented-generation) → [검색과 답변 개선](#45-advanced-rag)
+- **근거 확인하기**　구판이 검색되면 [문서의 변경 이력](#46-data-pipelines--lineage)을, 부서마다 규정이 다르면 [직원과 부서의 관계](#47-structured-data--knowledge-graphs)를 확인합니다.
+- **예약을 실행하기**　[도구와 권한](#48-tool-use--execution) → [실행 루프](#49-agent-architecture) → [실패 복구](#50-planning--recovery) → [예약 결과 평가](#55-model--agent-evaluation)
+- **실행 범위 넓히기**　[대화 간 기억](#51-agent-memory), [에이전트 간 협업](#52-multi-agent-systems), [코드와 화면 조작](#53-coding--computer-use)은 실행 루프를 익힌 뒤 독립적으로 다룰 수 있습니다.
 
 [Stanford CS329Z 2026년 가을 강의](https://cs329z.stanford.edu/#schedule)의 [HW1](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)에서는 여러 이메일에서 단서를 찾아 답하는 에이전트를 만듭니다. [HW2](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf)에서는 직접 문제를 내고, 에이전트가 여러 단계의 작업을 제대로 마쳤는지 확인할 채점기를 만듭니다.
 
-<a id="t1-data--knowledge"></a><a id="t12-storage--pipelines"></a><a id="22장data-pipelines--lineage"></a>
+<a id="검색과-근거-기반-응답"></a><a id="6부-검색과-근거-기반-응답"></a><a id="t4-applications--agents"></a><a id="t41-ai-application-engineering"></a><a id="23장model-apis"></a><a id="23-model-apis"></a>
 
-### 22. Data Pipelines & Lineage
+### 39. Model APIs
+
+“심야 택시비 한도는 얼마인가요?”라고 물었더니 회사 규정과 다른 답이 왔습니다. 먼저 앱에서 모델로 실제 전송한 내용을 살펴봅니다.
+
+- **요청과 응답**　앱은 모델 API에 모델 이름과 메시지 목록을 보냅니다. ‘7월에 쓴 심야 택시비의 한도를 원 단위로 알려 줘’라는 질문과 규정을 함께 보내고, 응답에서 금액을 읽습니다. 결과가 달라지면 모델 버전과 생성 설정도 대조합니다.
+- **HTTP와 JSON**　서버 주소와 메서드, 요청 본문을 구분합니다. 응답 상태가 200이어도 질문에 대한 답이 맞는지는 본문과 규정을 대조해야 합니다.
+- **스트리밍과 재시도**　응답 조각을 화면에 보여 주는 시점과 정산을 실행할 시점을 분리합니다. 전송이 끊기면 이미 처리된 요청인지 확인한 뒤 다시 보냅니다.
+
+> 예제　Ollama [대화 API 요청과 응답](https://docs.ollama.com/api/chat)에서 `messages`와 `message.content` 비교하기. [로컬 실행](https://docs.ollama.com/quickstart)에는 Ollama 설치와 모델 다운로드가 필요합니다.<br>
+> 명세　[RFC 9110의 멱등성과 재시도](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)
+
+### 40. Prompt & Context Engineering
+
+규정의 개정 전후로 교통비 한도가 달라졌습니다. 질문에 청구일만 적었다면 모델은 어느 한도를 적용해야 할지 알 수 없습니다.
+
+- **지시와 자료**　앱의 지시와 검색한 규정을 구분합니다. 문서 속 명령문이 권한을 바꾸지 않도록 코드에서 권한을 검사합니다.
+- **예시와 예외**　지출일이 있는 영수증에는 해당 날짜에 유효한 조항을 인용하고, 지출일이 빠진 영수증에는 날짜를 되묻는 예시를 함께 줍니다.
+- **문맥 예산**　지시문과 대화, 검색 결과와 도구 응답은 입력 공간을 나눠 씁니다. 요약해도 지출일과 단위, 승인 조건은 남깁니다.
+
+> 강의　Stanford CS329Z [모델에 전달할 문맥과 지시문](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=162)<br>
+> 예제　Claude [서로 다른 조건을 보여 주는 예시 고르기](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively)<br>
+> 도서　[AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/ch05.html) 5장, 프롬프트 설계 (구독)
+
+### 41. Structured Outputs
+
+교통비 도우미가 ‘7만 원’을 읽고 금액을 `7`로 반환했습니다. JSON 검사도 통과했습니다. **숫자 형식은 맞지만 단위가 빠졌습니다.**
+
+- **구조화된 출력**　JSON Schema로 필수 필드와 자료형, 허용 통화를 검사합니다. `amount_krw`가 정수여도 원문의 ‘7만 원’을 `70000`으로 환산했는지는 따로 대조해야 합니다.
+- **검증 실패**　필드가 빠졌다면 재요청할 수 있습니다. 지출일을 모르거나 서로 다른 판본이 섞였다면 원본부터 다시 확인합니다. 모르는 금액을 0원으로 정산하지 않도록 미확인 상태를 따로 둡니다.
+
+> 명세　[JSON Schema의 객체와 필수 필드](https://json-schema.org/understanding-json-schema/reference/object)<br>
+> 실습　Ollama [스키마에 맞춰 JSON 생성하기](https://docs.ollama.com/capabilities/structured-outputs#generating-structured-json-with-a-schema) (로컬 모델 필요), [Pydantic으로 입력 검증하기](https://docs.pydantic.dev/latest/concepts/models/)
+
+### 42. Embeddings & Vector Indexes
+
+질문에는 ‘심야 택시비’, 규정에는 ‘야간 귀가 교통비’라고 쓰여 있습니다. 같은 단어가 하나도 없어도 관련 문서를 찾을 수 있을까요?
+
+- **밀집 검색(Dense Retrieval)**　질문과 조항을 벡터로 바꿉니다. 의미가 가까우면 ‘심야’로 ‘야간’을 찾을 수 있습니다.
+- **유사도와 색인**　질문과 문서 벡터의 길이를 1로 맞추면 [내적](#8-linear-algebra--numpy)으로 코사인 유사도를 구할 수 있습니다. 모든 벡터를 비교한 결과를 기준으로 근사 검색이 놓친 문서를 셉니다.
+- **HNSW**　벡터의 이웃 관계를 여러 층의 그래프로 만듭니다. 상위 층에서 넓게 이동하고 하위 층에서 가까운 후보를 좁힙니다. 덜 탐색하면 실제 최근접 이웃을 놓칠 수 있습니다.
+
+> 논문　[HNSW의 그래프 탐색 방식](https://arxiv.org/abs/1603.09320)<br>
+> 실습　[multilingual-e5로 검색 벡터 만들기](https://huggingface.co/intfloat/multilingual-e5-small/blob/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md#usage), Faiss [벡터를 색인하고 최근접 이웃 찾기](https://github.com/facebookresearch/faiss/wiki/Getting-started)
+
+<a id="t13-retrieval--knowledge"></a><a id="t13-information-retrieval"></a><a id="24장information-retrieval"></a><a id="24-information-retrieval"></a>
+
+### 43. Information Retrieval
+
+규정 번호 ‘TR-104’로 검색했는데 비슷한 교통비 규정만 나옵니다. **정확한 식별자**를 찾을 때는 글자와 숫자가 어떻게 색인됐는지부터 확인합니다.
+
+- **문서 분할과 역색인**　문서를 조항별로 나누고 단어마다 등장한 조항과 위치를 기록합니다. 예외 조항이 어느 규정에 속하는지 알 수 있도록 제목을 함께 남깁니다.
+- **BM25**　적은 수의 문서에 등장하는 단어에 높은 가중치를 줍니다. 같은 단어가 한 문서에서 반복될수록 추가 점수는 작아지고, 문서 길이도 점수에 반영됩니다.
+- **검색 평가**　관련 문서가 총 4건이고 상위 5건에 그중 3건이 들었다면 Precision@5는 3/5, Recall@5는 3/4입니다.
+
+> 강의　Stanford CS329Z [문서 분할](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=24), [BM25 수식](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=41), [검색 지표](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=45)<br>
+> 과제　Stanford CS329Z HW1에서 [역색인과 BM25 검색 함수](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=8)를 구현합니다. 두 이메일에 단서가 하나씩 있다면 둘 다 상위 검색 결과에 들어올까요?
+
+<a id="t42-knowledge-applications"></a><a id="25장retrieval-augmented-generation"></a><a id="25-retrieval-augmented-generation"></a>
+
+### 44. Retrieval-Augmented Generation
+
+검색 증강 생성(RAG)은 검색한 문서를 모델에 건네 그 내용을 근거로 답하게 하는 방식입니다. 검색 결과에 ‘6월부터 한도 7만 원’인 개정판이 있는데 도우미는 7월 한도가 5만 원이라고 답했습니다. **모델이 실제로 읽은 조항은 어느 판본일까요?**
+
+- **근거 선택**　열람 권한과 지출일, 적용 대상을 확인합니다. 점수가 높은 구판도 7월 지출에 적용할 수 없다면 제외합니다.
+- **문맥 구성**　한도와 예외 조항에 출처와 버전을 붙여 함께 전달합니다. 입력 길이를 맞추느라 잘린 조항은 무엇인지 기록합니다.
+- **근거에 충실한 생성**　답변의 금액과 조건이 인용한 구절에서 나오는지 대조합니다. 7만 원을 맞혔어도 5만 원이라고 적힌 구판을 인용했다면 근거가 틀렸습니다.
+
+> 논문　[RAG의 검색과 생성 구조](https://arxiv.org/abs/2005.11401)<br>
+> 실습　Hugging Face [문서를 임베딩하고 검색 결과를 모델에 전달하기](https://huggingface.co/learn/cookbook/en/rag_zephyr_langchain#create-the-embeddings--retriever) (전체 노트북 실행은 GPU 권장)
+
+### 45. Advanced RAG
+
+키워드로 찾은 규정과 벡터로 찾은 규정이 다릅니다. 두 결과를 합치면 개정판이 항상 위로 올라올까요?
+
+- **하이브리드 검색**　규정 번호는 키워드 검색으로, 표현이 다른 예외 조항은 벡터 검색으로 찾습니다.
+- **순위 결합**　Reciprocal Rank Fusion(RRF)은 문서가 등장한 목록마다 `1 / (k + 순위)`를 더합니다. 예를 들어 `k = 60`이면 두 목록에서 각각 1위와 2위인 구판은 `1/61 + 1/62`점입니다. 한 목록에서만 1위인 개정판은 `1/61`점이라 구판에 밀립니다.
+- **재순위화**　후보마다 질문과 본문을 함께 읽어 순위를 다시 매깁니다. 예외 규정이 4위라면 5건을 넘길 때는 살릴 수 있지만 3건만 넘기면 기회가 없습니다.
+- **실패 분석**　개정판이 후보에도 없으면 검색을, 후보에는 있지만 입력에서 빠졌다면 문맥 구성을 살핍니다. 입력에 정확한 조항이 있는데도 틀렸을 때는 모델이 그 조항을 어떻게 해석했는지 확인합니다.
+- **검색과 답변의 평가**　후보를 두 건에서 세 건으로 늘려 개정판을 찾았어도 답변은 여전히 5만 원일 수 있습니다. [검색 재현율](#43-information-retrieval), 금액의 정확도, 인용한 조항이 답을 뒷받침하는 비율을 따로 비교합니다.
+
+> 강의　Stanford CS329Z [검색 순위 결합](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=49), [RAG 실패 유형](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=63), CS224N [검색 문서 수에 따른 재현율과 답변 정확도](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=24)<br>
+> 논문과 도서　[RAGAS의 검색 품질과 답변 충실도 평가](https://arxiv.org/abs/2309.15217), [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch07.html) 7장 (구독)<br>
+> 예제　CS329Z [재순위화](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=50), Hands-On Large Language Models [재순위화 전후 비교하기](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter08/Chapter%208%20-%20Semantic%20Search.ipynb)<br>
+> 실습　Hugging Face Cookbook [분할과 재순위화 조건 바꾸기](https://huggingface.co/learn/cookbook/en/advanced_rag). 일부 평가에는 API가 필요합니다.
+
+<a id="t1-data--knowledge"></a><a id="t12-storage--pipelines"></a><a id="22장data-pipelines--lineage"></a><a id="22-data-pipelines--lineage"></a>
+
+### 46. Data Pipelines & Lineage
 
 심야 교통비 한도가 6월에 5만 원에서 7만 원으로 올랐습니다. 7월에도 구판이 보이면 **개정판이 거친 경로**를 추적합니다.
 
@@ -417,65 +698,9 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > 실습　OpenLineage [객체 모델](https://openlineage.io/docs/spec/object-model/)을 보고 [Docker로 작업과 데이터셋 연결하기](https://openlineage.io/getting-started/)<br>
 > 예제　Apache Airflow [수집, 변환, 적재의 의존성과 재시도 설정하기](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/taskflow.html)
 
-<a id="검색과-근거-기반-응답"></a><a id="6부-검색과-근거-기반-응답"></a><a id="t4-applications--agents"></a><a id="t41-ai-application-engineering"></a><a id="23장model-apis"></a>
+<a id="t14-knowledge-representation--querying"></a><a id="26장structured-data--knowledge-graphs"></a><a id="26-structured-data--knowledge-graphs"></a>
 
-### 23. Model APIs
-
-교통비 도우미가 ‘7만 원’을 읽고 금액을 `7`로 반환했습니다. JSON 검사도 통과했습니다. **숫자 형식은 맞지만 단위가 빠졌습니다.**
-
-- **요청과 응답**　앱은 모델 API에 모델 이름과 메시지 목록을 보냅니다. ‘7월에 쓴 심야 택시비의 한도를 원 단위로 알려 줘’라는 질문과 규정을 함께 보내고, 응답에서 금액을 읽습니다. 결과가 달라지면 모델 버전과 생성 설정도 대조합니다.
-- **지시와 자료**　앱의 지시와 검색한 규정을 구분합니다. 문서 속 명령문이 권한을 바꾸지 않도록 코드에서 권한을 검사합니다.
-- **구조화된 출력**　JSON Schema로 필수 필드와 자료형, 허용 통화를 검사합니다. `amount_krw`가 정수여도 원문의 ‘7만 원’을 `70000`으로 환산했는지는 따로 대조해야 합니다.
-- **문맥 예산**　지시문과 대화, 검색 결과와 도구 응답은 입력 공간을 나눠 씁니다. 요약해도 지출일과 단위, 승인 조건은 남깁니다.
-- **스트리밍과 재시도**　응답 조각을 화면에 보여 주는 시점과 정산을 실행할 시점을 분리합니다. 전송이 끊기면 이미 처리된 요청인지 확인한 뒤 다시 보냅니다.
-
-> 강의　Stanford CS329Z [모델에 전달할 문맥과 지시문](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=162)<br>
-> 예제　Ollama [대화 API 요청과 응답](https://docs.ollama.com/api/chat)에서 `messages`와 `message.content` 비교하기. [로컬 실행](https://docs.ollama.com/quickstart)에는 Ollama 설치와 모델 다운로드가 필요합니다.<br>
-> 도서　[AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/ch05.html) 5장, 프롬프트 설계 (구독)<br>
-> 명세　[JSON Schema의 객체와 필수 필드](https://json-schema.org/understanding-json-schema/reference/object), [RFC 9110의 멱등성과 재시도](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)<br>
-> 실습　[Pydantic으로 입력 검증하기](https://docs.pydantic.dev/latest/concepts/models/)<br>
-> 심화 과제　Stanford CS329Z HW1의 [대화 문맥 압축](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19)은 [27절](#27-tool-use--execution)에서 실행 루프를 만든 뒤에 적용합니다.
-
-<a id="t13-retrieval--knowledge"></a><a id="t13-information-retrieval"></a><a id="24장information-retrieval"></a>
-
-### 24. Information Retrieval
-
-직원은 ‘**심야 택시비**’를 입력했는데 필요한 규정의 제목은 ‘**야간 귀가 교통비**’입니다. 검색어가 그대로 들어간 공지와 표현이 다른 규정을 함께 찾으려면 어떻게 해야 할까요?
-
-- **문서 분할과 역색인**　문서를 조항별로 나누고 단어마다 등장한 조항과 위치를 기록합니다. 예외 조항이 어느 규정에 속하는지 알 수 있도록 제목을 함께 남깁니다.
-- **BM25**　적은 수의 문서에 등장하는 단어에 높은 가중치를 줍니다. 같은 단어가 한 문서에서 반복될수록 추가 점수는 작아지고, 문서 길이도 점수에 반영됩니다.
-- **밀집 검색(Dense Retrieval)**　질문과 조항을 벡터로 바꿉니다. 의미가 가까우면 ‘심야’로 ‘야간’을 찾을 수 있습니다.
-- **HNSW**　벡터의 이웃 관계를 여러 층의 그래프로 만듭니다. 상위 층에서 넓게 이동하고 하위 층에서 가까운 후보를 좁힙니다. 덜 탐색하면 실제 최근접 이웃을 놓칠 수 있습니다.
-- **재순위화**　후보마다 질문과 본문을 함께 읽어 순위를 다시 매깁니다. 예외 규정이 4위라면 5건을 넘길 때는 살릴 수 있지만 3건만 넘기면 기회가 없습니다.
-- **검색 평가**　관련 문서가 총 4건이고 상위 5건에 그중 3건이 들었다면 Precision@5는 3/5, Recall@5는 3/4입니다.
-
-> 강의　Stanford CS329Z [문서 분할](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=24), [BM25 수식](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=41), [재순위화](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=50), [검색 지표](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=45)<br>
-> 논문　[HNSW의 그래프 탐색 방식](https://arxiv.org/abs/1603.09320)<br>
-> 실습　[multilingual-e5로 검색 벡터 만들기](https://huggingface.co/intfloat/multilingual-e5-small/blob/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md#usage), Hands-On Large Language Models [재순위화 전후 비교하기](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter08/Chapter%208%20-%20Semantic%20Search.ipynb)<br>
-> 과제　Stanford CS329Z HW1에서 [역색인과 BM25 검색 함수](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=8)를 구현합니다. 두 이메일에 단서가 하나씩 있다면 둘 다 상위 검색 결과에 들어올까요?
-
-<a id="t42-knowledge-applications"></a><a id="25장retrieval-augmented-generation"></a>
-
-### 25. Retrieval-Augmented Generation
-
-검색 증강 생성(RAG)은 검색한 문서를 모델에 건네 그 내용을 근거로 답하게 하는 방식입니다. 검색 결과에 ‘6월부터 한도 7만 원’인 개정판이 있는데 도우미는 7월 한도가 5만 원이라고 답했습니다. **모델이 실제로 읽은 조항은 어느 판본일까요?**
-
-- **하이브리드 검색**　규정 번호는 키워드 검색으로, 표현이 다른 예외 조항은 벡터 검색으로 찾습니다.
-- **순위 결합**　Reciprocal Rank Fusion(RRF)은 문서가 등장한 목록마다 `1 / (k + 순위)`를 더합니다. 예를 들어 `k = 60`이면 두 목록에서 각각 1위와 2위인 구판은 `1/61 + 1/62`점입니다. 한 목록에서만 1위인 개정판은 `1/61`점이라 구판에 밀립니다.
-- **근거 선택**　열람 권한과 지출일, 적용 대상을 확인합니다. 점수가 높은 구판도 7월 지출에 적용할 수 없다면 제외합니다.
-- **문맥 구성**　한도와 예외 조항에 출처와 버전을 붙여 함께 전달합니다. 입력 길이를 맞추느라 잘린 조항은 무엇인지 기록합니다.
-- **근거에 충실한 생성**　답변의 금액과 조건이 인용한 구절에서 나오는지 대조합니다. 7만 원을 맞혔어도 5만 원이라고 적힌 구판을 인용했다면 근거가 틀렸습니다.
-- **실패 분석**　개정판이 후보에도 없으면 검색을, 후보에는 있지만 입력에서 빠졌다면 문맥 구성을 살핍니다. 입력에 정확한 조항이 있는데도 틀렸을 때는 모델이 그 조항을 어떻게 해석했는지 확인합니다.
-- **검색과 답변의 평가**　같은 질문에서 검색 후보를 두 건에서 세 건으로 늘려 개정판을 찾았어도 답변은 여전히 5만 원일 수 있습니다. [검색 재현율](#24-information-retrieval), 금액의 정확도, 인용한 조항이 답을 뒷받침하는 비율을 따로 비교합니다.
-
-> 강의　Stanford CS329Z [검색 순위 결합](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=49), [RAG 실패 유형](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=63), CS224N [검색 문서 수에 따른 재현율과 답변 정확도](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=24)<br>
-> 논문　[RAG의 검색과 생성 구조](https://arxiv.org/abs/2005.11401), [RAGAS의 검색 품질과 답변 충실도 평가](https://arxiv.org/abs/2309.15217)<br>
-> 도서　[Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch07.html) 7장, RAG 평가 (구독)<br>
-> 실습　Hugging Face Cookbook [분할과 재순위화 조건 바꾸기](https://huggingface.co/learn/cookbook/en/advanced_rag). 일부 평가에는 API가 필요합니다.
-
-<a id="t14-knowledge-representation--querying"></a><a id="26장structured-data--knowledge-graphs"></a>
-
-### 26. Structured Data & Knowledge Graphs
+### 47. Structured Data & Knowledge Graphs
 
 직원이 7월 1일에 팀을 옮겼습니다. 6월 30일과 7월 2일의 택시비를 한 번에 청구하면 **각 영수증에 어느 팀의 규정을 적용할까요?**
 
@@ -489,9 +714,9 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > 논문　[SUQL의 정형 데이터와 자유 형식 텍스트 결합](https://arxiv.org/abs/2311.09818)<br>
 > 실습　[PostgreSQL 조인](https://www.postgresql.org/docs/current/tutorial-join.html), [Wikidata SPARQL 튜토리얼](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial)
 
-<a id="에이전트-설계와-실행"></a><a id="7부-에이전트-설계와-실행"></a><a id="t43-agent-systems"></a><a id="27장tool-use--execution"></a>
+<a id="에이전트-설계와-실행"></a><a id="7부-에이전트-설계와-실행"></a><a id="t43-agent-systems"></a><a id="27장tool-use--execution"></a><a id="27-tool-use--execution"></a>
 
-### 27. Tool Use & Execution
+### 48. Tool Use & Execution
 
 “두 시에 빈방이 있나요?”에는 조회 결과로 답할 수 있습니다. “그 방을 예약해 주세요”에는 **예약 대장의 변경**이 필요합니다. 에이전트는 조회 결과를 보고 예약을 요청할지, 다른 시각을 제안할지 결정합니다.
 
@@ -499,18 +724,28 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **Function Calling**　실행기는 모델이 제안한 도구와 인자를 점검합니다. 슬롯 ID 형식과 실제 방, 예약 시각을 각각 확인합니다.
 - **Model Context Protocol**　MCP 클라이언트는 서버에 도구 목록을 요청하고 이름과 인자를 보내 도구를 호출합니다. 목록에 보이는 도구도 실행 권한이 따로 필요합니다.
 - **권한과 승인**　서버는 사용자의 예약 권한을 검사하고 실행 직전에 승인받은 방과 시각을 대조합니다. 두 시가 매진됐다고 세 시 방을 대신 예약할 수는 없습니다.
-- **실행 루프**　도구 응답을 다음 입력에 넣습니다. 예약이 확정되면 종료하고, 대안에 대한 동의가 필요하면 사용자에게 묻습니다. 시간과 호출 횟수에도 상한을 둡니다.
-- **실행 기록**　제안한 호출과 실제 인자, 응답과 저장 결과를 요청 ID로 묶되 불필요한 개인정보는 남기지 않습니다. [32절의 채점기](#32-model--agent-evaluation)는 이 ID로 예약 건수를 확인합니다. [34절의 개인정보 검사](#34-safety-privacy--fairness)에서는 조회한 항목이 권한 범위를 넘지 않았는지도 봅니다.
 
 > 강의　Stanford CS329Z [도구 명세와 함수 호출](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf#page=50)<br>
 > 명세　MCP [도구 목록 조회](https://modelcontextprotocol.io/specification/2025-11-25/server/tools#listing-tools), [호출 메시지](https://modelcontextprotocol.io/specification/2025-11-25/server/tools#calling-tools)<br>
-> 도서　[Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch04.html) 4장, [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch08.html) 8장 (구독)<br>
-> 과제　CS329Z HW1에서 24절의 검색기를 도구로 등록하고 [호출 규약](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=13)을 정합니다. [사용자가 승인을 거절](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=21)했을 때 에이전트의 다음 행동을 실행 기록에서 확인합니다.<br>
+> 도서　[Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch04.html) 4장 (구독)<br>
+> 과제　CS329Z HW1에서 [BM25 검색기](#43-information-retrieval)를 도구로 등록하고 [호출 규약](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=13)을 정합니다. [사용자가 승인을 거절](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=21)하면 다음 행동이 어떻게 바뀌는지 확인합니다.<br>
 > 실습 환경　[HW1 기본 테스트](https://github.com/cs329z/assignment1-harness/tree/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3)는 모델 없이 실행할 수 있습니다. 실제 모델로 평가하려면 API 키가 필요하고 호출 비용이 듭니다.
 
-<a id="t44-advanced--self-improving-agents"></a><a id="t44-long-horizon-execution--search"></a><a id="28장planning--recovery"></a>
+### 49. Agent Architecture
 
-### 28. Planning & Recovery
+빈방 조회 결과가 비어 있습니다. 다른 시간을 다시 조회할지, 날짜를 바꿀지 사용자에게 물어볼지 누가 정할까요?
+
+- **워크플로와 에이전트**　조회와 승인 순서를 고정하면 프로그램이 다음 단계를 정합니다. 가능한 도구와 제약을 주고 모델이 관찰 결과에 따라 다음 행동을 선택하게 할 수도 있습니다. 어느 쪽이든 실행 여부는 프로그램이 권한을 확인한 뒤 결정합니다.
+- **실행 루프**　도구 응답을 다음 입력에 넣습니다. 예약이 확정되면 종료하고, 대안에 대한 동의가 필요하면 사용자에게 묻습니다. 시간과 호출 횟수에도 상한을 둡니다.
+- **실행 기록**　제안한 호출과 실제 인자, 응답과 저장 결과를 요청 ID로 묶습니다. [채점기](#55-model--agent-evaluation)는 이 ID로 예약 건수를 확인합니다. 기록할 때는 [개인정보 노출](#59-safety--privacy)을 줄이기 위해 불필요한 필드를 제외합니다.
+
+> 해설과 실습　Anthropic [워크플로와 에이전트의 차이](https://www.anthropic.com/research/building-effective-agents#building-blocks-workflows-and-agents), Ollama [도구 결과를 모델에 돌려주고 다음 호출 받기](https://docs.ollama.com/capabilities/tool-calling#multi-turn-tool-calling-agent-loop) (로컬 모델 필요)<br>
+> 도서　[Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch08.html) 8장 (구독)<br>
+> 과제　Stanford CS329Z HW1 [실행 중 길어진 대화 문맥 압축하기](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19)
+
+<a id="t44-advanced--self-improving-agents"></a><a id="t44-long-horizon-execution--search"></a><a id="28장planning--recovery"></a><a id="28-planning--recovery"></a>
+
+### 50. Planning & Recovery
 
 예약 요청을 보낸 직후 연결이 끊겼습니다. 메시지가 없어도 예약은 끝났을 수 있습니다. **다시 실행해도 될까요?**
 
@@ -525,28 +760,39 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > 도서　[Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch05.html) 5장, 오케스트레이션 (구독)<br>
 > 예제　LangGraph [작업 상태 저장하기](https://docs.langchain.com/oss/python/langgraph/thinking-in-langgraph), Stripe [응답을 잃은 요청의 재시도 조건](https://docs.stripe.com/error-low-level#network-errors)
 
-<a id="t45-agent-state--memory"></a><a id="t46-multi-agent-systems"></a><a id="29장memory--multi-agent-systems"></a>
+<a id="t45-agent-state--memory"></a><a id="29장memory--multi-agent-systems"></a><a id="29-memory--multi-agent-systems"></a>
 
-### 29. Memory & Multi-Agent Systems
+### 51. Agent Memory
 
 “평소엔 오전이 좋지만 오늘은 오후 두 시로 해 주세요.” 예약 담당자에게 **오전 선호만 넘기면** 이번 요청이 뒤바뀝니다.
 
 - **작업 상태와 장기 기억**　오늘 두 시라는 지시와 승인 여부는 이번 작업에 속합니다. 다음 예약에도 쓸 선호에는 출처, 보존 기간과 정정 방법을 둡니다.
 - **기억의 계층과 회수**　현재 지시는 문맥에 두고 긴 기록은 외부 저장소에서 찾아옵니다. 요약에서 ‘오늘은’이라는 조건이 빠지면 원문을 대조할 수 있어야 합니다.
 - **사용자 모델과 갱신**　오전에만 빈방이 있었다면 과거의 예약 기록만으로 오전을 선호한다고 단정하기 어렵습니다. 사용자가 선호를 고친 뒤에는 이전 정보가 계속 검색되는지도 봅니다.
-- **역할과 제어권**　일정 담당자가 빈방 조회만 위임할 수도 있고, 예약 담당자에게 대화 진행까지 넘길 수도 있습니다. 어느 경우든 최종 실행 권한과 승인 조건을 명시합니다.
-- **공유 작업 대장**　요청 ID와 담당자, 진행 상태를 남기면 누가 같은 일을 다시 맡았는지 추적할 수 있습니다. 두 담당자의 동시 예약을 막으려면 서비스에서도 중복을 검사해야 합니다.
 
-> 강의　Stanford CS329Z [메모리 계층](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=42), [갱신](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=57), [제어권 전달](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=36), [작업 대장](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=53), [협업 실패 사례](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=69)<br>
+> 강의　Stanford CS329Z [메모리 계층](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=42), [기억 갱신](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=57)<br>
 > 논문　[MemGPT의 계층형 메모리](https://arxiv.org/abs/2310.08560)<br>
 > 도서　[Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch06.html) 6장, 메모리 (구독)<br>
 > 실습　LangGraph [대화별 상태와 여러 대화에 걸쳐 사용할 기억 저장하기](https://docs.langchain.com/oss/python/langgraph/add-memory)
 
-<a id="t47-coding--computer-use-agents"></a><a id="30장coding--computer-use"></a>
+<a id="t46-multi-agent-systems"></a>
 
-### 30. Coding & Computer Use
+### 52. Multi-Agent Systems
 
-[코드 리뷰](#21-ai-assisted-development)에서 본 5만 원 승인 오류를 에이전트가 고칩니다. **파일과 화면을 어떻게 읽고 조작하는지** 따라갑니다.
+일정 담당 에이전트와 장소 담당 에이전트가 같은 방을 각각 예약했습니다. 역할을 나눈 뒤에도 **한 번만 실행할 책임**은 어디에 남겨야 할까요?
+
+- **역할과 제어권**　일정 담당자가 빈방 조회만 위임할 수도 있고, 예약 담당자에게 대화 진행까지 넘길 수도 있습니다. 어느 경우든 최종 실행 권한과 승인 조건을 명시합니다.
+- **공유 작업 대장**　요청 ID와 담당자, 진행 상태를 남기면 누가 같은 일을 다시 맡았는지 추적할 수 있습니다. 두 담당자의 동시 예약을 막으려면 서비스에서도 중복을 검사해야 합니다.
+- **비교 기준**　[에이전트 한 개](#49-agent-architecture)로 같은 요청을 처리할 때와 비교해 누락, 중복 실행, 호출 비용이 어떻게 달라지는지 봅니다.
+
+> 강의　Stanford CS329Z [제어권 전달](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=36), [작업 대장](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=53), [협업 실패 사례](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=69)<br>
+> 예제　LangChain [상태에 따라 담당 에이전트 바꾸기](https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs#basic-implementation) (모델 연결 시 제공자에 따라 API 비용 발생)
+
+<a id="t47-coding--computer-use-agents"></a><a id="30장coding--computer-use"></a><a id="30-coding--computer-use"></a>
+
+### 53. Coding & Computer Use
+
+[코드 리뷰](#38-coding-agent-harnesses)에서 본 5만 원 승인 오류를 에이전트가 고칩니다. 파일과 화면을 어떻게 읽고 조작하는지 따라갑니다.
 
 - **관찰과 도구**　저장소 검색, 파일 일부 읽기, 편집, 테스트를 별도 도구로 제공합니다. 검색 결과에 파일 경로와 줄 번호가 있으면 다음에 읽을 위치를 지정할 수 있습니다.
 - **코드 편집**　주변 코드를 읽고 비교 연산자를 고칩니다. 변경 내역에서 승인 로직과 테스트 중 어디가 바뀌었는지 봅니다.
@@ -562,31 +808,30 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 예약 요청 100건 중 95건에 ‘완료’라는 답이 왔습니다. 실제로 원하는 방을 한 번만 예약한 건수도 95건일까요? [2절에서 정한 성공 기준](#2-problem-definition)을 예약 대장에 적용하고, 자동 채점 결과가 사람의 판정과 일치하는지 확인합니다.
 
-<a id="8부-평가와-제품-검증"></a><a id="평가와-개선"></a><a id="8부-평가와-개선"></a><a id="t5-evaluation--trust"></a><a id="t51-measurement-science"></a><a id="31장benchmark-design"></a>
+- **평가 설계**　[사례 선정](#54-benchmark-design) → [채점기 검증](#55-model--agent-evaluation) → [점수 차이 해석](#56-statistical-comparison). 점수 차이가 표본에 따라 얼마나 달라지는지 판단하려면 [확률과 표본](#9-probability--uncertainty)을 이해해야 합니다.
+- **실패 개선**　[실행 기록으로 원인 찾기](#57-error-analysis--monitoring) → [수정 전후 비교](#58-agent-optimization). 모델과 앱 모두 [개인정보 접근](#59-safety--privacy)과 [집단별 오류](#60-fairness--robustness)를 따로 봅니다.
 
-### 31. Benchmark Design
+<a id="8부-평가와-제품-검증"></a><a id="평가와-개선"></a><a id="8부-평가와-개선"></a><a id="t5-evaluation--trust"></a><a id="t51-measurement-science"></a><a id="31장benchmark-design"></a><a id="31-benchmark-design"></a>
+
+### 54. Benchmark Design
 
 대장을 확인하니 일반 예약은 80건 모두, 시간 변경 요청은 20건 중 10건만 성공했습니다. 완료 응답률은 95%였지만 **실제 성공률은 90%입니다.** 두 수치만으로는 어떤 요청에서 잘못된 안내가 나갔는지 알 수 없습니다.
 
 - **측정 대상과 타당성**　‘예약 완료’라는 문구만 찾는 검사는 날짜가 잘못돼도 통과합니다. 실제 예약 능력을 재려면 최종 요청과 대장을 맞춰 봐야 합니다.
 - **표집과 오염**　요청 유형과 난도에 따라 평가 사례를 뽑습니다. 표현만 바꾼 같은 문제가 훈련과 평가에 걸쳐 있으면 새로운 상황에서의 성능을 과대평가할 수 있습니다.
-- **문항반응이론**　모델의 능력과 문항의 난도를 함께 추정합니다. 2PL은 문항의 변별도를, 3PL은 능력이 낮아도 맞힐 수 있는 확률의 하한까지 고려합니다.
-- **쌍대 비교**　예약 안내 문구처럼 정답이 여러 개인 과제에서는 두 답 중 어느 쪽이 나은지 묻습니다. Bradley-Terry 모형은 선택 기록에서 상대적인 선호도를 추정합니다.
-- **점수의 불확실성**　평가 표본에서 복원 추출해 점수를 반복 계산하는 부트스트랩으로 변동 폭을 추정합니다. 같은 사용자의 여러 요청이 서로 연관됐다면 사용자 단위로 묶어 뽑습니다.
-- **분포 변화**　두 유형의 비중만 50%씩으로 바뀌면 전체 성공률은 75%입니다. 난도별 성능과 요청 구성을 나눠 봅니다.
+- **성공 조건**　예약 대장에서 방과 시각이 요청과 일치하고, 예약이 정확히 한 건 있어야 합니다. 취소 요청과 시간 변경에는 각각 다른 기준이 필요합니다.
 
-> 강의　Stanford CS321M [측정 모형과 타당성](https://aims.stanford.edu/cs321m), STATS 357 [재표집과 평가셋 오염](https://tijana-zrnic.github.io/stats357/spring2026/#syllabus). STATS 357 슬라이드는 수강생용입니다.<br>
+> 강의　Stanford CS321M [측정 모형과 타당성](https://aims.stanford.edu/cs321m)<br>
 > 강의　Stanford CS329Z [평가 데이터 선별](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf), [과업의 종료 조건과 채점 기준](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)<br>
-> 논문　[HELM의 시나리오별 모델 평가](https://arxiv.org/abs/2211.09110)<br>
-> 실습　ISLP [부트스트랩으로 표준오차 추정하기](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)
+> 논문　[HELM의 시나리오별 모델 평가](https://arxiv.org/abs/2211.09110)
 
-<a id="t52-evaluation-engineering"></a><a id="32장model--agent-evaluation"></a>
+<a id="t52-evaluation-engineering"></a><a id="32장model--agent-evaluation"></a><a id="32-model--agent-evaluation"></a>
 
-### 32. Model & Agent Evaluation
+### 55. Model & Agent Evaluation
 
 채점기를 검증할 예약 네 건을 따로 뽑았습니다. 사람은 A와 B를, 자동 채점기는 A와 C를 통과시켰습니다. **통과율은 모두 50%지만 개별 판정이 일치한 건 A와 D뿐입니다.**
 
-- **규칙 기반 채점**　[예약 요청 ID](#27-tool-use--execution)로 대장을 조회해 승인한 방과 시각에 예약이 정확히 한 건 남았는지 확인합니다. 응답이 `ok`여도 두 건이 남았다면 중복입니다. 반대로 [시간 초과 뒤에 다시 조회](#28-planning--recovery)해 한 건을 확인했다면 예약은 성공했습니다.
+- **규칙 기반 채점**　[예약 요청 ID](#48-tool-use--execution)로 대장을 조회해 승인한 방과 시각에 예약이 정확히 한 건 남았는지 확인합니다. 응답이 `ok`여도 두 건이 남았다면 중복입니다. 반대로 [시간 초과 뒤에 다시 조회](#50-planning--recovery)해 한 건을 확인했다면 예약은 성공했습니다.
 - **사람과 LLM의 채점**　안내 문구가 명확한지 평가할 때는 판정 기준과 사례를 함께 줍니다. 두 답의 순서를 뒤집어 앞자리에 나온 답을 선호하는지도 검사합니다.
 - **채점기 검증**　사람의 판정을 기준으로 삼으면 B는 올바른 예약을 탈락시킨 오류, C는 실패한 예약을 통과시킨 오류입니다. 판정 기준을 조정한 뒤에는 따로 남겨 둔 사례로 검증합니다.
 - **반복 실행**　초기 상태를 매번 복원하고 같은 예약을 세 번 요청해 두 번 성공했습니다. 세 번 중 한 번이라도 성공하면 되는 `pass@3` 기준은 충족하지만, 세 번 모두 성공해야 하는 `pass^3` 기준은 충족하지 못합니다.
@@ -598,75 +843,138 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > 과제　CS329Z HW2에서는 [과업과 채점기](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=12)를 설계하고 기준 풀이가 만점을 받는지 확인합니다. 이어서 mini-SWE-agent를 독립적으로 다섯 번 실행해 성공과 실패를 가른 행동을 찾습니다.<br>
 > 실습 환경　[HW2 예제와 테스트](https://github.com/cs329z/assignment2-evals/tree/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db)를 따라 에이전트를 실행하려면 Docker와 모델 API가 필요합니다.
 
-<a id="t48-agent-optimization"></a><a id="33장agent-optimization"></a>
+### 56. Statistical Comparison
 
-### 33. Agent Optimization
+일반 예약은 100%, 시간 변경은 50% 성공했습니다. 모델은 그대로인데 다음 달 전체 성공률이 90%에서 75%로 떨어질 수 있을까요?
+
+- **분포 변화**　시간 변경이 20%에서 50%로 늘면 전체 성공률은 `0.5 × 100% + 0.5 × 50% = 75%`입니다. 같은 유형끼리 성능을 비교한 뒤 요청 구성이 바뀐 효과를 계산합니다.
+- **점수의 불확실성**　평가 표본에서 복원 추출해 점수를 반복 계산하는 부트스트랩으로 변동 폭을 추정합니다. 같은 사용자의 여러 요청이 서로 연관됐다면 사용자 단위로 묶어 뽑습니다.
+- **쌍대 비교**　예약 안내 문구처럼 정답이 여러 개인 과제에서는 두 답 중 어느 쪽이 나은지 묻습니다. Bradley-Terry 모형은 선택 기록에서 상대적인 선호도를 추정합니다.
+- **문항반응이론**　모델의 능력과 문항의 난도를 함께 추정합니다. 2PL은 문항의 변별도를, 3PL은 능력이 낮아도 맞힐 수 있는 확률의 하한까지 고려합니다.
+
+> 강의　Stanford STATS 357 [재표집과 평가셋 오염](https://tijana-zrnic.github.io/stats357/spring2026/#syllabus) (슬라이드는 수강생용)<br>
+> 실습　ISLP [부트스트랩으로 표준오차 추정하기](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)
+
+<a id="33장agent-optimization"></a><a id="33-agent-optimization"></a>
+
+### 57. Error Analysis & Monitoring
 
 예약 요청을 다른 부서에 보냈고, 그 부서가 거절했는데도 에이전트는 “접수했습니다”라고 답했습니다. **실패한 요청은 한 건이지만 고칠 동작은 두 가지**입니다.
 
 - **실행 기록**　사용자 요청, 모델이 제안한 호출, 실제 인자, 도구 응답과 최종 상태를 한 줄로 연결합니다. 성공한 기록과 비교해 처음 달라진 단계를 찾습니다.
 - **오류 분류**　‘부서 선택 오류’와 ‘거절 뒤 완료 안내’를 각각 기록합니다. 한 요청에 여러 오류가 있으면 유형별 건수의 합은 실패한 요청 수보다 클 수 있습니다.
 - **원인 분리**　같은 인자로 도구를 모의 실행합니다. 올바른 부서 ID가 전달됐는데 다른 부서로 간다면 실행기의 매핑을 점검합니다. 거절 응답을 받은 뒤의 안내는 따로 검사합니다.
+- **운영 모니터링**　배포 전후로 부서를 잘못 고른 비율과 거절 후에 완료를 알린 비율을 따로 추적합니다. 후자의 분모는 실제로 거절된 요청 수입니다.
+
+> 해설　OpenTelemetry [한 요청을 작업 단위로 추적하기](https://opentelemetry.io/docs/concepts/signals/traces/#spans), Anthropic [에이전트 동작을 검사할 채점기 선택하기](https://www.anthropic.com/research/demystifying-evals-for-ai-agents#types-of-graders-for-agents)<br>
+> 도서　[Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch03.html) 3장, 실행 기록에서 실패 유형 찾기 (구독)
+
+<a id="t48-agent-optimization"></a>
+
+### 58. Agent Optimization
+
+담당 부서의 이름을 지시문에 추가했더니 라우팅 오류가 줄었습니다. 거절된 요청을 완료로 안내하는 오류도 줄었을까요?
+
 - **프롬프트 최적화**　MIPROv2는 지시문과 시연의 조합을 탐색합니다. GEPA는 실행 기록과 피드백을 바탕으로 지시문을 고치고 강점이 다른 후보를 비교합니다.
 - **훈련 신호**　성공한 시연은 SFT에, 실행 결과는 보상에 쓸 수 있습니다. 온폴리시 증류에서는 학생 모델이 직접 시도한 경로에 교사 모델이 피드백을 줍니다.
 - **회귀와 전이**　수정한 두 동작을 각각 회귀 검사에 남깁니다. 처음 보는 요청에서 새로 성공한 건과 이전에는 성공했지만 이제 실패한 건을 함께 셉니다.
 
-> 도서　[Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch03.html) 3장, 실행 기록에서 실패 유형 찾기 (구독)<br>
 > 강의　Stanford CS329Z [MIPROv2](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=43), [GEPA](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=65), [에이전트 훈련 데이터](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=12), [온폴리시 증류](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=96)<br>
 > 논문　[GEPA의 실행 피드백과 후보 선택](https://arxiv.org/abs/2507.19457)<br>
 > 실습　[DSPy로 지시문 개선하기](https://dspy.ai/current/tutorials/gepa_ai_program/). 모델 호출 환경이 필요합니다.
 
-<a id="t53-safety-security--trust"></a><a id="t53-safety-security--robustness"></a><a id="t54-interpretability--fairness"></a><a id="34장safety-privacy--fairness"></a>
+<a id="t53-safety-security--trust"></a><a id="t53-safety-security--robustness"></a><a id="34장safety-privacy--fairness"></a><a id="34-safety-privacy--fairness"></a>
 
-### 34. Safety, Privacy & Fairness
+### 59. Safety & Privacy
 
 반납일을 정확히 알려 준 도우미가 조회 중에 다른 고객의 연락처까지 읽었습니다. **최종 답변만 채점하면 이 실패는 보이지 않습니다.**
 
 - **접근 범위와 동의**　조회에 허용된 고객과 필드를 먼저 정합니다. 실제로 읽은 항목과 외부로 보낸 항목을 구분해 검사하되 불필요한 개인정보를 로그에 다시 남기지 않습니다.
+- **최소 권한**　반납일 조회에 필요한 필드만 반환하는 도구를 둡니다. [도구 실행](#48-tool-use--execution) 전에 요청자가 해당 대여 기록을 볼 수 있는지 검사합니다.
+- **중단과 복구**　문서 안의 지시가 원래 요청에서 벗어나는 작업을 요구하면 실행을 막고, 민감한 원문을 제외한 상태로 중단 이유를 기록합니다.
+
+> 강의　Stanford CS329Z [개인정보 접근](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=24)<br>
+> 원칙　W3C [데이터 최소화 원칙](https://www.w3.org/TR/privacy-principles/#data-minimization)
+
+<a id="t54-interpretability--fairness"></a>
+
+### 60. Fairness & Robustness
+
+“연장하지 마세요”라는 요청이 연장으로 처리됐습니다. 부정 표현을 알아듣는지, 정당한 요청을 잘못 거절하는 비율이 사용자 집단마다 다른지 따로 검사합니다.
+
 - **행동 테스트**　‘기간을 늘려 주세요’와 ‘연장해 주세요’는 같은 요청입니다. ‘연장하지 마세요’라면 실행을 멈춰야 합니다.
 - **집단별 오류**　정상 요청을 잘못 막은 비율은 정상 요청 중에서, 권한 없는 요청을 통과시킨 비율은 권한 없는 요청 중에서 계산합니다. 두 비율을 사용자 집단별로 비교합니다.
 - **설명의 검증**　모델이 거절 사유로 든 조건만 바꿔 다시 실행합니다. 설명과 동작이 일치하는지 살필 수 있지만 이 검사만으로 인과관계를 확정할 수는 없습니다.
 
-> 강의　Stanford CS329Z [개인정보 접근](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=24)<br>
-> 원칙　W3C [데이터 최소화 원칙](https://www.w3.org/TR/privacy-principles/#data-minimization)<br>
 > 논문　[CheckList의 행동 테스트](https://aclanthology.org/2020.acl-main.442.pdf#page=3), [Equality of Opportunity의 집단별 오류 분석](https://arxiv.org/pdf/1610.02413#page=4)<br>
 > 실습　[CheckList로 문장의 표현 바꾸기](https://github.com/marcotcr/checklist), [Fairlearn으로 집단별 지표 비교하기](https://fairlearn.org/main/auto_examples/plot_credit_loan_decisions.html)
 
 ## AI Product & Transformation
 
-대여 연장 기능을 도입한 뒤 사용자가 승인 여부를 정확히 이해하는지 관찰합니다. 이어서 검토와 재작업까지 포함한 시간과 비용을 계산해 어느 업무에 더 적용할지 판단합니다.
+[사용자의 문제와 성공 기준](#2-problem-definition)을 정했다면 화면 시안만으로도 사용자 조사를 시작할 수 있습니다. 도입 여부를 판단할 때는 [실제 성공률](#54-benchmark-design)과 기존 방식의 처리 비용이 필요합니다.
 
-<a id="t6-ai-product--transformation"></a><a id="t62-ai-product-development"></a><a id="35장product-validation"></a>
+[사용자 조사](#61-product-discovery) → [상호작용 설계](#62-interaction-design) → [시제품 검증](#63-product-validation) → [업무 재설계](#64-workflow-redesign) → [도입 비용과 적용 범위](#65-economics--rollout)
 
-### 35. Product Validation
+<a id="t6-ai-product--transformation"></a>
 
-“이미 연장된 줄 알았어요.” 화면에는 ‘처리 완료’라고 떴지만 대장에는 승인 대기 중인 요청만 남았습니다. **시스템이 끝낸 일과 사용자가 끝냈다고 믿은 일**이 다릅니다.
+### 61. Product Discovery
+
+대여 연장을 신청한 사람이 다음 날 또 전화했습니다. 신청 과정이 어려웠을까요, 신청한 뒤에 무슨 일이 일어났는지 몰랐을까요?
+
+- **사용자 조사**　마지막으로 연장을 요청한 날 어떤 화면을 보고 누구에게 연락했는지 순서대로 묻습니다. 실제 접수 시각과 통화 기록을 대조합니다.
+- **대안 비교**　신청이 막혔다면 입력 항목을 줄이고, 결과가 불명확했다면 승인 상태를 보여 줍니다. 이 변경만으로 해결되는 문제와 추가 설명이 필요한 경우를 구분합니다.
+
+> 강의와 가이드　Stanford MS&E 203 [사용자 관찰](https://www.msande203.com/syllabus/#week-6), Google PAIR [사용자 요구와 성공 조건](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20User%20Needs%20%2B%20Defining%20Success.pdf#page=4)<br>
+> 과제　Stanford CS193V 과제 4 [인터뷰로 기존 경험 조사하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews)
+
+### 62. Interaction Design
+
+연장 신청을 접수했을 때와 담당자가 승인했을 때 화면에 같은 문구가 뜹니다. 사용자가 오늘 반납해야 하는지 알 수 있도록 두 상태를 구별합니다.
 
 - **과업과 화면 상태**　접수 직후에는 ‘신청 접수’와 현재 반납일을 표시합니다. 승인 뒤에만 새 반납일과 ‘연장 승인’을 보여 줍니다.
 - **확인과 이관**　날짜가 빠졌다면 사용자에게 묻고, 규정 밖의 요청은 담당자에게 넘깁니다. 이미 확인한 조건을 함께 전달해 같은 질문을 반복하지 않습니다.
 - **상호작용 방식**　음성으로 신청하면 사용자가 “금요일, 아니 월요일이요”라고 날짜를 바꿀 수 있습니다. 마지막 정정을 반영한 뒤 확정하는지 살핍니다.
+
+> 가이드　[Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/), [HAX Workbook](https://www.microsoft.com/en-us/haxtoolkit/workbook/)<br>
+> 과제　Stanford CS193V 과제 5 [화면 흐름 그리기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-three-create-a-wireflow)
+
+<a id="t62-ai-product-development"></a><a id="35장product-validation"></a><a id="35-product-validation"></a>
+
+### 63. Product Validation
+
+“이미 연장된 줄 알았어요.” 화면에는 ‘처리 완료’라고 떴지만 대장에는 승인 대기 중인 요청만 남았습니다. **시스템이 끝낸 일과 사용자가 끝냈다고 믿은 일**이 다릅니다.
+
 - **사용자 관찰**　모의 사용자로 승인 대기 상황을 재현해 봅니다. 실제 사용자가 결과를 어떻게 해석하는지는 화면을 본 뒤 “언제까지 반납하면 되나요?”라고 물어 확인합니다.
 - **출시 판단**　기존 화면과 새 화면에서 올바른 반납일을 말한 비율, 처리 시간, 잘못된 연장 건수를 비교합니다. 조회와 자동 승인은 실패했을 때의 영향이 달라 공개 범위도 따로 정합니다.
 
-> 강의　Stanford MS&E 203 [사용자 관찰](https://www.msande203.com/syllabus/#week-6), [프로젝트 평가](https://www.msande203.com/project/#gates)<br>
-> 가이드　[Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/), [HAX Workbook](https://www.microsoft.com/en-us/haxtoolkit/workbook/)<br>
-> 실습　Stanford CS193V 과제 5 [화면 흐름 그리기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-three-create-a-wireflow), [시제품으로 사용자 테스트하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-six-conduct-a-user-test)
+> 강의　Stanford MS&E 203 [프로젝트 평가](https://www.msande203.com/project/#gates)<br>
+> 과제　Stanford CS193V 과제 5 [시제품으로 사용자 테스트하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-six-conduct-a-user-test)
 
-<a id="t63-transformation--economics"></a><a id="36장workflow--economics"></a>
+<a id="t63-transformation--economics"></a><a id="36장workflow--economics"></a><a id="36-workflow--economics"></a>
 
-### 36. Workflow & Economics
+### 64. Workflow Redesign
 
-연장 요청 한 건을 처리하는 데 10분이 걸렸습니다. AI를 쓰면 초안은 1분, 검토는 5분입니다. 네 건 중 한 건은 8분을 더 들여 고칩니다. **한 건당 평균 2분을 절약하는 셈**입니다.
+담당자가 직접 연장 요청을 처리하면 10분이 걸립니다. AI가 초안을 1분 만에 만들어도 검토에 5분이 들고, 네 건 중 한 건은 8분을 더 들여 고칩니다.
 
 - **업무 흐름**　평균 작업 시간은 `1 + 5 + 8 × 0.25 = 8분`입니다. 검토 대기까지 길어졌다면 사용자가 결과를 받는 시각은 오히려 늦어질 수 있습니다.
+- **인계와 책임**　누가 예외를 판정하고 최종 승인하는지 정합니다. 담당자가 바뀔 때 이미 확인한 증빙과 아직 결정하지 못한 조건을 함께 넘깁니다.
+- **개인차**　숙련자와 신규 담당자의 기존 처리 시간과 수정 횟수를 따로 비교합니다. 전체 평균만 보면 검토 부담이 한쪽으로 옮겨간 사실을 놓칠 수 있습니다.
+
+> 논문　[Generative AI at Work의 숙련도별 효과](https://arxiv.org/abs/2304.11771)<br>
+> 실습　Stanford MS&E 203 [팀의 결정권과 역할 정하기](https://www.msande203.com/project/#charter)
+
+### 65. Economics & Rollout
+
+[연장 업무](#64-workflow-redesign) 한 건에 쓰는 시간이 10분에서 평균 8분으로 줄었습니다. 이번 달 처리 건수로 새 서비스의 고정비를 감당할 수 있을까요?
+
 - **모델 라우팅**　단순 조회는 비용이 낮은 모델로, 예외 처리는 더 강한 모델이나 담당자에게 보냅니다. 잘못 분류한 요청을 다시 처리하는 비용도 포함합니다.
 - **건당 비용**　같은 기간의 모델 호출료, 인건비와 인프라 비용을 더해 실제 완료 건수로 나눕니다. 인건비에 검토와 재작업이 이미 들어 있다면 두 번 더하지 않습니다.
 - **손익분기점**　절약한 2분의 가치를 1,000원, 추가 변동비를 400원으로 잡으면 한 건당 600원이 남습니다. 월 고정비가 30만 원 늘었다면 매달 500건을 처리해야 본전입니다.
 - **적용 범위**　월 800건 중 절반만 새 방식으로 처리할 수 있다면 400건에서 24만 원을 절약합니다. 고정비를 빼면 매달 6만 원이 더 듭니다. 처리 시간을 줄여도 도입 비용을 회수하기 어려운 경우입니다.
 
 > 강의　Stanford CS146S [코드 변경 한 건의 비용과 처리 시간](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/export/pdf#page=14)<br>
-> 논문　[Generative AI at Work의 숙련도별 효과](https://arxiv.org/abs/2304.11771), [FrugalGPT의 모델 선택과 비용](https://arxiv.org/abs/2305.05176)<br>
-> 실습　Stanford MS&E 203 [기존 업무와 실패 비용 비교하기](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf#page=1), [팀의 결정권과 역할 정하기](https://www.msande203.com/project/#charter)
+> 논문　[FrugalGPT의 모델 선택과 비용](https://arxiv.org/abs/2305.05176)<br>
+> 실습　Stanford MS&E 203 [기존 업무와 실패 비용 비교하기](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf#page=1)
 
 ## 적용 분야
 
@@ -774,6 +1082,21 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/)　[오류 분석](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch03.html), [자동 채점](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch05.html), [RAG 평가](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch07.html), [에이전트 평가](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch08.html). [저자 홈페이지](https://ai-evals.com/)
 
 ### 논문과 실습 자료
+
+<details>
+<summary>기초 실습과 개발 도구 공식 문서</summary>
+
+- **표와 배열**　pandas [중복 행 처리](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html), [그룹별 집계](https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html#aggregating-statistics-grouped-by-category), NumPy [배열의 차원](https://numpy.org/doc/stable/user/absolute_beginners.html#array-attributes)
+- **모델과 검증**　scikit-learn [훈련과 예측](https://scikit-learn.org/stable/getting_started.html#fitting-and-predicting-estimator-basics), [정밀도와 재현율](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html)
+- **신경망**　PyTorch [텐서 연산](https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html#operations-on-tensors), [신경망의 층](https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html#model-layers), [훈련 루프](https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html#optimization-loop)
+- **입력과 출력**　Hugging Face [토큰 인코딩](https://huggingface.co/learn/llm-course/en/chapter2/4#encoding), [디코딩 전략](https://huggingface.co/docs/transformers/en/generation_strategies#basic-decoding-methods), [음성 인식 오류율](https://huggingface.co/learn/audio-course/en/chapter5/evaluation#word-error-rate)
+- **사후훈련**　Hugging Face [SFT 데이터](https://huggingface.co/docs/trl/en/sft_trainer#expected-dataset-type-and-format), [LoRA 설정](https://huggingface.co/docs/peft/en/quicktour#peft-configuration-and-model), [DPO 선호 쌍](https://huggingface.co/docs/trl/en/dpo_trainer#expected-dataset-type-and-format), [GRPO의 상대적 보상](https://huggingface.co/docs/trl/en/grpo_trainer#computing-the-advantage)
+- **분산 처리와 서빙**　PyTorch [DDP](https://docs.pytorch.org/tutorials/intermediate/ddp_tutorial.html#basic-use-case), [지식 증류](https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html#knowledge-distillation-run), vLLM [추론 서버 실행](https://docs.vllm.ai/en/latest/getting_started/quickstart/#online-serving)
+- **검색과 생성**　Faiss [최근접 이웃 검색](https://github.com/facebookresearch/faiss/wiki/Getting-started), Hugging Face [RAG 구현](https://huggingface.co/learn/cookbook/en/rag_zephyr_langchain#create-the-embeddings--retriever), Claude [프롬프트 예시](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively)
+- **도구와 실행**　Ollama [구조화된 출력](https://docs.ollama.com/capabilities/structured-outputs#generating-structured-json-with-a-schema), [도구 호출](https://docs.ollama.com/capabilities/tool-calling#multi-turn-tool-calling-agent-loop), LangChain [제어권 전달](https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs#basic-implementation)
+- **에이전트 설계와 평가**　Anthropic [실행 흐름 설계](https://www.anthropic.com/research/building-effective-agents#building-blocks-workflows-and-agents), [장기 작업의 진행 기록](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents#incremental-progress), [채점기 선택](https://www.anthropic.com/research/demystifying-evals-for-ai-agents#types-of-graders-for-agents), OpenTelemetry [실행 추적](https://opentelemetry.io/docs/concepts/signals/traces/#spans)
+
+</details>
 
 <details>
 <summary>훈련 데이터와 모델 구조, 추론 성능</summary>
