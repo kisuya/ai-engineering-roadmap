@@ -2,60 +2,57 @@
 
 <a id="ai-engineering"></a><a id="ai-education-roadmap"></a>
 <a id="fields"></a><a id="전체-지도"></a><a id="pathways"></a><a id="역할별-과정"></a><a id="connections"></a><a id="트랙-사이의-연결"></a><a id="직무별-학습-경로와-첫-실습"></a>
-
-Stanford [CS336](#llm-engineering)에서는 **언어 모델을 직접 훈련**하고, [CS329Z](#agent-engineering)에서는 **도구를 쓰는 에이전트**를 만듭니다.<br>
-[CS146S](#modern-software-development)에서는 **코딩 에이전트와 함께 소프트웨어를 개발**하고, 테스트와 코드 리뷰로 변경 사항을 검증합니다.
-
-```mermaid
-flowchart BT
-    M("<b>LLM Engineering</b><br/>CS224N　Transformer<br/>CS336　토큰화와 사전훈련")
-    S("<b>AI Systems &amp; Inference</b><br/>CS336　GPU와 분산 훈련<br/>CS349E　추론 최적화")
-    A("<b>LLM Adaptation</b><br/>CS329Z　프롬프트 설계<br/>CS224N　LoRA와 DPO<br/>CS336　SFT와 강화학습")
-    P("<b>AI Engineering</b><br/>앱과 에이전트 구현<br/>CS224G　문맥 설계와 RAG<br/>CS329Z　도구 호출과 평가")
-    D("<b>Modern Software<br/>Development</b><br/>CS193V　웹 앱 설계와 배포<br/>CS146S　코딩 에이전트")
-    M & S --- A
-    A --- P & D
-    classDef model fill:#eaf3ff,stroke:#6d9fdd,color:#123965,line-height:1.5
-    classDef adapt fill:#f2edff,stroke:#9e88da,color:#452780,line-height:1.5
-    classDef agent fill:#e5f6ef,stroke:#43937a,color:#0a4637,line-height:1.5
-    classDef dev fill:#fff2e1,stroke:#d89849,color:#663e11,line-height:1.5
-    class M,S model
-    class A adapt
-    class P agent
-    class D dev
-```
-
-[CS329Z의 The LLM Stack](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=2)을 확장한 지도입니다. CS336은 토큰화와 GPU 연산부터 모델을 지시에 맞추는 사후훈련까지 다룹니다.<br>
-이미 훈련된 모델로 앱을 만들려면 [모델 API](#15-model-apis)부터, 코딩 에이전트에 수정을 맡기려면 [작업 명세](#32-agent-context--specifications)부터 볼 수 있습니다.<br>
-[Python과 Git](#programming-foundations)은 두 분야의 공통 기초입니다. [평가](#ai-evaluation--improvement)로 오류를 찾고 [제품 실험](#ai-product--transformation)으로 사용자가 실제로 아낀 시간을 측정합니다.
-
 <a id="분야별-학습-지도"></a>
 
-## LLM에서 소프트웨어까지
+[Stanford 강의와 과제](#stanford-강좌)를 세 갈래로 묶었습니다. **CS336**에서는 언어 모델을 훈련하고, **CS329Z**에서는 이미 훈련된 모델에 도구를 연결해 메일을 처리합니다. **CS146S**에서는 코딩 에이전트와 함께 소프트웨어를 개발합니다.
 
-**모델을 만들고 실행하는 기술**
+**모델 훈련과 추론 시스템**
 
-- [01~04　LLM Engineering](#llm-engineering)　텍스트를 토큰으로 나누고 다음 토큰을 예측하도록 Transformer를 훈련합니다.
-- [05~08　LLM Adaptation](#llm-adaptation)　입력에 예시를 더할 때와 모델의 가중치를 바꿀 때를 구분합니다.
-- [09~14　AI Systems & Inference](#ai-systems--inference)　훈련을 여러 GPU에 나누고 추론 서버에서 첫 토큰이 늦어지는 원인을 찾습니다.
+- [01~04 LLM Engineering](#llm-engineering) CS224N의 Attention과 CS336의 토큰화, Transformer 구현, 사전훈련
+- [05~08 LLM Adaptation](#llm-adaptation) CS224N의 프롬프트와 미세조정 비교, CS224R의 보상 설계
+- [09~14 AI Systems & Inference](#ai-systems--inference) CS336의 GPU와 분산 훈련, CS349E의 추론 최적화
 
-**앱과 에이전트 구현, AI를 활용한 개발**
+**AI 앱과 에이전트 구현**
 
-- [15~22　LLM Applications](#llm-applications)　API 응답을 검증하고 검색한 문서에서 답변의 근거를 찾습니다.
-- [23~29　Agent Engineering](#agent-engineering)　도구를 호출하고 그 결과를 바탕으로 다음 행동을 정하는 에이전트를 만듭니다.
-- [30~36　Modern Software Development](#modern-software-development)　수정 범위와 테스트를 정하고 코딩 에이전트의 변경안을 검토합니다.
+- [15~22 LLM Applications](#llm-applications) [모델 API](#15-model-apis), CS145의 문서 검색, CS224G의 검색 기반 답변(RAG)
+- [23~29 Agent Engineering](#agent-engineering) CS329Z의 도구 호출, 실행 제어, 사용자 승인과 장기 기억
+
+**AI를 활용한 소프트웨어 개발**
+
+- [30~36 Modern Software Development](#modern-software-development) CS193V의 웹 앱 제작과 CS146S의 [작업 명세](#32-agent-context--specifications), 코드 리뷰
 
 **평가와 제품 적용**
 
-- [37~43　AI Evaluation & Improvement](#ai-evaluation--improvement)　모델의 답, 에이전트의 실행 결과, 코드 변경을 각기 다른 기준으로 평가합니다.
-- [44~48　AI Product & Transformation](#ai-product--transformation)　제품 실험으로 사용자가 아낀 시간과 검토 비용을 비교합니다.
+- [37~43 AI Evaluation & Improvement](#ai-evaluation--improvement) 모델의 답변, 에이전트의 실행 결과, 코드 변경 검증
+- [44~48 AI Product & Transformation](#ai-product--transformation) CS224G의 시제품 검증과 MS&E 203의 출시 판단
 
-**확장과 공통 기초**
+**응용 분야**
 
-- [49~53　Generative & Multimodal Models](#generative--multimodal-models)　이미지 생성과 음성 인식, [도메인과 모달리티별 사례](#적용-분야)
-- [54~57　AI Literacy & Judgment](#ai-literacy--judgment)　문제 정의, 근거 확인과 사람의 승인
-- [58~60　Programming Foundations](#programming-foundations)　Python, Git, SQL과 실행 환경
-- [61~69　Mathematics & Machine Learning](#mathematics--machine-learning)　선형대수와 확률, PyTorch, 모델 검증과 강화학습
+- [49~53 Generative & Multimodal Models](#generative--multimodal-models) [이미지와 음성](#모달리티), 그래프와 [도메인별 사례](#도메인)
+
+**공통 기초**
+
+- [54~57 AI Literacy & Judgment](#ai-literacy--judgment) AI에 맡길 일, 근거 확인과 사람의 결정권
+- [58~60 Programming Foundations](#programming-foundations) 앱과 에이전트 구현에 쓰는 Python, Git, SQL
+- [61~69 Mathematics & Machine Learning](#mathematics--machine-learning) 모델 훈련과 평가에 필요한 수학, 통계, PyTorch
+
+<a id="llm에서-소프트웨어까지"></a>
+
+## 같은 기술을 다루는 Stanford 강의와 과제
+
+CS329Z의 [The LLM Stack](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=2)에서 CS224N과 CS336은 모두 Transformer와 사후훈련을 다룹니다. 두 강좌에서 같은 개념을 배워도 직접 구현하고 검증하는 범위는 다릅니다.
+
+- **Transformer 구현**　[CS224N](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a3.pdf)에서는 작은 GPT의 빈 모듈을 채우고 노트북에서 100배치 동안 훈련합니다. [CS336](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)에서는 토크나이저와 최적화 알고리즘까지 구현합니다. [CS312](https://deep-learning-alchemy.github.io/assets/assignments/a4_architecture1.pdf)에서는 같은 데이터와 토큰 수로 Transformer와 RNN의 검증 손실을 비교합니다. (대규모 훈련은 GPU 필요)
+
+- **모델 크기와 비용**　[CS336 과제 3](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf#page=2)에서는 같은 연산량으로 훈련한 모델 중 손실이 가장 작은 모델을 찾습니다. [MS&E 319](https://web.stanford.edu/class/msande319/assignments/assignment-1.pdf#page=2)에서는 목표 손실을 정해 두고 서비스 중에 생성할 토큰까지 계산에 넣습니다. 요청이 많을수록 작은 모델을 더 오래 훈련하는 쪽이 유리할 수 있습니다.
+
+- **문서 검색**　[CS124](https://github.com/cs124/labs/blob/main/Lab3_InformationRetrieval.md)에서는 TF-IDF로 순위를 계산하고 벡터 검색이 다른 결과를 내는 이유를 설명합니다. [CS145](https://cs145.web.app/projects/project2-memory.html#phase-3)에서는 두 순위를 합쳐 정답 문서를 더 잘 찾는지 확인합니다. [CS224V](https://web.stanford.edu/class/cs224v/cs224v_2026_hw1.pdf)에서는 저장된 응답을 따라가며 검색에서 근거가 빠졌는지, 모델이 근거를 잘못 읽었는지 가려냅니다.
+
+- **에이전트 평가**　[CS329Z의 첫 과제](https://github.com/cs329z/assignment1-harness)에서는 이메일 검색과 승인 절차를 구현합니다. [두 번째 과제](https://github.com/cs329z/assignment2-evals)에서는 별도 환경에서 작업의 성공 여부를 판정합니다. [CS321M](https://aims.stanford.edu/cs321m#course-assignment-validity-analysis)에서는 점수가 어떤 주장까지 뒷받침하는지 따집니다. (첫 과제의 기본 테스트는 모델 없이 실행 가능, 두 번째 과제의 실제 실행은 Docker와 모델 API 필요)
+
+- **개발과 배포**　[CS193V](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/)에서는 웹 앱을 배포하며 API 키를 어디에 보관할지 결정합니다. [CS146S](https://github.com/mihail911/modern-software-dev-assignments/blob/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week1/assignment.md)에서는 코딩 에이전트가 읽은 파일과 사용한 도구를 실행 기록으로 확인합니다. (각각 수강생용 저장소, Claude Code 필요)
+
+- **제품 출시**　[CS147](https://hci.stanford.edu/courses/cs147/2026/au/assignments/assignment1_26.pdf)에서는 사용자가 어떤 상황에서 불편을 겪는지 관찰합니다. [CS224G](https://web.stanford.edu/class/cs224g/projects.html)에서는 동작하는 앱을 시연합니다. [MS&E 203](https://www.msande203.com/project/#gates)에서는 평가 결과와 실패 사례를 토대로 지금 출시해도 될지 판단합니다.
 
 <a id="ai-models--training"></a><a id="research-engineer"></a><a id="1720언어-모델-구현"></a>
 
@@ -66,9 +63,9 @@ flowchart BT
 - **입력과 출력**　[1. 토큰화와 임베딩](#1-tokenization--embeddings) → [2. Transformer와 디코딩](#2-transformers--decoding)
 - **가중치가 정해지는 과정**　[3. 훈련 데이터](#3-training-data) → [4. 사전훈련과 스케일링](#4-pretraining--scaling-laws)
 
-CS224N의 [Self-Attention 예시](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture05-transformers.pdf#page=42)에서 다음 토큰을 예측할 때 앞의 어떤 단어를 참고하는지 살펴봅니다. [CS336의 첫 과제](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)에서는 토크나이저와 Transformer를 직접 구현합니다. 데이터 정제는 [CS336의 네 번째 과제](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf)에서 다룹니다.
+모델 구조 전반은 [CME295의 강의와 읽을거리](https://cme295.stanford.edu/syllabus)에서 훑어볼 수 있습니다. CS224N은 [Self-Attention 계산](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture05-transformers.pdf#page=42)을 작은 모델로 옮깁니다. CS336은 [토크나이저와 훈련 코드 구현](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)에서 [웹 문서 정제](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf)까지 다룹니다.
 
-구현에는 [61. 행렬 연산](#61-linear-algebra--numpy)과 [67. PyTorch 훈련 루프](#67-pytorch-training-loops)가 필요합니다. [CS336의 선수지식](https://cs336.stanford.edu/#content)에는 Python, 수학과 머신러닝, 컴퓨터 메모리 구조가 포함됩니다.
+Attention의 입력과 출력 크기를 계산하려면 [61. 행렬 연산](#61-linear-algebra--numpy)이 필요합니다. 모델을 직접 훈련할 때는 [67. PyTorch 훈련 루프](#67-pytorch-training-loops)와 [CS336이 요구하는 메모리 구조, 수학과 머신러닝 기초](https://cs336.stanford.edu/#content)를 함께 봅니다.
 
 <a id="18-tokenization--embeddings"></a><a id="t2-models--training"></a><a id="t21-model-architectures"></a><a id="10장language-models--transformers"></a><a id="10-language-models--transformers"></a>
 
@@ -82,7 +79,8 @@ CS224N의 [Self-Attention 예시](https://web.stanford.edu/class/archive/cs/cs22
 
 > 강의　Stanford CS336 [바이트와 토큰화](https://cs336.stanford.edu/lectures/?trace=lecture_01)<br>
 > 실습　Hugging Face [텍스트를 토큰과 ID로 변환하기](https://huggingface.co/learn/llm-course/en/chapter2/4#encoding)<br>
-> 과제　CS336 과제 1의 [문자와 바이트 실습](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=4)와 [토크나이저 구현](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=9)
+> 과제　CS336 과제 1의 [문자와 바이트 실습](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=4)과 [토크나이저 구현](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=9)<br>
+> 과제　CS224N [Word2Vec의 손실과 기울기](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a2.pdf)에서 중심 단어로 이웃 단어를 예측할 때 임베딩이 어느 방향으로 바뀌는지 계산합니다.
 
 <a id="19-transformers--decoding"></a>
 
@@ -100,6 +98,7 @@ CS224N의 [Self-Attention 예시](https://web.stanford.edu/class/archive/cs/cs22
 > 실습　[Transformer Explainer](https://poloclub.github.io/transformer-explainer/)에서 예문을 그대로 두고 Temperature를 바꿉니다. 다음 토큰 후보의 확률이 어떻게 달라지는지 비교합니다. (브라우저에서 GPT-2 약 600MB 다운로드)<br>
 > 도서　[Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/) 개정판 3장 (구독)<br>
 > 실습　Hands-On Large Language Models [문장 생성](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter01/Chapter%201%20-%20Introduction%20to%20Language%20Models.ipynb)과 [층별 토큰 표현 관찰](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter03/Chapter%203%20-%20Looking%20Inside%20LLMs.ipynb) (GPU 권장), Transformers [디코딩 전략 비교](https://huggingface.co/docs/transformers/en/generation_strategies#basic-decoding-methods)<br>
+> 과제　CS224N [작은 GPT의 빈 모듈 채우기](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a3.pdf#page=5)와 [시작 코드 ZIP](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a3.zip). 노트북에서 직접 훈련해 볼 수 있습니다.<br>
 > 과제　CS336 과제 1에서 [인과적 멀티헤드 Attention 구현하기](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=26)
 
 이미 훈련된 모델이 있다면 [5. 입력 예시](#5-prompt--context-engineering)부터 바꿔 봅니다. 모델의 가중치나 실행 환경을 다루려면 [6. 미세조정](#6-fine-tuning--lora)이나 [12. 추론과 서빙](#12-inference--serving)으로 이어집니다.
@@ -119,7 +118,8 @@ CS224N의 [Self-Attention 예시](https://web.stanford.edu/class/archive/cs/cs22
 > 논문　[Datasheets for Datasets](https://arxiv.org/abs/1803.09010), [중복 제거가 암기와 평가에 미치는 영향](https://arxiv.org/abs/2107.06499)<br>
 > 강의　Stanford CS336 [사전훈련 데이터의 출처](https://cs336.stanford.edu/lectures/?trace=lecture_13), [필터링과 중복 제거](https://cs336.stanford.edu/lectures/?trace=lecture_14)<br>
 > 실습　Hugging Face [대규모 데이터셋 읽기](https://huggingface.co/learn/llm-course/en/chapter5/4)<br>
-> 과제　CS336 과제 4에서는 [중복 문서](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=10)를 걸러냅니다. 정제 전후의 데이터로 같은 모델을 각각 훈련하고 C4 검증셋에서 손실을 비교합니다.
+> 과제　CS336 과제 4에서는 [같은 줄](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=10)과 [거의 같은 문서](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=11)를 걸러냅니다. 남은 데이터로 모델을 훈련하며 [C4의 100개 도메인에서 검증 손실](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=16)을 기록합니다. (전체 훈련은 GPU 여러 장 필요)<br>
+> 프로젝트　CS525 [훈련 데이터셋 설계와 검증](https://ludwigschmidt.github.io/cs525-winter2026-website/#project). 예측할 대상을 정하고 데이터 출처, 선별 방법, 품질을 판단할 기준과 연산 예산을 제안합니다. [언어 모델의 데이터 필터를 비교한 실험](https://ludwigschmidt.github.io/cs525-winter2026-website/#lec06)에서 비교 조건을 살펴봅니다.
 
 <a id="20-pretraining--scaling-laws"></a><a id="t22-pretraining--optimization"></a><a id="11장pretraining--alignment"></a><a id="11-pretraining--alignment"></a>
 
@@ -134,7 +134,8 @@ CS224N의 [Self-Attention 예시](https://web.stanford.edu/class/archive/cs/cs22
 
 > 논문　[연산 예산에 따른 모델 크기와 훈련량](https://arxiv.org/abs/2203.15556)<br>
 > 과제　CS336 과제 1의 [모듈 테스트](https://github.com/stanford-cs336/assignment1-basics/tree/a158843b20107949f1a8d7df1b05cd33b9166712) 후 TinyStories로 훈련해 생성 문장과 perplexity를 비교합니다. 전체 훈련에는 GPU를 권장합니다.<br>
-> 실습　CS336 과제 3의 [IsoFLOPs 곡선](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf#page=2)에서 연산 예산에 맞는 모델 크기를 찾습니다. [공개 데이터](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/data/isoflops_curves.json)와 [외부 학습자용 안내](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/README.md#for-non-students)가 있어 수강생용 API 없이도 실습할 수 있습니다.
+> 실습　CS336 과제 3의 [IsoFLOPs 곡선](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf#page=2)에서 연산 예산에 맞는 모델 크기를 찾습니다. [공개 데이터](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/data/isoflops_curves.json)와 [외부 학습자용 안내](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/README.md#for-non-students)가 있어 수강생용 API 없이도 실습할 수 있습니다.<br>
+> 실험　CS312 [토큰 수에 따른 학습률과 가중치 감쇠 비교](https://deep-learning-alchemy.github.io/assets/assignments/a2_hyperparameter_scaling.pdf). 수록된 결과를 먼저 읽고, 새 훈련 실험에는 GPU를 사용합니다.
 
 <a id="2123기존-모델-개선"></a>
 
@@ -143,13 +144,13 @@ CS224N의 [Self-Attention 예시](https://web.stanford.edu/class/archive/cs/cs22
 반납일이 금요일에서 월요일로 바뀌었습니다. 모델은 여전히 금요일이라고 답합니다. **어떤 정보가 빠졌는지, 답하는 방식에 문제가 있는지**에 따라 해결책이 달라집니다.
 
 - **근거가 낡았다면**　[검색](#19-retrieval-augmented-generation)으로 바뀐 규정을 가져옵니다. 적용 방식을 보여 주려면 [5. 프롬프트](#5-prompt--context-engineering)에 변경 전후의 반납일을 예시로 넣습니다. 모델의 가중치는 그대로입니다.
-- **올바른 규정을 줘도 예외 조건을 자꾸 빼먹는다면**　예외까지 설명한 모범 답안으로 [6. 지도 미세조정(SFT)](#6-fine-tuning--lora)을 시험합니다. 이때 LoRA를 쓰면 기존 가중치를 고정하고 작은 행렬만 훈련할 수 있습니다.
+- **규정을 줘도 예외 조건을 놓친다면**　예외까지 설명한 모범 답안으로 [6. 지도 미세조정(SFT)](#6-fine-tuning--lora)을 시험합니다. 이때 LoRA를 쓰면 기존 가중치를 고정하고 작은 행렬만 훈련할 수 있습니다.
 - **어느 답이 나은지 판단할 수 있다면**　두 답을 비교해 더 나은 쪽을 표시합니다. [7. RLHF와 DPO](#7-preference-alignment)는 이 선호 정보를 훈련에 반영하는 방법입니다.
 - **정답을 자동으로 확인할 수 있다면**　반납일을 계산하는 함수로 답을 채점하고, 그 점수를 [8. 강화학습의 보상](#8-reinforcement-learning-with-verifiable-rewards)으로 씁니다.
 
-CS224N의 [입력 예시와 미세조정 비교](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture09-peft.pdf#page=23)와 CS336의 [사후훈련 강의](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_15.pdf)는 입력을 바꿀 때와 가중치를 바꿀 때의 차이를 보여 줍니다. 작은 모델에 큰 모델의 답변 방식을 가르치는 [지식 증류](#11-quantization--compression)는 모델 압축에서도 다룹니다.
+[CS224N의 입력 예시와 미세조정 비교](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture09-peft.pdf#page=23)에서 바뀌는 것이 입력인지 가중치인지 구분합니다. [CS224R의 기본 프로젝트](https://cs224r.stanford.edu/material/CS224R_Default_Project_Guidelines.pdf#page=7)를 선택하면 같은 산술 문제로 세 방법을 비교합니다. 모범 풀이를 따라 쓰는 SFT, 선호하는 풀이의 확률을 상대적으로 높이는 IPO, 직접 생성한 답을 채점해 정책을 바꾸는 RLOO입니다. (훈련에 GPU 필요)
 
-프롬프트를 실험할 때는 [토큰 생성 과정](#2-transformers--decoding)을, 가중치를 바꿀 때는 [훈련 루프](#67-pytorch-training-loops)를 미리 알아 두면 결과를 해석하기 쉽습니다.
+[토큰 생성 과정](#2-transformers--decoding)을 알면 프롬프트를 실험할 수 있습니다. 미세조정에는 [훈련 루프](#67-pytorch-training-loops)가, 보상으로 정책을 갱신할 때는 [강화학습](#69-reinforcement-learning)이 필요합니다. 작은 모델이 큰 모델의 출력을 모방하는 [지식 증류](#11-quantization--compression)는 압축과 연결됩니다.
 
 <a id="40-prompt--context-engineering"></a>
 
@@ -163,6 +164,7 @@ CS224N의 [입력 예시와 미세조정 비교](https://web.stanford.edu/class/
 
 > 강의　Stanford CS224N [입력 예시로 과제를 알려 주는 방법](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture07-pretraining.pdf#page=46), CS224G [시스템 지시문과 입력 자료 구성](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%205%20-%20Context%20Engineering.pdf#page=12)<br>
 > 강의　Stanford CS329Z [모델에 전달할 문맥과 지시문](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=162)<br>
+> 과제　CS193T [자료를 바꿔 가며 답의 근거 확인하기](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/3-managing-sources/#part-2-ai-tool-work). 같은 질문에 어떤 자료를 제공했을 때 답이 달라지는지 비교합니다. (Google 계정 필요)<br>
 > 예제　Claude [서로 다른 조건을 보여 주는 예시 고르기](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively)<br>
 > 도서　[AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/ch05.html) 5장, 프롬프트 설계 (구독)
 
@@ -177,7 +179,8 @@ CS224N의 [입력 예시와 미세조정 비교](https://web.stanford.edu/class/
 - **비교 실험**　‘다음 주 금요일’을 날짜로 바꿀 때 기준일을 프롬프트에 추가한 효과부터 잽니다. 그 프롬프트를 고정하고 원본과 LoRA 모델에 훈련에 쓰지 않은 문장을 넣습니다. 날짜 형식을 지켰는지, 실제 날짜를 맞혔는지 [따로 채점](#38-model--agent-evaluation)합니다.
 
 > 강의　Stanford CS224N [LoRA에서 바뀌는 두 행렬](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture09-peft.pdf#page=46), CME295 [LoRA의 행렬 분해와 파라미터 수](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=53)<br>
-> 실습　Hugging Face [SFT용 대화 데이터 형식](https://huggingface.co/docs/trl/en/sft_trainer#expected-dataset-type-and-format), [LoRA 적용 전후 훈련 파라미터 수 확인하기](https://huggingface.co/docs/peft/en/quicktour#peft-configuration-and-model) (대형 모델 훈련은 GPU 권장)
+> 실습　Hugging Face [SFT용 대화 데이터 형식](https://huggingface.co/docs/trl/en/sft_trainer#expected-dataset-type-and-format), [LoRA 적용 전후 훈련 파라미터 수 확인하기](https://huggingface.co/docs/peft/en/quicktour#peft-configuration-and-model) (대형 모델 훈련은 GPU 권장)<br>
+> 과제　CS336 과제 5의 선택 보충편에서 [지시문과 응답을 훈련 데이터로 변환하는 코드](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf#page=9)를 작성합니다. 모델 훈련에는 GPU가 필요합니다.
 
 <a id="22-preference-alignment"></a><a id="t25-alignment--reasoning"></a>
 
@@ -188,8 +191,10 @@ CS224N의 [입력 예시와 미세조정 비교](https://web.stanford.edu/class/
 - **선호 데이터**　같은 질문에 대해 선택한 답과 거절한 답을 기록합니다. 긴 답이 항상 선택됐다면 설명의 정확성과 길이 중 무엇을 배웠는지 따로 확인합니다.
 - **RLHF와 DPO**　RLHF에서는 선호 쌍으로 보상 모델을 훈련해 정책을 개선할 수 있습니다. DPO는 기준 모델과 비교해 선택한 답이 거절한 답보다 상대적으로 더 유리해지도록 정책을 직접 갱신합니다.
 
-> 강의　Stanford CS224N [선호 판단에서 정책 갱신까지](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture08-posttraining.pdf#page=35), CS336 [SFT와 RLHF](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_15.pdf), [안전성과 RLHF 보충 자료](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)<br>
-> 논문과 실습　[Direct Preference Optimization](https://arxiv.org/abs/2305.18290), TRL [선호 쌍 구성하기](https://huggingface.co/docs/trl/en/dpo_trainer#expected-dataset-type-and-format)
+> 강의　Stanford CS224N [선호 판단에서 정책 갱신까지](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture08-posttraining.pdf#page=35), CS336 [SFT와 RLHF](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_15.pdf), 과제 5의 [지시문 SFT와 DPO를 다루는 선택 보충편](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)<br>
+> 논문과 실습　[Direct Preference Optimization](https://arxiv.org/abs/2305.18290), TRL [선호 쌍 구성하기](https://huggingface.co/docs/trl/en/dpo_trainer#expected-dataset-type-and-format)<br>
+> 과제　CS234 과제 3에서 [두 행동 경로의 선호로 보상 모델을 훈련](https://web.stanford.edu/class/cs234/assignments/a3/hw3_questions.pdf#page=3)하고 [DPO 손실을 구현](https://web.stanford.edu/class/cs234/assignments/a3/hw3_questions.pdf#page=5)합니다.<br>
+> 연구　CS329H [선호를 측정할 실험 설계](https://web.stanford.edu/class/cs329h/#project)에서는 분석 방법을 먼저 정하고 관측한 결과를 논문으로 보고합니다.
 
 <a id="23-reinforcement-learning-with-verifiable-rewards"></a>
 
@@ -205,7 +210,8 @@ CS224N의 [입력 예시와 미세조정 비교](https://web.stanford.edu/class/
 
 > 강의　Stanford CS336 [검증 가능한 보상](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_16.pdf), TRL [GRPO의 상대적 이점 계산](https://huggingface.co/docs/trl/en/grpo_trainer#computing-the-advantage)<br>
 > 강의　Stanford CS224N [추론 시 연산량을 늘리는 방법과 Best-of-N](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture13-reasoning-part2.pdf#page=57)<br>
-> 과제　CS336 과제 5에서는 수학 문제 모음 GSM8K로 [GRPO 훈련](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf#page=22) 전후의 정답률을 비교합니다. 훈련에는 GPU가 필요합니다.
+> 과제　CS336 과제 5 본편에서는 수학 문제 모음 GSM8K로 [GRPO 훈련](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf#page=22) 전후의 정답률을 비교합니다. [정답을 낸 풀이만 골라 지도 미세조정하는 RFT](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf#page=27)와 GRPO는 틀린 풀이를 훈련에 어떻게 반영할까요? (GPU 필요)<br>
+> 비교　CS312 [로봇이 얻는 보상과 실제로 전진한 거리](https://deep-learning-alchemy.github.io/assets/assignments/a7_exotic_rl.pdf). 훈련에 쓴 점수가 올라도 원하는 행동이 개선되지 않은 사례를 찾습니다. (시뮬레이션은 CPU, 제공된 클라우드 환경은 사용료 발생 가능)
 
 <a id="ai-platform-engineer"></a>
 
@@ -216,6 +222,8 @@ CS224N의 [입력 예시와 미세조정 비교](https://web.stanford.edu/class/
 - **훈련**　[CS336](https://cs336.stanford.edu/#schedule)에서 [훈련 루프](#67-pytorch-training-loops)의 연산과 메모리 사용량을 측정하고 [9. GPU 커널](#9-gpu-performance)과 [10. 분산 훈련](#10-distributed-training)으로 확장합니다.
 - **모델 크기**　한 장의 GPU에 모델이 들어가지 않으면 [11. 양자화와 압축](#11-quantization--compression)으로 메모리를 얼마나 줄일 수 있는지, 답변 품질은 어떻게 달라지는지 확인합니다.
 - **추론**　[CS349E](https://cs349e.github.io/)에서는 [토큰 생성 과정](#2-transformers--decoding)을 입력 처리와 반복 생성으로 나눠 봅니다. [12. 추론 서버](#12-inference--serving)에서 부하를 재고 [13. 캐시와 배치 처리](#13-inference-optimization)를 바꾼 뒤 [14. 지연 시간과 비용](#14-reliability--cost)을 비교합니다.
+
+[CS107의 힙 할당기](https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign6/#implementing-your-own-allocators)는 비어 있는 메모리를 어떻게 찾아 재사용할지 다룹니다. 블록을 쪼개고 합치는 원리를 알면 [13절의 KV 캐시](#13-inference-optimization)에서 요청마다 길이가 달라질 때 생기는 낭비를 이해하기 쉽습니다. (CS107 시작 코드는 수강생용)
 
 <a id="2930훈련-가속"></a><a id="2930훈련-가속-선택"></a>
 
@@ -235,6 +243,8 @@ CS224N의 [입력 예시와 미세조정 비교](https://web.stanford.edu/class/
 > 강의　Stanford CS336 [GPU 커널과 Triton](https://cs336.stanford.edu/lectures/?trace=lecture_06)<br>
 > 교재　How to Scale Your Model [연산 집약도와 대역폭으로 병목 찾기](https://jax-ml.github.io/scaling-book/roofline/)<br>
 > 논문　[FlashAttention의 블록 단위 계산](https://arxiv.org/abs/2205.14135)<br>
+> 실험　CS149 [CPU의 코어 수와 벡터화에 따른 성능 차이](https://github.com/stanford-cs149/asst1), [처리 순서를 지키는 CUDA 렌더러](https://github.com/stanford-cs149/asst3). 각각 ISPC와 NVIDIA GPU가 필요합니다.<br>
+> 심화　CS149 [합성곱과 최댓값 풀링을 한 커널로 결합하기](https://github.com/stanford-cs149/asst4-trainium2). 중간값을 외부 메모리에 쓸 필요가 있는지 살펴봅니다. (AWS Trainium2 필요, 사용료 발생 가능)<br>
 > 과제　CS336 과제 2의 [FlashAttention 커널 구현과 실행 시간 측정](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=26) (GPU 필요)
 
 <a id="30-distributed-training"></a>
@@ -271,7 +281,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 강의　Stanford CS224N [지식 증류와 모델 압축](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=9), CS349E [저정밀 연산과 희소 모델 읽을거리](https://cs349e.github.io/)<br>
 > 논문　[QLoRA](https://arxiv.org/abs/2305.14314)에서 양자화한 모델과 훈련할 어댑터를 결합하는 방법<br>
-> 실습　Hugging Face [양자화 가이드](https://huggingface.co/docs/transformers/quantization/concept_guide), [8비트와 4비트 모델 불러오기](https://huggingface.co/docs/transformers/en/quantization/bitsandbytes) (bitsandbytes 지원 환경 필요), PyTorch [지식 증류 전후 정확도 비교](https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html#knowledge-distillation-run)
+> 실습　Hugging Face [양자화 가이드](https://huggingface.co/docs/transformers/quantization/concept_guide), [8비트와 4비트 모델 불러오기](https://huggingface.co/docs/transformers/en/quantization/bitsandbytes) (bitsandbytes 지원 환경 필요), PyTorch [지식 증류 전후 정확도 비교](https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html#knowledge-distillation-run)<br>
+> 과제　MS&E 319 [가중치에 비트 수 배분하기](https://web.stanford.edu/class/msande319/assignments/assignment-2.pdf#page=4). 정해진 메모리 안에서 양자화 오차를 줄이는 배분을 수식으로 구합니다.
 
 <a id="32-inference--serving"></a><a id="t32-serving--decoding"></a><a id="16장inference--serving"></a><a id="16-inference--serving"></a>
 
@@ -294,6 +305,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 강의　Stanford CS336 [언어 모델 추론](https://cs336.stanford.edu/lectures/?trace=lecture_10)<br>
 > 교재　How to Scale Your Model [입력 처리와 생성 비용 계산](https://jax-ml.github.io/scaling-book/inference/)<br>
+> 강의　CS349E [일반 추론과 입력 처리, 생성 단계의 분리](https://cs349e.github.io/course_info.html). 과제 목록은 공개돼 있고 문제는 수강생용 Ed에서 배포합니다.<br>
 > 실습　vLLM [추론 서버 시작하기](https://docs.vllm.ai/en/latest/getting_started/quickstart/#online-serving), [지연과 처리량 측정하기](https://docs.vllm.ai/en/latest/cli/bench/serve/) (모델을 구동할 하드웨어 필요)
 
 여러 요청을 묶을 때 생기는 지연은 [13. 추론 최적화](#13-inference-optimization)에서, 장애가 났을 때 되돌릴 기준은 [14. 서비스 신뢰성과 비용](#14-reliability--cost)에서 살핍니다.
@@ -309,7 +321,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **Speculative Decoding**　작은 모델이 여러 토큰을 제안하고 큰 모델이 한 번에 검증합니다. 수락률이 낮으면 제안 비용이 절약한 시간을 넘어섭니다.
 
 > 교재　[AI Systems Performance Engineering](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/ch15.html) 15장 (구독)<br>
-> 논문　[PagedAttention의 KV 캐시 할당 방식](https://arxiv.org/abs/2309.06180)
+> 논문　[PagedAttention의 KV 캐시 할당 방식](https://arxiv.org/abs/2309.06180)<br>
+> 설계　CS349D [소형 추론 엔진의 단계별 설계안](https://web.stanford.edu/class/cs349d/#coursework)에서 텐서 병렬화와 연속 배치, PagedAttention을 한 엔진에 결합하는 순서를 살펴봅니다. 공개된 내용은 프로젝트 계획입니다.
 
 <a id="34-reliability--cost"></a><a id="t34-infrastructure--operations"></a><a id="17장reliability--cost"></a><a id="17-reliability--cost"></a>
 
@@ -326,6 +339,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **추론 단가**　유휴 시간을 포함한 서버 운영비나 재시도까지 포함한 API 호출료를 성공한 요청 수로 나눕니다.
 
 > 강의　Stanford [CS153 Frontier Systems](https://cs153.stanford.edu/) 읽기 목록의 [Compute, Silicon, Scaling, and Energy](https://docs.google.com/document/d/1FzHEHXFNx_aG7ooLFLJcAatoxLsvrKYoBP3H1C-Q6-w/edit)에서 훈련용 클러스터와 추론용 인프라 비교하기<br>
+> 과제　MS&E 319 [서비스 기간의 추론 비용까지 더한 훈련 예산](https://web.stanford.edu/class/msande319/assignments/assignment-1.pdf#page=2). [사전훈련 손실](#4-pretraining--scaling-laws)의 목표를 고정하고, 서비스에서 생성할 토큰 수에 따라 총연산량이 가장 작은 모델 크기를 구합니다.<br>
 > 교재　Google SRE [서비스 목표 정하기](https://sre.google/workbook/implementing-slos/), [오류 예산으로 경보 설정하기](https://sre.google/workbook/alerting-on-slos/), [장애 대응과 인계](https://sre.google/sre-book/managing-incidents/)<br>
 > 사례　[게임 서비스의 SLO 문서](https://sre.google/workbook/slo-document/)에서 성공률과 응답 속도의 분모 비교하기<br>
 > 실습　MLflow [모델 버전 등록과 운영 버전을 가리키는 별칭 변경](https://mlflow.org/docs/latest/ml/model-registry/workflow/#deploy-and-organize-models-with-aliases-and-tags)
@@ -341,7 +355,9 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **적용할 규정 고르기**　지출 날짜를 기준으로 [21. 규정의 판본](#21-data-pipelines--lineage)과 [22. 직원의 소속 이력](#22-structured-data--knowledge-graphs)을 대조합니다.
 - **비용을 청구하기**　신청에 필요한 정보를 갖추면 [23. 도구 호출](#23-tool-use--execution)로 넘어갑니다. 신청 API에 바로 연결하는 경우에는 검색기가 필요하지 않습니다.
 
-[CS224G](https://web.stanford.edu/class/cs224g/schedule.html)는 [언제 검색을 붙일지](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%205%20-%20Context%20Engineering.pdf#page=18)를, [CS329Z](https://cs329z.stanford.edu/#schedule)는 검색기와 에이전트를 직접 구현하는 방법을 다룹니다.
+[CS224G](https://web.stanford.edu/class/cs224g/schedule.html)는 [언제 검색을 붙일지](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%205%20-%20Context%20Engineering.pdf#page=18)를 다룹니다. [CS329Z](https://cs329z.stanford.edu/#schedule)는 이메일 검색을 도구 호출로 연결합니다.
+
+CS145 프로젝트 2에서는 [검색 엔진 NanoMem](https://cs145.web.app/projects/project2-memory.html#setup)과 [표와 문서를 연결하는 NanoQuery](https://cs145.web.app/projects/project2-science.html) 중 하나를 고릅니다. NanoMem의 첫 실험은 CPU에서 코드 조각 1,000개와 웹 문단 1,000개를 SQLite로 검색합니다. NanoQuery에는 Google 계정과 BigQuery가 필요합니다.
 
 ### 15~16　모델 호출과 응답 검증
 
@@ -386,11 +402,14 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 - **밀집 검색(Dense Retrieval)**　질문과 조항을 벡터로 바꿉니다. 의미가 가까우면 ‘심야’로 ‘야간’을 찾을 수 있습니다.
 - **유사도와 색인**　질문과 문서 벡터의 길이를 1로 맞추면 [내적](#61-linear-algebra--numpy)으로 코사인 유사도를 구할 수 있습니다. 모든 벡터를 비교한 결과를 기준으로 근사 검색이 놓친 문서를 셉니다.
+- **LSH**　가까운 벡터일수록 같은 바구니에 들어갈 확률이 높은 해시 함수를 씁니다. 질문과 같은 바구니에 들어온 후보만 비교하면 탐색량이 줄지만 경계 양쪽의 이웃은 놓칠 수 있습니다.
 - **HNSW**　벡터의 이웃 관계를 여러 층의 그래프로 만듭니다. 상위 층에서 넓게 이동하고 하위 층에서 가까운 후보를 좁힙니다. 덜 탐색하면 실제 최근접 이웃을 놓칠 수 있습니다.
 
 > 논문　[HNSW의 그래프 탐색 방식](https://arxiv.org/abs/1603.09320)<br>
 > 실습　[문장 검색 예제](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html#manual-implementation)에서 신경망의 작동 원리를 물었더니 유래를 설명한 문장이 1위입니다. 나머지 네 문장에 더 나은 근거가 있는지 비교합니다. (결과 공개, 재현은 Python과 임베딩 모델 필요)<br>
-> 실습　[multilingual-e5로 검색 벡터 만들기](https://huggingface.co/intfloat/multilingual-e5-small/blob/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md#usage), Faiss [벡터를 색인하고 최근접 이웃 찾기](https://github.com/facebookresearch/faiss/wiki/Getting-started)
+> 실습　[multilingual-e5로 검색 벡터 만들기](https://huggingface.co/intfloat/multilingual-e5-small/blob/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md#usage), Faiss [벡터를 색인하고 최근접 이웃 찾기](https://github.com/facebookresearch/faiss/wiki/Getting-started)<br>
+> 설계와 구현　CS145 [전수 검색과 근사 색인 비교](https://cs145.web.app/Module2-Systems/case-study-vectordb.html), NanoMem [LSH로 후보를 좁힌 뒤 상위 5건의 재현율 비교하기](https://cs145.web.app/projects/project2-memory.html#phase-2)<br>
+> 심화　CS246 [과제 1의 LSH 근사 검색](https://web.stanford.edu/class/cs246/homework/hw1-bundle.zip)과 전수 검색을 비교합니다. (ZIP, 약 39MB)
 
 규정 번호처럼 정확한 표기가 중요하면 [키워드 검색](#18-information-retrieval)을 함께 씁니다. 필요한 조항을 찾았다면 [해당 조항을 근거로 답하는 단계](#19-retrieval-augmented-generation)로 넘어갑니다.
 
@@ -400,12 +419,17 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 규정 번호 ‘TR-104’로 검색했는데 비슷한 교통비 규정만 나옵니다. **정확한 식별자**를 찾을 때는 글자와 숫자가 어떻게 색인됐는지부터 확인합니다.
 
-- **문서 분할과 역색인**　문서를 조항별로 나누고 단어마다 등장한 조항과 위치를 기록합니다. 예외 조항이 어느 규정에 속하는지 알 수 있도록 제목을 함께 남깁니다.
-- **BM25**　적은 수의 문서에 등장하는 단어에 높은 가중치를 줍니다. 같은 단어가 한 문서에서 반복될수록 추가 점수는 작아지고, 문서 길이도 점수에 반영됩니다.
+- **문서 분할과 역색인**　문서를 조항별로 나누고 단어마다 등장한 조항과 위치를 기록합니다. 두 단어가 모두 들어간 조항은 두 [문서 집합의 교집합](#58-python--data-structures)으로 찾습니다. 예외 조항이 어느 규정에 속하는지 알 수 있도록 제목을 함께 남깁니다.
+- **TF-IDF**　한 조항에서 자주 나오고 다른 조항에서는 드문 단어에 높은 가중치를 줍니다. 거의 모든 조항에 나오는 ‘비용’보다 일부에만 나오는 ‘심야’가 순위를 가르는 데 유용합니다.
+- **BM25**　‘심야’가 10번 등장해도 1번 나왔을 때의 10배를 주지는 않습니다. 단어가 반복될수록 추가 점수를 줄이고 평균 문서 길이에 비해 조항이 얼마나 긴지도 반영합니다.
 - **검색 평가**　관련 문서가 총 4건이고 상위 5건에 그중 3건이 들었다면 Precision@5는 3/5, Recall@5는 3/4입니다.
 
+> 기초　CS106B [단어와 문서 집합으로 역색인 만들기](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/2-adt-searchengine#3-create-inverted-index-in-buildindex). 두 단어를 모두 포함한 문서를 구합니다. 순위 계산은 아래 CS124에서 다룹니다. ([시작 코드](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/2-adt/#getting-started), C++과 Qt Creator)<br>
+> 교재　Jurafsky와 Martin [역색인과 문서 점수](https://web.stanford.edu/~jurafsky/slp3/11.pdf#page=3), [검색 성능을 재는 방법](https://web.stanford.edu/~jurafsky/slp3/11.pdf#page=10)<br>
 > 강의　Stanford CS329Z [문서 분할](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=24), [BM25 수식](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=41), [검색 지표](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=45)<br>
-> 과제　Stanford CS329Z HW1에서 [역색인과 BM25 검색 함수](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=8)를 구현합니다. 두 이메일에 단서가 하나씩 있다면 둘 다 상위 검색 결과에 들어올까요?
+> 실습　CS124 [TF-IDF 계산과 벡터 검색 비교](https://github.com/cs124/labs/blob/main/Lab3_InformationRetrieval.md)에서 ‘apple’로 ‘pineapple’을 찾을 수 있는지 살펴본 뒤 [과제 3](https://github.com/cs124/pa3-information-retrieval)에서 역색인과 TF-IDF 순위 함수를 구현합니다.<br>
+> 과제　Stanford CS329Z HW1에서 [역색인과 BM25 검색 함수](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=8)를 구현합니다. 두 이메일에 단서가 하나씩 있다면 둘 다 상위 검색 결과에 들어올까요?<br>
+> 실험　CS145 [직접 구현한 BM25와 SQLite FTS5 비교](https://cs145.web.app/projects/project2-memory.html#phase-1). 같은 질의와 문서에서 정답 문서 중 상위 5건에서 찾은 비율을 비교합니다.
 
 <a id="44-retrieval-augmented-generation"></a><a id="t42-knowledge-applications"></a><a id="25장retrieval-augmented-generation"></a><a id="25-retrieval-augmented-generation"></a>
 
@@ -418,7 +442,9 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **근거에 충실한 생성**　답변의 금액과 조건이 인용한 구절에서 나오는지 대조합니다. 7만 원을 맞혔어도 5만 원이라고 적힌 구판을 인용했다면 근거가 틀렸습니다.
 
 > 논문　[RAG의 검색과 생성 구조](https://arxiv.org/abs/2005.11401)<br>
-> 실습　Hugging Face [GitHub 이슈 수집하기](https://huggingface.co/learn/cookbook/en/rag_zephyr_langchain#prepare-the-data) (개인 액세스 토큰 필요), [문서를 임베딩하고 검색 결과를 모델에 전달하기](https://huggingface.co/learn/cookbook/en/rag_zephyr_langchain#create-the-embeddings--retriever) (전체 실행은 GPU 권장)
+> 교재　Speech and Language Processing [문서를 검색해 답을 생성하는 구조](https://web.stanford.edu/~jurafsky/slp3/11.pdf#page=16)<br>
+> 실습　Hugging Face [GitHub 이슈 수집하기](https://huggingface.co/learn/cookbook/en/rag_zephyr_langchain#prepare-the-data) (개인 액세스 토큰 필요), [문서를 임베딩하고 검색 결과를 모델에 전달하기](https://huggingface.co/learn/cookbook/en/rag_zephyr_langchain#create-the-embeddings--retriever) (전체 실행은 GPU 권장)<br>
+> 과제　CS329Z HW1 [두 이메일의 단서를 연결하는 검색](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=10). 첫 검색에서 얻은 이름으로 다시 검색해 답에 필요한 두 번째 근거를 찾습니다. 실제 모델 호출에는 API 키가 필요합니다.
 
 <a id="45-advanced-rag"></a>
 
@@ -435,7 +461,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 강의　Stanford CS329Z [검색 순위 결합](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=49), [RAG 실패 유형](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=63), CS224N [검색 문서 수에 따른 재현율과 답변 정확도](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=24)<br>
 > 논문과 도서　[RAGAS의 검색 품질과 답변 충실도 평가](https://arxiv.org/abs/2309.15217), [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch07.html) 7장 (구독)<br>
 > 예제　CS329Z [재순위화](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=50), Hands-On Large Language Models [재순위화 전후 비교하기](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter08/Chapter%208%20-%20Semantic%20Search.ipynb)<br>
-> 실습　Hugging Face Cookbook [분할과 재순위화 조건 바꾸기](https://huggingface.co/learn/cookbook/en/advanced_rag). 일부 평가에는 API가 필요합니다.
+> 실습　Hugging Face Cookbook [분할과 재순위화 조건 바꾸기](https://huggingface.co/learn/cookbook/en/advanced_rag). 일부 평가에는 API가 필요합니다.<br>
+> 프로젝트　CS145 [키워드 검색과 벡터 검색의 순위 결합](https://cs145.web.app/projects/project2-memory.html#phase-3)과 [검색 방법별 품질과 지연 시간 비교](https://cs145.web.app/projects/project2-memory.html#phase-4). 검색이 좋아진 뒤에도 답이 틀리면 [40. 오류 분석](#40-error-analysis--monitoring)으로 이어집니다.
 
 <a id="4647데이터-관리-선택"></a>
 
@@ -457,6 +484,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **데이터 테스트**　예약 변경 이력은 이벤트 ID가 유일하고 비어 있지 않아야 합니다. 방 번호는 회의실 목록에 있어야 합니다. 같은 취소 기록을 두 번 읽어도 빈방 수가 달라지지 않는지는 재처리 전후에 따로 비교합니다.
 
 > 논문　[Datasheets for Datasets](https://arxiv.org/abs/1803.09010)에서 변경 이력과 관리 책임을 기록하는 항목 읽기<br>
+> 강의　CS145 [데이터 품질과 관측](https://cs145.web.app/Module6-Data-Systems/data-quality.html). 한 도시에서만 요금 필드가 사라졌을 때 전체 합계와 도시별 결측률 중 무엇이 이상을 드러낼까요?<br>
 > 예제　dbt [중복, 결측, 다른 표에 없는 키 검사하기](https://docs.getdbt.com/docs/build/data-tests#generic-data-tests)<br>
 > 실습　OpenLineage [객체 모델](https://openlineage.io/docs/spec/object-model/)을 보고 [Docker로 작업과 데이터셋 연결하기](https://openlineage.io/getting-started/)<br>
 > 예제　Apache Airflow [수집, 변환, 적재의 의존성과 재시도 설정하기](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/taskflow.html)
@@ -477,7 +505,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 강의　Stanford CS224V [개체와 관계를 그래프 질의로 표현하기](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf#page=13), [표와 텍스트를 함께 조회하기](https://web.stanford.edu/class/cs224v/lectures_2026/l-new-suql.pdf#page=16)<br>
 > 논문　[SUQL의 정형 데이터와 자유 형식 텍스트 결합](https://arxiv.org/abs/2311.09818)<br>
-> 실습　[PostgreSQL 조인](https://www.postgresql.org/docs/current/tutorial-join.html), [Wikidata SPARQL 튜토리얼](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial)
+> 실습　[PostgreSQL 조인](https://www.postgresql.org/docs/current/tutorial-join.html), [Wikidata SPARQL 튜토리얼](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial)<br>
+> 프로젝트　CS145 [NanoQuery의 문서와 행 연결](https://cs145.web.app/projects/project2-science.html#document-mapping). 문서에서 찾은 대상과 표의 행이 같은 개체인지 표본을 뽑아 확인합니다. (Spark, BigQuery, Google 계정 필요)
 
 조인 전후로 고유한 ID 수와 금액 합계를 대조합니다. 반복하는 집계는 [파이프라인에서 검사](#21-data-pipelines--lineage)합니다. 실험 데이터를 분석한다면 [어떤 단위로 표본을 뽑았는지](#62-probability--uncertainty) 확인한 뒤 [두 집단의 비율](#39-statistical-comparison)을 비교합니다.
 
@@ -491,7 +520,11 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **제어**　[24. 실행 루프](#24-agent-architecture)가 도구 응답을 읽고, [25. 계획과 복구](#25-planning--recovery)에서 재시도할지 사용자에게 물을지 결정합니다.
 - **확장**　지난 작업을 이어 가는 [26. 메모리](#26-agent-memory), 일을 나누는 [27. 멀티 에이전트](#27-multi-agent-systems), 개발 도구를 쓰는 [28. 코딩 에이전트](#28-coding--computer-use), 개입 시점을 정하는 [29. 선제적 에이전트](#29-proactive-agents)로 갈라집니다.
 
-[Stanford CS329Z 2026년 가을 강의](https://cs329z.stanford.edu/#schedule)는 [자연어 처리 한 과목에 준하는 배경지식](https://cs329z.stanford.edu/logistics.html#logistics)을 요구합니다. [HW1](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)에서는 [18절의 BM25](#18-information-retrieval)로 이메일을 검색하는 에이전트를 만듭니다. [HW2](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf)에서는 평가 문제를 만들고 [38절의 채점기](#38-model--agent-evaluation)로 에이전트의 실행 결과를 검증합니다.
+[Stanford CS329Z](https://cs329z.stanford.edu/#schedule)는 검색과 도구 호출에서 메모리와 평가까지 다룹니다. [선수지식](https://cs329z.stanford.edu/logistics.html#logistics)은 CS224N, CS224U, CS224V, CS336 중 한 과목 또는 그에 준하는 자연어 처리 지식입니다.
+
+- [HW1에서 에이전트 구현](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)　[18절의 BM25](#18-information-retrieval)로 이메일을 검색하는 에이전트를 만듭니다. 기본 테스트는 모델 호출 없이 돌릴 수 있습니다.
+- [HW2에서 평가 문제 설계](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf)　별도로 만든 작업 환경에서 [38절의 채점기](#38-model--agent-evaluation)로 에이전트의 실행 결과를 검증합니다. 실제 에이전트를 실행하려면 Docker와 모델 API가 필요합니다.
+- [학기 프로젝트](https://cs329z.stanford.edu/project.html)　두 과제와 병행합니다. 에이전트가 맡을 일과 비교 대상을 초기에 정하고, 다른 사람이 재현할 수 있도록 실패한 실행과 실험 조건을 남깁니다.
 
 ### 23~25　도구 호출과 실행 제어
 
@@ -511,7 +544,10 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 도서　[Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch04.html) 4장 (구독)<br>
 > 실습　Ollama [모델이 요청한 도시와 예제 함수가 돌려준 기온 비교하기](https://docs.ollama.com/capabilities/tool-calling#calling-a-single-tool) (도구 호출을 지원하는 로컬 모델 필요)<br>
 > 과제　CS329Z HW1에서 [BM25 검색기](#18-information-retrieval)를 도구로 등록하고 [호출 규약](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=13)을 정합니다. [사용자가 승인을 거절](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=21)하면 다음 행동이 어떻게 바뀌는지 확인합니다.<br>
-> 실습 환경　[HW1 기본 테스트](https://github.com/cs329z/assignment1-harness/tree/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3)는 Python 3.11 이상과 uv로 모델 없이 실행합니다. 미구현 함수는 처음에 `NotImplementedError`를 냅니다. 실제 모델 평가는 API 키가 필요하며 호출 비용이 들 수 있습니다.
+> 실습 환경　[HW1 기본 테스트](https://github.com/cs329z/assignment1-harness/tree/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3)는 Python 3.11 이상과 uv로 모델 없이 실행합니다. 미구현 함수는 처음에 `NotImplementedError`를 냅니다. 실제 모델 평가는 API 키가 필요하며 호출 비용이 들 수 있습니다.<br>
+> 다른 사례　CS124 [영화 추천과 웹 검색 도구](https://github.com/cs124/pa7-agent). 이미 제공된 에이전트에 협업 필터링과 외부 검색을 연결합니다. (Together와 SerpAPI 키 필요, 호출 비용 발생 가능)
+
+[CS123의 로봇 실습](https://cs123-stanford.readthedocs.io/en/latest/schedule/labs/fall-26/lab-6.html#how-gemini-pupper-works)에서 “앞으로 가”라는 말을 들으면 Gemini가 이동 도구를 호출합니다. 다리를 움직이는 일은 [별도로 훈련한 보행 정책](#로보틱스)이 맡습니다. 로봇이 제자리에 멈춰 있어도 도구가 성공을 반환하면 모델은 걸었다고 답할 수 있습니다. (실행에는 Pupper와 Gemini API 키 필요)
 
 <a id="49-agent-architecture"></a>
 
@@ -527,7 +563,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 강의　Stanford CS224G [여러 단계를 연결하는 워크플로 패턴](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%207%20-%20Agent%20Orchestration%20&%20Workflow%20Design.pdf#page=20), CS329Z [코드와 모델이 제어권을 나누는 방식](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf#page=14), [실행 환경의 설계 선택](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf#page=81)<br>
 > 해설과 실습　Anthropic [워크플로와 에이전트의 차이](https://www.anthropic.com/research/building-effective-agents#building-blocks-workflows-and-agents), Ollama [도구 결과를 모델에 돌려주고 다음 호출 받기](https://docs.ollama.com/capabilities/tool-calling#multi-turn-tool-calling-agent-loop) (로컬 모델 필요)<br>
 > 도서　[Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch08.html) 8장 (구독)<br>
-> 과제　Stanford CS329Z HW1 [실행 중 길어진 대화 문맥 압축하기](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19)
+> 과제　Stanford CS329Z HW1 [실행 중 길어진 대화 문맥 압축하기](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19)<br>
+> 과제　CS224V [ReAct 에이전트를 만들고 여러 에이전트를 연결하기](https://web.stanford.edu/class/cs224v/cs224v_2026_hw2.pdf). 전반부는 모델 API 키가 필요하고, 후반부의 조건 판정 분석은 저장된 응답을 사용합니다.
 
 <a id="50-planning--recovery"></a><a id="t44-advanced--self-improving-agents"></a><a id="t44-long-horizon-execution--search"></a><a id="28장planning--recovery"></a><a id="28-planning--recovery"></a>
 
@@ -568,7 +605,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 강의　Stanford CS329Z [메모리 계층](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=42), [기억 갱신](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=57)<br>
 > 논문　[MemGPT의 계층형 메모리](https://arxiv.org/abs/2310.08560)<br>
 > 도서　[Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch06.html) 6장, 메모리 (구독)<br>
-> 실습　LangGraph [대화별 상태와 여러 대화에 걸쳐 사용할 기억 저장하기](https://docs.langchain.com/oss/python/langgraph/add-memory)
+> 실습　LangGraph [대화별 상태와 여러 대화에 걸쳐 사용할 기억 저장하기](https://docs.langchain.com/oss/python/langgraph/add-memory)<br>
+> 과제　CS329Z [세션이 바뀌어도 기억을 유지하기](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19). [CS145의 검색 엔진](#20-advanced-rag)이 저장된 기록을 찾는다면, 여기서는 에이전트가 어느 시점에 어떤 정보를 남기는지까지 다룹니다.
 
 <a id="52-multi-agent-systems"></a><a id="t46-multi-agent-systems"></a>
 
@@ -581,6 +619,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **비교 기준**　[에이전트 한 개](#24-agent-architecture)로 같은 요청을 처리할 때와 비교해 누락, 중복 실행, 호출 비용이 어떻게 달라지는지 봅니다.
 
 > 강의　Stanford CS329Z [제어권 전달](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=36), [작업 대장](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=53), [협업 실패 사례](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=69)<br>
+> 과제　CS329T [여러 에이전트의 목표, 계획, 행동이 일치하는지 평가하기](https://web.stanford.edu/class/cs329t/homeworks/CS329T_HW1_Fall2025.pdf). LangGraph와 TruLens를 사용합니다. (2025년 가을, Tavily와 OpenAI API 키 필요, 호출 비용 발생 가능)<br>
 > 예제　LangChain [상태에 따라 담당 에이전트 바꾸기](https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs#basic-implementation) (모델 연결 시 제공자에 따라 API 비용 발생)
 
 <a id="53-coding--computer-use"></a><a id="t47-coding--computer-use-agents"></a><a id="30장coding--computer-use"></a><a id="30-coding--computer-use"></a>
@@ -599,7 +638,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 강의　Stanford CS329Z [코딩 에이전트의 동작과 평가](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=7), [도구 설계를 바꿔 가며 효과 비교하기](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=62), CME295 [화면을 관찰하고 조작하는 에이전트](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf#page=146)<br>
 > 논문　[SWE-agent의 코드 탐색과 편집 인터페이스](https://arxiv.org/html/2405.15793v3#S3)<br>
-> 실습　Stanford CS329Z [HW2의 저장소 수정과 터미널 과업](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=8), [SWE-bench 실행 안내](https://www.swebench.com/SWE-bench/guides/evaluation/). HW2에서는 Docker 환경에서 Harbor로 예제 과제를 실행합니다.
+> 실습　Stanford CS329Z [HW2의 저장소 수정과 터미널 과업](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=8), [SWE-bench 실행 안내](https://www.swebench.com/SWE-bench/guides/evaluation/). HW2에서는 Docker 환경에서 Harbor로 예제 과제를 실행합니다.<br>
+> 과제　CS146S [자신의 Claude Code 작업 기록 분석](https://github.com/mihail911/modern-software-dev-assignments/blob/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week1/assignment.md). 도구 정의, 모델의 요청, 도구의 반환값이 어떤 순서로 이어지는지 읽습니다. (Claude Code 이용 권한 필요)
 
 여기까지는 에이전트가 **파일을 읽고 코드를 바꾸는 과정**입니다. [Modern Software Development](#modern-software-development)에서는 같은 오류를 두고 개발팀이 **수정 범위와 병합 조건을 정하는 과정**을 따라갑니다.
 
@@ -619,13 +659,13 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 **“5만 원 이하 자동 승인”이라는 규정이 있는데 50,000원짜리 신청이 거절됐습니다.** [코딩 에이전트](#28-coding--computer-use)가 코드를 수정할 수 있어도, 승인 조건과 회귀 테스트를 누가 정할지는 개발팀의 몫입니다.
 
-[CS146S The Modern Software Developer](https://themodernsoftware.dev/)에서는 [코딩 에이전트의 내부 구조](https://docs.google.com/presentation/d/1uztIhjHAG6O_9QOD1N_3wdhwhABml1fANXEN2dGwdbg/edit?slide=id.g3fbab219d52_1_197)를 살핀 뒤 명세를 쓰고 도구를 연결해 코드 리뷰까지 자동화합니다. [CS193V](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)는 사용자 인터뷰와 웹 앱 제작을 한 프로젝트로 이어 갑니다.
+[CS146S The Modern Software Developer](https://themodernsoftware.dev/)에서는 [코딩 에이전트의 내부 구조](https://docs.google.com/presentation/d/1uztIhjHAG6O_9QOD1N_3wdhwhABml1fANXEN2dGwdbg/edit?slide=id.g3fbab219d52_1_197)를 살핀 뒤 작업 명세와 도구를 준비하고 변경 사항을 검토합니다. [CS193V](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)는 사용자 인터뷰부터 웹 앱 제작과 배포까지 다룹니다.
 
 - **무엇을 고칠까**　[30. 인터페이스와 권한](#30-software-design--access-control) → [31. 실패를 재현하는 테스트](#31-testing--delivery) → [32. 작업 명세](#32-agent-context--specifications)
 - **어떤 환경을 줄까**　[33. 도구와 스킬](#33-agent-skills--tooling) → [34. 저장소와 검증 환경](#34-agent-ready-repositories)
 - **어떻게 받아들일까**　[35. 실행 통제와 코드 리뷰](#35-coding-agent-harnesses) → [36. 백그라운드 작업과 병합 조건](#36-background-agents--software-factories)
 
-[Git과 실행 환경](#59-reproducible-programs)부터 익히면 수정 전후에 같은 테스트를 실행하고 변경한 파일을 비교할 수 있습니다. 강의 전체의 [선수 조건](https://themodernsoftware.dev/)은 CS111과 CS161 수준의 프로그래밍 경험입니다.
+[CS193V의 출발점](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus#prerequisites)은 CS106A 수준의 프로그래밍입니다. [Git과 실행 환경](#59-reproducible-programs)을 익혀 두면 에이전트가 수정하기 전후로 같은 테스트를 실행할 수 있습니다. [CS146S의 선수 조건](https://themodernsoftware.dev/)은 CS111과 CS161에 준하는 프로그래밍 경험입니다. [동시성 제어](#30-software-design--access-control)와 [탐색 알고리즘](#68-state-space-search)을 다룬 경험이 도움이 됩니다.
 
 ### 30~32　요구사항에서 실행 가능한 명세까지
 
@@ -645,7 +685,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 도서　[Agentic Engineering](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch05.html) 5장, 명세와 검증 조건 (출간 전 구독판)<br>
 > 예제　PostgreSQL [여러 변경을 함께 확정하거나 취소하기](https://www.postgresql.org/docs/current/tutorial-transactions.html)<br>
-> 실습　Stanford CS193V 과제 9 [웹 앱에 데이터베이스 연결하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/#step-four-sign-up-for-neon). Neon 계정이 필요합니다.
+> 비교　CS111 [마지막 한 자리에 두 승객이 타지 않도록 동기화하기](https://web.stanford.edu/class/archive/cs/cs111/cs111.1272/assign4/#exercise-1-caltrain-automation). 한 프로세스의 여러 스레드가 공유하는 좌석 수는 잠금과 조건 변수로 관리합니다. (시작 코드는 수강생용)<br>
+> 과제 안내　CS193V 과제 9 [웹 앱에 데이터베이스 연결하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/#step-four-sign-up-for-neon). 수강생용 저장소에서 시작하며 Vercel과 Neon 계정이 필요합니다.
 
 <a id="36-testing--delivery"></a><a id="f26-테스트와-검증"></a><a id="f27-코드-리뷰와-품질"></a><a id="f28-devops와-cicd"></a><a id="20장testing--delivery"></a><a id="20-testing--delivery"></a>
 
@@ -662,7 +703,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 실습　[pytest의 첫 테스트](https://docs.pytest.org/en/stable/getting-started.html#create-your-first-test)는 실행하면 실패합니다. `4 == 5`에서 4는 함수가 돌려준 값이고 5는 테스트가 기대한 값입니다. 어느 쪽을 고칠지는 명세에 달려 있습니다. (Python과 pytest 필요)<br>
 > 해설　[The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html)에서 단위 테스트와 통합 테스트의 경계 읽기<br>
 > 실습　[pytest로 경계값 검사하기](https://docs.pytest.org/en/stable/how-to/parametrize.html), [GitHub Actions에서 자동 실행하기](https://docs.github.com/en/actions/tutorials/build-and-test-code/python)<br>
-> 과제　Stanford CS193V 과제 8 [배포한 주소에서 앱 검증하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/). Vercel 계정이 필요합니다.
+> 과제　Stanford CS193V 과제 8 [서버에 API 키를 보관하고 배포한 앱 검증하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/). 안내는 공개돼 있습니다. 그대로 실행하려면 수강생용 저장소와 수업용 API 키, Vercel 계정이 필요합니다.
 
 <a id="37-agent-context--specifications"></a><a id="f24-ai-기반-개발"></a><a id="f25-코딩-에이전트-활용"></a><a id="f29-개발-자동화와-피드백"></a><a id="21장ai-assisted-development"></a><a id="21-ai-assisted-development"></a>
 
@@ -674,6 +715,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **조사와 계획**　정책 문서와 승인 함수, 실패한 입력을 먼저 찾습니다. 비교 연산을 고칠지 정책 데이터를 바꿀지 근거를 적고 변경할 파일과 검사 순서를 정합니다.
 - **완료 조건**　수정 전에는 50,000원 테스트가 실패하고 수정 후에는 통과해야 합니다. 승인 정책과 기존 테스트의 기대값은 변경 범위에서 제외합니다.
 
+> 기초　CS103 [논리식을 C++ 조건으로 바꾸기](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps2/part1-logical-expression#problem-three-executable-logic). 과제에서 배운 전칭과 존재 조건을 승인 정책에 적용하면 “모두 승인”과 “하나 이상 승인”을 구별할 수 있습니다.<br>
 > 강의　Stanford CS146S [조사와 제안에서 계획, 구현, 테스트로 이어지는 절차](https://docs.google.com/presentation/d/17brqoQQZHF3K82WgYaV6urAV3Q7iIwyGUBYRvSuY8QY/edit?slide=id.h8766fb37d0b6212_0_52)<br>
 > 도서　Agentic Engineering [작업 문맥 설정](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch04.html) (출간 전 구독판)
 
@@ -730,13 +772,14 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **비용과 성과**　변경안 열 개를 만들기 위해 5만 원을 쓰고 다섯 개만 병합했다면 병합 한 건당 실행 비용은 1만 원입니다. [검토 시간과 재작업 비용](#48-economics--rollout)을 더해 기존 절차와 비교합니다.
 
 > 강의　Stanford CS146S [백그라운드 에이전트의 실행 환경](https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?slide=id.h5bfafc6bcb277c25_0_12), [개발 자동화에 필요한 조건](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_rdy), [사람이 맡는 판단과 검증](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.h2688b3df2ca2847d_0_200)<br>
-> 과제　CS146S [장애를 해결하면서 토큰 비용 줄이기](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week6/assignment.md). 로컬 실습에는 Python 3, Node.js 24 이상, Go, Claude Code 또는 Codex가 필요합니다. 모델 사용료가 들 수 있고 공식 채점은 수강생용입니다.
+> 과제　CS146S [장애를 해결하면서 토큰 비용 줄이기](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week6/assignment.md). 로컬 실습에는 Python 3, Node.js 24 이상, Go, Claude Code 또는 Codex가 필요합니다. 모델 사용료가 들 수 있고 공식 채점은 수강생용입니다.<br>
+> 연구 사례　CS329M [Machine Programming의 연구 제안서와 학생 논문](https://sites.google.com/view/gottschlich/mp-stanford-cs-329m). 개발 자동화에서 어떤 병목을 골랐고 개선 효과를 어떻게 측정하려는지 살펴봅니다.
 
 <a id="evaluation-engineer"></a><a id="5456평가-설계"></a><a id="5455평가-설계와-채점"></a>
 
 ## AI Evaluation & Improvement
 
-**무엇을 보면 성공을 알 수 있을까요?** [CS321M](https://aims.stanford.edu/cs321m)은 측정하려는 능력과 실제 점수 사이의 간격을, [CS329Z](https://cs329z.stanford.edu/#schedule)는 여러 단계로 진행되는 작업의 채점 방법을 다룹니다.
+**예약 성공률을 재려면 무엇을 세야 할까요?** 예약 기록을 읽어 성공을 판정하는 일과 그 점수로 “어떤 예약이든 잘 처리한다”고 말할 수 있는지 따지는 일은 다릅니다. CS329Z의 채점기 구현과 CS321M의 벤치마크 분석이 각각 이 두 문제를 다룹니다.
 
 - **언어 모델**　[사전훈련](#4-pretraining--scaling-laws)에서 다음 토큰을 더 잘 맞혀도 질문에 정확히 답한다는 보장은 없습니다. [37. 평가셋 설계](#37-benchmark-design)에서 훈련에 없던 질문과 답을 준비합니다.
 - **앱과 에이전트**　[검색한 문서](#19-retrieval-augmented-generation)가 답을 뒷받침하는지, [도구 호출](#23-tool-use--execution) 뒤에 의도한 상태가 남았는지 [38. 채점기](#38-model--agent-evaluation)로 각각 확인합니다.
@@ -758,7 +801,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 성공 90건 모두에 완료 안내가 갔다면 잘못 보낸 안내는 5건입니다. 성공한 5건에 안내가 빠졌다면 잘못 보낸 안내는 10건입니다. 어느 쪽인지 알려면 [요청별로 응답과 대장을 대조](#38-model--agent-evaluation)해야 합니다.
 
-> 강의　Stanford CS321M [측정 모형과 타당성](https://aims.stanford.edu/cs321m)<br>
+> 과제　CS321M [벤치마크에 관한 실제 주장 여섯 가지 분석](https://aims.stanford.edu/cs321m#course-assignment-validity-analysis). 다섯 가지 관점에서 각 주장의 타당성과 근거를 검토합니다.<br>
 > 강의　Stanford CS329Z [평가 데이터 선별](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf), [과업의 종료 조건과 채점 기준](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)<br>
 > 논문　[HELM의 시나리오별 모델 평가](https://arxiv.org/abs/2211.09110)
 
@@ -779,7 +822,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 도서　[Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch05.html) 5장, 채점기 검증 (구독)<br>
 > 논문　[MT-Bench의 채점 순서 편향 분석](https://arxiv.org/abs/2306.05685)<br>
 > 과제　CS329Z HW2에서는 [과업과 채점기](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=12)를 설계하고 기준 풀이가 만점을 받는지 확인합니다. 이어서 mini-SWE-agent를 독립적으로 다섯 번 실행해 성공과 실패를 가른 행동을 찾습니다.<br>
-> 실습 환경　[HW2 예제와 테스트](https://github.com/cs329z/assignment2-evals/tree/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db)를 따라 에이전트를 실행하려면 Docker와 모델 API가 필요합니다.
+> 실습 환경　[HW2 예제와 테스트](https://github.com/cs329z/assignment2-evals/tree/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db)를 따라 에이전트를 실행하려면 Docker와 모델 API가 필요합니다.<br>
+> 비교　CS321M [새 평가 문항의 결과 예측](https://aims.stanford.edu/cs321m#course-assignment-predictive-evaluation-competition)에서는 미리 떼어 둔 문항으로 예측 성능을 측정합니다.
 
 점수가 올랐다면 [평가 표본의 크기](#62-probability--uncertainty)와 [점수 차이의 불확실성](#39-statistical-comparison)을 함께 봅니다. 실패한 요청은 [실행 기록에서 처음 잘못된 단계](#40-error-analysis--monitoring)를 찾습니다.
 
@@ -808,8 +852,10 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **쌍대 비교**　예약 안내 문구처럼 정답이 여러 개인 과제에서는 두 답 중 어느 쪽이 나은지 묻습니다. Bradley-Terry 모형은 선택 기록에서 상대적인 선호도를 추정합니다.
 - **문항반응이론**　모델의 능력과 문항의 난도를 함께 추정합니다. 2PL은 문항의 변별도를, 3PL은 능력이 낮아도 맞힐 수 있는 확률의 하한까지 고려합니다.
 
+> 교재　CS109 [관측한 표본을 다시 뽑아 평균의 변동 폭 추정하기](https://chrispiech.github.io/probabilityForComputerScientists/en/part4/bootstrapping/)<br>
 > 강의　Stanford STATS 357 [재표집과 평가셋 오염](https://tijana-zrnic.github.io/stats357/spring2026/#syllabus) (슬라이드는 수강생용)<br>
-> 실습　ISLP [부트스트랩으로 표준오차 추정하기](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)
+> 실습　ISLP [부트스트랩으로 표준오차 추정하기](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)<br>
+> 심화　CS328 [인과 효과와 교란 요인](https://stanford-msande328.github.io/winter26/calendar/). 사용자가 직접 새 화면을 선택했다면 어떤 조건에서 두 집단의 차이를 화면의 효과로 해석할 수 있을까요? 확률과 통계 이론이 필요한 연구 강의입니다.
 
 <a id="5758실패-분석과-개선"></a>
 
@@ -828,6 +874,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **예측 모델의 성능 저하**　수요 경보가 빗나간 날을 평일과 휴일로 나눕니다. 휴일 비중이 늘었는지, 평일에도 더 자주 틀리는지 구분한 뒤 [같은 기간의 기준선](#64-model-validation)과 비교합니다.
 
 > 해설　OpenTelemetry [한 요청을 작업 단위로 추적하기](https://opentelemetry.io/docs/concepts/signals/traces/#spans), Anthropic [에이전트 동작을 검사할 채점기 선택하기](https://www.anthropic.com/research/demystifying-evals-for-ai-agents#types-of-graders-for-agents)<br>
+> 과제　CS224V [RAG와 조사 에이전트 GRILL의 오류 분석](https://web.stanford.edu/class/cs224v/cs224v_2026_hw1.pdf#page=2). 저장된 모델 응답에서 가설에 찬성하거나 반대하는 근거가 어느 단계에 반영됐는지 추적합니다. (Colab, 새 API 호출 없음)<br>
 > 도서　[Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch03.html) 3장, 실행 기록에서 실패 유형 찾기 (구독)
 
 <a id="58-agent-optimization"></a><a id="t48-agent-optimization"></a>
@@ -844,7 +891,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 강의　Stanford CS329Z [에이전트의 행동과 관찰을 나누는 법](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=14), [특정 실행 환경에 과적합하는 현상](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=69)<br>
 > 강의　Stanford CS329Z [MIPROv2](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=43), [GEPA](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=65), [에이전트 훈련 데이터](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=12), [온폴리시 증류](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=96)<br>
 > 논문　[GEPA의 실행 피드백과 후보 선택](https://arxiv.org/abs/2507.19457)<br>
-> 실습　[DSPy로 지시문 개선하기](https://dspy.ai/current/tutorials/gepa_ai_program/). 모델 호출 환경이 필요합니다.
+> 실습　[DSPy로 지시문 개선하기](https://dspy.ai/current/tutorials/gepa_ai_program/). 모델 호출 환경이 필요합니다.<br>
+> 과제　CS329X [사용자 문체에 맞춰 이메일 쓰기](https://github.com/SALT-NLP/cs329x_hw2). 지시문, 합성 데이터 미세조정, AI 피드백, 선호 쌍 생성 방식을 비교합니다. (Tinker API 필요, 수업용 크레딧은 수강생 대상)
 
 <a id="5960안전성-공정성과-강건성"></a>
 
@@ -864,7 +912,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 강의　Stanford CS329Z [개인정보 접근](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=24)<br>
 > 강의　Stanford CS329Z [완료 보고와 실제 상태가 달라지는 경우](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=28)<br>
-> 원칙　W3C [데이터 최소화 원칙](https://www.w3.org/TR/privacy-principles/#data-minimization)
+> 원칙　W3C [데이터 최소화 원칙](https://www.w3.org/TR/privacy-principles/#data-minimization)<br>
+> 프로젝트　CS120 [안전하다고 주장할 수 있는 범위 정하기](https://stanford-cs120.github.io/fall2026/assignments/CS120_Project_Proposal_Rubric_Fall_2026.pdf). 주장을 검증할 방법과 검증이 놓칠 수 있는 위험을 구분합니다.
 
 <a id="60-fairness--robustness"></a><a id="t54-interpretability--fairness"></a>
 
@@ -877,13 +926,16 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **설명의 검증**　모델이 거절 사유로 든 조건만 바꿔 다시 실행합니다. 설명과 동작이 일치하는지 살필 수 있지만 이 검사만으로 인과관계를 확정할 수는 없습니다.
 
 > 논문　[CheckList의 행동 테스트](https://aclanthology.org/2020.acl-main.442.pdf#page=3), [Equality of Opportunity의 집단별 오류 분석](https://arxiv.org/pdf/1610.02413#page=4)<br>
-> 실습　[CheckList로 문장의 표현 바꾸기](https://github.com/marcotcr/checklist), [Fairlearn으로 집단별 지표 비교하기](https://fairlearn.org/main/auto_examples/plot_credit_loan_decisions.html)
+> 실습　[CheckList로 문장의 표현 바꾸기](https://github.com/marcotcr/checklist), [Fairlearn으로 집단별 지표 비교하기](https://fairlearn.org/main/auto_examples/plot_credit_loan_decisions.html)<br>
+> 심화　CS221M [내부 표현에서 속성 읽기](https://cs221m.github.io/notebooks/probes)와 [한 조건만 바꾸는 입력 쌍 설계](https://cs221m.github.io/notebooks/counterfactual-design#counterfactual-dataset-design). 속성을 읽어 낼 수 있다는 사실만으로 그 속성이 출력에 영향을 줬다고 볼 수 있을까요? (노트북 결과 공개)
 
 <a id="ai-product-manager"></a><a id="6163제품-검증"></a>
 
 ## AI Product & Transformation
 
 **에이전트가 수정안을 빨리 만들어도 코드 리뷰가 밀린다면 배포는 빨라질까요?** [MS&E 203](https://www.msande203.com/)의 사용자 관찰과 [CS146S의 개발 비용 분석](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_metr)을 연결해 작업을 요청한 시점부터 검토가 끝날 때까지 측정합니다.
+
+[CS147](https://hci.stanford.edu/courses/cs147/2026/au/calendar.html)은 사용자의 행동을 관찰하고 화면을 고칩니다. [CS224G](https://web.stanford.edu/class/cs224g/projects.html)는 시연할 수 있는 앱을 여러 차례 만들며 검증합니다. [MS&E 203](https://www.msande203.com/project/#gates)은 그 결과와 실패 사례를 근거로 출시할지 보류할지 결정합니다.
 
 - **제품**　[44. 사용자 조사](#44-product-discovery) → [45. 상태와 승인 화면](#45-interaction-design) → [46. 시제품 검증](#46-product-validation) → [39. 사용자 실험](#39-statistical-comparison)
 - **업무**　[사람이 결정할 일](#57-human-oversight)을 정하고 [47. 업무 재설계](#47-workflow-redesign) 전후의 대기 시간과 재작업을 [48. 도입 비용](#48-economics--rollout)에 반영합니다.
@@ -900,7 +952,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **대안 비교**　신청이 막혔다면 입력 항목을 줄이고, 결과가 불명확했다면 승인 상태를 보여 줍니다. 이 변경만으로 해결되는 문제와 추가 설명이 필요한 경우를 구분합니다.
 
 > 강의와 가이드　Stanford MS&E 203 [사용자 관찰](https://www.msande203.com/syllabus/#week-6), Google PAIR [사용자 요구와 성공 조건](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20User%20Needs%20%2B%20Defining%20Success.pdf#page=4)<br>
-> 과제　Stanford CS193V 과제 4 [인터뷰로 기존 경험 조사하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews)
+> 과제　CS147 [관찰과 인터뷰로 사용자가 말하지 않은 요구 찾기](https://hci.stanford.edu/courses/cs147/2026/au/assignments/assignment1_26.pdf)<br>
+> 과제　CS193V 과제 4 [인터뷰로 기존 경험 조사하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews) (시작 파일은 수강생용)
 
 <a id="62-interaction-design"></a>
 
@@ -913,7 +966,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **상호작용 방식**　음성으로 신청하면 사용자가 “금요일, 아니 월요일이요”라고 날짜를 바꿀 수 있습니다. 마지막 정정을 반영한 뒤 확정하는지 살핍니다.
 
 > 가이드　[Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/), [HAX Workbook](https://www.microsoft.com/en-us/haxtoolkit/workbook/)<br>
-> 과제　Stanford CS193V 과제 5 [화면 흐름 그리기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-three-create-a-wireflow)
+> 과제　CS193V 과제 5 [화면 흐름 그리기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-three-create-a-wireflow) (시작 파일은 수강생용)<br>
+> 평가　CS147 [다른 팀의 화면을 사용성 원칙으로 점검하기](https://hci.stanford.edu/courses/cs147/2026/au/assignments/assignment7_26.pdf)
 
 <a id="63-product-validation"></a><a id="t62-ai-product-development"></a><a id="35장product-validation"></a><a id="35-product-validation"></a>
 
@@ -925,7 +979,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **출시 판단**　관찰로 혼동의 원인을 찾았다면 [A/B 테스트](#39-statistical-comparison)로 새 문구가 얼마나 도움이 됐는지 확인합니다. 올바른 반납일을 말한 비율과 잘못된 연장 건수를 함께 봅니다. 조회와 자동 승인은 실패했을 때의 영향이 달라 [승인이 필요한 시점](#57-human-oversight)과 [사람에게 넘기는 조건](#47-workflow-redesign)을 따로 정합니다.
 
 > 강의　Stanford MS&E 203 [프로젝트 평가](https://www.msande203.com/project/#gates)<br>
-> 과제　Stanford CS193V 과제 5 [시제품으로 사용자 테스트하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-six-conduct-a-user-test)
+> 과제　CS193V 과제 5 [시제품으로 사용자 테스트하기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-six-conduct-a-user-test) (시작 파일은 수강생용)<br>
+> 과제　CS147 [간단한 시제품으로 과업을 수행하는 과정 관찰하기](https://hci.stanford.edu/courses/cs147/2026/au/assignments/assignment5_26.pdf). 화면을 고쳐야 할 근거를 참가자의 행동에서 찾습니다.
 
 <a id="6465업무-적용"></a>
 
@@ -959,7 +1014,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 강의　Stanford CS146S [코드 변경 한 건의 비용과 처리 시간](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_metr)<br>
 > 논문　[FrugalGPT의 모델 선택과 비용](https://arxiv.org/abs/2305.05176)<br>
-> 실습　Stanford MS&E 203 [기존 업무와 실패 비용 비교하기](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf#page=1)
+> 실습　Stanford MS&E 203 [기존 업무와 실패 비용 비교하기](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf#page=1)<br>
+> 프로젝트　MS&E 203 [출시 여부를 결정할 근거](https://www.msande203.com/project/#gates). 시연에서 확인한 성공 사례와 미해결 위험을 함께 검토합니다.
 
 <a id="2425이미지-생성-선택"></a>
 
@@ -982,7 +1038,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **GAN**　생성자는 이미지를 만들고 판별자는 이를 실제 사진과 구분합니다. 비슷한 결과만 나오는 현상이 모드 붕괴입니다.
 - **밀도와 에너지**　Normalizing Flow는 가역 변환이 공간의 부피를 바꾸는 정도로 확률 밀도를 계산합니다. 에너지 기반 모델은 그럴듯한 입력에 낮은 에너지를 주고, 확률을 구할 때 전체 입력 공간에 걸쳐 정규화합니다.
 
-> 강의 노트　Stanford CS236 [VAE의 잠재변수](https://deepgenerativemodels.github.io/notes/vae/), [GAN의 목적함수](https://deepgenerativemodels.github.io/notes/gan/), [Normalizing Flow와 변수 변환](https://deepgenerativemodels.github.io/notes/flow/)
+> 강의 노트　Stanford CS236 [VAE의 잠재변수](https://deepgenerativemodels.github.io/notes/vae/), [GAN의 목적함수](https://deepgenerativemodels.github.io/notes/gan/), [Normalizing Flow와 변수 변환](https://deepgenerativemodels.github.io/notes/flow/)<br>
+> 프로젝트　CS236 [생성 모델을 새 데이터에 적용하거나 추론 방법을 바꾸는 연구](https://deepgenerativemodels.github.io/project.html). 기존 방법과 비교할 기준을 어떻게 정하는지 살펴봅니다. (2023년 가을)
 
 <a id="25-diffusion--flow-matching"></a>
 
@@ -995,7 +1052,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 > 강의　Stanford CME296 [확산 모델의 훈련](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf#page=75), [확률 분포의 이동](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf#page=10)<br>
 > 논문　[DDPM의 훈련과 샘플링 알고리즘](https://arxiv.org/abs/2006.11239)<br>
-> 실습　Hugging Face Diffusers [작은 이미지 데이터셋으로 U-Net 훈련하기](https://huggingface.co/docs/diffusers/en/tutorials/basic_training). GPU 사용을 권장합니다.
+> 실습　Hugging Face Diffusers [작은 이미지 데이터셋으로 U-Net 훈련하기](https://huggingface.co/docs/diffusers/en/tutorials/basic_training). GPU 사용을 권장합니다.<br>
+> 과제　CS231n [DDPM으로 이미지 생성하기](https://cs231n.github.io/assignments2026/assignment3/#q3-denoising-diffusion-probabilistic-models). 잡음을 제거하는 모델을 노트북에서 구현합니다. (Colab, GPU 권장)
 
 <a id="2628입력별-모델-선택"></a>
 
@@ -1015,7 +1073,8 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > 강의　Stanford CME296 [이미지와 텍스트의 공동 표현](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104)<br>
 > 논문　[CLIP의 이미지와 텍스트 대조 학습](https://arxiv.org/abs/2103.00020)<br>
 > 도서　[Transformers: The Definitive Guide](https://www.oreilly.com/library/view/transformers-the-definitive/9781098167004/) 3~6장 (구독)<br>
-> 실습　PyTorch [전이 학습 방식 비교하기](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)
+> 실습　PyTorch [전이 학습 방식 비교하기](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)<br>
+> 과제　CS231n [이미지에 설명문 붙이기](https://cs231n.github.io/assignments2026/assignment3/#q1-image-captioning-with-transformers)와 [CLIP과 DINO 구현](https://cs231n.github.io/assignments2026/assignment3/#q4-clip-and-dino). 문장을 생성할 때와 그림의 특징을 비교할 때 어떤 출력이 필요한지 살펴봅니다. (Colab, GPU 권장)
 
 <a id="27-speech-recognition"></a>
 
@@ -1024,9 +1083,11 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 “내일 세 시 예약”을 “내일 네 시 예약”으로 받아썼습니다. 단어 하나의 오류가 예약 시간을 바꿉니다.
 
 - **음향 특징과 전사**　오디오를 짧은 구간으로 잘라 시간에 따른 주파수 성분을 구합니다. 말하는 속도에 따라 같은 단어가 차지하는 구간 수가 달라집니다.
+- **시간축 정렬**　문자마다 시작과 끝을 표시하지 않아도 CTC는 전사문으로 이어지는 여러 정렬의 확률을 합칩니다. 같은 문자 예측이 연달아 나올 때 두 글자를 구별하기 위해 빈 기호를 씁니다.
 - **단어 오류율(WER)**　삽입, 삭제, 대치 횟수의 합을 정답 단어 수로 나눕니다. 띄어쓰기 기준으로 위 전사는 네 단어 중 한 단어가 바뀌어 25%입니다. 날짜와 시각이 정확히 맞는 비율도 따로 봅니다.
 
-> 강의와 실습　Stanford CS224S [단어 오류율](https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec7.pdf#page=19), Hugging Face [전사 결과를 정렬하고 WER 계산하기](https://huggingface.co/learn/audio-course/en/chapter5/evaluation#word-error-rate)
+> 강의와 실습　Stanford CS224S 2024년 봄 [단어 오류율](https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec7.pdf#page=19), Hugging Face [전사 결과를 정렬하고 WER 계산하기](https://huggingface.co/learn/audio-course/en/chapter5/evaluation#word-error-rate)<br>
+> 과제　CS224S [CTC 손실 구현과 문자 단위 음성 인식기 훈련](https://web.stanford.edu/class/cs224s/semesters/2025-spring/assignments/a3) (2025년 봄, Colab과 음성 데이터 필요)
 
 <a id="28-graph-neural-networks"></a>
 
@@ -1037,7 +1098,9 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **그래프 신경망**　방을 노드로, 방 사이의 통로를 간선으로 둡니다. 각 노드가 이웃의 정보를 모아 표현을 갱신하면 여러 층을 거쳐 멀리 있는 방의 정보도 전달됩니다.
 - **이웃 집계**　이웃의 특성을 합하면 연결 수의 영향이 남고 평균을 내면 줄어듭니다. 모든 이웃의 값이 1일 때 두 방식이 각각 무엇을 보존하는지 비교합니다.
 
-> 실습　PyTorch Geometric [노드와 간선으로 그래프 구성하기](https://pytorch-geometric.readthedocs.io/en/latest/get_started/introduction.html)
+> 실습　PyTorch Geometric [노드와 간선으로 그래프 구성하기](https://pytorch-geometric.readthedocs.io/en/latest/get_started/introduction.html)<br>
+> 과제　CS224W [그래프 Transformer의 토큰과 위치 표현 설계](https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW3.pdf). 문장의 어순에 해당하는 정보가 그래프에서는 무엇인지 따져 봅니다.<br>
+> 비교　CS246 [과제 3의 PageRank와 HITS](https://web.stanford.edu/class/cs246/homework/hw3-bundle.zip)는 그래프의 연결 관계로 중요도를 계산합니다. 신경망이 사용하는 노드 특성과 어떤 차이가 있을까요? (ZIP)
 
 <a id="ai-foundations"></a>
 
@@ -1075,7 +1138,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **성공 지표**　원하는 방과 시각이 예약 대장에 한 건만 남아야 성공입니다. 같은 사람이 세 번 클릭해도 [한 번의 예약 시도로 묶을지](#60-tabular-data--data-quality) 정한 뒤 성공률과 소요 시간을 비교합니다.
 
 > 가이드　Google PAIR [AI가 필요한 문제 구별하기](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20User%20Needs%20%2B%20Defining%20Success.pdf#page=4), GOV.UK [완료율 계산하기](https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate#calculate-completion-rate)<br>
-> 실습　Stanford CS193V 과제 4에서 [최근 경험을 인터뷰하고](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews) [해결할 문제를 한 문장으로 쓰기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-five-define-a-concrete-problem)
+> 실습　CS193V 과제 4에서 [최근 경험을 인터뷰하고](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews) [해결할 문제를 한 문장으로 쓰기](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-five-define-a-concrete-problem) (시작 파일은 수강생용)
 
 <a id="3-evidence--verification"></a><a id="f04-근거-검증과-판단"></a><a id="3장evidence--verification"></a>
 
@@ -1090,7 +1153,8 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 > 강의　Stanford CS224V [WikiChat의 사실 검증](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf#page=31)<br>
 > 논문　[FActScore로 문장을 개별 사실로 나누기](https://aclanthology.org/2023.emnlp-main.741.pdf#page=1), [ALCE로 인용의 정확성과 누락 평가하기](https://aclanthology.org/2023.emnlp-main.398.pdf#page=4)<br>
-> 데이터　[FEVER](https://fever.ai/dataset/fever.html)에서 근거가 주장을 지지하거나 반박하는 사례와 정보가 부족한 사례 비교하기
+> 데이터　[FEVER](https://fever.ai/dataset/fever.html)에서 근거가 주장을 지지하거나 반박하는 사례와 정보가 부족한 사례 비교하기<br>
+> 과제　CS193T [예시 답을 직접 판정하고 새 사례에서 채점 기준 시험하기](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/7-evals/#group-activity-1--eval-arena). 활동 설명은 공개돼 있고 Eval Arena에는 수업 참여 코드가 필요합니다.
 
 <a id="4-human-oversight"></a><a id="f05-시스템-사고"></a><a id="f06-책임-있는-ai-활용"></a><a id="4장human-oversight"></a>
 
@@ -1105,6 +1169,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 > 사례　[τ-bench 항공 예약의 확인 절차](https://arxiv.org/pdf/2406.12045v1#page=17), Google PAIR [잘못된 결정을 되돌리는 방법](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20Errors%20%2B%20Graceful%20Failure.pdf#page=15)<br>
 > 논문　[추천 순서가 다음 추천에 미치는 영향](https://arxiv.org/pdf/1710.11214v2#page=1)<br>
+> 과제　CS193T [코딩 에이전트로 작은 변경을 만들고 결과 확인하기](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/6-coding-agents/#part-2-individual-ai-tool-work). Claude Code 또는 Codex가 필요합니다.<br>
 > 심화 과제　[23절의 도구 호출](#23-tool-use--execution)을 익힌 뒤 Stanford CS329Z HW1에서 [승인 절차와 실행 제한 구현하기](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=20)
 
 이 기준을 [실제 업무에 적용](#47-workflow-redesign)할 때는 사람이 확인하는 시간과 오류를 되돌리는 시간도 계산합니다.
@@ -1113,7 +1178,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 **동료의 프로그램을 같은 입력으로 실행했는데 대여 건수가 달라졌습니다.** 코드와 실행 환경, 입력 자료를 하나씩 맞춰 봅니다.
 
-- [58. Python과 자료구조](#58-python--data-structures)와 [59. Git과 실행 환경](#59-reproducible-programs)은 [모델 API를 호출](#15-model-apis)하거나 [실패한 테스트를 재현](#31-testing--delivery)할 때 씁니다.
+- [58. Python과 자료구조](#58-python--data-structures), [59. Git과 실행 환경](#59-reproducible-programs)은 [모델 API를 호출](#15-model-apis)하거나 [실패한 테스트를 재현](#31-testing--delivery)할 때 씁니다.
 - [60. 표 데이터와 SQL](#60-tabular-data--data-quality)에서 한 행이 무엇을 뜻하는지 정한 뒤 [같은 자료를 다시 처리](#21-data-pipelines--lineage)하거나 [여러 표를 연결](#22-structured-data--knowledge-graphs)해도 건수가 맞는지 검사합니다.
 
 <a id="5-python--data-structures"></a>
@@ -1125,11 +1190,13 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > **첫 실습**　[브라우저에서 Python](https://pyodide.org/en/stable/console.html)을 열고 `17 / 3`과 `17 // 3`을 차례로 입력합니다. [Python 자습서의 계산 예제](https://docs.python.org/ko/3/tutorial/introduction.html#using-python-as-a-calculator)에서 나눗셈과 몫을 구하는 연산의 차이를 확인합니다.
 
 - **자료형과 조건문**　문자열 `"50000"`을 금액으로 비교하려면 숫자로 변환해야 합니다. 값이 없는 경우와 금액이 0원인 경우도 구별합니다.
-- **반복문과 자료구조**　리스트에는 순서대로 기록을 쌓고, 딕셔너리에는 요청 번호별 등장 횟수를 셉니다. 집합을 쓰면 고유한 번호의 개수를 바로 셀 수 있습니다.
+- **반복문과 자료구조**　리스트에는 순서대로 기록을 쌓고, 딕셔너리에는 요청 번호별 등장 횟수를 셉니다. 집합을 쓰면 고유한 번호의 개수를 바로 셀 수 있습니다. 각 단어를 키로, 그 단어가 나온 문서 집합을 값으로 두면 [역색인](#18-information-retrieval)이 됩니다.
 - **함수**　입력 검사와 금액 합산을 나눕니다. 잘못된 행을 발견했을 때 함수가 어떤 값을 돌려줄지 정하고 정상 입력과 비교합니다.
 
 > 강의　Harvard CS50P [입력받은 이름으로 인사하는 프로그램 만들기](https://cs50.harvard.edu/python/notes/0/#creating-code-with-python)<br>
-> 기초　Python 자습서 [조건문, 반복문과 함수](https://docs.python.org/ko/3/tutorial/controlflow.html), [리스트, 집합과 딕셔너리](https://docs.python.org/ko/3/tutorial/datastructures.html)
+> 기초　Python 자습서 [조건문, 반복문과 함수](https://docs.python.org/ko/3/tutorial/controlflow.html), [리스트, 집합과 딕셔너리](https://docs.python.org/ko/3/tutorial/datastructures.html)<br>
+> 과제　CS106A [여러 해의 이름 순위 파일 읽기](https://web.stanford.edu/class/archive/cs/cs106a/cs106a.1272/handouts_w2021/homework-6a-babynames.html). 파일을 한 줄씩 읽어 이름과 연도로 순위를 조회할 수 있는 중첩 딕셔너리를 만듭니다.<br>
+> 심화　CS161 [입력이 커질 때 실행 시간의 상한 구하기](https://stanford-cs161.github.io/winter2026/assets/files/HW1.pdf#page=2). 두 프로그램을 작은 입력에서 한 번씩 실행한 시간과 알고리즘의 증가율을 구분합니다.
 
 <a id="6-reproducible-programs"></a><a id="서비스-개발"></a><a id="소프트웨어와-데이터"></a><a id="5부-소프트웨어와-데이터"></a><a id="f2-소프트웨어-엔지니어링"></a><a id="f21-프로그래밍-기초"></a><a id="18장reproducible-programs"></a><a id="18-reproducible-programs"></a>
 
@@ -1160,7 +1227,8 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 > 실습　pandas [특정 열을 기준으로 중복 판별하기](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html), [그룹별 건수와 평균 비교하기](https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html#aggregating-statistics-grouped-by-category)<br>
 > SQLBolt　[두 표 연결하기](https://sqlbolt.com/lesson/select_queries_with_joins), [직원이 없는 건물까지 조회하기](https://sqlbolt.com/lesson/select_queries_with_outer_joins) (브라우저에서 실행)<br>
-> SQLBolt　[SELECT로 열 선택하기](https://sqlbolt.com/lesson/select_queries_introduction), [집계 함수와 GROUP BY로 그룹별 건수 구하기](https://sqlbolt.com/lesson/select_queries_with_aggregates)
+> SQLBolt　[SELECT로 열 선택하기](https://sqlbolt.com/lesson/select_queries_introduction), [집계 함수와 GROUP BY로 그룹별 건수 구하기](https://sqlbolt.com/lesson/select_queries_with_aggregates)<br>
+> 강의와 과제　CS145 [조인에서 행이 늘어나는 이유](https://cs145.web.app/Module1-SQL/joins.html)와 [공개 데이터에 관한 세 질문을 SQL로 풀기](https://cs145.web.app/projects/project1.html). 프로젝트는 Google 계정과 BigQuery가 필요합니다.
 
 표를 합친 뒤 금액이 달라지면 [조인 결과](#22-structured-data--knowledge-graphs)에서 중복을 찾습니다. 집계한 값으로 [예측 모델의 입력](#61-linear-algebra--numpy)을 만들거나, [두 집단의 차이를 해석](#62-probability--uncertainty)할 때도 같은 단위로 셌는지 먼저 확인합니다.
 
@@ -1201,6 +1269,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **기댓값과 분산**　지연 시간이 0분과 20분일 확률이 각각 절반이면 기댓값은 10분입니다. 항상 10분 늦는 경우와 평균은 같아도 지연 시간의 분산은 다릅니다.
 - **확률 보정**　모델이 지연 확률을 80%로 예측한 주문만 모아 실제로 80%가 늦었는지 확인합니다.
 
+> 교재　CS109 [조건에 따라 표본 공간이 달라지는 이유](https://chrispiech.github.io/probabilityForComputerScientists/en/part1/cond_prob/)<br>
 > 강의　Stanford CS229 [조건부 분포와 베이즈 규칙](https://cs229.stanford.edu/section/cs229-prob.pdf#page=8)<br>
 > 실험　Seeing Theory에서 [사전분포 바꾸기](https://seeing-theory.brown.edu/bayesian-inference/index.html), [표본 크기와 신뢰구간 비교하기](https://seeing-theory.brown.edu/frequentist-inference/index.html)<br>
 > 실습　scikit-learn [예측 확률과 실제 비율을 보정 곡선으로 비교하기](https://scikit-learn.org/stable/auto_examples/calibration/plot_compare_calibration.html)
@@ -1219,7 +1288,9 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **비지도학습**　지연 기록이 없어도 군집화로 비슷한 주문을 묶거나 PCA로 변동을 많이 보존하는 축을 찾을 수 있습니다.
 
 > 교재　[An Introduction to Statistical Learning](https://www.statlearning.com/resources-python) 3~4장 회귀와 분류, 8장 트리, 12장 비지도학습<br>
-> 실습　scikit-learn [특성 행렬과 정답으로 모델을 훈련하고 새 입력 예측하기](https://scikit-learn.org/stable/getting_started.html#fitting-and-predicting-estimator-basics)
+> 과제　CS129 [집값을 예측하는 선형 회귀](https://web.stanford.edu/class/cs129/pset_2026/HW1_2026.pdf)와 [로지스틱 회귀](https://web.stanford.edu/class/cs129/pset_2026/HW1_2026.pdf#page=7)가 각각 어떤 값을 예측하는지 구분합니다. 정답이 없을 때는 [K-means로 만든 군집을 평가](https://web.stanford.edu/class/cs129/pset_2026/PSET3_2026.pdf#page=5)해 봅니다.<br>
+> 실습　scikit-learn [특성 행렬과 정답으로 모델을 훈련하고 새 입력 예측하기](https://scikit-learn.org/stable/getting_started.html#fitting-and-predicting-estimator-basics)<br>
+> 과제　CS124 [로지스틱 회귀로 텍스트 분류하기](https://github.com/cs124/pa2-logistic-regression). 문장을 수치 특성으로 바꾼 뒤 분류기의 예측과 오차를 구합니다.
 
 <a id="11-model-validation"></a>
 
@@ -1233,9 +1304,11 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **과적합과 정규화**　훈련 오차만 줄어들면 모델 복잡도를 낮추거나 가중치 크기에 페널티를 줍니다. 같은 검증 표본에서 기준선과 비교합니다.
 - **교차 검증**　표본을 여러 번 나눠 결과가 얼마나 흔들리는지 봅니다. 같은 고객의 기록을 묶어야 하는지, 시점별로 나눠야 하는지는 실제 예측 시나리오에 달려 있습니다.
 
+> 과제　CS129 [혼동 행렬과 ROC 곡선](https://web.stanford.edu/class/cs129/pset_2026/HW1_2026.pdf#page=9)으로 분류 기준을 점검하고, [편향과 분산](https://web.stanford.edu/class/cs129/pset_2026/HW2_2026.pdf#page=4)이 예측 오차에 얼마나 기여하는지 유도합니다.<br>
 > 실습　scikit-learn [정밀도와 재현율 계산하기](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html), [모델 복잡도와 과적합 관찰하기](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)<br>
 > 실험　Google [임곗값에 따른 오탐과 누락](https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=ko#effect_of_threshold_on_true_and_false_positives_and_negatives), [정밀도와 재현율](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ko), scikit-learn [임곗값을 바꿔 예측 결과 비교하기](https://scikit-learn.org/stable/auto_examples/model_selection/plot_tuned_decision_threshold.html#tuning-the-decision-threshold)<br>
-> 교재　ISLP [교차 검증 노트북](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)
+> 교재　ISLP [교차 검증 노트북](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)<br>
+> 프로젝트　CS230 [비교할 기준 모델, 중간 실험, 최종 결과 정리하기](https://cs230.stanford.edu/project/#project-deliverables). 결과를 해석하는 데 필요한 실험 조건을 확인합니다.
 
 검증을 마친 모델은 [서버로 배포](#12-inference--serving)해 [실제 오류율](#40-error-analysis--monitoring)을 추적합니다. 신경망이 훈련 중에 파라미터를 어떻게 바꾸는지는 [65. 미분과 최적화](#65-derivatives--optimization)에서 다룹니다.
 
@@ -1272,6 +1345,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 > 강의　Stanford CS224N [계산 그래프와 역전파](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture03-neuralnets.pdf#page=56)<br>
 > 교재　Dive into Deep Learning [확률과 교차엔트로피](https://d2l.ai/chapter_linear-classification/softmax-regression.html), [다층 퍼셉트론의 행렬 미분](https://d2l.ai/chapter_multilayer-perceptrons/backprop.html)<br>
+> 과제　CS129 [순전파와 역전파](https://web.stanford.edu/class/cs129/pset_2026/HW2_2026.pdf#page=6)에서 층별 행렬의 모양을 정하고 기울기를 계산합니다.<br>
 > 실습　PyTorch [선형층과 활성화 함수 연결하기](https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html#model-layers), CS224N 과제 2 [softmax 손실 기울기 검산하기](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf#page=2)
 
 <a id="14-pytorch-training-loops"></a>
@@ -1284,7 +1358,8 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **파라미터 갱신**　매 배치마다 한 번 갱신한다면 이전 기울기를 지우고 손실을 계산한 뒤 `backward()`와 `step()`을 차례로 호출합니다. Adam은 기울기와 그 제곱의 이동평균을 사용해 갱신 폭을 조절합니다.
 - **검증**　평가 모드에서 기울기 계산을 끄고 검증 손실을 잽니다. 훈련 손실이 계속 내려가도 검증 손실이 올라가면 과적합을 의심합니다.
 
-> 실습　PyTorch [훈련 루프와 검증 루프를 나란히 읽기](https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html#optimization-loop). 이미지 분류 예제에서 옵티마이저를 호출하는 위치를 비교합니다.
+> 실습　PyTorch [훈련 루프와 검증 루프를 나란히 읽기](https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html#optimization-loop). 이미지 분류 예제에서 옵티마이저를 호출하는 위치를 비교합니다.<br>
+> 과제　CS231n [CIFAR-10으로 PyTorch 이미지 분류기 훈련](https://cs231n.github.io/assignments2026/assignment2/#q4-pytorch-on-cifar-10). 훈련과 검증을 나누고 같은 데이터에서 모델 구조를 바꿔 봅니다. (Colab, GPU 권장)
 
 한 번의 갱신을 이해했다면 [언어 모델을 훈련할 데이터](#3-training-data)를 준비하거나 [GPU에서 가장 오래 걸리는 연산](#9-gpu-performance)을 찾을 수 있습니다.
 
@@ -1305,7 +1380,9 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **균일 비용 탐색과 A\***　누적 시간 순으로 탐색하면 B를 찾습니다. A*는 남은 시간의 추정치까지 더해 총비용이 작을 것으로 예상되는 경로부터 살핍니다.
 
 > 교재　UC Berkeley CS188 [기본 탐색](https://inst.eecs.berkeley.edu/~cs188/textbook/search/uninformed.html), [A*와 휴리스틱](https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html)<br>
-> 실습　[CS188 Pacman 프로젝트](https://inst.eecs.berkeley.edu/~cs188/sp25/projects/proj1/)에서 같은 미로에 너비 우선 탐색, 균일 비용 탐색, A* 적용하기
+> 기초　CS161 [한 그래프에서 너비 우선과 깊이 우선 탐색 순서 비교](https://stanford-cs161.github.io/winter2026/assets/files/HW5.pdf#page=2)<br>
+> 실습　[CS188 Pacman 프로젝트](https://inst.eecs.berkeley.edu/~cs188/sp25/projects/proj1/)에서 같은 미로에 너비 우선 탐색, 균일 비용 탐색, A* 적용하기<br>
+> 과제　CS221 [순서가 정해지지 않은 경유지를 거치는 최단 경로](https://stanford-cs221.github.io/autumn2026/assignments/hw3_route/index.html#3a)와 [A* 탐색](https://stanford-cs221.github.io/autumn2026/assignments/hw3_route/index.html#4a). 현재 위치 외에 이미 거친 장소를 어떻게 상태로 표현할까요?
 
 <a id="16-reinforcement-learning"></a>
 
@@ -1317,7 +1394,12 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **보상과 가치**　이동 시간에 음수 부호를 붙여 보상으로 쓰면 오래 걸릴수록 불리합니다. 한 상태의 가치는 정책을 따를 때 받을 누적 보상의 기댓값입니다.
 - **경험에서 학습하기**　도로별 정체 확률을 모르면 실제 이동 결과로 추정치를 갱신합니다. 아직 덜 가 본 경로를 탐색할지 이미 빠른 길을 이용할지 결정해야 합니다.
 
-> 교재　UC Berkeley CS188 [마르코프 결정 과정](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html), [강화학습](https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html)
+> 교재　UC Berkeley CS188 [마르코프 결정 과정](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html), [강화학습](https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html)<br>
+> 모형을 알 때　CS234 [RiverSwim에서 가치 반복과 정책 반복 비교](https://web.stanford.edu/class/cs234/assignments/a1/CS234_A1_Questions.pdf#page=7). 행동에 따른 전이 확률을 사용해 정책을 계산합니다.<br>
+> 직접 탐색할 때　CS221 [MountainCar의 Q-learning](https://stanford-cs221.github.io/autumn2026/assignments/hw4_mountaincar/index.html#4a). 차를 움직여 관찰한 보상과 다음 상태로 행동 가치를 갱신합니다.<br>
+> 기록만 있을 때　CS238 [세 가지 환경의 관측 데이터로 정책 구하기](https://aa228.stanford.edu/project-2/). 새 행동을 시험할 수 없다면 어떤 상태의 추정이 불확실할지 따져 봅니다.
+
+행동이 토큰 생성이라면 [7. 선호 쌍](#7-preference-alignment)과 [8. 정답 검증기](#8-reinforcement-learning-with-verifiable-rewards)가 각각 어떤 훈련 신호를 주는지 비교할 수 있습니다. 시범 동작이 주어진다면 CS224R [모방학습과 DAgger](https://cs224r.stanford.edu/material/hw1/CS224R_2026_Homework_1.pdf#page=6)에서 정책이 잘못 들어선 상태를 어떻게 보완하는지 살펴봅니다.
 
 ## 적용 분야
 
@@ -1327,16 +1409,18 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 ### 도메인
 
-- **<a id="소프트웨어-개발"></a>소프트웨어**　앱을 다시 시작해도 저장한 기록이 남는지 확인합니다. [CS193V 앱 구현 과제](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a6/#step-two-decide-what-you-want)
+- **<a id="소프트웨어-개발"></a>소프트웨어**　앱을 다시 시작해도 저장한 기록이 남는지 확인합니다. [CS193V 앱 구현 과제](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a6/#step-two-decide-what-you-want) (시작 파일은 수강생용)
 - **<a id="기업-업무"></a>기업 업무**　구매 요청 작성과 발주 승인의 책임을 분리합니다. [MS&E 203 팀 운영 합의서](https://www.msande203.com/project/#charter)
-- **<a id="의료"></a>의료**　진료 시점에 아직 없던 검사 결과가 예측 입력에 섞이지 않도록 기록 시점을 구별합니다. [BIODS 220 전자의무기록](https://web.stanford.edu/class/archive/biods/biods220/biods220.1222/lectures/lecture6.pdf#page=46)
+- **<a id="의료"></a>의료**　[CS277의 진료 기록](https://web.stanford.edu/class/cs277/winter2026/assets/lectures/L16.pdf#page=15)을 시간순으로 놓으면 예측 시점에 어떤 정보를 쓸 수 있었는지 보입니다. 나중에 나온 검사 결과는 입력에서 뺍니다.
+  - [BIODS 220 전자의무기록](https://web.stanford.edu/class/archive/biods/biods220/biods220.1222/lectures/lecture6.pdf#page=46)과 [측정값과 진료 기록을 이용하는 과제](https://web.stanford.edu/class/archive/biods/biods220/biods220.1222/assignment2.html) (2021년 가을, 실행에는 MIMIC-III 접근 권한과 GCP 환경 필요)
+  - [CS224V 문헌 검색 결과 검토](https://web.stanford.edu/class/cs224v/cs224v_2026_hw1.pdf)와 [CS277 의료 문서 요약 평가](https://web.stanford.edu/class/cs277/winter2026/assets/lectures/L5.pdf#page=16). 검색에서 빠진 근거와 요약할 때 누락된 정보를 구별합니다.
 - **<a id="과학-연구"></a>과학 연구**　가설 생성, 실험, 결과 해석에 쓴 기록을 추적합니다. [The AI Scientist의 연구 과정](https://arxiv.org/pdf/2408.06292v1#page=3)
-- **<a id="로보틱스"></a>로보틱스**　관절의 움직임과 로봇 끝단의 위치를 연결하고, 목표 궤적을 따라가는 제어 문제를 다룹니다. [CS223A 학습 목표](https://cs.stanford.edu/group/manips/teaching/cs223a/)
+- **<a id="로보틱스"></a>로보틱스**　관절의 움직임과 로봇 끝단의 위치를 연결하고, 목표 궤적을 따라가는 제어 문제를 다룹니다. [CS223A 학습 목표](https://cs.stanford.edu/group/manips/teaching/cs223a/) [CS123 보행 훈련](https://cs123-stanford.readthedocs.io/en/latest/schedule/labs/fall-26/lab-4.html#step-3-from-scratch-part-i-velocity-tracking)에서는 [보상](#69-reinforcement-learning)을 바꿔 가며 목표 속도와 실제 속도를 비교합니다. (Colab GPU와 W&B 계정, 실물 검증에는 Pupper 로봇 필요)
 - **<a id="교육"></a>교육**　AI가 맡는 활동과 학습자가 스스로 보여 줘야 할 역량을 구분합니다. [Stanford Teaching Commons 과제 설계 가이드](https://teachingcommons.stanford.edu/teaching-guides/artificial-intelligence-teaching-guide/integrating-ai-assignments)
-- **<a id="금융"></a>금융**　재무 문서 속 숫자의 단위와 기간을 맞춘 뒤 계산 근거를 확인합니다. [CS224N 재무 질의응답 학생 프로젝트](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/final-reports/256942674.pdf#page=2)
+- **<a id="금융"></a>금융**　재무 문서 속 숫자의 단위와 기간을 맞춘 뒤 계산 근거를 확인합니다. [CS224N 재무 질의응답 학생 프로젝트](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/final-reports/256942674.pdf#page=2) (2024년 봄)
 - **<a id="법률"></a>법률**　인용이 가리키는 원문을 열고 해당 구절이 결론을 뒷받침하는지 확인합니다. [Stanford Law School의 인용 검증 사례](https://ailearninghub.law.stanford.edu/harvey-ai-at-sls/legal-research/)
-- **<a id="제조"></a>제조**　재료 표면의 결함을 사진에서 탐지하고 놓친 불량과 불필요한 재검을 구분합니다. [CS230 학생 프로젝트 보고서](https://cs230.stanford.edu/projects_fall_2019/reports/26251851.pdf#page=1)
-- **<a id="기타-산업"></a>다른 산업에 적용하기**　현장 담당자의 최근 작업에서 반복되는 판단과 예외를 찾습니다. [CS193V 인터뷰 과제](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews)
+- **<a id="제조"></a>제조**　재료 표면의 결함을 사진에서 탐지하고 놓친 불량과 불필요한 재검을 구분합니다. [CS230 학생 프로젝트 보고서](https://cs230.stanford.edu/projects_fall_2019/reports/26251851.pdf#page=1) (2019년 가을)
+- **<a id="기타-산업"></a>다른 산업에 적용하기**　현장 담당자의 최근 작업에서 반복되는 판단과 예외를 찾습니다. [CS193V 인터뷰 과제](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews) (시작 파일은 수강생용)
 
 <a id="modalities"></a><a id="모달리티별-실습"></a>
 
@@ -1348,7 +1432,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **<a id="음성"></a>음성**　단어 오류율이 같아도 사람 이름이나 수량을 잘못 받아쓴 영향은 다릅니다. [CS224S 단어 오류율](https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec7.pdf#page=19)
 - **<a id="멀티모달"></a>멀티모달**　이미지와 설명을 한 공간에 놓고 짝이 맞는지 비교합니다. [CME296 이미지와 텍스트의 공동 표현](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104)
 - **<a id="그래프"></a>그래프**　같은 관계를 표의 키와 그래프의 간선으로 표현합니다. [CS224V 표와 그래프](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf#page=4)
-- **<a id="공간-데이터"></a>공간 데이터**　서로 다른 깊이에 있는 두 점이 한 픽셀에 투영되는 이유를 살펴봅니다. [CS231A 핀홀 카메라 모델](https://web.stanford.edu/class/cs231a/lectures_2025/lecture2_camera_models.pdf#page=11)
+- **<a id="공간-데이터"></a>공간 데이터**　[CS231A 핀홀 카메라 모델](https://web.stanford.edu/class/cs231a/lectures_2025/lecture2_camera_models.pdf#page=11)에서 한 픽셀만으로 깊이를 알 수 없는 이유를 살펴봅니다. [두 시점에서 같은 점의 위치를 찾으면](https://web.stanford.edu/class/cs231a/hw_2025_spring/ps2.pdf#page=6) 삼각측량으로 3차원 위치를 추정할 수 있습니다. (2025년 봄)
 
 <a id="학습-자료"></a><a id="learning-materials"></a><a id="강의와-참고-자료"></a>
 
@@ -1358,49 +1442,231 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 ### Stanford 강좌
 
+강좌명은 공식 홈페이지로, 각 설명의 링크는 강의 자료나 과제 원문으로 이어집니다. 학기는 해당 자료가 쓰인 시기입니다.
+
 #### 모델의 원리와 훈련
 
-- [CS229 Machine Learning](https://cs229.stanford.edu/)　[조건부확률](https://cs229.stanford.edu/section/cs229-prob.pdf#page=8)과 [선형 회귀](https://cs229.stanford.edu/summer2019/cs229-notes1.pdf#page=1). 회귀 노트는 2019년 여름 자료입니다.
-- [CS224N Natural Language Processing with Deep Learning](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)　단어 벡터에서 Transformer, 미세조정, 검색과 에이전트까지, 2026년 겨울
-- [CME295 Transformers and Large Language Models](https://cme295.stanford.edu/)　토큰 예측과 미세조정, 2026년 가을
-- [CS336 Language Modeling from Scratch](https://cs336.stanford.edu/)　2026년 봄. [강의 일정](https://cs336.stanford.edu/#schedule), [강의 영상](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV), [Dan Fu 초청 강연](https://www.youtube.com/watch?v=9EEm4iMAF5s), [과제와 연산 환경](https://cs336.stanford.edu/#coursework)
+- **[CME295 Transformers and Large Language Models](https://cme295.stanford.edu/)**<br>
+  2026년 가을　[Transformer부터 에이전트와 평가까지](https://cme295.stanford.edu/syllabus) 강의로 개관합니다. 과제는 없습니다.
+- **[CS224N Natural Language Processing with Deep Learning](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/)**<br>
+  2026년 겨울　[Word2Vec](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a2.pdf)과 [Self-Attention](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a3.pdf)을 유도하고 [작은 GPT](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a3.pdf#page=5)를 구현합니다. [과제 3 시작 코드 ZIP](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/assignments_w26/a3.zip)
+- **[CS336 Language Modeling from Scratch](https://cs336.stanford.edu/)**<br>
+  2026년 봄　[강의 일정](https://cs336.stanford.edu/#schedule), [강의 영상](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV), [Dan Fu 초청 강연](https://www.youtube.com/watch?v=9EEm4iMAF5s). [첫 언어 모델](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)부터 분산 훈련, 데이터 정제, GRPO까지 [다섯 과제와 연산 환경](https://cs336.stanford.edu/#coursework)을 확인할 수 있습니다. (본격적인 훈련에는 GPU 필요)
+- **[CS525 Training Data for AI](https://ludwigschmidt.github.io/cs525-winter2026-website/)**<br>
+  2026년 겨울　[사전훈련 데이터 선별](https://ludwigschmidt.github.io/cs525-winter2026-website/#lec06)과 [사후훈련용 지시문, 선호 쌍과 합성 데이터](https://ludwigschmidt.github.io/cs525-winter2026-website/#lec08)를 다룹니다. [팀 또는 개인 프로젝트](https://ludwigschmidt.github.io/cs525-winter2026-website/#project)에서는 직접 정한 문제에 쓸 훈련 데이터셋을 만듭니다.
+- **[CS312 Deep Learning Alchemy](https://deep-learning-alchemy.github.io/)**<br>
+  2026년 가을　[학습률과 훈련량](https://deep-learning-alchemy.github.io/assets/assignments/a2_hyperparameter_scaling.pdf), [Transformer와 RNN](https://deep-learning-alchemy.github.io/assets/assignments/a4_architecture1.pdf), [보상과 실제 전진 거리](https://deep-learning-alchemy.github.io/assets/assignments/a7_exotic_rl.pdf)를 비교합니다. (과제 자체는 채점하지 않음, 언어 모델 실험은 GPU 권장)
+- **[CS25 Transformers United V6](https://web.stanford.edu/class/cs25/)**<br>
+  2026년 봄　대규모 훈련과 에이전트 연구를 다룬 초청 세미나입니다. [공개 녹화 목록](https://web.stanford.edu/class/cs25/recordings/)에는 이전 학기 강연도 있습니다.
 
-#### 시스템과 소프트웨어
+#### 선호와 보상으로 모델 조정하기
 
-- [CS153 Frontier Systems](https://cs153.stanford.edu/)　전력과 반도체, 클라우드와 모델 배포, 2026년 봄. [읽기 목록](https://docs.google.com/document/d/1FzHEHXFNx_aG7ooLFLJcAatoxLsvrKYoBP3H1C-Q6-w/edit)
-- [CS349E Efficient ML Inference at Scale](https://cs349e.github.io/)　추론 최적화와 압축, 2026년 가을
-- [CS146S The Modern Software Developer](https://themodernsoftware.dev/)　코딩 에이전트, 작업 명세, 코드 리뷰와 개발 자동화, 2026년 가을. [공개 과제와 실행 환경](https://github.com/mihail911/modern-software-dev-assignments#repo-setup)
-- [CS193V Effective Vibecoding](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)　사용자 인터뷰에서 웹 앱 배포까지, 2026년 가을
+- **[CS329H Machine Learning from Human Preferences](https://web.stanford.edu/class/cs329h/)**<br>
+  2026년 가을　[선호를 측정할 연구 계획과 결과 분석](https://web.stanford.edu/class/cs329h/#project)에서 판단 기준과 가정을 검토합니다.
+- **[CS234 Reinforcement Learning](https://web.stanford.edu/class/cs234/)**<br>
+  2026년 겨울　[가치와 정책 반복](https://web.stanford.edu/class/cs234/assignments/a1/CS234_A1_Questions.pdf#page=7)에서 [보상 모델](https://web.stanford.edu/class/cs234/assignments/a3/hw3_questions.pdf#page=3)과 [DPO 구현](https://web.stanford.edu/class/cs234/assignments/a3/hw3_questions.pdf#page=5)까지 다룹니다.
+- **[CS224R Deep Reinforcement Learning](https://cs224r.stanford.edu/)**<br>
+  2026년 봄　[시범 동작과 DAgger](https://cs224r.stanford.edu/material/hw1/CS224R_2026_Homework_1.pdf#page=6)를 구현합니다. [기본 프로젝트](https://cs224r.stanford.edu/material/CS224R_Default_Project_Guidelines.pdf#page=7)를 택하면 같은 산술 과제에서 SFT, IPO, RLOO를 비교합니다. (GPU 필요)
+- **[CS329X Human-Centered LLMs](https://web.stanford.edu/class/cs329x/index.html)**<br>
+  2026년 가을　[이메일 개인화](https://github.com/SALT-NLP/cs329x_hw2)에 프롬프트와 세 가지 훈련 방식을 적용합니다. (Tinker API, 수업용 크레딧은 수강생 대상)
+- **[CS238 Decision Making under Uncertainty](https://aa228.stanford.edu/)**<br>
+  2026년 가을　[오프라인 강화학습](https://aa228.stanford.edu/project-2/)에서 추가 탐색 없이 기록만으로 정책을 구합니다.
+
+<a id="시스템과-소프트웨어"></a>
+
+#### 추론 시스템과 하드웨어
+
+- **[MS&E 319 Efficient Generative Language Models](https://web.stanford.edu/class/msande319/)**<br>
+  2026년 가을　[추론을 포함한 연산 비용](https://web.stanford.edu/class/msande319/assignments/assignment-1.pdf#page=2)과 [양자화 비트 배분](https://web.stanford.edu/class/msande319/assignments/assignment-2.pdf#page=4)을 수식으로 계산합니다.
+- **[CS349D AI Inference Infrastructure](https://web.stanford.edu/class/cs349d/)**<br>
+  2026년 봄　[추론 엔진 프로젝트 계획](https://web.stanford.edu/class/cs349d/#coursework)에 병렬 처리, 연속 배치, PagedAttention이 제시돼 있습니다. 세부 단계는 잠정안입니다.
+- **[CS349E Efficient ML Inference at Scale](https://cs349e.github.io/)**<br>
+  2026년 가을　[과제 네 개의 주제](https://cs349e.github.io/course_info.html)는 추론, 입력과 생성의 분리, 텐서 병렬화, 커널 작성입니다. 문제는 수강생용 Ed에서 배포합니다.
+- **[CS153 Frontier Systems](https://cs153.stanford.edu/)**<br>
+  2026년 봄　칩, 전력, 클라우드가 배포 비용에 미치는 영향을 다룹니다. [인프라 읽기 목록](https://docs.google.com/document/d/1FzHEHXFNx_aG7ooLFLJcAatoxLsvrKYoBP3H1C-Q6-w/edit)
+
+#### 검색과 데이터 시스템
+
+- **[CS124 From Languages to Information](https://web.stanford.edu/class/cs124/)**<br>
+  2026년 겨울　[텍스트 분류](https://github.com/cs124/pa2-logistic-regression), [TF-IDF 계산과 벡터 검색 비교](https://github.com/cs124/labs/blob/main/Lab3_InformationRetrieval.md), [역색인과 순위 함수 구현](https://github.com/cs124/pa3-information-retrieval), [영화 추천과 검색 도구](https://github.com/cs124/pa7-agent)로 이어집니다. 마지막 과제에는 외부 API 키가 필요합니다.
+- **[CS145 Modern Data Systems](https://cs145.stanford.edu/)**<br>
+  2026년 가을　[강의와 과제](https://cs145.web.app/schedule-fa26.html)에서 [표 연결](https://cs145.web.app/Module1-SQL/joins.html), [SQL 분석](https://cs145.web.app/projects/project1.html), [벡터 색인](https://cs145.web.app/Module2-Systems/case-study-vectordb.html), [데이터 품질](https://cs145.web.app/Module6-Data-Systems/data-quality.html)을 다룹니다. 두 번째 프로젝트는 아래 둘 중 하나입니다.
+  - [NanoMem](https://cs145.web.app/projects/project2-memory.html#setup)　[BM25](https://cs145.web.app/projects/project2-memory.html#phase-1), [LSH](https://cs145.web.app/projects/project2-memory.html#phase-2), [순위 결합](https://cs145.web.app/projects/project2-memory.html#phase-3)을 구현해 [정확도와 속도](https://cs145.web.app/projects/project2-memory.html#phase-4)를 비교합니다. 작은 데이터는 CPU에서 실행할 수 있습니다.
+  - [NanoQuery](https://cs145.web.app/projects/project2-science.html)　[문서와 표의 행을 연결](https://cs145.web.app/projects/project2-science.html#document-mapping)하고 SQL 결과가 질문에 맞는지 검증합니다. (Spark, BigQuery, Google 계정 필요)
+- **[CS246 Mining Massive Data Sets](https://web.stanford.edu/class/cs246/)**<br>
+  2026년 겨울　[과제 1의 근사 이웃 검색](https://web.stanford.edu/class/cs246/homework/hw1-bundle.zip)과 [과제 3의 PageRank와 HITS](https://web.stanford.edu/class/cs246/homework/hw3-bundle.zip)를 대규모 데이터에 적용합니다. (ZIP, 일부 문제는 Spark 사용)
 
 #### AI 앱, 에이전트와 평가
 
 <a id="에이전트와-평가"></a>
 
-- [CS224G Building & Scaling LLM Applications](https://web.stanford.edu/class/cs224g/)　문맥 설계와 RAG, 에이전트의 실행 흐름, 2026년 겨울. [강의와 공개 예제](https://web.stanford.edu/class/cs224g/schedule.html)
+- **[CS224G Building & Scaling LLM Applications](https://web.stanford.edu/class/cs224g/)**<br>
+  2026년 겨울　[문맥 설계, 검색과 워크플로 예제](https://web.stanford.edu/class/cs224g/schedule.html)를 살펴보고 [제품 프로젝트](https://web.stanford.edu/class/cs224g/projects.html)에서 시연과 코드로 검증합니다.
+- **[CS329Z Engineering AI Agents](https://cs329z.stanford.edu/)**<br>
+  2026년 가을　[강의 일정](https://cs329z.stanford.edu/#schedule)과 함께 [이메일 에이전트 구현](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf), [평가 과제 설계](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf), [학기 프로젝트](https://cs329z.stanford.edu/project.html)를 볼 수 있습니다. (모델 실행은 API 키, 두 번째 과제는 Docker 필요)
+- **[CS224V Agentic AI](https://web.stanford.edu/class/cs224v/)**<br>
+  2026년 가을　[강의](https://web.stanford.edu/class/cs224v/schedule.html)와 [문헌 조사 과제](https://web.stanford.edu/class/cs224v/cs224v_2026_hw1.pdf)에서 [검색과 추론 오류](https://web.stanford.edu/class/cs224v/cs224v_2026_hw1.pdf#page=2)를 구분합니다. [ReAct와 조건 검증](https://web.stanford.edu/class/cs224v/cs224v_2026_hw2.pdf)은 전반부에 API를 쓰고 후반부에 저장된 응답을 분석합니다.
+- **[CS329T Trustworthy Machine Learning](https://web.stanford.edu/class/cs329t/)**<br>
+  2025년 가을　[목표, 계획, 행동의 일치도](https://web.stanford.edu/class/cs329t/homeworks/CS329T_HW1_Fall2025.pdf)를 LangGraph와 TruLens로 측정합니다. (Tavily, OpenAI API 필요)
+- **[CS329A Self-Improving AI Agents](https://cs329a.stanford.edu/)**<br>
+  2025년 가을　도구의 피드백으로 다음 계획을 개선하는 연구를 읽고 팀 프로젝트를 진행합니다.
 
-- [CS329Z Engineering AI Agents](https://cs329z.stanford.edu/)　2026년 가을. [강의 일정](https://cs329z.stanford.edu/#schedule), [이메일 에이전트 구현](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf), [평가 과제 설계](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf), [학기 프로젝트](https://cs329z.stanford.edu/project.html)
-- [CS224V Agentic AI](https://web.stanford.edu/class/cs224v/)　사실 검증과 표, 그래프를 이용한 질의응답, 2026년 가을
-- [CS329A Self-Improving AI Agents](https://cs329a.stanford.edu/)　계획 탐색과 도구 피드백, 2025년 가을
-- [CS321M AI Measurement Science](https://aims.stanford.edu/cs321m)　벤치마크와 측정 타당성, 2026년 봄
-- [STATS 357 Reliability and Validity in Artificial Intelligence](https://tijana-zrnic.github.io/stats357/spring2026/)　재표집, 평가셋 오염과 분포 변화, 2026년 봄
-- [MS&E 203 Building and Evaluating AI Products and Agents](https://www.msande203.com/)　사용자 관찰과 제품 평가, 2026년 가을
+#### AI를 활용한 소프트웨어 개발
+
+- **[CS193V Effective Vibecoding](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/)**<br>
+  2026년 가을　[프로그래밍 입문 수준](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/syllabus#prerequisites)에서 [사용자 조사](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/), [웹 앱 배포](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/), [데이터베이스 연결](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/)을 연습합니다. (시작 저장소는 수강생용, Vercel과 Neon 계정 필요)
+- **[CS146S The Modern Software Developer](https://themodernsoftware.dev/)**<br>
+  2026년 가을　[공개 과제와 실행 환경](https://github.com/mihail911/modern-software-dev-assignments#repo-setup)에서 작업 기록, MCP 서버, 저장소 지침, 변경 비용을 차례로 살펴볼 수 있습니다. (과제별 도구와 계정 필요)
+- **[CS329M Machine Programming](https://sites.google.com/view/gottschlich/mp-stanford-cs-329m)**<br>
+  2026년 가을　연구 논문과 프로젝트 제안서 예시를 통해 코드 생성과 개발 자동화의 한계를 분석합니다.
+
+#### 평가 설계와 신뢰성
+
+- **[CS321M AI Measurement Science](https://aims.stanford.edu/cs321m)**<br>
+  2026년 봄　[벤치마크가 뒷받침하는 주장](https://aims.stanford.edu/cs321m#course-assignment-validity-analysis)을 검토하고 [새 문항의 결과를 예측하는 평가기](https://aims.stanford.edu/cs321m#course-assignment-predictive-evaluation-competition)를 만듭니다.
+- **[STATS 357 Reliability and Validity in Artificial Intelligence](https://tijana-zrnic.github.io/stats357/spring2026/)**<br>
+  2026년 봄　재표집과 평가셋 오염, 분포 변화를 다룹니다. 읽기 목록은 공개돼 있고 과제와 슬라이드는 수강생용입니다.
+- **[CS120 Introduction to AI Safety](https://stanford-cs120.github.io/fall2026/)**<br>
+  2026년 가을　[안전성 주장과 검증 방법](https://stanford-cs120.github.io/fall2026/assignments/CS120_Project_Proposal_Rubric_Fall_2026.pdf)을 정하고, 검증 결과를 해석할 때 생길 수 있는 한계를 밝힙니다.
+- **[CS221M Mechanistic Interpretability](https://cs221m.github.io/)**<br>
+  2026년 봄　[내부 표현 분석](https://cs221m.github.io/notebooks/probes)과 [조건을 바꾼 데이터 설계](https://cs221m.github.io/notebooks/counterfactual-design#counterfactual-dataset-design)를 공개 노트북으로 살펴봅니다.
+
+#### 제품 설계와 효과 검증
+
+- **[CS147 Introduction to Human-Computer Interaction](https://hci.stanford.edu/courses/cs147/2026/au/index.html)**<br>
+  2026년 가을　[강의 일정](https://hci.stanford.edu/courses/cs147/2026/au/calendar.html), [사용자 관찰](https://hci.stanford.edu/courses/cs147/2026/au/assignments/assignment1_26.pdf), [종이 시제품 테스트](https://hci.stanford.edu/courses/cs147/2026/au/assignments/assignment5_26.pdf), [사용성 평가](https://hci.stanford.edu/courses/cs147/2026/au/assignments/assignment7_26.pdf)
+- **[MS&E 203 Building and Evaluating AI Products and Agents](https://www.msande203.com/)**<br>
+  2026년 가을　[사용자 요구에서 출시 판단까지](https://www.msande203.com/project/#gates) 시제품과 평가 결과를 근거로 제품 결정을 내립니다.
+- **[CS328 Foundations of Causal Machine Learning](https://stanford-msande328.github.io/winter26/)**<br>
+  2026년 겨울　[처치 효과 추정과 교란 요인](https://stanford-msande328.github.io/winter26/calendar/)을 다루는 연구 강의입니다. 논문 검토와 연구 보고서가 중심입니다.
 
 #### 생성 모델과 응용 분야
 
-- [CS236 Deep Generative Models](https://deepgenerativemodels.github.io/)　잠재변수와 생성 모델, 2023년 가을
-- [CME296 Diffusion and Large Vision Models](https://cme296.stanford.edu/)　확산 모델과 영상 생성, 2026년 봄
-- [CS231n Deep Learning for Computer Vision](https://cs231n.stanford.edu/)　신경망 훈련과 이미지 인식, 2026년 봄
-- [CS231A Computer Vision](https://web.stanford.edu/class/cs231a/)　카메라 모델과 3차원 복원, 2025년 봄
-- [CS224S Spoken Language Processing](https://web.stanford.edu/class/cs224s/semesters/2024-spring/)　음성 인식, 2024년 봄
-- [CS223A Introduction to Robotics](https://cs.stanford.edu/group/manips/teaching/cs223a/)　로봇 운동과 제어, 2026년 겨울
-- [BIODS 220 Artificial Intelligence in Healthcare](https://web.stanford.edu/class/archive/biods/biods220/biods220.1222/)　전자의무기록 분석, 2021년 가을
-- [CS230 Deep Learning](https://cs230.stanford.edu/)　2019년 가을 학생 프로젝트 [제조 결함 탐지](https://cs230.stanford.edu/projects_fall_2019/reports/26251851.pdf#page=1)
-- [CS224N Natural Language Processing with Deep Learning](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/)　2024년 봄 학생 프로젝트 [재무 질의응답](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/final-reports/256942674.pdf#page=2)
+- **[CME296 Diffusion and Large Vision Models](https://cme296.stanford.edu/)**<br>
+  2026년 봄　[확산 모델과 영상 생성](https://cme296.stanford.edu/syllabus)을 강의로 다룹니다. 과제는 없습니다.
+- **[CS231n Deep Learning for Computer Vision](https://cs231n.stanford.edu/)**<br>
+  2026년 봄　[이미지 분류](https://cs231n.github.io/assignments2026/assignment2/#q4-pytorch-on-cifar-10), [이미지 캡셔닝](https://cs231n.github.io/assignments2026/assignment3/#q1-image-captioning-with-transformers), [DDPM](https://cs231n.github.io/assignments2026/assignment3/#q3-denoising-diffusion-probabilistic-models), [CLIP과 DINO](https://cs231n.github.io/assignments2026/assignment3/#q4-clip-and-dino)를 구현합니다. (Colab, GPU 권장)
+- **[CS224W Machine Learning with Graphs](https://web.stanford.edu/class/cs224w/)**<br>
+  2026년 가을　[그래프 Transformer의 토큰과 위치 표현](https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW3.pdf)을 설계합니다.
+- **[CS223A Introduction to Robotics](https://cs.stanford.edu/group/manips/teaching/cs223a/)**<br>
+  2026년 겨울　로봇의 운동, 궤적과 제어를 배웁니다. 과제는 수강생용입니다.
+- **[CS123 A Hands-On Introduction to Building AI-Enabled Robots](https://cs123-stanford.readthedocs.io/en/latest/index.html)**<br>
+  2026년 가을　[시뮬레이션에서 보행 정책을 훈련](https://cs123-stanford.readthedocs.io/en/latest/schedule/labs/fall-26/lab-4.html#step-3-from-scratch-part-i-velocity-tracking)하고 [음성 명령을 동작과 연결](https://cs123-stanford.readthedocs.io/en/latest/schedule/labs/fall-26/lab-6.html#how-gemini-pupper-works)합니다. (Colab GPU, W&B 계정, Pupper와 Gemini API 키 필요)
+- **[CS224S Spoken Language Processing](https://web.stanford.edu/class/cs224s/)**<br>
+  2025년 봄　[음성 인식기 구현](https://web.stanford.edu/class/cs224s/semesters/2025-spring/assignments/a3)과 2024년 봄의 [단어 오류율 강의](https://web.stanford.edu/class/cs224s/semesters/2024-spring/)를 함께 볼 수 있습니다.
+- **[CS231A Computer Vision](https://web.stanford.edu/class/cs231a/)**<br>
+  2025년 봄　[강의와 과제](https://web.stanford.edu/class/cs231a/syllabus.html) 중 [카메라 보정](https://web.stanford.edu/class/cs231a/hw_2025_spring/ps1.pdf#page=2)과 [삼각측량](https://web.stanford.edu/class/cs231a/hw_2025_spring/ps2.pdf#page=6) 문제에서 3차원 좌표와 사진 속 위치를 연결합니다. (Python)
+- **[CS236 Deep Generative Models](https://deepgenerativemodels.github.io/)**<br>
+  2023년 가을　[강의](https://deepgenerativemodels.github.io/syllabus.html)에서 생성 모델의 원리를 살펴봅니다. [연구 프로젝트](https://deepgenerativemodels.github.io/project.html)에서는 새 데이터에 적용하거나 훈련과 추론 방법을 개선할 수 있습니다.
+- **[CS277 Foundation Models for Healthcare](https://web.stanford.edu/class/cs277/winter2026/)**<br>
+  2026년 겨울　[의료 문서 요약 평가](https://web.stanford.edu/class/cs277/winter2026/assets/lectures/L5.pdf#page=16)와 [시간에 따라 쌓이는 진료 기록](https://web.stanford.edu/class/cs277/winter2026/assets/lectures/L16.pdf#page=15)을 다룹니다. [팀 프로젝트](https://web.stanford.edu/class/cs277/winter2026/project/#project-report-due-mar-18-2026-1159-pm)에서는 기준 모델을 정하고 정량 지표와 개별 사례로 결과를 설명합니다.
+- **[BIODS 220 Artificial Intelligence in Healthcare](https://web.stanford.edu/class/archive/biods/biods220/biods220.1222/)**<br>
+  2021년 가을　[전자의무기록 과제](https://web.stanford.edu/class/archive/biods/biods220/biods220.1222/assignment2.html)에서 정형 측정값과 문서 임베딩을 각각 예측에 이용합니다. (실행에는 MIMIC-III 접근 권한과 GCP 환경 필요)
+
+**학생 프로젝트 사례**　CS224N [재무 질의응답](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/final-reports/256942674.pdf#page=2) ([2024년 봄](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/)), CS230 [제조 결함 탐지](https://cs230.stanford.edu/projects_fall_2019/reports/26251851.pdf#page=1) (2019년 가을)
+
+#### 공통 기초와 문제 해결
+
+- **[CS193T Thinking with AI](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/)**<br>
+  2026년 가을　[자료 선별](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/3-managing-sources/#part-2-ai-tool-work), [코딩 에이전트로 작업 검증](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/6-coding-agents/#part-2-individual-ai-tool-work), [LLM 채점기 점검](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/7-evals/#group-activity-1--eval-arena)을 다룹니다. Eval Arena에는 수업 참여 코드가 필요합니다.
+- **[CS106A Programming Methodology](https://web.stanford.edu/class/archive/cs/cs106a/cs106a.1272/)**<br>
+  2026년 가을　[이름 순위 파일](https://web.stanford.edu/class/archive/cs/cs106a/cs106a.1272/handouts_w2021/homework-6a-babynames.html)을 읽어 Python 딕셔너리에 연도별 순위를 저장합니다.
+- **[CS109 Introduction to Probability for Computer Scientists](https://web.stanford.edu/class/archive/cs/cs109/cs109.1272/)**<br>
+  2026년 가을　[조건부확률, 추정, 표본 분포](https://web.stanford.edu/class/archive/cs/cs109/cs109.1272/schedule.html)를 다룹니다. [공개 교재](https://chrispiech.github.io/probabilityForComputerScientists/en/index.html)에 계산 예제가 있습니다. (강의 과제는 Stanford 로그인 필요)
+- **[CS129 Applied Machine Learning](https://web.stanford.edu/class/cs129/)**<br>
+  2026년 겨울　[강의 일정](https://web.stanford.edu/class/cs129/syllabus)에 따라 [선형 회귀](https://web.stanford.edu/class/cs129/pset_2026/HW1_2026.pdf), [로지스틱 회귀](https://web.stanford.edu/class/cs129/pset_2026/HW1_2026.pdf#page=7), [혼동 행렬](https://web.stanford.edu/class/cs129/pset_2026/HW1_2026.pdf#page=9), [편향과 분산](https://web.stanford.edu/class/cs129/pset_2026/HW2_2026.pdf#page=4), [역전파](https://web.stanford.edu/class/cs129/pset_2026/HW2_2026.pdf#page=6), [군집 평가](https://web.stanford.edu/class/cs129/pset_2026/PSET3_2026.pdf#page=5)를 연습합니다. (Coursera 강의는 등록 필요)
+- **[CS229 Machine Learning](https://cs229.stanford.edu/)**<br>
+  2026년 여름　지도학습과 비지도학습의 이론을 다룹니다. 수강 자료 접근에는 제한이 있습니다. 공개 노트는 [조건부확률](https://cs229.stanford.edu/section/cs229-prob.pdf#page=8)과 [선형 회귀](https://cs229.stanford.edu/summer2019/cs229-notes1.pdf#page=1)입니다. 회귀 노트는 2019년 여름 자료입니다.
+- **[CS230 Deep Learning](https://cs230.stanford.edu/)**<br>
+  2026년 가을　[신경망의 훈련과 오류 분석](https://cs230.stanford.edu/syllabus/)을 배우고 [프로젝트](https://cs230.stanford.edu/project/#project-deliverables)에서 기준 모델과 비교 실험을 보고합니다.
+- **[CS221 Artificial Intelligence: Principles and Techniques](https://stanford-cs221.github.io/autumn2026/)**<br>
+  2026년 가을　[경유지를 포함한 최단 경로](https://stanford-cs221.github.io/autumn2026/assignments/hw3_route/index.html#3a), [A* 탐색](https://stanford-cs221.github.io/autumn2026/assignments/hw3_route/index.html#4a), [MountainCar의 Q-learning](https://stanford-cs221.github.io/autumn2026/assignments/hw4_mountaincar/index.html#4a)을 구현합니다.
+
+#### 알고리즘과 컴퓨터 시스템
+
+- **[CS103 Mathematical Foundations of Computing](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/)**<br>
+  2026년 가을　[논리식을 실행 가능한 조건으로 옮기기](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps2/part1-logical-expression#problem-three-executable-logic)에서 문장의 의미와 C++ 조건식을 대조합니다.
+- **[CS106B Programming Abstractions](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/)**<br>
+  2026년 가을　[작은 검색 엔진](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/2-adt-searchengine#3-create-inverted-index-in-buildindex)에서 단어별로 문서 집합을 저장합니다. ([시작 코드와 환경](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/2-adt/#getting-started), C++과 Qt Creator)
+- **[CS161 Design and Analysis of Algorithms](https://stanford-cs161.github.io/winter2026/)**<br>
+  2026년 겨울　[실행 시간의 상한](https://stanford-cs161.github.io/winter2026/assets/files/HW1.pdf#page=2)을 분석하고 [너비 우선, 깊이 우선 탐색](https://stanford-cs161.github.io/winter2026/assets/files/HW5.pdf#page=2)을 추적합니다.
+- **[CS107 Computer Organization & Systems](https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/)**<br>
+  2026년 가을　[힙 할당기 설계](https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign6/#implementing-your-own-allocators)에서 빈 메모리 블록을 찾고 재사용합니다. (시작 코드는 수강생용)
+- **[CS111 Operating Systems Principles](https://web.stanford.edu/class/archive/cs/cs111/cs111.1272/)**<br>
+  2026년 가을　[열차의 남은 좌석과 승차 대기자 동기화](https://web.stanford.edu/class/archive/cs/cs111/cs111.1272/assign4/#exercise-1-caltrain-automation)에서 잠금과 조건 변수를 적용합니다. (시작 코드는 수강생용)
+- **[CS149 Parallel Computing](https://gfxcourses.stanford.edu/cs149/fall25/)**<br>
+  2025년 가을　[CPU 병렬화](https://github.com/stanford-cs149/asst1), [CUDA 렌더링](https://github.com/stanford-cs149/asst3), [합성곱과 풀링을 하나의 커널로 결합](https://github.com/stanford-cs149/asst4-trainium2)합니다. (각각 ISPC, NVIDIA GPU, AWS Trainium2 필요)
+
+### Stanford 강의자료와 과제 원문
+
+<details>
+<summary>모델 훈련과 시스템 실습</summary>
+
+- **CS224N**　[역전파](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture03-neuralnets.pdf#page=56), [과제 2의 softmax 기울기](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf#page=2), [검색 성능과 답변 정확도](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=24)
+  - [Self-Attention](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture05-transformers.pdf#page=42), [In-Context Learning](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture07-pretraining.pdf#page=46), [프롬프트와 미세조정](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture09-peft.pdf#page=23)
+  - [LoRA](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture09-peft.pdf#page=46), [RLHF](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture08-posttraining.pdf#page=35), [지식 증류](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=9)
+  - [추론 시 연산량과 답 선택](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture13-reasoning-part2.pdf#page=57)
+- **CME295**　[다음 토큰 예측](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=12), [LoRA](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=53), [화면 조작](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf#page=146)
+- **CS336**　[선수지식](https://cs336.stanford.edu/#content)은 Python과 PyTorch, 신경망, 메모리 계층, 선형대수와 미적분, 기초 확률과 통계입니다. 작은 입력으로 코드를 점검할 때는 CPU로 시작할 수 있습니다.
+  - **모델 구현**　[토큰화](https://cs336.stanford.edu/lectures/?trace=lecture_01), [텐서와 연산량](https://cs336.stanford.edu/lectures/?trace=lecture_02), [Transformer](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_03.pdf), [MoE](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_04.pdf)<br>
+    [과제 1](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)　[문자와 바이트](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=4), [BPE 훈련](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=9), [인과적 멀티헤드 Attention](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=26), [코드와 테스트](https://github.com/stanford-cs336/assignment1-basics/tree/a158843b20107949f1a8d7df1b05cd33b9166712)
+  - **훈련 속도와 메모리**　[GPU와 TPU](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_05.pdf), [Triton](https://cs336.stanford.edu/lectures/?trace=lecture_06), [병렬 훈련](https://cs336.stanford.edu/lectures/?trace=lecture_07), [데이터와 텐서 분할](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_08.pdf)<br>
+    [과제 2](https://github.com/stanford-cs336/assignment2-systems/blob/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf)　[FlashAttention 커널](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=26), [통신과 역전파](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=35), [코드와 테스트](https://github.com/stanford-cs336/assignment2-systems/tree/14e12255ce2f3ef010da1acd844be8aeceaf542d)
+  - **연산 예산**　[Scaling Laws](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_09.pdf), [추론](https://cs336.stanford.edu/lectures/?trace=lecture_10), [훈련 규모 추정](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_11.pdf), [모델 평가](https://cs336.stanford.edu/lectures/?trace=lecture_12)<br>
+    [과제 3](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf)　[IsoFLOPs 곡선](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf#page=2), [합성 데이터](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/data/isoflops_curves.json), [과제 저장소](https://github.com/stanford-cs336/assignment3-scaling/tree/236f42ede1beb586a22ef5574affb6dc7086ba37), [수강생용 API 없이 실습하기](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/README.md#for-non-students)
+  - **사전훈련 데이터**　[데이터 출처](https://cs336.stanford.edu/lectures/?trace=lecture_13), [정제와 혼합](https://cs336.stanford.edu/lectures/?trace=lecture_14)<br>
+    [과제 4](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf)　[중복 행](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=10), [유사 문서](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=11), [검증 손실](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=16), [코드와 테스트](https://github.com/stanford-cs336/assignment4-data/tree/0555bea66369872d912652debf10b115ca0688c8)
+  - **사후훈련**　[SFT와 RLHF](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_15.pdf), [검증 가능한 보상](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_16.pdf), [멀티모달 정렬](https://cs336.stanford.edu/lectures/?trace=lecture_17)<br>
+    [과제 5](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf)　[GRPO 훈련](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf#page=22), [RFT와 비교](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf#page=27), [코드와 테스트](https://github.com/stanford-cs336/assignment5-alignment/tree/9aacb4882de65e4788fe0842709bc19386f89ada)
+  - **선택 보충편**　[지시문 미세조정과 DPO](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)에서 [지시문과 응답 데이터 구성](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf#page=9)을 실습합니다.
+- **CS236**　[VAE](https://deepgenerativemodels.github.io/notes/vae/), [GAN](https://deepgenerativemodels.github.io/notes/gan/), [Normalizing Flow](https://deepgenerativemodels.github.io/notes/flow/)
+- **CME296**　[확산 모델](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf#page=75), [확률 분포의 이동](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf#page=10), [Vision Transformer](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=82), [이미지와 텍스트](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104), [영상 생성](https://cme296.stanford.edu/slides/spring26-cme296-lecture8.pdf#page=53), [FID](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf#page=52)
+- **CS224S와 CS231A**　[단어 오류율](https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec7.pdf#page=19), [핀홀 카메라 모델](https://web.stanford.edu/class/cs231a/lectures_2025/lecture2_camera_models.pdf#page=11)
+
+</details>
+
+<details>
+<summary>CS224G 앱 설계와 CS329Z 에이전트 구현</summary>
+
+**CS224G**　[문맥에 넣을 정보](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%205%20-%20Context%20Engineering.pdf#page=12), [검색이 필요한 경우](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%205%20-%20Context%20Engineering.pdf#page=18), [워크플로 패턴](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%207%20-%20Agent%20Orchestration%20&%20Workflow%20Design.pdf#page=20), [SQL 에이전트의 오류 복구 실습](https://github.com/LeonieFreisinger/pydanticai-base-agent#modelretry-in-action) (Python 3.12, 유료 API)
+
+**CS329Z**　[The LLM Stack](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=2), [실행 흐름과 제어권](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf#page=14), [코딩 에이전트](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=7), [완료 보고 검증](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=28), [선제적 에이전트](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=6)와 [개입 시점](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=27)
+
+[공식 수강 안내](https://cs329z.stanford.edu/logistics.html#logistics)에서는 CS224N 등 자연어 처리 강의 한 과목에 준하는 배경지식을 요구합니다.
+
+- **설계와 실행**　[에이전트와 워크플로](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf), [문맥과 지시문](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=162), [함수 호출](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf#page=50), [작업 분해](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf#page=15), [DSPy와 LangGraph](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf)
+- **에이전트 실행 환경**　[도구와 문맥 관리](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf#page=81), [코딩 도구의 효과 비교](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=62), [실행 궤적](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=14), [과적합과 전이](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=69)
+- **검색과 생성**　[문서 분할](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=24), [BM25](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=41), [검색 지표](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=45), [순위 결합](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=49), [재순위화](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=50), [RAG 실패](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=63)
+- **기억과 협업**　[메모리 계층](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=42), [기억 갱신](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=57), [제어권 전달](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=36), [작업 대장](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=53), [실패 사례](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=69)
+- **최적화**　[MIPROv2](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=43), [GEPA](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=65), [훈련 데이터](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=12), [온폴리시 증류](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=96)
+- **평가**　[Terminal-Bench](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf), [평가 데이터 선별](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf), [종료 조건과 채점 기준](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf), [LLM 채점](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=20), [반복 실행](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=85), [개인정보 접근](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=24)
+- **초청 강연과 읽을거리**　[Andrew Ng 대담](https://youtu.be/aDHf1r6ZZRA), [SWE-bench 강연](https://youtu.be/heiGKFgvJvk), [SWE-agent의 인터페이스](https://arxiv.org/html/2405.15793v3#S3), [개인 에이전트의 사용자 모델](https://arxiv.org/abs/2505.10831)
+- **[HW1 이메일 에이전트](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)**　[Python 3.11 이상과 uv로 시작하기](https://github.com/cs329z/assignment1-harness/tree/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3), [BM25 구현](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=8), [호출 규약](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=13), [승인 거절](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=21), [실행 제한](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=20), [문맥 압축](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19), [두 이메일의 단서 연결](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=10), [세션 간 기억](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19). [과제 코드](https://github.com/cs329z/assignment1-harness)
+- **[HW2 평가 과제 설계](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf)**　[Harbor 예제와 코드](https://github.com/cs329z/assignment2-evals/tree/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db), [저장소 수정과 터미널 과업](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=8), [과업과 채점기 설계](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=12). 동료 평가는 수강생 대상입니다. [과제 코드](https://github.com/cs329z/assignment2-evals)
+- **[학기 프로젝트](https://cs329z.stanford.edu/project.html)**　두 과제와 병행합니다. 제안서에는 평가할 과업과 비교 기준을 적습니다. 중간 시연을 거쳐 최종 보고서에 비교 실험과 실패 사례를 담고, 평가를 재현할 수 있도록 코드와 실행 방법을 함께 제출합니다.
+
+</details>
+
+<details>
+<summary>소프트웨어 개발, 평가와 제품 프로젝트</summary>
+
+- **CS146S**
+  - [Claude Code의 작업 기록 분석](https://github.com/mihail911/modern-software-dev-assignments/blob/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week1/assignment.md) (Claude Code 이용 권한 필요)
+  - **에이전트 구성**　[실행 루프](https://docs.google.com/presentation/d/1uztIhjHAG6O_9QOD1N_3wdhwhABml1fANXEN2dGwdbg/edit?slide=id.g3fbab219d52_1_197), [명세와 구현 계획](https://docs.google.com/presentation/d/17brqoQQZHF3K82WgYaV6urAV3Q7iIwyGUBYRvSuY8QY/edit?slide=id.h8766fb37d0b6212_0_52), [MCP](https://docs.google.com/presentation/d/1q2cB1a7P4XsR0UJqE0RmtZFeggNOLdPaSnOpbBVewHA/edit?slide=id.g37c3ca004c0_0_59), [스킬](https://docs.google.com/presentation/d/15bPu5c-i8D8McTh6l7SpUPk2n9M_Y-CdDQLfyzL8RD8/edit?slide=id.h48aec0a86415878f_1_1), [SKILL.md 명세](https://agentskills.io/specification#skill-md-format)
+  - **개발 환경**　[저장소 지침](https://docs.google.com/presentation/d/152VaUifBKH4T6hxd6fCKKM9kJTSAuBmkF8zSYwuTYAo/edit?slide=id.h6715fc2d5e862835_0_82), [훅](https://docs.google.com/presentation/d/152VaUifBKH4T6hxd6fCKKM9kJTSAuBmkF8zSYwuTYAo/edit?slide=id.h6715fc2d5e862835_0_9), [준비 상태 점검표](https://docs.google.com/presentation/d/1yCxocmUrGIN7IrC42WB6NW08PtYYFLe1ombDj3Ay6_8/edit?slide=id.g3bacb5504e2_0_150), [코드 리뷰](https://docs.google.com/presentation/d/1u8WYtFj0O9yc4H4JX9D4URYKhDzvrAGKLzn38DXSrak/edit?slide=id.h2f81cb6bb4e53723_1_34)
+  - **자동화**　[백그라운드 실행](https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?slide=id.h5bfafc6bcb277c25_0_12), [Software Factory의 조건](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_rdy), [사람의 역할](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.h2688b3df2ca2847d_0_200), [개발 비용과 처리 시간](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_metr), [개발 비용 강의 PDF 내려받기](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/export/pdf#page=14)
+  - **공개 과제**　[MCP 서버](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week2/assignment.md), [스킬 작성](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week3/assignment.md), [저장소 지침 작성](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md), [세 저장소 비교](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md), [장애 해결 비용 최적화](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week6/assignment.md). 과제별 실행 조건은 [33. 도구와 스킬](#33-agent-skills--tooling), [34. 저장소 준비](#34-agent-ready-repositories), [36. 개발 자동화](#36-background-agents--software-factories)에서 확인할 수 있습니다.
+- **CS193V**　[인터뷰](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews), [문제 정의](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-five-define-a-concrete-problem), [화면 흐름](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-three-create-a-wireflow), [사용자 테스트](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-six-conduct-a-user-test), [앱 구현](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a6/#step-two-decide-what-you-want), [배포 확인](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/), [데이터베이스 연결](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/#step-four-sign-up-for-neon)
+- **CS224V**　[WikiChat](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf#page=31), [표와 그래프](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf#page=4), [지식 그래프](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf#page=13), [표와 텍스트 질의](https://web.stanford.edu/class/cs224v/lectures_2026/l-new-suql.pdf#page=16)
+- **CS329A와 STATS 357**　[계획 탐색과 피드백](https://cs329a.stanford.edu/#schedule), [교차 검증과 평가셋 오염](https://tijana-zrnic.github.io/stats357/spring2026/#syllabus)
+- **MS&E 203**　[사용자 관찰](https://www.msande203.com/syllabus/#week-6), [팀 운영과 결정권](https://www.msande203.com/project/#charter), [업무 비교표](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf#page=1), [프로젝트 평가](https://www.msande203.com/project/#gates)
+
+</details>
 
 ### 다른 공개 강의와 실습 과정
 
 - Harvard [CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/python/)　[첫 프로그램과 입출력](https://cs50.harvard.edu/python/notes/0/#creating-code-with-python)
-- [SQLBolt](https://sqlbolt.com/)　[SELECT](https://sqlbolt.com/lesson/select_queries_introduction), [표 연결](https://sqlbolt.com/lesson/select_queries_with_joins), [외부 조인](https://sqlbolt.com/lesson/select_queries_with_outer_joins), [그룹별 집계](https://sqlbolt.com/lesson/select_queries_with_aggregates)
+- [SQLBolt](https://sqlbolt.com/) [SELECT](https://sqlbolt.com/lesson/select_queries_introduction), [표 연결](https://sqlbolt.com/lesson/select_queries_with_joins), [외부 조인](https://sqlbolt.com/lesson/select_queries_with_outer_joins), [그룹별 집계](https://sqlbolt.com/lesson/select_queries_with_aggregates)
 - Google [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course?hl=ko)　[분류 임곗값 실험](https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=ko#effect_of_threshold_on_true_and_false_positives_and_negatives), [정밀도와 재현율](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ko)
 
 - MIT OpenCourseWare [6.006 Introduction to Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/), [18.03SC Differential Equations](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/)　그래프 탐색과 미분방정식
@@ -1412,25 +1678,27 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 **무료로 읽는 교재**
 
-- [An Introduction to Statistical Learning](https://www.statlearning.com/)　회귀, 트리와 교차 검증. [Python 자료](https://www.statlearning.com/resources-python)와 [재표집 노트북](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)
-- [Dive into Deep Learning](https://d2l.ai/)　[선형대수](https://d2l.ai/chapter_preliminaries/linear-algebra.html), [미분](https://d2l.ai/chapter_preliminaries/calculus.html), [softmax 회귀](https://d2l.ai/chapter_linear-classification/softmax-regression.html), [역전파](https://d2l.ai/chapter_multilayer-perceptrons/backprop.html)
-- [How to Scale Your Model](https://jax-ml.github.io/scaling-book/)　[GPU 병목 분석](https://jax-ml.github.io/scaling-book/roofline/)과 [추론 비용 계산](https://jax-ml.github.io/scaling-book/inference/)
-- [Pro Git](https://git-scm.com/book/ko/v2)　한국어판 전체와 영어판의 [변경 내역 확인하기](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
-- [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/)과 [The Site Reliability Workbook](https://sre.google/workbook/table-of-contents/)　[서비스 목표](https://sre.google/workbook/implementing-slos/), [경보](https://sre.google/workbook/alerting-on-slos/), [장애 대응](https://sre.google/sre-book/managing-incidents/), [SLO 문서 예시](https://sre.google/workbook/slo-document/)
-- [People + AI Guidebook](https://pair.withgoogle.com/guidebook/)　[AI를 적용할 문제](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20User%20Needs%20%2B%20Defining%20Success.pdf#page=4)와 [실패 후 복구 방법](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20Errors%20%2B%20Graceful%20Failure.pdf#page=15)
+- [Probability for Computer Scientists](https://chrispiech.github.io/probabilityForComputerScientists/en/index.html) Chris Piech의 CS109 교재. [조건부확률](https://chrispiech.github.io/probabilityForComputerScientists/en/part1/cond_prob/), [부트스트랩](https://chrispiech.github.io/probabilityForComputerScientists/en/part4/bootstrapping/)
+- [Speech and Language Processing 3판 초안](https://web.stanford.edu/~jurafsky/slp3/11.pdf) Jurafsky와 Martin의 검색과 RAG. [문서 점수](https://web.stanford.edu/~jurafsky/slp3/11.pdf#page=3), [검색 평가](https://web.stanford.edu/~jurafsky/slp3/11.pdf#page=10), [검색을 이용한 답변 생성](https://web.stanford.edu/~jurafsky/slp3/11.pdf#page=16)
+- [An Introduction to Statistical Learning](https://www.statlearning.com/) 회귀, 트리와 교차 검증. [Python 자료](https://www.statlearning.com/resources-python)와 [재표집 노트북](https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch05-resample-lab.ipynb)
+- [Dive into Deep Learning](https://d2l.ai/) [선형대수](https://d2l.ai/chapter_preliminaries/linear-algebra.html), [미분](https://d2l.ai/chapter_preliminaries/calculus.html), [softmax 회귀](https://d2l.ai/chapter_linear-classification/softmax-regression.html), [역전파](https://d2l.ai/chapter_multilayer-perceptrons/backprop.html)
+- [How to Scale Your Model](https://jax-ml.github.io/scaling-book/) [GPU 병목 분석](https://jax-ml.github.io/scaling-book/roofline/)과 [추론 비용 계산](https://jax-ml.github.io/scaling-book/inference/)
+- [Pro Git](https://git-scm.com/book/ko/v2) 한국어판 전체와 영어판의 [변경 내역 확인하기](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
+- [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/)과 [The Site Reliability Workbook](https://sre.google/workbook/table-of-contents/) [서비스 목표](https://sre.google/workbook/implementing-slos/), [경보](https://sre.google/workbook/alerting-on-slos/), [장애 대응](https://sre.google/sre-book/managing-incidents/), [SLO 문서 예시](https://sre.google/workbook/slo-document/)
+- [People + AI Guidebook](https://pair.withgoogle.com/guidebook/) [AI를 적용할 문제](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20User%20Needs%20%2B%20Defining%20Success.pdf#page=4)와 [실패 후 복구 방법](https://pair.withgoogle.com/chapter/People%20%2B%20AI%20Guidebook%20-%20Errors%20%2B%20Graceful%20Failure.pdf#page=15)
 
 **O’Reilly 도서**
 
 본문은 구독이나 구매가 필요할 수 있습니다. 저자가 공개한 노트북과 웹 자료는 별도로 연결했습니다.
 
-- [Hands-On Large Language Models](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/)　[모델 내부 구조](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/ch03.html)와 [의미 검색](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/ch08.html). [저자 홈페이지](https://www.llm-book.com/)와 [전체 실습 코드](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)
-- [Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/)　개정판 3장의 Transformer 구조
-- [Transformers: The Definitive Guide](https://www.oreilly.com/library/view/transformers-the-definitive/9781098167004/)　이미지와 음성 등 다양한 입력의 처리
-- [AI Systems Performance Engineering](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/)　[여러 서버에 걸친 추론과 라우팅](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/ch15.html)
-- [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)　[프롬프트 설계](https://www.oreilly.com/library/view/ai-engineering/9781098166298/ch05.html)
-- [Agentic Engineering](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/)　[개발 방식](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch01.html), [작업 문맥](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch04.html), [명세](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch05.html), [코드 리뷰](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch13.html). 출간 전 공개된 목차와 미리보기 기준입니다.
-- [Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/)　[도구 사용](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch04.html), [실행 조율](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch05.html), [지식과 메모리](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch06.html)
-- [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/)　[오류 분석](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch03.html), [자동 채점](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch05.html), [RAG 평가](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch07.html), [에이전트 평가](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch08.html). [저자 홈페이지](https://ai-evals.com/)
+- [Hands-On Large Language Models](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/) [모델 내부 구조](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/ch03.html)와 [의미 검색](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/ch08.html). [저자 홈페이지](https://www.llm-book.com/)와 [전체 실습 코드](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)
+- [Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/) 개정판 3장의 Transformer 구조
+- [Transformers: The Definitive Guide](https://www.oreilly.com/library/view/transformers-the-definitive/9781098167004/) 이미지와 음성 등 다양한 입력의 처리
+- [AI Systems Performance Engineering](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/) [여러 서버에 걸친 추론과 라우팅](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/ch15.html)
+- [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/) [프롬프트 설계](https://www.oreilly.com/library/view/ai-engineering/9781098166298/ch05.html)
+- [Agentic Engineering](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/) [개발 방식](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch01.html), [작업 문맥](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch04.html), [명세](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch05.html), [코드 리뷰](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/ch13.html). 출간 전 공개된 목차와 미리보기 기준입니다.
+- [Building Applications with AI Agents](https://www.oreilly.com/library/view/building-applications-with/9781098176495/) [도구 사용](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch04.html), [실행 조율](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch05.html), [지식과 메모리](https://www.oreilly.com/library/view/building-applications-with/9781098176495/ch06.html)
+- [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/) [오류 분석](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch03.html), [자동 채점](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch05.html), [RAG 평가](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch07.html), [에이전트 평가](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/ch08.html). [저자 홈페이지](https://ai-evals.com/)
 
 ### 논문과 실습 자료
 
@@ -1496,70 +1764,6 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 - **사용자 경험**　[GOV.UK 완료율 계산](https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate#calculate-completion-rate), [Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/), [HAX Workbook](https://www.microsoft.com/en-us/haxtoolkit/workbook/), [추천 순서와 사용자 행동](https://arxiv.org/pdf/1710.11214v2#page=1)
 - **시간과 비용**　[GitHub Copilot 생산성 실험](https://arxiv.org/abs/2302.06590), [Generative AI at Work](https://arxiv.org/abs/2304.11771), [FrugalGPT](https://arxiv.org/abs/2305.05176)
 - **응용 사례**　[전자의무기록](https://web.stanford.edu/class/archive/biods/biods220/biods220.1222/lectures/lecture6.pdf#page=46), [The AI Scientist](https://arxiv.org/pdf/2408.06292v1#page=3), [Stanford 수업 과제 설계](https://teachingcommons.stanford.edu/teaching-guides/artificial-intelligence-teaching-guide/integrating-ai-assignments), [Stanford Law School 법률 조사](https://ailearninghub.law.stanford.edu/harvey-ai-at-sls/legal-research/)
-
-</details>
-
-### Stanford 강의자료와 과제 원문
-
-<details>
-<summary>모델 훈련과 시스템 실습</summary>
-
-- **CS224N**　[역전파](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture03-neuralnets.pdf#page=56), [과제 2의 softmax 기울기](https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf#page=2), [검색 성능과 답변 정확도](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=24)
-  - [Self-Attention](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture05-transformers.pdf#page=42), [In-Context Learning](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture07-pretraining.pdf#page=46), [프롬프트와 미세조정](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture09-peft.pdf#page=23)
-  - [LoRA](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture09-peft.pdf#page=46), [RLHF](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture08-posttraining.pdf#page=35), [지식 증류](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture10-rag-agents.pdf#page=9)
-  - [추론 시 연산량과 답 선택](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/slides_w26/cs224n-2026-lecture13-reasoning-part2.pdf#page=57)
-- **CME295**　[다음 토큰 예측](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=12), [LoRA](https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf#page=53), [화면 조작](https://cme295.stanford.edu/slides/fall26-cme295-lecture6.pdf#page=146)
-- **CS336**　[선수지식](https://cs336.stanford.edu/#content)은 Python과 PyTorch, 신경망, 메모리 계층, 선형대수와 미적분, 기초 확률과 통계입니다. 작은 입력으로 코드를 점검할 때는 CPU로 시작할 수 있습니다.
-  - **모델 구현**　[토큰화](https://cs336.stanford.edu/lectures/?trace=lecture_01), [텐서와 연산량](https://cs336.stanford.edu/lectures/?trace=lecture_02), [Transformer](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_03.pdf), [MoE](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_04.pdf)<br>
-    [과제 1](https://github.com/stanford-cs336/assignment1-basics/blob/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf)　[문자와 바이트](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=4), [BPE 훈련](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=9), [인과적 멀티헤드 Attention](https://raw.githubusercontent.com/stanford-cs336/assignment1-basics/a158843b20107949f1a8d7df1b05cd33b9166712/cs336_assignment1_basics.pdf#page=26), [코드와 테스트](https://github.com/stanford-cs336/assignment1-basics/tree/a158843b20107949f1a8d7df1b05cd33b9166712)
-  - **훈련 속도와 메모리**　[GPU와 TPU](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_05.pdf), [Triton](https://cs336.stanford.edu/lectures/?trace=lecture_06), [병렬 훈련](https://cs336.stanford.edu/lectures/?trace=lecture_07), [데이터와 텐서 분할](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_08.pdf)<br>
-    [과제 2](https://github.com/stanford-cs336/assignment2-systems/blob/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf)　[FlashAttention 커널](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=26), [통신과 역전파](https://raw.githubusercontent.com/stanford-cs336/assignment2-systems/14e12255ce2f3ef010da1acd844be8aeceaf542d/cs336_assignment2_systems.pdf#page=35), [코드와 테스트](https://github.com/stanford-cs336/assignment2-systems/tree/14e12255ce2f3ef010da1acd844be8aeceaf542d)
-  - **연산 예산**　[Scaling Laws](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_09.pdf), [추론](https://cs336.stanford.edu/lectures/?trace=lecture_10), [훈련 규모 추정](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_11.pdf), [모델 평가](https://cs336.stanford.edu/lectures/?trace=lecture_12)<br>
-    [과제 3](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf)　[IsoFLOPs 곡선](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/cs336_assignment3_scaling.pdf#page=2), [합성 데이터](https://raw.githubusercontent.com/stanford-cs336/assignment3-scaling/236f42ede1beb586a22ef5574affb6dc7086ba37/data/isoflops_curves.json), [과제 저장소](https://github.com/stanford-cs336/assignment3-scaling/tree/236f42ede1beb586a22ef5574affb6dc7086ba37), [수강생용 API 없이 실습하기](https://github.com/stanford-cs336/assignment3-scaling/blob/236f42ede1beb586a22ef5574affb6dc7086ba37/README.md#for-non-students)
-  - **사전훈련 데이터**　[데이터 출처](https://cs336.stanford.edu/lectures/?trace=lecture_13), [정제와 혼합](https://cs336.stanford.edu/lectures/?trace=lecture_14)<br>
-    [과제 4](https://github.com/stanford-cs336/assignment4-data/blob/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf)　[중복 탐지](https://raw.githubusercontent.com/stanford-cs336/assignment4-data/0555bea66369872d912652debf10b115ca0688c8/cs336_assignment4_data.pdf#page=10), [코드와 테스트](https://github.com/stanford-cs336/assignment4-data/tree/0555bea66369872d912652debf10b115ca0688c8)
-  - **사후훈련**　[SFT와 RLHF](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_15.pdf), [검증 가능한 보상](https://github.com/stanford-cs336/lectures/blob/8b59b50730766695c2ffedd1a79c50cd09b9eb91/lecture_16.pdf), [멀티모달 정렬](https://cs336.stanford.edu/lectures/?trace=lecture_17)<br>
-    [과제 5](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf)　[GRPO 훈련](https://raw.githubusercontent.com/stanford-cs336/assignment5-alignment/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_alignment.pdf#page=22), [코드와 테스트](https://github.com/stanford-cs336/assignment5-alignment/tree/9aacb4882de65e4788fe0842709bc19386f89ada). [SFT와 DPO](https://github.com/stanford-cs336/assignment5-alignment/blob/9aacb4882de65e4788fe0842709bc19386f89ada/cs336_spring2026_assignment5_supplement_safety_rlhf.pdf)는 선택 과제입니다.
-- **CS236**　[VAE](https://deepgenerativemodels.github.io/notes/vae/), [GAN](https://deepgenerativemodels.github.io/notes/gan/), [Normalizing Flow](https://deepgenerativemodels.github.io/notes/flow/)
-- **CME296**　[확산 모델](https://cme296.stanford.edu/slides/spring26-cme296-lecture1.pdf#page=75), [확률 분포의 이동](https://cme296.stanford.edu/slides/spring26-cme296-lecture3.pdf#page=10), [Vision Transformer](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=82), [이미지와 텍스트](https://cme296.stanford.edu/slides/spring26-cme296-lecture4.pdf#page=104), [영상 생성](https://cme296.stanford.edu/slides/spring26-cme296-lecture8.pdf#page=53), [FID](https://cme296.stanford.edu/slides/spring26-cme296-lecture7.pdf#page=52)
-- **CS224S와 CS231A**　[단어 오류율](https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec7.pdf#page=19), [핀홀 카메라 모델](https://web.stanford.edu/class/cs231a/lectures_2025/lecture2_camera_models.pdf#page=11)
-
-</details>
-
-<details>
-<summary>CS224G 앱 설계와 CS329Z 에이전트 구현</summary>
-
-**CS224G**　[문맥에 넣을 정보](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%205%20-%20Context%20Engineering.pdf#page=12), [검색이 필요한 경우](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%205%20-%20Context%20Engineering.pdf#page=18), [워크플로 패턴](https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%207%20-%20Agent%20Orchestration%20&%20Workflow%20Design.pdf#page=20), [SQL 에이전트의 오류 복구 실습](https://github.com/LeonieFreisinger/pydanticai-base-agent#modelretry-in-action) (Python 3.12, 유료 API)
-
-**CS329Z**　[The LLM Stack](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=2), [실행 흐름과 제어권](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf#page=14), [코딩 에이전트](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=7), [완료 보고 검증](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=28), [선제적 에이전트](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=6)와 [개입 시점](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=27)
-
-[공식 수강 안내](https://cs329z.stanford.edu/logistics.html#logistics)에서는 CS224N 등 자연어 처리 강의 한 과목에 준하는 배경지식을 요구합니다.
-
-- **설계와 실행**　[에이전트와 워크플로](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf), [문맥과 지시문](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf#page=162), [함수 호출](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf#page=50), [작업 분해](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf#page=15), [DSPy와 LangGraph](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf)
-- **에이전트 실행 환경**　[도구와 문맥 관리](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf#page=81), [코딩 도구의 효과 비교](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf#page=62), [실행 궤적](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=14), [과적합과 전이](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=69)
-- **검색과 생성**　[문서 분할](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=24), [BM25](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=41), [검색 지표](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=45), [순위 결합](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=49), [재순위화](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=50), [RAG 실패](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf#page=63)
-- **기억과 협업**　[메모리 계층](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=42), [기억 갱신](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf#page=57), [제어권 전달](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=36), [작업 대장](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=53), [실패 사례](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=69)
-- **최적화**　[MIPROv2](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=43), [GEPA](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=65), [훈련 데이터](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf#page=12), [온폴리시 증류](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf#page=96)
-- **평가**　[Terminal-Bench](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf), [평가 데이터 선별](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf), [종료 조건과 채점 기준](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf), [LLM 채점](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=20), [반복 실행](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf#page=85), [개인정보 접근](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf#page=24)
-- **초청 강연과 읽을거리**　[Andrew Ng 대담](https://youtu.be/aDHf1r6ZZRA), [SWE-bench 강연](https://youtu.be/heiGKFgvJvk), [SWE-agent의 인터페이스](https://arxiv.org/html/2405.15793v3#S3), [개인 에이전트의 사용자 모델](https://arxiv.org/abs/2505.10831)
-- **[HW1 이메일 에이전트](https://github.com/cs329z/assignment1-harness/blob/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf)**　[Python 3.11 이상과 uv로 시작하기](https://github.com/cs329z/assignment1-harness/tree/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3), [BM25 구현](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=8), [호출 규약](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=13), [승인 거절](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=21), [실행 제한](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=20), [문맥 압축](https://raw.githubusercontent.com/cs329z/assignment1-harness/95f4cb7bfe28a27a7cf5bcb1eccb1aaaf1385eb3/cs329z_assignment1_harness.pdf#page=19)
-- **[HW2 평가 과제 설계](https://github.com/cs329z/assignment2-evals/blob/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf)**　[Harbor 예제와 코드](https://github.com/cs329z/assignment2-evals/tree/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db), [저장소 수정과 터미널 과업](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=8), [과업과 채점기 설계](https://raw.githubusercontent.com/cs329z/assignment2-evals/3a649d8da0dc6cb0422e6ce7ce7068c3b98be1db/cs329z_assignment2_evaluation.pdf#page=12). 동료 평가는 수강생 대상입니다.
-- **[학기 프로젝트](https://cs329z.stanford.edu/project.html)**　두 과제와 병행합니다. 제안서에는 평가할 과업과 비교 기준을 적습니다. 중간 시연을 거쳐 최종 보고서에 비교 실험과 실패 사례를 담고, 평가를 재현할 수 있도록 코드와 실행 방법을 함께 제출합니다.
-
-</details>
-
-<details>
-<summary>소프트웨어 개발, 평가와 제품 프로젝트</summary>
-
-- **CS146S**
-  - **에이전트 구성**　[실행 루프](https://docs.google.com/presentation/d/1uztIhjHAG6O_9QOD1N_3wdhwhABml1fANXEN2dGwdbg/edit?slide=id.g3fbab219d52_1_197), [명세와 구현 계획](https://docs.google.com/presentation/d/17brqoQQZHF3K82WgYaV6urAV3Q7iIwyGUBYRvSuY8QY/edit?slide=id.h8766fb37d0b6212_0_52), [MCP](https://docs.google.com/presentation/d/1q2cB1a7P4XsR0UJqE0RmtZFeggNOLdPaSnOpbBVewHA/edit?slide=id.g37c3ca004c0_0_59), [스킬](https://docs.google.com/presentation/d/15bPu5c-i8D8McTh6l7SpUPk2n9M_Y-CdDQLfyzL8RD8/edit?slide=id.h48aec0a86415878f_1_1), [SKILL.md 명세](https://agentskills.io/specification#skill-md-format)
-  - **개발 환경**　[저장소 지침](https://docs.google.com/presentation/d/152VaUifBKH4T6hxd6fCKKM9kJTSAuBmkF8zSYwuTYAo/edit?slide=id.h6715fc2d5e862835_0_82), [훅](https://docs.google.com/presentation/d/152VaUifBKH4T6hxd6fCKKM9kJTSAuBmkF8zSYwuTYAo/edit?slide=id.h6715fc2d5e862835_0_9), [준비 상태 점검표](https://docs.google.com/presentation/d/1yCxocmUrGIN7IrC42WB6NW08PtYYFLe1ombDj3Ay6_8/edit?slide=id.g3bacb5504e2_0_150), [코드 리뷰](https://docs.google.com/presentation/d/1u8WYtFj0O9yc4H4JX9D4URYKhDzvrAGKLzn38DXSrak/edit?slide=id.h2f81cb6bb4e53723_1_34)
-  - **자동화**　[백그라운드 실행](https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?slide=id.h5bfafc6bcb277c25_0_12), [Software Factory의 조건](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_rdy), [사람의 역할](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.h2688b3df2ca2847d_0_200), [개발 비용과 처리 시간](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_metr), [개발 비용 강의 PDF 내려받기](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/export/pdf#page=14)
-  - **공개 과제**　[MCP 서버](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week2/assignment.md), [스킬 작성](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week3/assignment.md), [저장소 지침 작성](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week4/assignment.md), [세 저장소 비교](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/df18839a8174ca57edad89c03948bd295459c9c0/week5/assignment.md), [장애 해결 비용 최적화](https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/f4f9d18834e1cd2f6d011c8931cf2ad50bcb0079/week6/assignment.md). 과제별 실행 조건은 [33. 도구와 스킬](#33-agent-skills--tooling), [34. 저장소 준비](#34-agent-ready-repositories), [36. 개발 자동화](#36-background-agents--software-factories)에서 확인할 수 있습니다.
-- **CS193V**　[인터뷰](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-four-conduct-interviews), [문제 정의](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a4/#step-five-define-a-concrete-problem), [화면 흐름](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-three-create-a-wireflow), [사용자 테스트](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a5/#step-six-conduct-a-user-test), [앱 구현](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a6/#step-two-decide-what-you-want), [배포 확인](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a8/), [데이터베이스 연결](https://web.stanford.edu/class/archive/cs/cs193v/cs193v.1272/assignments/a9/#step-four-sign-up-for-neon)
-- **CS224V**　[WikiChat](https://web.stanford.edu/class/cs224v/lectures_2026/l-freetext.pdf#page=31), [표와 그래프](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf#page=4), [지식 그래프](https://web.stanford.edu/class/cs224v/lectures_2026/l-agentic.pdf#page=13), [표와 텍스트 질의](https://web.stanford.edu/class/cs224v/lectures_2026/l-new-suql.pdf#page=16)
-- **CS329A와 STATS 357**　[계획 탐색과 피드백](https://cs329a.stanford.edu/#schedule), [교차 검증과 평가셋 오염](https://tijana-zrnic.github.io/stats357/spring2026/#syllabus)
-- **MS&E 203**　[사용자 관찰](https://www.msande203.com/syllabus/#week-6), [팀 운영과 결정권](https://www.msande203.com/project/#charter), [업무 비교표](https://www.msande203.com/assets/lecture-03/eval-workflow-card.pdf#page=1), [프로젝트 평가](https://www.msande203.com/project/#gates)
 
 </details>
 
