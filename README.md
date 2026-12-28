@@ -31,9 +31,6 @@
 
 워크숍을 준비하는 팀이 AI에 초대장 작성과 견적 비교를 맡깁니다. 초안에서 근거가 필요한 문장을 찾아내고, 가격이나 예약 조건은 누가 확정할지 정합니다.
 
-**판단** [예측과 생성](#prediction--generation)　[문제 정의](#problem-definition)<br>
-**검증** [주장과 근거](#evidence--verification)　[권한과 승인](#human-oversight)
-
 <a id="1-prediction--generation"></a><a id="parts"></a><a id="분야별-학습"></a><a id="foundations"></a><a id="f-공통-역량과-기반"></a><a id="1부-ai로-풀-문제와-판단"></a><a id="문제-정의와-판단"></a><a id="1부-문제-정의와-판단"></a><a id="f0-ai-문제-해결과-판단"></a><a id="f01-ai-이해"></a><a id="f03-ai와의-협업"></a><a id="1장prediction--generation"></a><a id="54-prediction--generation"></a>
 
 #### Prediction & Generation
@@ -97,9 +94,6 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 대여 기록에 같은 요청이 두 번 남았습니다. Python으로 중복을 찾고 SQL로 다른 표와 대조합니다. 동료가 같은 결과를 얻을 수 있도록 코드와 데이터의 버전도 기록합니다.
 
-**코드** [Python 자료구조](#python--data-structures)　[실행 환경과 Git](#reproducible-programs)<br>
-**데이터** [SQL과 데이터 품질](#tabular-data--data-quality)
-
 <a id="5-python--data-structures"></a><a id="58-python--data-structures"></a>
 
 #### Python & Data Structures
@@ -147,11 +141,6 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 ### Mathematics & Machine Learning
 
 반납이 늦을 확률을 예측하는 모델은 처음 보는 대여 기록에도 잘 맞을까요? 행렬로 입력을 표현하고 손실을 줄인 뒤, 훈련에 쓰지 않은 데이터로 검증합니다. 경로 탐색과 강화학습은 행동을 선택하는 문제로 이어집니다.
-
-**수학** [행렬과 NumPy](#linear-algebra--numpy)　[확률과 불확실성](#probability--uncertainty)<br>
-**예측** [회귀와 분류](#statistical-learning)　[모델 검증](#model-validation)<br>
-**신경망** [최적화](#derivatives--optimization)　[역전파](#neural-networks--backpropagation)　[PyTorch 훈련](#pytorch-training-loops)<br>
-**의사결정** [상태 공간 탐색](#state-space-search)　[강화학습](#reinforcement-learning)
 
 <a id="6164예측과-검증"></a><a id="8-linear-algebra--numpy"></a><a id="tracks"></a><a id="t-전문-트랙"></a><a id="t1t6-분야별-자료"></a><a id="모델-개발"></a><a id="모델이-배우는-원리"></a><a id="2부-모델이-배우는-원리"></a><a id="f1-ai와-계산의-기반"></a><a id="f11-수학과-통계"></a><a id="61-linear-algebra--numpy"></a>
 
@@ -291,9 +280,6 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 “장비 반납은” 다음에 한 모델은 “금요일”, 다른 모델은 “월요일”을 붙입니다. 다음 단어의 확률은 어떻게 정해질까요? Attention을 계산하려면 행렬 곱을, 훈련 중 가중치를 조정하려면 역전파를 이해해야 합니다.
 
-**구조** [토큰화와 임베딩](#tokenization--embeddings)　[Transformer](#transformers--decoding)<br>
-**훈련** [데이터 준비](#training-data)　[사전훈련과 연산 예산](#pretraining--scaling-laws)
-
 <a id="18-tokenization--embeddings"></a><a id="t2-models--training"></a><a id="t21-model-architectures"></a><a id="10장language-models--transformers"></a><a id="10-language-models--transformers"></a><a id="1-tokenization--embeddings"></a>
 
 #### Tokenization & Embeddings
@@ -359,9 +345,6 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 반납 기한이 월요일로 바뀌었는데 모델은 여전히 금요일이라고 답합니다. 새 규정을 입력으로 주면 해결될까요? 규정을 읽고도 예외를 놓친다면 미세조정을 검토합니다. 가중치를 바꾸려면 손실과 훈련 루프를 먼저 이해해야 합니다.
 
-**조정** [프롬프트와 문맥](#prompt--context-engineering)　[미세조정과 LoRA](#fine-tuning--lora)<br>
-**정렬** [RLHF와 DPO](#preference-alignment)　[검증 가능한 보상](#reinforcement-learning-with-verifiable-rewards)
-
 <a id="40-prompt--context-engineering"></a><a id="5-prompt--context-engineering"></a>
 
 #### Prompt & Context Engineering
@@ -423,10 +406,6 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 ### AI Systems & Inference
 
 GPU를 늘리면 훈련도 빨라지고 사용자가 첫 답을 받는 시간도 짧아질까요? 훈련에서는 초당 처리하는 토큰 수를, 서비스에서는 대기 시간과 요청당 비용을 함께 봅니다.
-
-**훈련** [GPU 성능](#gpu-performance)　[분산 훈련](#distributed-training)<br>
-**추론** [양자화](#quantization--compression)　[서빙과 KV 캐시](#inference--serving)　[추론 최적화](#inference-optimization)<br>
-**운영** [신뢰성과 비용](#reliability--cost)
 
 <a id="910훈련-가속"></a><a id="2930훈련-가속"></a><a id="2930훈련-가속-선택"></a><a id="29-gpu-performance"></a><a id="ai-시스템과-추론"></a><a id="4부-ai-시스템과-추론"></a><a id="t3-ai-systems--inference"></a><a id="t31-compute--training-systems"></a><a id="t33-kernels--compression"></a><a id="t33-gpu-kernels--compilers"></a><a id="14장gpu-systems--distributed-training"></a><a id="14-gpu-systems--distributed-training"></a><a id="9-gpu-performance"></a>
 
@@ -526,11 +505,6 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 ### LLM Applications
 
 “지난달 심야 택시비는 얼마까지 돌려받나요?” Python으로 모델 API를 호출하는 데서 시작해, 지출일에 맞는 규정을 검색하고 답변에 출처를 붙이는 앱으로 확장합니다.
-
-**입출력** [모델 API](#model-apis)　[구조화된 출력](#structured-outputs)<br>
-**검색** [임베딩과 색인](#embeddings--vector-indexes)　[문서 검색과 BM25](#information-retrieval)<br>
-**답변** [RAG와 인용](#retrieval-augmented-generation)　[재순위화와 재검색](#advanced-rag)<br>
-**데이터** [수집과 계보](#data-pipelines--lineage)　[SQL과 지식 그래프](#structured-data--knowledge-graphs)
 
 <a id="1516모델-호출과-응답-검증"></a><a id="39-model-apis"></a><a id="검색과-근거-기반-응답"></a><a id="6부-검색과-근거-기반-응답"></a><a id="t4-applications--agents"></a><a id="t41-ai-application-engineering"></a><a id="23장model-apis"></a><a id="23-model-apis"></a><a id="15-model-apis"></a>
 
@@ -659,10 +633,6 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 에이전트가 회의실 예약 도구를 호출했습니다. 실제로 방이 잡혔을까요? API가 요구하는 입력 형식과 권한을 먼저 확인하고, 예약 서비스의 응답에 따라 다음 행동을 결정합니다.
 
-**실행** [도구 호출과 권한](#tool-use--execution)　[실행 루프](#agent-architecture)<br>
-**상태** [계획과 복구](#planning--recovery)　[에이전트의 기억](#agent-memory)<br>
-**응용** [협업](#multi-agent-systems)　[코딩과 화면 조작](#coding--computer-use)　[선제적 제안](#proactive-agents)
-
 <a id="2325도구-호출과-실행-제어"></a><a id="48-tool-use--execution"></a><a id="에이전트-설계와-실행"></a><a id="7부-에이전트-설계와-실행"></a><a id="t43-agent-systems"></a><a id="27장tool-use--execution"></a><a id="27-tool-use--execution"></a><a id="23-tool-use--execution"></a>
 
 #### Tool Use & Execution
@@ -777,10 +747,6 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 “5만 원 이하 자동 승인” 규정이 있는데 5만 원짜리 신청이 거절됐습니다. 같은 환경에서 오류를 재현하는 테스트를 만들고, 코딩 에이전트가 수정한 부분을 Git에서 확인합니다.
 
-**개발** [설계와 권한](#software-design--access-control)　[테스트와 배포](#testing--delivery)<br>
-**위임** [작업 명세](#agent-context--specifications)　[스킬과 도구](#agent-skills--tooling)　[저장소 지침](#agent-ready-repositories)<br>
-**자동화** [에이전트 하네스](#coding-agent-harnesses)　[백그라운드 실행](#background-agents--software-factories)
-
 <a id="3032요구사항에서-실행-가능한-명세까지"></a><a id="35-software-design--access-control"></a><a id="f22-소프트웨어-아키텍처와-설계"></a><a id="f23-요구사항과-명세"></a><a id="19장software-design--access-control"></a><a id="19-software-design--access-control"></a><a id="30-software-design--access-control"></a>
 
 #### Software Design & Access Control
@@ -887,10 +853,6 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 ### AI Evaluation & Improvement
 
 예약 도우미가 열 번 모두 “예약했습니다”라고 답했지만 실제 예약은 아홉 건입니다. 답변은 원문과, 작업 결과는 서비스 기록과 대조합니다. 코드 변경은 테스트와 리뷰로 검증합니다.
-
-**측정** [벤치마크](#benchmark-design)　[채점기 검증](#model--agent-evaluation)　[통계적 비교](#statistical-comparison)<br>
-**개선** [오류 분석과 관측](#error-analysis--monitoring)　[에이전트 최적화](#agent-optimization)<br>
-**신뢰** [안전과 개인정보](#safety--privacy)　[공정성과 강건성](#fairness--robustness)
 
 <a id="3739평가-설계와-결과-해석"></a><a id="54-benchmark-design"></a><a id="8부-평가와-제품-검증"></a><a id="평가와-개선"></a><a id="8부-평가와-개선"></a><a id="t5-evaluation--trust"></a><a id="t51-measurement-science"></a><a id="31장benchmark-design"></a><a id="31-benchmark-design"></a><a id="37-benchmark-design"></a>
 
@@ -1004,9 +966,6 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 에이전트가 수정안을 빨리 내도 코드 리뷰가 밀리면 배포는 늦어집니다. 사용자가 작업을 요청한 순간부터 검토와 재작업이 끝날 때까지 살펴봐야 도입 효과를 알 수 있습니다.
 
-**제품** [사용자 조사](#product-discovery)　[화면 설계](#interaction-design)　[제품 검증](#product-validation)<br>
-**업무** [업무 재설계](#workflow-redesign)　[비용과 도입 범위](#economics--rollout)
-
 <a id="4446제품-검증"></a><a id="61-product-discovery"></a><a id="t6-ai-product--transformation"></a><a id="44-product-discovery"></a>
 
 #### Product Discovery
@@ -1080,9 +1039,6 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 ### Generative & Multimodal Models
 
 사진에 어울리는 설명을 고르는 모델과 설명에 어울리는 사진을 만드는 모델은 무엇이 다를까요? 두 입력이 얼마나 잘 맞는지 평가하는 과정과 조건에 맞춰 이미지를 생성하는 과정을 비교합니다.
-
-**생성** [생성 모델](#generative-models)　[확산과 Flow Matching](#diffusion--flow-matching)<br>
-**표현** [멀티모달](#vision--multimodal-learning)　[음성 인식](#speech-recognition)　[그래프 신경망](#graph-neural-networks)
 
 <a id="4950이미지-생성"></a><a id="24-generative-models"></a><a id="f14-수치해석"></a><a id="t26-generative-modeling"></a><a id="12장generative-models"></a><a id="12-generative-models"></a><a id="49-generative-models"></a>
 
