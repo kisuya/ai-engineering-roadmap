@@ -2,48 +2,32 @@
 
 <a id="ai-engineering"></a><a id="ai-education-roadmap"></a><a id="fields"></a><a id="전체-지도"></a><a id="pathways"></a><a id="역할별-과정"></a><a id="connections"></a><a id="트랙-사이의-연결"></a><a id="직무별-학습-경로와-첫-실습"></a><a id="분야별-학습-지도"></a>
 
-Stanford 강의와 공개 교재로 언어 모델의 원리부터 AI 제품의 설계와 평가까지 공부합니다.
+1. **공통 기초**<br>
+   [AI Literacy & Judgment](#ai-literacy--judgment)　[Programming Foundations](#programming-foundations)　[Mathematics & Machine Learning](#mathematics--machine-learning)
 
-## 공통 기초
+2. **전문 분야**<br>
+   [LLM Engineering](#llm-engineering)　[LLM Adaptation](#llm-adaptation)　[AI Systems & Inference](#ai-systems--inference)<br>
+   [LLM Applications](#llm-applications)　[Agent Engineering](#agent-engineering)<br>
+   [Modern Software Development](#modern-software-development)
 
-AI의 답변에서 사실과 예측을 구분합니다. Python과 SQL로 데이터를 다루고 행렬과 확률로 신경망의 원리를 익힙니다.<br>
-[AI Literacy & Judgment](#ai-literacy--judgment)　[Programming Foundations](#programming-foundations)　[Mathematics & Machine Learning](#mathematics--machine-learning)
+3. **평가와 제품 적용**<br>
+   [AI Evaluation & Improvement](#ai-evaluation--improvement)　[AI Product & Transformation](#ai-product--transformation)
 
-## 전문 분야
+4. **응용 분야**<br>
+   [Generative & Multimodal Models](#generative--multimodal-models)<br>
+   [도메인](#도메인)　[모달리티](#모달리티)
 
-<a id="모델-훈련과-추론-시스템"></a>**모델 훈련과 추론**<br>
-Transformer를 사전훈련하고 특정 작업에 맞게 미세조정합니다. GPU에서 추론 속도와 비용을 비교합니다.<br>
-[LLM Engineering](#llm-engineering)　[LLM Adaptation](#llm-adaptation)　[AI Systems & Inference](#ai-systems--inference)
+5. **강의와 도서**<br>
+   [강좌 비교](#stanford-강좌-비교)　[Stanford 강좌](#stanford-강좌)　[공개 강의](#공개-강의)<br>
+   [도서와 교재](#도서와-공개-교재)　[논문과 기술 문서](#논문과-기술-문서)　[로드맵](#다른-로드맵과-읽을거리)
 
-<a id="앱과-에이전트-구현"></a>**앱과 에이전트**<br>
-문서에서 근거를 찾아 답하는 검색 증강 생성(RAG) 앱과 도구를 호출해 작업을 처리하는 에이전트를 만듭니다.<br>
-[LLM Applications](#llm-applications)　[Agent Engineering](#agent-engineering)
+<a id="공통-기초"></a>
 
-<a id="ai-도구를-활용한-소프트웨어-개발"></a>**AI를 활용한 소프트웨어 개발**<br>
-버그를 재현하는 테스트와 수정 범위를 코딩 에이전트에 전달하고, Git에서 코드 변경을 검토합니다.<br>
-[Modern Software Development](#modern-software-development)
-
-## 평가와 제품 적용
-
-모델의 답변과 에이전트의 실행 결과, 코드 변경을 검증합니다. 검토와 재작업을 포함해 도입 전후의 시간과 비용을 비교합니다.<br>
-[AI Evaluation & Improvement](#ai-evaluation--improvement)　[AI Product & Transformation](#ai-product--transformation)
-
-## 응용 분야
-
-모델이 문장에 맞는 이미지를 생성하고, 음성을 글로 옮기고, 그래프에서 관계를 찾는 원리를 배웁니다.<br>
-[Generative & Multimodal Models](#generative--multimodal-models)
-
-제조 현장에서 어떤 균열을 불량으로 볼지 정하고, 사진 한 장으로 판별할지 영상으로 변화를 추적할지 비교합니다.<br>
-[도메인](#도메인)　[모달리티](#모달리티)
-
-## 강의와 도서
-
-**강의** [강좌 비교](#stanford-강좌-비교)　[Stanford 강좌](#stanford-강좌)　[공개 강의](#공개-강의)<br>
-**읽을거리** [교재와 도서](#도서와-공개-교재)　[논문과 문서](#논문과-기술-문서)　[로드맵](#다른-로드맵과-읽을거리)
+## 1. 공통 기초
 
 <a id="ai-foundations"></a>
 
-## AI Literacy & Judgment
+### AI Literacy & Judgment
 
 워크숍을 준비하는 팀이 AI에 초대장 작성과 견적 비교를 맡깁니다. 초안에서 근거가 필요한 문장을 찾아내고, 가격이나 예약 조건은 누가 확정할지 정합니다.
 
@@ -52,7 +36,7 @@ Transformer를 사전훈련하고 특정 작업에 맞게 미세조정합니다.
 
 <a id="1-prediction--generation"></a><a id="parts"></a><a id="분야별-학습"></a><a id="foundations"></a><a id="f-공통-역량과-기반"></a><a id="1부-ai로-풀-문제와-판단"></a><a id="문제-정의와-판단"></a><a id="1부-문제-정의와-판단"></a><a id="f0-ai-문제-해결과-판단"></a><a id="f01-ai-이해"></a><a id="f03-ai와의-협업"></a><a id="1장prediction--generation"></a><a id="54-prediction--generation"></a>
 
-### Prediction & Generation
+#### Prediction & Generation
 
 지난해 참석률은 75%였습니다. 올해 100명이 신청하자 AI가 초대장에 ‘선착순 75명’이라고 썼습니다. **이 숫자는 무엇을 뜻할까요?**
 
@@ -66,7 +50,7 @@ Transformer를 사전훈련하고 특정 작업에 맞게 미세조정합니다.
 
 <a id="2-problem-definition"></a><a id="f02-문제-정의"></a><a id="t61-opportunity--discovery"></a><a id="2장problem-definition"></a><a id="55-problem-definition"></a>
 
-### Problem Definition
+#### Problem Definition
 
 워크숍 담당자는 “예약 챗봇이 필요하다”고 합니다. 기록에는 **회의실을 고르기까지 네 번 검색했다는 사실**만 남았습니다.
 
@@ -82,7 +66,7 @@ Transformer를 사전훈련하고 특정 작업에 맞게 미세조정합니다.
 
 <a id="3-evidence--verification"></a><a id="f04-근거-검증과-판단"></a><a id="3장evidence--verification"></a><a id="56-evidence--verification"></a>
 
-### Evidence & Verification
+#### Evidence & Verification
 
 AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다. 견적서에는 ‘**최대 20명, 대관료 20만 원**’이라고만 적혀 있습니다.
 
@@ -96,7 +80,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="4-human-oversight"></a><a id="f05-시스템-사고"></a><a id="f06-책임-있는-ai-활용"></a><a id="4장human-oversight"></a><a id="57-human-oversight"></a>
 
-### Human Oversight
+#### Human Oversight
 
 팀장이 대여료 35만 원을 승인한 뒤 수수료 2만 원이 붙었습니다. **37만 원을 결제하려면 누구의 승인이 필요할까요?**
 
@@ -109,7 +93,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > **원칙** W3C [데이터 최소화](https://www.w3.org/TR/privacy-principles/#data-minimization)<br>
 > **연구 사례** [추천 결과가 다음 훈련 데이터에 미치는 영향](https://arxiv.org/pdf/1710.11214v2#page=1)
 
-## Programming Foundations
+### Programming Foundations
 
 대여 기록에 같은 요청이 두 번 남았습니다. Python으로 중복을 찾고 SQL로 다른 표와 대조합니다. 동료가 같은 결과를 얻을 수 있도록 코드와 데이터의 버전도 기록합니다.
 
@@ -118,7 +102,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="5-python--data-structures"></a><a id="58-python--data-structures"></a>
 
-### Python & Data Structures
+#### Python & Data Structures
 
 대여 기록은 101행인데 요청 번호는 100개입니다. 중복된 요청을 찾으려면 번호별로 기록을 셀 수 있어야 합니다.
 
@@ -131,7 +115,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="6-reproducible-programs"></a><a id="서비스-개발"></a><a id="소프트웨어와-데이터"></a><a id="5부-소프트웨어와-데이터"></a><a id="f2-소프트웨어-엔지니어링"></a><a id="f21-프로그래밍-기초"></a><a id="18장reproducible-programs"></a><a id="18-reproducible-programs"></a><a id="59-reproducible-programs"></a>
 
-### Reproducible Programs
+#### Reproducible Programs
 
 같은 파일을 읽었다는데 두 사람의 집계 결과가 다릅니다. 코드를 고치기 전에 서로의 실행 조건을 비교합니다.
 
@@ -145,7 +129,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="data-engineer"></a><a id="7-tabular-data--data-quality"></a><a id="60-tabular-data--data-quality"></a>
 
-### Tabular Data & Data Quality
+#### Tabular Data & Data Quality
 
 같은 요청 번호로 ‘신청’과 ‘반납’이 한 행씩 있습니다. 두 행 중 하나를 지우면 대여 기간을 계산할 수 없습니다.
 
@@ -160,7 +144,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="ml-engineer"></a><a id="811예측과-검증"></a>
 
-## Mathematics & Machine Learning
+### Mathematics & Machine Learning
 
 반납이 늦을 확률을 예측하는 모델은 처음 보는 대여 기록에도 잘 맞을까요? 행렬로 입력을 표현하고 손실을 줄인 뒤, 훈련에 쓰지 않은 데이터로 검증합니다. 경로 탐색과 강화학습은 행동을 선택하는 문제로 이어집니다.
 
@@ -171,7 +155,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="6164예측과-검증"></a><a id="8-linear-algebra--numpy"></a><a id="tracks"></a><a id="t-전문-트랙"></a><a id="t1t6-분야별-자료"></a><a id="모델-개발"></a><a id="모델이-배우는-원리"></a><a id="2부-모델이-배우는-원리"></a><a id="f1-ai와-계산의-기반"></a><a id="f11-수학과-통계"></a><a id="61-linear-algebra--numpy"></a>
 
-### Linear Algebra & NumPy
+#### Linear Algebra & NumPy
 
 주문 32건에 거리와 물량이 하나씩 있습니다. 두 특성에 서로 다른 가중치를 주고 한 번의 연산으로 주문별 점수를 계산합니다.
 
@@ -184,7 +168,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="9-probability--uncertainty"></a><a id="5장probability--uncertainty"></a><a id="5-probability--uncertainty"></a><a id="62-probability--uncertainty"></a>
 
-### Probability & Uncertainty
+#### Probability & Uncertainty
 
 배송 지연의 90%를 찾아내는 경보가 있습니다. **경보를 받은 주문 중 90%가 늦는다는 뜻일까요?**
 
@@ -200,7 +184,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="10-statistical-learning"></a><a id="f15-통계적-학습과-모델-선택"></a><a id="6장statistical-learning"></a><a id="6-statistical-learning"></a><a id="63-statistical-learning"></a>
 
-### Statistical Learning
+#### Statistical Learning
 
 배송팀은 **지연 시간**을, 고객센터는 **30분 초과 여부**를 예측하려고 합니다. 같은 배송 기록으로도 정답과 평가 기준이 달라집니다.
 
@@ -214,7 +198,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="11-model-validation"></a><a id="64-model-validation"></a>
 
-### Model Validation
+#### Model Validation
 
 전체 주문의 1%만 늦는다면 항상 ‘정시 도착’이라고 해도 정확도는 99%입니다. 이 모델은 늦는 주문을 한 건도 찾아내지 못합니다.
 
@@ -230,7 +214,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="6567신경망-훈련"></a><a id="1214신경망-훈련"></a><a id="12-derivatives--optimization"></a><a id="65-derivatives--optimization"></a>
 
-### Derivatives & Optimization
+#### Derivatives & Optimization
 
 배송 지연을 20분으로 예측했지만 실제로는 35분 늦었습니다. **15분의 오차를 줄이려면 어느 가중치를 얼마나 바꿔야 할까요?**
 
@@ -245,7 +229,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="13-neural-networks--backpropagation"></a><a id="f13-머신러닝과-신경망-기초"></a><a id="f13-신경망과-언어-모델"></a><a id="7장neural-networks--optimization"></a><a id="7-neural-networks--optimization"></a><a id="66-neural-networks--backpropagation"></a>
 
-### Neural Networks & Backpropagation
+#### Neural Networks & Backpropagation
 
 거리가 똑같아도 물량이 일정 수준을 넘으면 배송이 급격히 늦어집니다. 신경망은 이런 비선형 관계를 여러 층에 걸쳐 표현합니다.
 
@@ -258,7 +242,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="14-pytorch-training-loops"></a><a id="67-pytorch-training-loops"></a>
 
-### PyTorch Training Loops
+#### PyTorch Training Loops
 
 첫 배치의 손실은 줄었는데 두 번째 배치부터 값이 크게 흔들립니다. 한 번의 갱신에서 어떤 값이 남고 사라지는지 추적합니다.
 
@@ -271,7 +255,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="6869경로-탐색과-의사결정"></a><a id="1516경로-탐색과-의사결정-선택"></a><a id="15-state-space-search"></a><a id="f12-알고리즘과-인공지능"></a><a id="8장search--decision-making"></a><a id="8-search--decision-making"></a><a id="68-state-space-search"></a>
 
-### State-Space Search
+#### State-Space Search
 
 경로 A는 두 구간에 12분, B는 세 구간에 9분이 걸립니다. 구간이 가장 적은 길과 가장 빨리 도착하는 길이 다릅니다.
 
@@ -284,7 +268,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="16-reinforcement-learning"></a><a id="69-reinforcement-learning"></a>
 
-### Reinforcement Learning
+#### Reinforcement Learning
 
 같은 길도 교통 상황에 따라 소요 시간이 달라집니다. 지금 우회하면 다음 배송에 어떤 영향이 있을까요?
 
@@ -297,9 +281,13 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 > **교재** UC Berkeley CS188 [마르코프 결정 과정](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html), [보상으로 정책을 학습하는 원리](https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html)<br>
 > **과제** CS221 [MountainCar의 Q-learning](https://stanford-cs221.github.io/autumn2026/assignments/hw4_mountaincar/index.html#4a)
 
-<a id="ai-models--training"></a><a id="research-engineer"></a><a id="1720언어-모델-구현"></a>
+<a id="전문-분야"></a>
 
-## LLM Engineering
+## 2. 전문 분야
+
+<a id="모델-훈련과-추론-시스템"></a><a id="ai-models--training"></a><a id="research-engineer"></a><a id="1720언어-모델-구현"></a>
+
+### LLM Engineering
 
 “장비 반납은” 다음에 한 모델은 “금요일”, 다른 모델은 “월요일”을 붙입니다. 다음 단어의 확률은 어떻게 정해질까요? Attention을 계산하려면 행렬 곱을, 훈련 중 가중치를 조정하려면 역전파를 이해해야 합니다.
 
@@ -308,7 +296,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="18-tokenization--embeddings"></a><a id="t2-models--training"></a><a id="t21-model-architectures"></a><a id="10장language-models--transformers"></a><a id="10-language-models--transformers"></a><a id="1-tokenization--embeddings"></a>
 
-### Tokenization & Embeddings
+#### Tokenization & Embeddings
 
 ‘금요일’은 한 단어입니다. 모델이 문장을 읽고 쓰는 단위인 **토큰**으로는 몇 개일까요?
 
@@ -322,7 +310,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="19-transformers--decoding"></a><a id="2-transformers--decoding"></a>
 
-### Transformers & Decoding
+#### Transformers & Decoding
 
 모델은 “장비 반납은”에 이어질 토큰의 확률을 어떻게 계산할까요?
 
@@ -338,7 +326,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="17-training-data"></a><a id="모델-설계와-훈련"></a><a id="3부-모델-설계와-훈련"></a><a id="t11-data-lifecycle--quality"></a><a id="9장training-data"></a><a id="9-training-data"></a><a id="3-training-data"></a>
 
-### Training Data
+#### Training Data
 
 ‘장비 반납은 금요일’과 ‘장비 반납은 월요일’은 한 단어만 다릅니다. **중복을 제거하다 개정판까지 지울 수 있습니다.**
 
@@ -353,7 +341,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="20-pretraining--scaling-laws"></a><a id="t22-pretraining--optimization"></a><a id="11장pretraining--alignment"></a><a id="11-pretraining--alignment"></a><a id="4-pretraining--scaling-laws"></a>
 
-### Pretraining & Scaling Laws
+#### Pretraining & Scaling Laws
 
 연산 예산이 정해져 있다면 모델을 더 크게 할까요, 작은 모델에 더 많은 문장을 보여 줄까요?
 
@@ -367,7 +355,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="2123기존-모델-개선"></a>
 
-## LLM Adaptation
+### LLM Adaptation
 
 반납 기한이 월요일로 바뀌었는데 모델은 여전히 금요일이라고 답합니다. 새 규정을 입력으로 주면 해결될까요? 규정을 읽고도 예외를 놓친다면 미세조정을 검토합니다. 가중치를 바꾸려면 손실과 훈련 루프를 먼저 이해해야 합니다.
 
@@ -376,7 +364,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="40-prompt--context-engineering"></a><a id="5-prompt--context-engineering"></a>
 
-### Prompt & Context Engineering
+#### Prompt & Context Engineering
 
 규정의 개정 전후로 교통비 한도가 달라졌습니다. 질문에 청구일만 적었다면 모델은 어느 한도를 적용해야 할지 알 수 없습니다.
 
@@ -390,7 +378,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="21-fine-tuning--lora"></a><a id="t23-adaptation--alignment"></a><a id="t23-fine-tuning--distillation"></a><a id="6-fine-tuning--lora"></a>
 
-### Fine-Tuning & LoRA
+#### Fine-Tuning & LoRA
 
 “반납 기한이 언제인가요?” 다음에 모델이 비슷한 질문을 하나 더 썼습니다. 질문에 답하는 법은 어떻게 배울까요?
 
@@ -404,7 +392,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="22-preference-alignment"></a><a id="t25-alignment--reasoning"></a><a id="7-preference-alignment"></a>
 
-### Preference Alignment
+#### Preference Alignment
 
 반납 기한을 맞힌 두 답 중 하나만 예외 규정을 설명했습니다. 검토자가 이 답을 선호한다면 두 답의 차이를 훈련에 어떻게 반영할까요?
 
@@ -417,7 +405,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="23-reinforcement-learning-with-verifiable-rewards"></a><a id="8-reinforcement-learning-with-verifiable-rewards"></a>
 
-### Reinforcement Learning with Verifiable Rewards
+#### Reinforcement Learning with Verifiable Rewards
 
 수학 문제는 답을 대조할 수 있습니다. 같은 문제에 답을 여덟 번 생성했다면 어떤 답을 더 자주 내도록 훈련할까요?
 
@@ -432,7 +420,7 @@ AI는 ‘좌석 12개에 설치비 포함 20만 원’이라고 답했습니다.
 
 <a id="ai-platform-engineer"></a>
 
-## AI Systems & Inference
+### AI Systems & Inference
 
 GPU를 늘리면 훈련도 빨라지고 사용자가 첫 답을 받는 시간도 짧아질까요? 훈련에서는 초당 처리하는 토큰 수를, 서비스에서는 대기 시간과 요청당 비용을 함께 봅니다.
 
@@ -442,7 +430,7 @@ GPU를 늘리면 훈련도 빨라지고 사용자가 첫 답을 받는 시간도
 
 <a id="910훈련-가속"></a><a id="2930훈련-가속"></a><a id="2930훈련-가속-선택"></a><a id="29-gpu-performance"></a><a id="ai-시스템과-추론"></a><a id="4부-ai-시스템과-추론"></a><a id="t3-ai-systems--inference"></a><a id="t31-compute--training-systems"></a><a id="t33-kernels--compression"></a><a id="t33-gpu-kernels--compilers"></a><a id="14장gpu-systems--distributed-training"></a><a id="14-gpu-systems--distributed-training"></a><a id="9-gpu-performance"></a>
 
-### GPU Performance
+#### GPU Performance
 
 한 스텝에 연산 60ms와 통신 대기 40ms가 걸립니다. GPU를 늘려 연산만 두 배 빨라지면 **한 스텝은 70ms**입니다.
 
@@ -457,7 +445,7 @@ GPU를 늘리면 훈련도 빨라지고 사용자가 첫 답을 받는 시간도
 
 <a id="30-distributed-training"></a><a id="10-distributed-training"></a>
 
-### Distributed Training
+#### Distributed Training
 
 GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각자 계산한 기울기를 어떻게 합쳐야 두 모델이 같은 방향으로 바뀔까요?
 
@@ -470,7 +458,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="1114모델-압축과-추론-서비스"></a><a id="3134모델-압축과-추론-서비스"></a><a id="31-quantization--compression"></a><a id="t35-quantization--model-compression"></a><a id="15장quantization--compression"></a><a id="15-quantization--compression"></a><a id="11-quantization--compression"></a>
 
-### Quantization & Compression
+#### Quantization & Compression
 
 70억 개의 가중치를 16비트로 저장하면 14GB, 4비트로 저장하면 3.5GB입니다. **서버 메모리 사용량**에는 변환 계수와 실행 중인 요청의 캐시도 포함됩니다.
 
@@ -487,7 +475,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="32-inference--serving"></a><a id="t32-serving--decoding"></a><a id="16장inference--serving"></a><a id="16-inference--serving"></a><a id="12-inference--serving"></a>
 
-### Inference & Serving
+#### Inference & Serving
 
 서버의 초당 생성 토큰 수는 늘었는데 사용자는 왜 첫 답을 더 오래 기다릴까요?
 
@@ -503,7 +491,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="33-inference-optimization"></a><a id="13-inference-optimization"></a>
 
-### Inference Optimization
+#### Inference Optimization
 
 한 요청은 토큰 10개를, 다른 요청은 1,000개를 생성합니다. 두 요청이 모두 끝날 때까지 다음 사용자는 기다려야 할까요?
 
@@ -517,7 +505,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="34-reliability--cost"></a><a id="t34-infrastructure--operations"></a><a id="17장reliability--cost"></a><a id="17-reliability--cost"></a><a id="14-reliability--cost"></a>
 
-### Reliability & Cost
+#### Reliability & Cost
 
 서버 세 대가 각각 초당 12건을 처리합니다. 초당 30건이 들어올 때 한 대가 멈추면 **1분에 360건이 밀립니다.**
 
@@ -533,9 +521,9 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > **문서** MLflow [배포할 모델 버전과 별칭 관리](https://mlflow.org/docs/latest/ml/model-registry/workflow/#deploy-and-organize-models-with-aliases-and-tags)<br>
 > **과제** MS&E 319 [훈련과 서비스 기간의 총연산량 계산](https://web.stanford.edu/class/msande319/assignments/assignment-1.pdf#page=2)
 
-<a id="ai-applications--agents"></a><a id="ai-engineer"></a><a id="3941모델-호출과-응답-검증"></a>
+<a id="앱과-에이전트-구현"></a><a id="ai-applications--agents"></a><a id="ai-engineer"></a><a id="3941모델-호출과-응답-검증"></a>
 
-## LLM Applications
+### LLM Applications
 
 “지난달 심야 택시비는 얼마까지 돌려받나요?” Python으로 모델 API를 호출하는 데서 시작해, 지출일에 맞는 규정을 검색하고 답변에 출처를 붙이는 앱으로 확장합니다.
 
@@ -546,7 +534,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="1516모델-호출과-응답-검증"></a><a id="39-model-apis"></a><a id="검색과-근거-기반-응답"></a><a id="6부-검색과-근거-기반-응답"></a><a id="t4-applications--agents"></a><a id="t41-ai-application-engineering"></a><a id="23장model-apis"></a><a id="23-model-apis"></a><a id="15-model-apis"></a>
 
-### Model APIs
+#### Model APIs
 
 교통비 도우미가 회사 규정과 다른 한도를 답했습니다. 앱은 모델에 어떤 정보를 보냈을까요?
 
@@ -559,7 +547,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="41-structured-outputs"></a><a id="16-structured-outputs"></a>
 
-### Structured Outputs
+#### Structured Outputs
 
 교통비 도우미는 ‘7만 원’을 읽고 금액 `7`을 반환했습니다. 어떻게 JSON 검사를 통과했을까요?
 
@@ -572,7 +560,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="1720문서-검색과-rag"></a><a id="4245문서-검색과-rag"></a><a id="42-embeddings--vector-indexes"></a><a id="17-embeddings--vector-indexes"></a>
 
-### Embeddings & Vector Indexes
+#### Embeddings & Vector Indexes
 
 질문에는 ‘심야 택시비’, 규정에는 ‘야간 귀가 교통비’라고 적혀 있습니다. 같은 단어가 없어도 찾을 수 있을까요?
 
@@ -588,7 +576,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="43-information-retrieval"></a><a id="t13-retrieval--knowledge"></a><a id="t13-information-retrieval"></a><a id="24장information-retrieval"></a><a id="24-information-retrieval"></a><a id="18-information-retrieval"></a>
 
-### Information Retrieval
+#### Information Retrieval
 
 ‘TR-104’가 ‘TR’과 ‘104’로 나뉘어 저장됐다면 번호 전체로 검색해도 원하는 규정을 놓칠 수 있습니다.
 
@@ -602,7 +590,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="44-retrieval-augmented-generation"></a><a id="t42-knowledge-applications"></a><a id="25장retrieval-augmented-generation"></a><a id="25-retrieval-augmented-generation"></a><a id="19-retrieval-augmented-generation"></a>
 
-### Retrieval-Augmented Generation
+#### Retrieval-Augmented Generation
 
 6월부터 한도가 7만 원인데 도우미는 7월에도 5만 원이라고 답합니다. 모델은 어느 판본을 읽었을까요?
 
@@ -616,7 +604,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="45-advanced-rag"></a><a id="20-advanced-rag"></a>
 
-### Advanced RAG
+#### Advanced RAG
 
 키워드 검색과 벡터 검색의 순위가 다릅니다. 두 목록을 합치면 개정판이 위로 올라올까요?
 
@@ -634,7 +622,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="2122검색할-데이터-관리"></a><a id="4647데이터-관리-선택"></a><a id="46-data-pipelines--lineage"></a><a id="t1-data--knowledge"></a><a id="t12-storage--pipelines"></a><a id="22장data-pipelines--lineage"></a><a id="22-data-pipelines--lineage"></a><a id="21-data-pipelines--lineage"></a>
 
-### Data Pipelines & Lineage
+#### Data Pipelines & Lineage
 
 개정판을 게시한 지 한 달이 지났는데 검색 결과에는 구판만 나옵니다. 새 금액은 어느 단계에서 사라졌을까요?
 
@@ -651,7 +639,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="47-structured-data--knowledge-graphs"></a><a id="t14-knowledge-representation--querying"></a><a id="26장structured-data--knowledge-graphs"></a><a id="26-structured-data--knowledge-graphs"></a><a id="22-structured-data--knowledge-graphs"></a>
 
-### Structured Data & Knowledge Graphs
+#### Structured Data & Knowledge Graphs
 
 직원이 7월 1일에 팀을 옮겼습니다. 6월 30일과 7월 2일의 택시비를 한 번에 청구하면 **각 영수증에 어느 팀의 규정을 적용할까요?**
 
@@ -667,7 +655,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="4850도구-실행"></a>
 
-## Agent Engineering
+### Agent Engineering
 
 에이전트가 회의실 예약 도구를 호출했습니다. 실제로 방이 잡혔을까요? API가 요구하는 입력 형식과 권한을 먼저 확인하고, 예약 서비스의 응답에 따라 다음 행동을 결정합니다.
 
@@ -677,7 +665,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="2325도구-호출과-실행-제어"></a><a id="48-tool-use--execution"></a><a id="에이전트-설계와-실행"></a><a id="7부-에이전트-설계와-실행"></a><a id="t43-agent-systems"></a><a id="27장tool-use--execution"></a><a id="27-tool-use--execution"></a><a id="23-tool-use--execution"></a>
 
-### Tool Use & Execution
+#### Tool Use & Execution
 
 “두 시에 빈방이 있나요?”에는 조회만 필요합니다. “그 방을 예약해 주세요”에는 **예약 대장을 바꾸는 권한**이 필요합니다.
 
@@ -692,7 +680,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="49-agent-architecture"></a><a id="24-agent-architecture"></a>
 
-### Agent Architecture
+#### Agent Architecture
 
 두 시에 빈방이 없습니다. 다른 시간을 조회할지, 날짜를 바꿀지 사용자에게 먼저 물을지 누가 정할까요?
 
@@ -709,7 +697,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="50-planning--recovery"></a><a id="t44-advanced--self-improving-agents"></a><a id="t44-long-horizon-execution--search"></a><a id="28장planning--recovery"></a><a id="28-planning--recovery"></a><a id="25-planning--recovery"></a>
 
-### Planning & Recovery
+#### Planning & Recovery
 
 예약 요청 직후 연결이 끊겼습니다. 답이 오지 않아도 예약은 끝났을 수 있습니다. 다시 보내도 될까요?
 
@@ -725,7 +713,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="2629메모리-협업과-자율-실행"></a><a id="5153에이전트-확장-선택"></a><a id="51-agent-memory"></a><a id="t45-agent-state--memory"></a><a id="29장memory--multi-agent-systems"></a><a id="29-memory--multi-agent-systems"></a><a id="26-agent-memory"></a>
 
-### Agent Memory
+#### Agent Memory
 
 “평소엔 오전이 좋지만 오늘은 오후 두 시로 해 주세요.” 예약 담당자에게 **오전 선호만 넘기면** 이번 요청이 뒤바뀝니다.
 
@@ -741,7 +729,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="52-multi-agent-systems"></a><a id="t46-multi-agent-systems"></a><a id="27-multi-agent-systems"></a>
 
-### Multi-Agent Systems
+#### Multi-Agent Systems
 
 일정 담당 에이전트와 장소 담당 에이전트가 같은 방을 각각 예약했습니다. 역할을 나눈 뒤에도 **한 번만 실행할 책임**은 어디에 남겨야 할까요?
 
@@ -756,7 +744,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="53-coding--computer-use"></a><a id="t47-coding--computer-use-agents"></a><a id="30장coding--computer-use"></a><a id="30-coding--computer-use"></a><a id="28-coding--computer-use"></a>
 
-### Coding & Computer Use
+#### Coding & Computer Use
 
 자동 승인 한도가 5만 원인데 50,000원을 입력하면 거절됩니다. 에이전트는 어떤 파일을 읽고 어떤 명령을 실행해야 원인을 찾을 수 있을까요?
 
@@ -772,7 +760,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="29-proactive-agents"></a>
 
-### Proactive Agents
+#### Proactive Agents
 
 빌린 장비를 이미 반납했는데 에이전트가 “내일이 반납일입니다”라는 알림을 보냈습니다. **먼저 돕는 에이전트는 언제 말을 걸지, 언제 기다릴지까지 결정합니다.**
 
@@ -783,9 +771,9 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > **강의** CS329Z [요청에 응답하기와 먼저 제안하기](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=6), [개입 시점의 판단 기준](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf#page=27)<br>
 > **논문** [개인 에이전트의 사용자 모델](https://arxiv.org/abs/2505.10831)
 
-<a id="agentic-software-engineering"></a><a id="software-engineer"></a>
+<a id="ai-도구를-활용한-소프트웨어-개발"></a><a id="agentic-software-engineering"></a><a id="software-engineer"></a>
 
-## Modern Software Development
+### Modern Software Development
 
 “5만 원 이하 자동 승인” 규정이 있는데 5만 원짜리 신청이 거절됐습니다. 같은 환경에서 오류를 재현하는 테스트를 만들고, 코딩 에이전트가 수정한 부분을 Git에서 확인합니다.
 
@@ -795,7 +783,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="3032요구사항에서-실행-가능한-명세까지"></a><a id="35-software-design--access-control"></a><a id="f22-소프트웨어-아키텍처와-설계"></a><a id="f23-요구사항과-명세"></a><a id="19장software-design--access-control"></a><a id="19-software-design--access-control"></a><a id="30-software-design--access-control"></a>
 
-### Software Design & Access Control
+#### Software Design & Access Control
 
 남은 장비 한 대를 두 사람이 동시에 신청합니다. 두 화면에 모두 ‘재고 있음’이 떠도 한 사람만 빌릴 수 있어야 합니다.
 
@@ -810,7 +798,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="36-testing--delivery"></a><a id="f26-테스트와-검증"></a><a id="f27-코드-리뷰와-품질"></a><a id="f28-devops와-cicd"></a><a id="20장testing--delivery"></a><a id="20-testing--delivery"></a><a id="31-testing--delivery"></a>
 
-### Testing & Delivery
+#### Testing & Delivery
 
 대여료가 5만 원 이하면 자동 승인됩니다. 코드에 ‘미만’으로 적힌 오류는 49,999원과 50,001원만 시험하면 드러나지 않습니다.
 
@@ -826,7 +814,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="37-agent-context--specifications"></a><a id="f24-ai-기반-개발"></a><a id="f25-코딩-에이전트-활용"></a><a id="f29-개발-자동화와-피드백"></a><a id="21장ai-assisted-development"></a><a id="21-ai-assisted-development"></a><a id="32-agent-context--specifications"></a>
 
-### Agent Context & Specifications
+#### Agent Context & Specifications
 
 “자동 승인 오류를 고쳐 줘.” 이 요청만으로 에이전트가 5만 원을 승인해야 할지 거절해야 할지 알 수 있을까요?
 
@@ -839,7 +827,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="3334도구와-저장소-준비"></a><a id="33-agent-skills--tooling"></a>
 
-### Agent Skills & Tooling
+#### Agent Skills & Tooling
 
 개발팀은 승인 조건을 고칠 때마다 이슈를 읽고, 정책 문구를 찾아 경계값 테스트를 실행합니다. **어느 부분을 도구로 제공하고, 어느 부분을 작업 절차로 남길까요?**
 
@@ -852,7 +840,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="34-agent-ready-repositories"></a>
 
-### Agent-Ready Repositories
+#### Agent-Ready Repositories
 
 작업 설명은 같은데 내 컴퓨터에서는 고쳐지고 새 작업 환경에서는 테스트조차 시작되지 않습니다. **빈 디렉터리에 저장소를 내려받은 시점**부터 확인합니다.
 
@@ -866,7 +854,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="3536변경-검토와-개발-자동화"></a><a id="38-coding-agent-harnesses"></a><a id="35-coding-agent-harnesses"></a>
 
-### Coding Agent Harnesses
+#### Coding Agent Harnesses
 
 코딩 에이전트가 50,000원의 기대값을 ‘담당자 검토’로 바꿨습니다. **테스트는 통과했지만 승인 오류는 남았습니다.**
 
@@ -879,7 +867,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="36-background-agents--software-factories"></a>
 
-### Background Agents & Software Factories
+#### Background Agents & Software Factories
 
 에이전트 두 개가 밤새 만든 수정안이 각각 테스트를 통과했습니다. 그런데 두 변경을 합치자 승인이 다시 실패했습니다.
 
@@ -890,9 +878,13 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > **강의** CS146S [백그라운드 실행 환경](https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?slide=id.h5bfafc6bcb277c25_0_12), [Software Factory의 조건](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_rdy), [사람의 역할](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.h2688b3df2ca2847d_0_200)<br>
 > **연구 사례** [GitHub Copilot 사용에 따른 작업 시간 비교](https://arxiv.org/abs/2302.06590)
 
+<a id="평가와-제품-적용"></a>
+
+## 3. 평가와 제품 적용
+
 <a id="evaluation-engineer"></a><a id="5456평가-설계"></a><a id="5455평가-설계와-채점"></a>
 
-## AI Evaluation & Improvement
+### AI Evaluation & Improvement
 
 예약 도우미가 열 번 모두 “예약했습니다”라고 답했지만 실제 예약은 아홉 건입니다. 답변은 원문과, 작업 결과는 서비스 기록과 대조합니다. 코드 변경은 테스트와 리뷰로 검증합니다.
 
@@ -902,7 +894,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="3739평가-설계와-결과-해석"></a><a id="54-benchmark-design"></a><a id="8부-평가와-제품-검증"></a><a id="평가와-개선"></a><a id="8부-평가와-개선"></a><a id="t5-evaluation--trust"></a><a id="t51-measurement-science"></a><a id="31장benchmark-design"></a><a id="31-benchmark-design"></a><a id="37-benchmark-design"></a>
 
-### Benchmark Design
+#### Benchmark Design
 
 예약 100건 중 95건에 ‘완료’ 안내가 나갔고 실제 예약은 90건입니다. 잘못 보낸 안내는 정확히 5건일까요?
 
@@ -917,7 +909,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="55-model--agent-evaluation"></a><a id="t52-evaluation-engineering"></a><a id="32장model--agent-evaluation"></a><a id="32-model--agent-evaluation"></a><a id="38-model--agent-evaluation"></a>
 
-### Model & Agent Evaluation
+#### Model & Agent Evaluation
 
 예약 네 건 중 사람은 A와 B를, 자동 채점기는 A와 C를 통과시켰습니다. 통과율은 둘 다 50%지만 판정이 일치한 건 A와 D뿐입니다.
 
@@ -934,7 +926,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="data-scientist"></a><a id="56-statistical-comparison"></a><a id="39-statistical-comparison"></a>
 
-### Statistical Comparison
+#### Statistical Comparison
 
 일반 예약의 성공률은 100%, 시간 변경은 50%입니다. 둘 다 그대로인데 전체 성공률이 떨어질 수 있을까요?
 
@@ -951,7 +943,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="4041실패-분석과-개선"></a><a id="5758실패-분석과-개선"></a><a id="57-error-analysis--monitoring"></a><a id="33장agent-optimization"></a><a id="33-agent-optimization"></a><a id="40-error-analysis--monitoring"></a>
 
-### Error Analysis & Monitoring
+#### Error Analysis & Monitoring
 
 예약 요청을 잘못된 부서로 보냈습니다. 그 부서가 거절했는데도 에이전트는 “접수했습니다”라고 답했습니다. 실패는 한 건이지만 고칠 동작은 두 가지입니다.
 
@@ -966,7 +958,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="58-agent-optimization"></a><a id="t48-agent-optimization"></a><a id="41-agent-optimization"></a>
 
-### Agent Optimization
+#### Agent Optimization
 
 담당 부서의 이름을 지시문에 추가했더니 라우팅 오류가 줄었습니다. 거절된 요청을 완료로 안내하는 오류도 줄었을까요?
 
@@ -980,7 +972,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="4243안전성-공정성과-강건성"></a><a id="5960안전성-공정성과-강건성"></a><a id="59-safety--privacy"></a><a id="t53-safety-security--trust"></a><a id="t53-safety-security--robustness"></a><a id="34장safety-privacy--fairness"></a><a id="34-safety-privacy--fairness"></a><a id="42-safety--privacy"></a>
 
-### Safety & Privacy
+#### Safety & Privacy
 
 반납일을 정확히 알려 준 도우미가 조회 중에 다른 고객의 연락처까지 읽었습니다. **최종 답변만 채점하면 이 실패는 보이지 않습니다.**
 
@@ -994,7 +986,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="60-fairness--robustness"></a><a id="t54-interpretability--fairness"></a><a id="43-fairness--robustness"></a>
 
-### Fairness & Robustness
+#### Fairness & Robustness
 
 “연장하지 마세요”라는 요청이 연장으로 처리됐습니다. 부정 표현을 알아듣는지, 정당한 요청을 잘못 거절하는 비율이 사용자 집단마다 다른지 따로 검사합니다.
 
@@ -1008,7 +1000,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="ai-product-manager"></a><a id="6163제품-검증"></a>
 
-## AI Product & Transformation
+### AI Product & Transformation
 
 에이전트가 수정안을 빨리 내도 코드 리뷰가 밀리면 배포는 늦어집니다. 사용자가 작업을 요청한 순간부터 검토와 재작업이 끝날 때까지 살펴봐야 도입 효과를 알 수 있습니다.
 
@@ -1017,7 +1009,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="4446제품-검증"></a><a id="61-product-discovery"></a><a id="t6-ai-product--transformation"></a><a id="44-product-discovery"></a>
 
-### Product Discovery
+#### Product Discovery
 
 대여 연장을 신청한 사람이 다음 날 또 전화했습니다. 신청 과정이 어려웠을까요, 신청한 뒤에 무슨 일이 일어났는지 몰랐을까요?
 
@@ -1029,7 +1021,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="62-interaction-design"></a><a id="45-interaction-design"></a>
 
-### Interaction Design
+#### Interaction Design
 
 연장 신청을 접수했을 때와 담당자가 승인했을 때 화면에 같은 문구가 뜹니다. 사용자가 오늘 반납해야 하는지 알 수 있도록 두 상태를 구별합니다.
 
@@ -1042,7 +1034,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="63-product-validation"></a><a id="t62-ai-product-development"></a><a id="35장product-validation"></a><a id="35-product-validation"></a><a id="46-product-validation"></a>
 
-### Product Validation
+#### Product Validation
 
 “이미 연장된 줄 알았어요.” 화면에는 ‘처리 완료’라고 떴지만 대장에는 승인 대기 중인 요청만 남았습니다.
 
@@ -1054,7 +1046,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="4748업무-적용"></a><a id="6465업무-적용"></a><a id="64-workflow-redesign"></a><a id="t63-transformation--economics"></a><a id="36장workflow--economics"></a><a id="36-workflow--economics"></a><a id="47-workflow-redesign"></a>
 
-### Workflow Redesign
+#### Workflow Redesign
 
 담당자가 직접 연장 요청을 처리하면 10분이 걸립니다. AI가 초안을 1분 만에 만들어도 검토에 5분이 들고, 네 건 중 한 건은 8분을 더 들여 고칩니다.
 
@@ -1067,7 +1059,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="65-economics--rollout"></a><a id="48-economics--rollout"></a>
 
-### Economics & Rollout
+#### Economics & Rollout
 
 연장 업무 한 건에 쓰는 시간이 10분에서 평균 8분으로 줄었습니다. 이번 달 처리 건수로 새 서비스의 고정비를 감당할 수 있을까요?
 
@@ -1079,9 +1071,13 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > **강의** CS146S [코드 변경 한 건의 비용과 처리 시간](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?slide=id.ns_metr)<br>
 > **논문** [FrugalGPT의 모델 선택과 비용 절감](https://arxiv.org/abs/2305.05176)
 
+<a id="응용-분야"></a>
+
+## 4. 응용 분야
+
 <a id="2425이미지-생성-선택"></a>
 
-## Generative & Multimodal Models
+### Generative & Multimodal Models
 
 사진에 어울리는 설명을 고르는 모델과 설명에 어울리는 사진을 만드는 모델은 무엇이 다를까요? 두 입력이 얼마나 잘 맞는지 평가하는 과정과 조건에 맞춰 이미지를 생성하는 과정을 비교합니다.
 
@@ -1090,7 +1086,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="4950이미지-생성"></a><a id="24-generative-models"></a><a id="f14-수치해석"></a><a id="t26-generative-modeling"></a><a id="12장generative-models"></a><a id="12-generative-models"></a><a id="49-generative-models"></a>
 
-### Generative Models
+#### Generative Models
 
 ‘파란 의자가 놓인 회의실’을 그릴 때 모델마다 **훈련 중 예측하는 값과 새 이미지를 만드는 방법**이 다릅니다.
 
@@ -1103,7 +1099,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="25-diffusion--flow-matching"></a><a id="50-diffusion--flow-matching"></a>
 
-### Diffusion & Flow Matching
+#### Diffusion & Flow Matching
 
 무작위 잡음뿐이던 화면에 ‘파란 의자’가 나타납니다. 모델은 각 단계에서 무엇을 예측할까요?
 
@@ -1115,7 +1111,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="5153이미지-음성과-그래프"></a><a id="2628입력별-모델-선택"></a><a id="26-vision--multimodal-learning"></a><a id="t24-modality-specific-models"></a><a id="13장vision-speech--graphs"></a><a id="13-vision-speech--graphs"></a><a id="51-vision--multimodal-learning"></a>
 
-### Vision & Multimodal Learning
+#### Vision & Multimodal Learning
 
 회의실 사진에서 ‘창가에 의자가 있는 방’을 찾습니다. Transformer에 문장 대신 사진을 넣으려면 무엇을 토큰으로 삼아야 할까요?
 
@@ -1131,7 +1127,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="27-speech-recognition"></a><a id="52-speech-recognition"></a>
 
-### Speech Recognition
+#### Speech Recognition
 
 “내일 세 시 예약”을 “내일 네 시 예약”으로 받아썼습니다. 단어 하나의 오류가 예약 시간을 바꿉니다.
 
@@ -1144,7 +1140,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="28-graph-neural-networks"></a><a id="53-graph-neural-networks"></a>
 
-### Graph Neural Networks
+#### Graph Neural Networks
 
 방 두 개의 수용 인원은 같습니다. 복도와 출입구까지 고려하면 어느 방에서 이동하기 더 쉬울까요?
 
@@ -1154,13 +1150,15 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 > **문서** PyTorch Geometric [노드와 간선을 텐서로 표현하기](https://pytorch-geometric.readthedocs.io/en/latest/get_started/introduction.html)<br>
 > **강의** CS224W [그래프 신경망의 구조와 표현력](https://web.stanford.edu/class/cs224w/)
 
-## 적용 분야
+<a id="적용-분야"></a>
+
+### 도메인과 모달리티
 
 같은 사진도 제조 현장에서는 균열을, 대여 서비스에서는 반납 상태를 확인하는 데 씁니다. **도메인**은 무엇을 판단하고 어떤 오류를 줄일지 정하는 업무 맥락입니다. **모달리티**는 판단에 쓰는 글, 이미지, 음성 같은 데이터의 형태입니다.
 
 <a id="domains"></a><a id="도메인별-실습"></a>
 
-### 도메인
+#### 도메인
 
 - **<a id="소프트웨어-개발"></a>소프트웨어**　앱을 다시 시작해도 저장한 기록이 남는지 확인합니다.<br>
   [PostgreSQL의 트랜잭션과 저장 결과](https://www.postgresql.org/docs/current/tutorial-transactions.html)
@@ -1185,7 +1183,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 
 <a id="modalities"></a><a id="모달리티별-실습"></a>
 
-### 모달리티
+#### 모달리티
 
 - **<a id="언어"></a>언어**　같은 문장도 문자, 바이트, 토큰 중 무엇을 세느냐에 따라 길이가 달라집니다.<br>
   [CS336 바이트와 토큰화](https://cs336.stanford.edu/lectures/?trace=lecture_01)
@@ -1202,9 +1200,13 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 - **<a id="공간-데이터"></a>공간 데이터**　서로 다른 위치에서 찍은 두 사진에서 같은 점을 찾으면 삼각측량으로 깊이를 추정할 수 있습니다.<br>
   [CS231A 카메라의 투영 원리](https://web.stanford.edu/class/cs231a/lectures_2025/lecture2_camera_models.pdf#page=11), [두 시점의 삼각측량 과제](https://web.stanford.edu/class/cs231a/hw_2025_spring/ps2.pdf#page=6)
 
+<a id="강의와-도서"></a>
+
+## 5. 강의와 도서
+
 <a id="llm에서-소프트웨어까지"></a><a id="같은-기술을-다루는-stanford-강의와-과제"></a><a id="기술별-stanford-강의와-과제"></a>
 
-## Stanford 강좌 비교
+### Stanford 강좌 비교
 
 언어 모델을 만드는 과정에서 CS336과 CS224N은 Transformer를 함께 다룹니다. CS336은 훈련 시스템까지 구현하고, CS224N은 언어의 표현과 응용으로 범위를 넓힙니다. CS329Z는 이미 훈련된 모델이 도구를 쓰고 작업을 끝내는 과정에 집중합니다.
 
@@ -1222,11 +1224,7 @@ GPU 두 대가 같은 모델로 서로 다른 배치를 처리했습니다. 각�
 | 제품 검증 | **[CS147](#course-cs147)** 관찰과 인터뷰로 사용자 요구 파악<br>**[CS224G](#course-cs224g)** 작동하는 앱 시연과 코드 제출<br>**[MS&E 203](#course-mse203)** 실패 사례와 비용에 근거한 출시 판단 |
 | 이미지 생성 | **[CME296](#course-cme296)** 확산 모델이 잡음을 더하고 제거하는 원리<br>**[CS231n](#course-cs231n)** DDPM으로 이미지 생성 |
 
-<a id="학습-자료"></a><a id="learning-materials"></a><a id="강의와-참고-자료"></a><a id="참고-자료"></a>
-
-## 강의와 원문
-
-<a id="주제별-수업-예시"></a><a id="stanford-강의-자료"></a><a id="stanford-강의자료와-과제-원문"></a>
+<a id="학습-자료"></a><a id="learning-materials"></a><a id="강의와-참고-자료"></a><a id="참고-자료"></a><a id="강의와-원문"></a><a id="주제별-수업-예시"></a><a id="stanford-강의-자료"></a><a id="stanford-강의자료와-과제-원문"></a>
 
 ### Stanford 강좌
 
