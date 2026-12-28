@@ -2,34 +2,43 @@
 
 <a id="ai-engineering"></a><a id="ai-education-roadmap"></a><a id="fields"></a><a id="전체-지도"></a><a id="pathways"></a><a id="역할별-과정"></a><a id="connections"></a><a id="트랙-사이의-연결"></a><a id="직무별-학습-경로와-첫-실습"></a><a id="분야별-학습-지도"></a>
 
-**1. 공통 기초**<br>
-[AI Literacy & Judgment](#ai-literacy--judgment) 문제 정의와 근거 확인<br>
-[Programming Foundations](#programming-foundations) Python, Git, SQL<br>
-[Mathematics & Machine Learning](#mathematics--machine-learning) 확률과 예측
+**1. 공통 기초**
+
+- [AI Literacy & Judgment](#ai-literacy--judgment) 문제 정의와 근거 확인
+- [Programming Foundations](#programming-foundations) Python, Git, SQL
+- [Mathematics & Machine Learning](#mathematics--machine-learning) 확률과 예측
 
 **2. 전문 분야**
 
-- **모델과 시스템** 신경망 → Transformer<br>
-  [LLM Engineering](#llm-engineering) 데이터 정제와 사전 훈련<br>
-  [LLM Adaptation](#llm-adaptation) 프롬프트와 미세조정<br>
-  [AI Systems & Inference](#ai-systems--inference) 분산 훈련과 추론
-- **앱과 에이전트** Python → 모델 API<br>
-  [LLM Applications](#llm-applications) 문서 검색과 답변 생성<br>
-  [Agent Engineering](#agent-engineering) 도구 호출과 실행 제어
-- **소프트웨어 개발** Git, 테스트 → 코딩 에이전트<br>
-  [Modern Software Development](#modern-software-development) 코드 리뷰
+- **모델과 시스템** 신경망 → Transformer
+  - [LLM Engineering](#llm-engineering) 데이터 정제와 사전 훈련
+  - [LLM Adaptation](#llm-adaptation) 프롬프트와 미세조정
+  - [AI Systems & Inference](#ai-systems--inference) 분산 훈련과 추론
+- **앱과 에이전트** Python → 모델 API
+  - [LLM Applications](#llm-applications) 문서 검색과 답변 생성
+  - [Agent Engineering](#agent-engineering) 도구 호출과 실행 제어
+- **소프트웨어 개발** Git, 테스트 → 코딩 에이전트
+  - [Modern Software Development](#modern-software-development) 코드 리뷰
 
-**3. 평가와 제품 적용**<br>
-[AI Evaluation & Improvement](#ai-evaluation--improvement) 성능과 오류 분석<br>
-[AI Product & Transformation](#ai-product--transformation) 업무 효과와 비용
+**3. 평가와 제품 적용**
 
-**4. 응용 분야**<br>
-[Generative & Multimodal Models](#generative--multimodal-models) 영상과 음성<br>
-[도메인](#도메인) 산업과 업무　[모달리티](#모달리티) 데이터 형태
+- [AI Evaluation & Improvement](#ai-evaluation--improvement) 성능과 오류 분석
+- [AI Product & Transformation](#ai-product--transformation) 업무 효과와 비용
 
-**5. 강의와 도서**<br>
-[Stanford 강좌 비교](#stanford-강좌-비교)　[강좌별 자료](#stanford-강좌)　[공개 강의](#공개-강의)<br>
-[도서와 교재](#도서와-공개-교재)　[논문과 기술 문서](#논문과-기술-문서)　[로드맵](#다른-로드맵과-읽을거리)
+**4. 응용 분야**
+
+- [Generative & Multimodal Models](#generative--multimodal-models) 영상과 음성
+- [도메인](#도메인) 산업과 업무
+- [모달리티](#모달리티) 데이터 형태
+
+**5. 강의와 도서**
+
+- [Stanford 강좌 비교](#stanford-강좌-비교)
+- [강좌별 자료](#stanford-강좌)
+- [공개 강의](#공개-강의)
+- [도서와 교재](#도서와-공개-교재)
+- [논문과 기술 문서](#논문과-기술-문서)
+- [로드맵](#다른-로드맵과-읽을거리)
 
 <a id="공통-기초"></a>
 
